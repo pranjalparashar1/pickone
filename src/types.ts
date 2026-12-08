@@ -1,0 +1,45 @@
+export interface Song {
+  year: number
+  title: string
+  film: string | null
+  isFilm: boolean
+  singers: string[]
+  composer?: string | null
+  /** YouTube video id of the canonical (most-viewed official) upload. null = no clip. */
+  videoId: string | null
+  channel?: string | null
+  /** YouTube statistics.viewCount at the snapshot date. */
+  views: number
+  /** Snapshot date, YYYY-MM-DD. Every record in one dataset shares it. */
+  viewsAsOf: string
+  /** Second where the 3 second clip starts (the hook, not the intro). */
+  clipStart: number
+  /** Set only on the made-up sample dataset. */
+  sample?: boolean
+}
+
+export type Phase = 'reveal' | 'handoff' | 'pick' | 'answer' | 'end'
+
+export interface RoundResult {
+  year: number
+  /** Song index (within the year's list) each player picked, by player index. */
+  picks: number[]
+  /** Song indexes accepted as correct (the top song, plus any within 1% of it). */
+  winners: number[]
+}
+
+export interface GameState {
+  version: 1
+  dataVersion: string
+  players: string[]
+  /** Years planned for this game, in play order. */
+  years: number[]
+  round: number
+  phase: Phase
+  /** Reveal order for the current round: song indexes. */
+  order: number[]
+  revealed: number
+  picker: number
+  currentPicks: number[]
+  results: RoundResult[]
+}

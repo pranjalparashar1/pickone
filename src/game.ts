@@ -1,0 +1,130 @@
+import type { GameState, RoundResult } from './types'
+
+/** Songs within this fraction of the top view count also count as correct (Q7). */
+export const TIE_TOLERANCE = 0.01
+
+/** Indexes of songs accepted as the answer. `views` is in any order. */
+export function winnersOf(views: number[]): number[] {
+  if (views.length === 0) return []
+  const top = Math.max(...views)
+  return views.flatMap((v, i) => (v >= top * (1 - TIE_TOLERANCE) ? [i] : []))
+}
+
+/** 1 point for picking an accepted answer (Q6: no partial credit in v1). */
+export function roundPoints(result: RoundResult, player: number): number {
+  return result.winners.includes(result.picks[player]) ? 1 : 0
+}
+
+export function scores(state: Pick<GameState, 'players' | 'results'>): number[] {
+  return state.players.map((_, p) => state.results.reduce((sum, r) => sum + roundPoints(r, p), 0))
+}
+
+export function shuffled(n: number, rand: () => number = Math.random): number[] {
+  const a = Array.from({ length: n }, (_, i) => i)
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1))
+    ;[a[i], a[j]] = [a[j], a[i]]
+  }
+  return a
+}
+
+/** Years to play from a start year: `count` rounds, or all remaining when null. */
+export function planYears(available: number[], start: number, count: number | null): number[] {
+  const from = available.filter((y) => y >= start)
+  return count == null ? from : from.slice(0, count)
+}
+
+export type Action =
+  | { type: 'start'; players: string[]; years: number[]; order: number[]; dataVersion: string }
+  | { type: 'reveal' }
+  | { type: 'startPredictions' }
+  | { type: 'showPicker' }
+  | { type: 'lock'; song: number; views: number[] }
+  | { type: 'nextYear'; order: number[] }
+  | { type: 'end' }
+
+export function reduce(state: GameState | null, action: Action): GameState | null {
+  if (action.type === 'start') {
+    return {
+      version: 1,
+      dataVersion: action.dataVersion,
+      players: action.players,
+      years: action.years,
+      round: 0,
+      phase: 'reveal',
+      order: action.order,
+      revealed: 0,
+      picker: 0,
+      currentPicks: [],
+      results: [],
+    }
+  }
+  if (!state) return state
+  switch (action.type) {
+    case 'reveal':
+      if (state.phase !== 'reveal' || state.revealed >= state.order.length) return state
+      return { ...state, revealed: state.revealed + 1 }
+    case 'startPredictions':
+      if (state.phase !== 'reveal') return state
+      return { ...state, revealed: state.order.length, phase: 'handoff', picker: 0, currentPicks: [] }
+    case 'showPicker':
+      if (state.phase !== 'handoff') return state
+      return { ...state, phase: 'pick' }
+    case 'lock': {
+      if (state.phase !== 'pick') return state
+      const currentPicks = [...state.currentPicks, action.song]
+      if (currentPicks.length < state.players.length) {
+        return { ...state, currentPicks, picker: state.picker + 1, phase: 'handoff' }
+      }
+      const result: RoundResult = {
+        year: state.years[state.round],
+        picks: currentPicks,
+        winners: winnersOf(action.views),
+      }
+      return { ...state, currentPicks, phase: 'answer', results: [...state.results, result] }
+    }
+    case 'nextYear':
+      if (state.phase !== 'answer') return state
+      if (state.round + 1 >= state.years.length) return { ...state, phase: 'end' }
+      return {
+        ...state,
+        round: state.round + 1,
+        phase: 'reveal',
+        order: action.order,
+        revealed: 0,
+        picker: 0,
+        currentPicks: [],
+      }
+    case 'end':
+      return { ...state, phase: 'end' }
+  }
+}
+
+export interface PlayerStats {
+  name: string
+  score: number
+  correct: number
+}
+
+export function endStats(state: GameState) {
+  const sc = scores(state)
+  const players: PlayerStats[] = state.players.map((name, p) => ({
+    name,
+    score: sc[p],
+    correct: state.results.filter((r) => roundPoints(r, p) > 0).length,
+  }))
+  const best = Math.max(0, ...sc)
+  const winners = players.filter((p) => p.score === best && best > 0).map((p) => p.name)
+  const playedYears = state.results.map((r) => r.year)
+  let hardest: { year: number; correct: number } | null = null
+  for (const r of state.results) {
+    const correct = state.players.filter((_, p) => roundPoints(r, p) > 0).length
+    if (!hardest || correct < hardest.correct) hardest = { year: r.year, correct }
+  }
+  return {
+    players: [...players].sort((a, b) => b.score - a.score),
+    winners,
+    range: playedYears.length ? [Math.min(...playedYears), Math.max(...playedYears)] as const : null,
+    hardest,
+  }
+}
