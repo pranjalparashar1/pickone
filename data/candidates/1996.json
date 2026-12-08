@@ -1,0 +1,372 @@
+{
+  "_comment": "films: top 20 Hindi films of 1996 by India net (Bollywood Hungama), plus films with hit soundtracks outside it. songs: named songs, including non-film.",
+  "films": [
+    {
+      "film": "Raja Hindustani",
+      "cast": [
+        "Aamir Khan",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Agnisakshi",
+      "aliases": [
+        "Agni Sakshi"
+      ],
+      "cast": [
+        "Jackie Shroff",
+        "Nana Patekar",
+        "Manisha Koirala"
+      ]
+    },
+    {
+      "film": "Jeet",
+      "cast": [
+        "Sunny Deol",
+        "Salman Khan",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Ghatak",
+      "cast": [
+        "Sunny Deol",
+        "Meenakshi Seshadri"
+      ]
+    },
+    {
+      "film": "Khiladiyon Ka Khiladi",
+      "cast": [
+        "Akshay Kumar",
+        "Rekha",
+        "Raveena Tandon"
+      ]
+    },
+    {
+      "film": "Saajan Chale Sasural",
+      "cast": [
+        "Govinda",
+        "Karisma Kapoor",
+        "Tabu"
+      ]
+    },
+    {
+      "film": "Ajay",
+      "cast": [
+        "Sunny Deol",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Diljale",
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Sonali Bendre"
+      ]
+    },
+    {
+      "film": "Krishna",
+      "cast": [
+        "Suniel Shetty",
+        "Sunil Shetty",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Prem Granth",
+      "cast": [
+        "Rishi Kapoor",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Tere Mere Sapne",
+      "cast": [
+        "Arshad Warsi",
+        "Chandrachur Singh"
+      ]
+    },
+    {
+      "film": "Loafer",
+      "cast": [
+        "Anil Kapoor",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Khamoshi: The Musical",
+      "aliases": [
+        "Khamoshi",
+        "Khamoshi The Musical"
+      ],
+      "cast": [
+        "Salman Khan",
+        "Manisha Koirala",
+        "Nana Patekar"
+      ]
+    },
+    {
+      "film": "Chaahat",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Pooja Bhatt"
+      ]
+    },
+    {
+      "film": "Rakshak",
+      "cast": [
+        "Suniel Shetty",
+        "Sunil Shetty",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Sapoot",
+      "cast": [
+        "Suniel Shetty",
+        "Sunil Shetty",
+        "Akshay Kumar",
+        "Karisma Kapoor",
+        "Sonali Bendre"
+      ]
+    },
+    {
+      "film": "Army",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Daraar",
+      "cast": [
+        "Arbaaz Khan",
+        "Juhi Chawla",
+        "Rishi Kapoor"
+      ]
+    },
+    {
+      "film": "Tu Chor Main Sipahi",
+      "cast": [
+        "Akshay Kumar",
+        "Saif Ali Khan"
+      ]
+    },
+    {
+      "film": "Masoom",
+      "cast": [
+        "Inder Kumar",
+        "Ayesha Jhulka"
+      ]
+    },
+    {
+      "film": "Papa Kehte Hain",
+      "cast": [
+        "Jugal Hansraj",
+        "Mayuri Kango"
+      ]
+    },
+    {
+      "film": "Maachis",
+      "cast": [
+        "Chandrachur Singh",
+        "Tabu",
+        "Om Puri"
+      ]
+    },
+    {
+      "film": "Hindustani",
+      "cast": [
+        "Kamal Haasan",
+        "Manisha Koirala",
+        "Urmila Matondkar"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Pardesi Pardesi",
+      "film": "Raja Hindustani",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik",
+        "Sapna Awasthi"
+      ],
+      "composer": "Nadeem–Shravan"
+    },
+    {
+      "title": "Aaye Ho Meri Zindagi Mein",
+      "film": "Raja Hindustani",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik"
+      ],
+      "composer": "Nadeem–Shravan"
+    },
+    {
+      "title": "Poochho Zara Poochho",
+      "film": "Raja Hindustani",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Nadeem–Shravan"
+    },
+    {
+      "title": "Kitna Pyara Tujhe Rab Ne Banaya",
+      "film": "Raja Hindustani",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik"
+      ],
+      "composer": "Nadeem–Shravan"
+    },
+    {
+      "title": "Tere Ishq Mein Naachenge",
+      "film": "Raja Hindustani",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Nadeem–Shravan"
+    },
+    {
+      "title": "Aaj Main Upar",
+      "film": "Khamoshi: The Musical",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Jatin–Lalit",
+      "matchTitle": "Aaj Main Upar"
+    },
+    {
+      "title": "Bahon Ke Darmiyan",
+      "film": "Khamoshi: The Musical",
+      "isFilm": true,
+      "singers": [
+        "Hariharan",
+        "Alka Yagnik"
+      ],
+      "composer": "Jatin–Lalit"
+    },
+    {
+      "title": "Yaara O Yaara",
+      "film": "Jeet",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Nadeem–Shravan"
+    },
+    {
+      "title": "Tu Dharti Pe Chahe Jahan Bhi Rahegi",
+      "film": "Jeet",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Nadeem–Shravan",
+      "matchTitle": "Tu Dharti Pe Chahe"
+    },
+    {
+      "title": "Mera Mulk Mera Desh",
+      "film": "Diljale",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu"
+      ],
+      "composer": "Anu Malik"
+    },
+    {
+      "title": "Ho Nahin Sakta",
+      "film": "Diljale",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Anu Malik"
+    },
+    {
+      "title": "Ghar Se Nikalte Hi",
+      "film": "Papa Kehte Hain",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan"
+      ],
+      "composer": "Rajesh Roshan"
+    },
+    {
+      "title": "Chhota Bachcha Jaan Ke",
+      "film": "Masoom",
+      "isFilm": true,
+      "singers": [
+        "Aditya Narayan"
+      ],
+      "composer": "Anand–Milind"
+    },
+    {
+      "title": "Chappa Chappa Charkha Chale",
+      "film": "Maachis",
+      "isFilm": true,
+      "singers": [
+        "Hariharan",
+        "Suresh Wadkar"
+      ],
+      "composer": "Vishal Bhardwaj"
+    },
+    {
+      "title": "Chhod Aaye Hum",
+      "film": "Maachis",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Vishal Bhardwaj"
+    },
+    {
+      "title": "Telephone Dhun Mein Hasne Wali",
+      "film": "Hindustani",
+      "isFilm": true,
+      "singers": [
+        "Hariharan",
+        "Kavita Paudwal"
+      ],
+      "composer": "A. R. Rahman",
+      "matchTitle": "Telephone Dhun"
+    },
+    {
+      "title": "O Yaara Dil Lagana",
+      "film": "Agnisakshi",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Nadeem–Shravan"
+    },
+    {
+      "title": "Tum To Dhokhebaaz Ho",
+      "film": "Saajan Chale Sasural",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Nadeem–Shravan"
+    },
+    {
+      "title": "Jhanjhariya Uski Chhanak Gayi",
+      "film": "Krishna",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "matchTitle": "Jhanjhariya"
+    },
+    {
+      "title": "Nahin Jeena Pyar Bina",
+      "film": "Chaahat",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Anu Malik"
+    },
+    {
+      "title": "O Sanam",
+      "film": null,
+      "isFilm": false,
+      "singers": [
+        "Lucky Ali"
+      ],
+      "composer": "Lucky Ali"
+    }
+  ]
+}

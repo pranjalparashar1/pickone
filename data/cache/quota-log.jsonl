@@ -1,0 +1,4 @@
+{"at":"2026-12-08T18:51:58.525Z","cmd":"index","total":2036,"used":{"playlistItems":{"calls":2036,"units":2036}}}
+{"at":"2026-12-08T18:55:08.839Z","cmd":"resolve 1996","total":11,"used":{"videos":{"calls":11,"units":11}}}
+{"at":"2026-12-08T18:57:56.030Z","cmd":"resolve 1996","total":304,"used":{"videos":{"calls":4,"units":4},"search":{"calls":3,"units":300}}}
+{"at":"2026-12-08T18:58:12.090Z","cmd":"snapshot","total":2,"used":{"videos":{"calls":2,"units":2}}}

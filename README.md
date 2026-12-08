@@ -18,21 +18,26 @@ exists it falls back to `data/songs.sample.json`, which is **made up** (titles, 
 video ids) so the game can be played end to end. The app shows a striped "Sample data"
 banner whenever the sample is in use.
 
-Real data comes only from the YouTube Data API v3, through `scripts/pipeline.ts`:
+Real data comes only from the YouTube Data API v3, through `scripts/pipeline.ts` (see the top of
+that file for every option). It is built to spend as little quota as possible:
 
-1. Write a candidate list per year in `data/candidates/<year>.json` (titles, film, singers;
-   see `data/candidates/README.md`). `1995.json` is a first draft.
-2. `YOUTUBE_API_KEY=... npm run pipeline -- resolve 1995` searches YouTube, keeps the
-   most-viewed embeddable upload that isn't a cover, remix, lofi or jukebox, and writes
-   `data/review/1995.json` with alternatives.
-3. **Human check:** open the review file, fix wrong matches, set `clipStart` (the hook, in
-   seconds) and set `"approved": true`.
-4. `YOUTUBE_API_KEY=... npm run pipeline -- snapshot` refetches every approved song's views
-   in one run, keeps the top 10 per year, and writes `data/songs.json` plus a frozen copy in
-   `data/snapshots/`. All records share one `viewsAsOf` date.
+1. `npm run pipeline -- index` lists every upload of the label channels in `data/channels.json`
+   (1 unit per 50 videos, about 2,000 units once; later runs only read new uploads). The list is
+   cached in `data/cache/channels/`.
+2. Write `data/candidates/<year>.json`: `films` (the year's top-grossing films plus films with hit
+   soundtracks, with lead `cast` to rule out same-name films) and `songs` (non-film songs and any
+   film songs worth naming). See `1996.json`.
+3. `npm run pipeline -- resolve 1996` matches films and songs against the cached uploads offline,
+   looks up views for the matches (1 unit per 50), and only searches YouTube (100 units) for songs
+   it can't find. Every lookup and search is cached in `data/cache/`, so re-running costs nothing.
+   When a song is on several channels, the single most-viewed upload wins; views are never summed.
+4. **Human check** in `data/review/<year>.json`: fix song titles and wrong matches, add singers,
+   set `clipStart` (the hook, in seconds; 60 until set), and set `"approved": true`.
+5. `npm run pipeline -- snapshot` refetches views for every approved song in one run, keeps the
+   top 10 per year, and writes `data/songs.json` plus a frozen copy in `data/snapshots/`.
 
-`search.list` costs 100 quota units; the default quota is 10,000 a day, so `resolve` stops
-at `--budget 9000` and picks up where it left off the next day.
+Each run prints the units it used and logs them to `data/cache/quota-log.jsonl`. The key goes in
+`YOUTUBE_API_KEY`; never commit it.
 
 ## Clips
 
