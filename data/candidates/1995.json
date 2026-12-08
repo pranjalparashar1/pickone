@@ -27,7 +27,9 @@
       "Lata Mangeshkar",
       "Udit Narayan"
     ],
-    "composer": "Jatin–Lalit"
+    "composer": "Jatin–Lalit",
+    "matchTitle": "Ho Gaya Hai Tujhko",
+    "query": "Ho Gaya Hai Tujhko Dilwale Dulhania Le Jayenge full song"
   },
   {
     "title": "Mere Khwabon Mein Jo Aaye",
@@ -36,7 +38,9 @@
     "singers": [
       "Lata Mangeshkar"
     ],
-    "composer": "Jatin–Lalit"
+    "composer": "Jatin–Lalit",
+    "matchTitle": "Mere Khwabon Mein",
+    "query": "Mere Khwabon Mein Jo Aaye Dilwale Dulhania Le Jayenge song"
   },
   {
     "title": "Ruk Ja O Dil Deewane",
@@ -82,7 +86,9 @@
     "singers": [
       "Asha Bhosle"
     ],
-    "composer": "A. R. Rahman"
+    "composer": "A. R. Rahman",
+    "matchTitle": "Yai Re",
+    "query": "Yai Re Yai Re Rangeela song"
   },
   {
     "title": "Kya Kare Kya Na Kare",
@@ -130,7 +136,8 @@
       "Remo Fernandes",
       "Swarnalatha"
     ],
-    "composer": "A. R. Rahman"
+    "composer": "A. R. Rahman",
+    "query": "Humma Humma Bombay Hindi song A R Rahman"
   },
   {
     "title": "Jaati Hoon Main",
@@ -161,7 +168,8 @@
       "Udit Narayan",
       "Alka Yagnik"
     ],
-    "composer": "Anu Malik"
+    "composer": "Anu Malik",
+    "query": "Raja Ko Rani Se Pyar Ho Gaya Akele Hum Akele Tum song"
   },
   {
     "title": "Made in India",
@@ -171,5 +179,55 @@
       "Alisha Chinai"
     ],
     "composer": "Biddu"
+  },
+  {
+    "title": "Main To Raste Se Ja Raha Tha",
+    "film": "Coolie No. 1",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": "Anand–Milind"
+  },
+  {
+    "title": "Husn Hai Suhana",
+    "film": "Coolie No. 1",
+    "isFilm": true,
+    "singers": [
+      "Abhijeet",
+      "Chandana Dixit"
+    ],
+    "composer": "Anand–Milind",
+    "query": "Husn Hai Suhana Coolie No 1 1995 Govinda Karisma"
+  },
+  {
+    "title": "Mera Piya Ghar Aaya",
+    "film": "Yaraana",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy"
+    ],
+    "composer": "Anu Malik"
+  },
+  {
+    "title": "Nazrein Mili Dil Dhadka",
+    "film": "Raja",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": "Nadeem–Shravan"
+  },
+  {
+    "title": "Humko Sirf Tumse Pyar Hai",
+    "film": "Barsaat",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": "Nadeem–Shravan"
   }
 ]

@@ -24,6 +24,8 @@ import { join } from 'node:path'
 const ROOT = new URL('..', import.meta.url).pathname
 const DATA = join(ROOT, 'data')
 const API = 'https://www.googleapis.com/youtube/v3'
+// Placeholder until a person sets the hook by ear: most songs are past the intro by 1:00.
+const DEFAULT_CLIP_START = 60
 
 interface Candidate {
   title: string
@@ -33,6 +35,8 @@ interface Candidate {
   composer?: string | null
   /** Optional custom search query. */
   query?: string
+  /** Optional shorter title to match against upload titles (e.g. the hook line uploads use). */
+  matchTitle?: string
   /** Optional: a video id found by hand; skips the search. */
   videoId?: string
   clipStart?: number
@@ -97,11 +101,34 @@ async function videos(ids: string[]): Promise<VideoInfo[]> {
 // Uploads that are not "the song itself".
 const NOT_THE_SONG = /\b(cover|remix|reprise|lofi|lo-fi|slowed|reverb|karaoke|instrumental|jukebox|mashup|unplugged|8d|ringtone|status|whatsapp|dj\b|full album|all songs|nonstop|non-stop|medley)\b/i
 
+// Channels that put out official Hindi film and music uploads.
+const OFFICIAL = /^(T-Series|Saregama Music|Zee Music Company|Sony Music India|Tips Official|Tips Music|YRF|Venus|Venus Movies|Universal Music India|Ishtar Music|Eros Now Music|Shemaroo Filmi Gaane|Shemaroo|Times Music|Speed Records|Saregama Hindi|Rajshri|Goldmines Gaane Sune Ansune|Pen Movies|Bollywood Classics|90's Gaane|Saregama Ghazal|Saregama Bollywood Classics)$/i
+
+const norm = (t: string) =>
+  t.toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]+/g, ' ').replace(/\b(h)\b/g, '').replace(/aa/g, 'a').replace(/ee/g, 'i').replace(/oo/g, 'u').replace(/\s+/g, ' ').trim()
+
+/** Share of the candidate title's words found in the video title. */
+function titleMatch(c: Candidate, v: VideoInfo) {
+  const words = norm(c.matchTitle ?? c.title).split(' ').filter((w) => w.length > 1)
+  const hay = ' ' + norm(v.title) + ' '
+  return words.filter((w) => hay.includes(' ' + w) || hay.includes(w + ' ')).length / Math.max(1, words.length)
+}
+
 function plausible(c: Candidate, v: VideoInfo) {
   if (!v.embeddable) return false
   const extra = v.title.match(NOT_THE_SONG)
   if (extra && !NOT_THE_SONG.test(c.title)) return false
+  if (/\b(revibe|recreat|cover|female version|unplugged|new|remake|2\.0)\b/i.test(v.title) && !/\bnew\b/i.test(c.title)) return false
+  if (titleMatch(c, v) < 0.75) return false
+  // For film songs the film name should appear too (catches same-title songs from other films).
+  if (c.isFilm && c.film && titleMatch({ ...c, title: c.film, matchTitle: undefined }, v) < 0.5) return false
   return true
+}
+
+/** Highest-viewed plausible upload, preferring official channels. */
+function pick(c: Candidate, found: VideoInfo[]) {
+  const ok = found.filter((v) => plausible(c, v))
+  return ok.find((v) => OFFICIAL.test(v.channel.trim())) ?? ok[0]
 }
 
 const readJson = <T,>(p: string, d: T): T => (existsSync(p) ? (JSON.parse(readFileSync(p, 'utf8')) as T) : d)
@@ -136,7 +163,7 @@ async function resolve(years: number[]) {
         found = await videos((s.items ?? []).map((it: any) => it.id.videoId).filter(Boolean))
       }
       found.sort((a, b) => b.views - a.views)
-      const best = c.videoId ? found[0] : found.find((v) => plausible(c, v))
+      const best = c.videoId ? found[0] : pick(c, found)
       const prev = done.get(id)
       done.set(id, {
         ...c,
@@ -148,7 +175,9 @@ async function resolve(years: number[]) {
         alternatives: found.filter((v) => v !== best).slice(0, 5),
         clipStart: prev?.clipStart ?? c.clipStart,
         approved: false,
-        note: best ? undefined : 'No plausible upload found. Paste a videoId by hand.',
+        note: !best
+          ? 'No plausible upload found. Paste a videoId by hand.'
+          : OFFICIAL.test(best.channel.trim()) ? undefined : `Not a known official channel (${best.channel}). Check it.`,
       })
       console.log(`${year}  ${c.title.padEnd(36)} → ${best ? `${best.views.toLocaleString()}  ${best.title} [${best.channel}]` : 'NOT FOUND'}`)
     }
@@ -177,7 +206,7 @@ async function snapshot() {
       console.warn(`Video gone: ${e.year} ${e.title} (${e.videoId})`)
       continue
     }
-    if (e.clipStart == null) console.warn(`No clipStart yet: ${e.year} ${e.title}. Using 0.`)
+    if (e.clipStart == null) console.warn(`No clipStart yet: ${e.year} ${e.title}. Using ${DEFAULT_CLIP_START}s.`)
     const rec = {
       year: e.year,
       title: e.title,
@@ -189,7 +218,7 @@ async function snapshot() {
       channel: v.channel,
       views: v.views,
       viewsAsOf: asOf,
-      clipStart: e.clipStart ?? 0,
+      clipStart: e.clipStart ?? DEFAULT_CLIP_START,
     }
     byYear.set(e.year, [...(byYear.get(e.year) ?? []), rec])
   }
