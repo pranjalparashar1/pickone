@@ -1,0 +1,40 @@
+import type { Song } from './types'
+
+// data/songs.json is the real, API-sourced snapshot. Until it exists, the app
+// falls back to data/songs.sample.json, which is made up and clearly labelled.
+const real = import.meta.glob<Song[]>('../data/songs.json', { eager: true, import: 'default' })
+const sample = import.meta.glob<Song[]>('../data/songs.sample.json', { eager: true, import: 'default' })
+
+const all: Song[] = Object.values(real)[0] ?? Object.values(sample)[0] ?? []
+
+export const isSample = all.length > 0 && all.some((s) => s.sample)
+
+const byYearMap = new Map<number, Song[]>()
+for (const s of all) {
+  const list = byYearMap.get(s.year) ?? []
+  list.push(s)
+  byYearMap.set(s.year, list)
+}
+for (const list of byYearMap.values()) list.sort((a, b) => b.views - a.views)
+
+export const years = [...byYearMap.keys()].sort((a, b) => a - b)
+
+export function songsFor(year: number): Song[] {
+  return byYearMap.get(year) ?? []
+}
+
+export const viewsAsOf = all[0]?.viewsAsOf ?? ''
+export const dataVersion = `${viewsAsOf}:${all.length}:${isSample ? 'sample' : 'real'}`
+
+export function formatDate(iso: string): string {
+  if (!iso) return ''
+  const d = new Date(iso + 'T00:00:00Z')
+  return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' })
+}
+
+export function formatViews(n: number): string {
+  if (n >= 1e9) return (n / 1e9).toFixed(2).replace(/\.?0+$/, '') + 'B'
+  if (n >= 1e6) return (n / 1e6).toFixed(n >= 1e8 ? 0 : 1).replace(/\.0$/, '') + 'M'
+  if (n >= 1e3) return Math.round(n / 1e3) + 'K'
+  return String(n)
+}

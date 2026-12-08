@@ -1,0 +1,175 @@
+[
+  {
+    "title": "Tujhe Dekha To",
+    "film": "Dilwale Dulhania Le Jayenge",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Kumar Sanu"
+    ],
+    "composer": "Jatin–Lalit"
+  },
+  {
+    "title": "Mehndi Laga Ke Rakhna",
+    "film": "Dilwale Dulhania Le Jayenge",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Udit Narayan"
+    ],
+    "composer": "Jatin–Lalit"
+  },
+  {
+    "title": "Ho Gaya Hai Tujhko To Pyar Sajna",
+    "film": "Dilwale Dulhania Le Jayenge",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Udit Narayan"
+    ],
+    "composer": "Jatin–Lalit"
+  },
+  {
+    "title": "Mere Khwabon Mein Jo Aaye",
+    "film": "Dilwale Dulhania Le Jayenge",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": "Jatin–Lalit"
+  },
+  {
+    "title": "Ruk Ja O Dil Deewane",
+    "film": "Dilwale Dulhania Le Jayenge",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan"
+    ],
+    "composer": "Jatin–Lalit"
+  },
+  {
+    "title": "Zara Sa Jhoom Loon Main",
+    "film": "Dilwale Dulhania Le Jayenge",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Abhijeet"
+    ],
+    "composer": "Jatin–Lalit"
+  },
+  {
+    "title": "Tanha Tanha",
+    "film": "Rangeela",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": "A. R. Rahman"
+  },
+  {
+    "title": "Rangeela Re",
+    "film": "Rangeela",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": "A. R. Rahman"
+  },
+  {
+    "title": "Yaai Re",
+    "film": "Rangeela",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": "A. R. Rahman"
+  },
+  {
+    "title": "Kya Kare Kya Na Kare",
+    "film": "Rangeela",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan"
+    ],
+    "composer": "A. R. Rahman"
+  },
+  {
+    "title": "Hai Rama",
+    "film": "Rangeela",
+    "isFilm": true,
+    "singers": [
+      "Hariharan",
+      "Swarnalatha"
+    ],
+    "composer": "A. R. Rahman"
+  },
+  {
+    "title": "Tu Hi Re",
+    "film": "Bombay",
+    "isFilm": true,
+    "singers": [
+      "Hariharan",
+      "Kavita Krishnamurthy"
+    ],
+    "composer": "A. R. Rahman"
+  },
+  {
+    "title": "Kehna Hi Kya",
+    "film": "Bombay",
+    "isFilm": true,
+    "singers": [
+      "K. S. Chithra"
+    ],
+    "composer": "A. R. Rahman"
+  },
+  {
+    "title": "Humma Humma",
+    "film": "Bombay",
+    "isFilm": true,
+    "singers": [
+      "Remo Fernandes",
+      "Swarnalatha"
+    ],
+    "composer": "A. R. Rahman"
+  },
+  {
+    "title": "Jaati Hoon Main",
+    "film": "Karan Arjun",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": "Rajesh Roshan"
+  },
+  {
+    "title": "Yeh Bandhan To",
+    "film": "Karan Arjun",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik",
+      "Udit Narayan"
+    ],
+    "composer": "Rajesh Roshan"
+  },
+  {
+    "title": "Raja Ko Rani Se Pyar Ho Gaya",
+    "film": "Akele Hum Akele Tum",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": "Anu Malik"
+  },
+  {
+    "title": "Made in India",
+    "film": null,
+    "isFilm": false,
+    "singers": [
+      "Alisha Chinai"
+    ],
+    "composer": "Biddu"
+  }
+]
