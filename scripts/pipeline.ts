@@ -267,11 +267,12 @@ const plausible = (c: Candidate, v: VideoInfo) => v.embeddable && titleOk(c, v.t
 
 /**
  * The canonical upload: the single most-viewed plausible upload across every
- * channel it appears on, preferring official label channels.
+ * channel it appears on, official or not. Unofficial picks get a review note.
  */
 function pick(c: Candidate, found: VideoInfo[]) {
   const ok = found.filter((v) => plausible(c, v)).sort((a, b) => b.views - a.views)
-  return { best: ok.find((v) => OFFICIAL.test(v.channel.trim())) ?? ok[0], ok }
+  // The person chose "biggest upload, any channel" (Dec 2026): official channels get no preference.
+  return { best: ok[0], ok }
 }
 
 // ---------- films ----------

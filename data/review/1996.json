@@ -9,7 +9,7 @@
     "videoId": "Y6eCpN3jZ_0",
     "channel": "Tips Official",
     "videoTitle": "Tere Ishq Mein Naachenge Lyrical | Aamir Khan, Karisma | Kumar Sanu | Raja Hindustani | 90's Hits",
-    "viewsAtResolve": 274434592,
+    "viewsAtResolve": 274434733,
     "source": "index",
     "alternatives": [
       {
@@ -60,7 +60,7 @@
     "videoId": "KuysuMXViuE",
     "channel": "Tips Official",
     "videoTitle": "Kitna Pyara Tujhe Rab Ne Banaya | Raja Hindustani | Aamir Khan, Karisma | Alka Yagnik, Udit Narayan",
-    "viewsAtResolve": 235889041,
+    "viewsAtResolve": 235889263,
     "source": "index",
     "alternatives": [],
     "approved": true
@@ -76,7 +76,7 @@
     "videoId": "6C34aCdjJtM",
     "channel": "Tips Official",
     "videoTitle": "Jhanjhariya - Male | Krishna | Karisma, Sunil Shetty | Abhijeet Bhattacharya | Anu Malik | 90's Hits",
-    "viewsAtResolve": 209586344,
+    "viewsAtResolve": 209587709,
     "source": "index",
     "alternatives": [
       {
@@ -120,7 +120,7 @@
     "videoId": "QKfGl39ZJWI",
     "channel": "Tips Official",
     "videoTitle": "Pardesi Pardesi Jana Nahi | Raja Hindustani | Aamir, Karisma, Pratibha |Udit, Alka |90's Hindi Songs",
-    "viewsAtResolve": 204944692,
+    "viewsAtResolve": 204944781,
     "source": "index",
     "alternatives": [
       {
@@ -186,7 +186,7 @@
     "videoId": "_IcVb6hFhPs",
     "channel": "T-Series",
     "videoTitle": "Ghar Se Nikalte Hi [Full Song] Papa Kehte Hain | Jugal Hansraj, Mayuri Kango",
-    "viewsAtResolve": 130681741,
+    "viewsAtResolve": 130681886,
     "source": "search",
     "alternatives": [
       {
@@ -194,14 +194,6 @@
         "title": "Ghar Se Nikalte Hi - Full Video Song | Papa Kehte Hain | Udit Narayan | Javed Akhtar | Jugal Hansraj",
         "channel": "T-Series Bollywood Classics",
         "views": 15217804,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "JodowaEWUHw",
-        "title": "पापा कहते हैं - Papa Kahte Hain (1996) - Ghar Se Nikalte Hi... | 90's Hindi Romantic Full Movie",
-        "channel": "Ultra Movie World",
-        "views": 4870674,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       },
@@ -234,6 +226,14 @@
         "title": "Ghar Se Nikalte Hi - Full Video Song | Papa Kehte Hain | Udit Narayan | Javed Akhtar | Jugal Hansraj",
         "channel": "T-Series Bollywood Classics",
         "views": 494154,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "5JOSaF85PAA",
+        "title": "Ghar Se Nikalte Hi 4K HD Video | Udit Narayan | Papa Kehte Thy | Mayuri Kanjo, Jugal Hansraj",
+        "channel": "Songs World",
+        "views": 377673,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       }
@@ -391,7 +391,7 @@
     "videoId": "RQqYw5nJK7A",
     "channel": "Tips Official",
     "videoTitle": "Tu Dharti Pe Chaahe Jahan Bhi Rahegi | Jeet | Karisma, Sunny Deol |Kumar Sanu, Alka Yagnik|90's Hits",
-    "viewsAtResolve": 73396646,
+    "viewsAtResolve": 73397016,
     "source": "index",
     "alternatives": [
       {
@@ -422,6 +422,104 @@
     "approved": true
   },
   {
+    "title": "Ho Nahin Sakta",
+    "film": "Diljale",
+    "isFilm": true,
+    "singers": [],
+    "composer": "Anu Malik",
+    "year": 1996,
+    "videoId": "0vXTVXM6HEE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ho Nahin Sakta Full Video Song | Diljale | Udit Narayan | Anu Malik | Ajay Devgn, Sonali Bendre",
+    "viewsAtResolve": 72107097,
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "4_a0ge-TPJs",
+        "title": "Ho Nahi Sakta (HD) | Ajay Devgn, Sonali Bendre | Diljale 1996 Song | Udit Narayan",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 28308481,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "Az7T7lV4BJU",
+        "title": "Ho Nahin Sakta | Diljale| Udit Narayan | Ajay Devgan, Sonali Bendre | 90's Romantic Song",
+        "channel": "Dev Entertainment ",
+        "views": 659310,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "6okgVc_79Tk",
+        "title": "'Ho Nahin Sakta [Full Song]'  Diljale | Ajay Devgan, Sonali Bendre",
+        "channel": "T-Series",
+        "views": 568901,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "arlO8ynlcew",
+        "title": "Ho Nahi Sakta Terjemahan Indonesia Diljale 1996",
+        "channel": "Rafiction",
+        "views": 375527,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "DAcjiNvgsy0",
+        "title": "Ho 💖Nahin Sakta♥️ Full Video 💥Song | Diljale💗 | Udit ❣️Narayan 🔥| Ajay ❤️Devgn, Sonali Bendre💯💯",
+        "channel": "Circleman",
+        "views": 265144,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "CidIBL_NfJ0",
+        "title": "Ho Nahi Sakta (HD) |Ajay Devgn, SonaliBendre |Diljale 1996 Song |Udit Narayan",
+        "channel": "MICRO MUSIC TV ",
+        "views": 38786,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+  },
+  {
+    "title": "Kunwara Nahin Marna",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "VJBh_k1DO7k",
+    "channel": "Tips Official",
+    "videoTitle": "Kunwara Nahin Marna | Jaan | Ajay Devgn, Twinkle Khanna | Alka Yagnik | 90's Love Song | Hindi Song",
+    "viewsAtResolve": 62704682,
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "rVFUGXkf-hw",
+        "title": "Kunwara Nahin Marna - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna | Alka Yagnik | 90's Love Song",
+        "channel": "Tips Official",
+        "views": 8819427,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "mPaYuDDDmD8",
+        "title": "Kunwara Nahin Marna - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna | Alka Yagnik | 90's Love Song",
+        "channel": "Tips Official",
+        "views": 3774008,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Found from the film. Check the song title and add singers."
+  },
+  {
     "title": "O Yaara Dil Lagana",
     "film": "Agnisakshi",
     "isFilm": true,
@@ -434,7 +532,7 @@
     "videoId": "O6yl2V9jKTo",
     "channel": "Zee Music Company",
     "videoTitle": "O Yaara Dil Lagana | Agni Sakshi [1996] | Manisha Koirala | Kavita Krishnamurthy",
-    "viewsAtResolve": 59908946,
+    "viewsAtResolve": 59909119,
     "source": "index",
     "alternatives": [],
     "approved": true
@@ -552,7 +650,73 @@
       }
     ],
     "approved": false,
-    "note": "Duplicate of Jhanjhariya Uski Chhanak Gayi"
+    "note": "Rejected in first-pass review: not a song title or a duplicate."
+  },
+  {
+    "title": "Jaan Gayi Dil Aaya",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "sUL4crxsBKE",
+    "channel": "Tips Official",
+    "videoTitle": "Jaan Gayi Dil Aaya - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna|Udit Narayan, Alka Yagnik|90's Hits",
+    "viewsAtResolve": 53171651,
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "91_1lNsd2t0",
+        "title": "Jaan Gayi Dil Aaya Lyrical | Jaan | Ajay Devgn, Twinkle Khanna |Udit Narayan, Alka Yagnik |90's Hits",
+        "channel": "Tips Official",
+        "views": 2751041,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "TWLwJhSBZk0",
+        "title": "Jaan Gayi Dil Aaya | Jaan | Ajay Devgn, Twinkle Khanna |Udit Narayan, Alka Yagnik |90's Hindi Hits",
+        "channel": "Tips Official",
+        "views": 821201,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Found from the film. Check the song title and add singers."
+  },
+  {
+    "title": "Aai Bo Woh Kaata",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "K_7VZLsoO7U",
+    "channel": "Tips Official",
+    "videoTitle": "Aai Bo Woh Kaata | Jaan | Twinkle Khanna | Alka Yagnik | 90s Hits Hindi Song",
+    "viewsAtResolve": 50733875,
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "dZcdPcjXaE8",
+        "title": "Aai Bo Woh Kaata - Lyrical | Jaan | Twinkle Khanna | Alka Yagnik | 90s Hits Hindi Song",
+        "channel": "Tips Official",
+        "views": 8241930,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "tC_wZaXYf10",
+        "title": "Aai Bo Woh Kaata - Lyrical | Jaan | Twinkle Khanna | Alka Yagnik | 90s Hits Hindi Song",
+        "channel": "Tips Official",
+        "views": 5121268,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Found from the film. Check the song title and add singers."
   },
   {
     "title": "Tum To Dhokhebaaz Ho",
@@ -564,7 +728,7 @@
     "videoId": "OepNlH9yOqs",
     "channel": "Tips Official",
     "videoTitle": "Tum Toh Dhokhebaaz Ho, Saajan Chale Sasural, Govinda | Karisma Kapoor, Tabu, Kumar Sanu, Alka Yagnik",
-    "viewsAtResolve": 49606283,
+    "viewsAtResolve": 49606325,
     "source": "index",
     "alternatives": [
       {
@@ -621,7 +785,7 @@
     "videoId": "E4HtYArLiwc",
     "channel": "Tips Official",
     "videoTitle": "Pucho Zara Pucho | Aamir Khan,Karisma Kapoor | Alka Yagnik,Kumar Sanu | Raja Hindustani | 90's Hit",
-    "viewsAtResolve": 48647282,
+    "viewsAtResolve": 48647359,
     "source": "index",
     "alternatives": [
       {
@@ -733,68 +897,37 @@
     "note": "Found from the film. Check the song title and add singers."
   },
   {
-    "title": "Ho Nahin Sakta",
-    "film": "Diljale",
+    "title": "Rab Se Sajan Se Jhoot Nahi Bolna",
+    "film": "Jaan",
     "isFilm": true,
     "singers": [],
-    "composer": "Anu Malik",
+    "composer": null,
     "year": 1996,
-    "videoId": "4_a0ge-TPJs",
-    "channel": "Goldmines Gaane Sune Ansune",
-    "videoTitle": "Ho Nahi Sakta (HD) | Ajay Devgn, Sonali Bendre | Diljale 1996 Song | Udit Narayan",
-    "viewsAtResolve": 28308224,
-    "source": "search",
+    "videoId": "A4vg-tJE728",
+    "channel": "Tips Official",
+    "videoTitle": "Rab Se Sajan Se Jhoot Nahi Bolna| Jaan | Ajay Devgn, Twinkle | Udit Narayan, Alka Yagnik | 90's Hits",
+    "viewsAtResolve": 34199044,
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "0vXTVXM6HEE",
-        "title": "Ho Nahin Sakta Full Video Song | Diljale | Udit Narayan | Anu Malik | Ajay Devgn, Sonali Bendre",
-        "channel": "T-Series Bollywood Classics",
-        "views": 72107097,
+        "videoId": "11pifYLMONE",
+        "title": "Rab Se Sajan Se - Lyrical | Jaan | Alka Yagnik, Udit Narayan | Ajay Devgn | Twinkle Khanna|90's Hits",
+        "channel": "Tips Official",
+        "views": 3498011,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       },
       {
-        "videoId": "Az7T7lV4BJU",
-        "title": "Ho Nahin Sakta | Diljale| Udit Narayan | Ajay Devgan, Sonali Bendre | 90's Romantic Song",
-        "channel": "Dev Entertainment ",
-        "views": 659310,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "uDGA4xJb87g",
-        "title": "🎵 Ho Nahin Sakta 💔 Ajay Devgn | Udit Narayan | Diljale | 90s Love Painful Song #shorts",
-        "channel": "DDLJ Gaane 5.0",
-        "views": 654120,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "6okgVc_79Tk",
-        "title": "'Ho Nahin Sakta [Full Song]'  Diljale | Ajay Devgan, Sonali Bendre",
-        "channel": "T-Series",
-        "views": 568901,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "arlO8ynlcew",
-        "title": "Ho Nahi Sakta Terjemahan Indonesia Diljale 1996",
-        "channel": "Rafiction",
-        "views": 375527,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "DAcjiNvgsy0",
-        "title": "Ho 💖Nahin Sakta♥️ Full Video 💥Song | Diljale💗 | Udit ❣️Narayan 🔥| Ajay ❤️Devgn, Sonali Bendre💯💯",
-        "channel": "Circleman",
-        "views": 265144,
+        "videoId": "qidNFRMa1kE",
+        "title": "Rab Se Sajan Se Jhoot Nahi Bolna - Lyrical | Jaan | Ajay Devgn, Twinkle | Udit Narayan, Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 1029613,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Found from the film. Check the song title and add singers."
   },
   {
     "title": "Tu Kaun Hai",
@@ -884,7 +1017,7 @@
       }
     ],
     "approved": false,
-    "note": "Upload title has no song name"
+    "note": "Rejected in first-pass review: not a song title or a duplicate."
   },
   {
     "title": "Chhota Bachcha Jaan Ke",
@@ -898,7 +1031,7 @@
     "videoId": "phINuC5aIZo",
     "channel": "Tips Official",
     "videoTitle": "Chota Bacha Jaan Ke Humko Na Samjhana Re - Lyrical | Aditya Narayan | Masoom |Children's Day Special",
-    "viewsAtResolve": 16340679,
+    "viewsAtResolve": 16341075,
     "source": "index",
     "alternatives": [
       {
@@ -938,7 +1071,7 @@
     "videoId": "70YFS4GvuQ0",
     "channel": "Sony Music India",
     "videoTitle": "Chhod Aaye Hum - 4K Video | Maachis | Hariharan, Suresh Wadkar | Vinod Sehgal | KK | Vishal Bhardwaj",
-    "viewsAtResolve": 14296700,
+    "viewsAtResolve": 14296889,
     "source": "index",
     "alternatives": [
       {
@@ -953,6 +1086,31 @@
     "approved": true
   },
   {
+    "title": "Hum Aise Karenge Pyar Ki Duniya Yaad Kare",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "l1lH4y8jC08",
+    "channel": "Tips Official",
+    "videoTitle": "Hum Aise Karenge Pyar Ki Duniya Yaad Kare | Jaan | Ajay Devgn, Twinkle |Udit Narayan, Sadhana Sargam",
+    "viewsAtResolve": 13881385,
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "rkBVPE2i02o",
+        "title": "Hum Aise Karenge Pyar Ki Duniya Yaad Kare - Lyrical | Jaan | Ajav Devgn, Twinkle Khanna | 90s Hits",
+        "channel": "Tips Official",
+        "views": 2089441,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Found from the film. Check the song title and add singers."
+  },
+  {
     "title": "O Sanam",
     "film": null,
     "isFilm": false,
@@ -964,7 +1122,7 @@
     "videoId": "etTCqAaZKQQ",
     "channel": "Ishtar Music",
     "videoTitle": "Sanam O Sanam | Pehchaan | Lyrical video | Abhijeet | Kavita Krishanmurthy | Madhu | Saif Ali Khan",
-    "viewsAtResolve": 13470101,
+    "viewsAtResolve": 13470273,
     "source": "index",
     "alternatives": [
       {
@@ -1076,6 +1234,39 @@
     "note": "Found from the film. Check the song title and add singers."
   },
   {
+    "title": "Jaan O Meri Jaan",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "Cx83s6rDDn8",
+    "channel": "Tips Official",
+    "videoTitle": "Jaan O Meri Jaan - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna| Manhar Udhas, Alka Yagnik |90's Hits",
+    "viewsAtResolve": 11697727,
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "2P1_BgRELPM",
+        "title": "Jaan O Meri Jaan | Jaan | Ajay Devgn, Twinkle Khanna| Manhar Udhas, Alka Yagnik,90s hits hindi songs",
+        "channel": "Tips Official",
+        "views": 9222904,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "ODU42W78vIA",
+        "title": "Jaan O Meri Jaan - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna| Manhar Udhas, Alka Yagnik|Hindi Gane",
+        "channel": "Tips Official",
+        "views": 1106178,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Found from the film. Check the song title and add singers."
+  },
+  {
     "title": "In The Night No Control",
     "film": "Khiladiyon Ka Khiladi",
     "isFilm": true,
@@ -1125,7 +1316,7 @@
     "videoId": "kHYYfKAQdHA",
     "channel": "Universal Music India",
     "videoTitle": "Bahon Ke Darmiyan (Lyrical Video) | Alka Yagnik, Hariharan | Salman Khan,Manisha Koirala | Khamoshi",
-    "viewsAtResolve": 11272580,
+    "viewsAtResolve": 11272670,
     "source": "index",
     "alternatives": [
       {
@@ -1218,7 +1409,7 @@
     "videoId": "EbYfxW6ULGI",
     "channel": "Tips Official",
     "videoTitle": "90s Popular Song: Telephone Dhoon Mein | Hindustani | Hariharan, Kavita Krishnamurthy | A. R. Rahman",
-    "viewsAtResolve": 10401331,
+    "viewsAtResolve": 10401375,
     "source": "index",
     "alternatives": [
       {
@@ -1324,7 +1515,7 @@
     "videoId": "4SN9smTDr6M",
     "channel": "Tips Official",
     "videoTitle": "Yaara O Yaara - Jeet | Sunny Deol & Karisma Kapoor | Vinod Rathod & Alka Yagnik",
-    "viewsAtResolve": 8707149,
+    "viewsAtResolve": 8707176,
     "source": "index",
     "alternatives": [
       {
@@ -1409,7 +1600,7 @@
     "source": "index",
     "alternatives": [],
     "approved": false,
-    "note": "Not a song title"
+    "note": "Rejected in first-pass review: not a song title or a duplicate."
   },
   {
     "title": "Aaj Main Upar",
@@ -1429,7 +1620,7 @@
     "videoId": "cBhehE8AbUA",
     "channel": "Universal Music India",
     "videoTitle": "Aaj Main Upar (Lyrical Video) | Kavita Krishnamurthy | Kumar Sanu | Khamoshi The Musical",
-    "viewsAtResolve": 7499900,
+    "viewsAtResolve": 7499934,
     "source": "index",
     "alternatives": [
       {
@@ -1474,6 +1665,31 @@
       }
     ],
     "approved": true
+  },
+  {
+    "title": "Beimaan Piya Re Bada Zulm Kiya Re",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "px_uexBeqn8",
+    "channel": "Tips Official",
+    "videoTitle": "Beimaan Piya Re Bada Zulm Kiya Re - Lyrical | Jaan | Ajay Devgn, Twinkle |Udit Narayan, Alka Yagnik",
+    "viewsAtResolve": 7361123,
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CHG84HWGc-w",
+        "title": "Beimaan Piya Re Bada Zulm Kiya Re | Jaan | Ajay Devgn, Twinkle |Udit Narayan, Alka Yagnik| 90's Hits",
+        "channel": "Tips Official",
+        "views": 6789725,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Found from the film. Check the song title and add singers."
   },
   {
     "title": "Vadon Se Nahin",
@@ -1638,7 +1854,7 @@
       }
     ],
     "approved": false,
-    "note": "Likely duplicate of Teri Tirchi Nazar Mein"
+    "note": "Rejected in first-pass review: not a song title or a duplicate."
   },
   {
     "title": "Ye Pyar Pyar Kya Hai",
@@ -2111,7 +2327,7 @@
     "source": "index",
     "alternatives": [],
     "approved": false,
-    "note": "Duplicate of Dil Jaane Jigar Tujh Pe"
+    "note": "Rejected in first-pass review: not a song title or a duplicate."
   },
   {
     "title": "Raja Hindustani",
@@ -2136,7 +2352,7 @@
       }
     ],
     "approved": false,
-    "note": "Not a song title"
+    "note": "Rejected in first-pass review: not a song title or a duplicate."
   },
   {
     "title": "Gaate The Pehle Akele",
@@ -2256,7 +2472,7 @@
     "videoId": "JaUzcRflw-k",
     "channel": "Sony Music India",
     "videoTitle": "Chappa chappa charkha chale - Lyrical Video | Hariharan, Suresh | Vishal Bhardwaj | Gulzar | Maachis",
-    "viewsAtResolve": 226601,
+    "viewsAtResolve": 226888,
     "source": "index",
     "alternatives": [],
     "approved": true
