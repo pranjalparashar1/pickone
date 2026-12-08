@@ -1,0 +1,261 @@
+{
+  "_comment": "films: top 21 Hindi films of 1997 by India collection (Bollywood Hungama), plus Sapnay (hit A. R. Rahman soundtrack). songs: none named yet.",
+  "films": [
+    {
+      "film": "Border",
+      "cast": [
+        "Sunny Deol",
+        "Jackie Shroff",
+        "Akshaye Khanna",
+        "Suniel Shetty",
+        "Sunil Shetty"
+      ]
+    },
+    {
+      "film": "Dil To Pagal Hai",
+      "aliases": [
+        "Dil Toh Pagal Hai"
+      ],
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Madhuri Dixit",
+        "Karisma Kapoor",
+        "Sharukh Khan",
+        "SRK"
+      ]
+    },
+    {
+      "film": "Ishq",
+      "cast": [
+        "Aamir Khan",
+        "Juhi Chawla",
+        "Kajol",
+        "Ajay Devgn",
+        "Ajay Devgan"
+      ]
+    },
+    {
+      "film": "Pardes",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Mahima Chaudhry",
+        "Mahima Chaudhary",
+        "Sharukh Khan",
+        "SRK"
+      ]
+    },
+    {
+      "film": "Ziddi",
+      "cast": [
+        "Sunny Deol",
+        "Raveena Tandon"
+      ]
+    },
+    {
+      "film": "Gupt",
+      "aliases": [
+        "Gupt: The Hidden Truth"
+      ],
+      "cast": [
+        "Bobby Deol",
+        "Kajol",
+        "Manisha Koirala"
+      ]
+    },
+    {
+      "film": "Koyla",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Madhuri Dixit",
+        "Sharukh Khan",
+        "SRK"
+      ]
+    },
+    {
+      "film": "Hero No. 1",
+      "aliases": [
+        "Hero No 1",
+        "Hero Number 1"
+      ],
+      "cast": [
+        "Govinda",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Judaai",
+      "cast": [
+        "Anil Kapoor",
+        "Sridevi",
+        "Urmila Matondkar"
+      ]
+    },
+    {
+      "film": "Deewana Mastana",
+      "cast": [
+        "Govinda",
+        "Anil Kapoor",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Judwaa",
+      "cast": [
+        "Salman Khan",
+        "Karisma Kapoor",
+        "Rambha"
+      ]
+    },
+    {
+      "film": "Chachi 420",
+      "cast": [
+        "Kamal Haasan",
+        "Tabu"
+      ]
+    },
+    {
+      "film": "Yes Boss",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Juhi Chawla",
+        "Sharukh Khan",
+        "SRK"
+      ]
+    },
+    {
+      "film": "Virasat",
+      "cast": [
+        "Anil Kapoor",
+        "Tabu",
+        "Pooja Batra"
+      ]
+    },
+    {
+      "film": "Yeshwant",
+      "cast": [
+        "Nana Patekar"
+      ]
+    },
+    {
+      "film": "Mr and Mrs Khiladi",
+      "aliases": [
+        "Mr Mrs Khiladi",
+        "Mr & Mrs Khiladi"
+      ],
+      "cast": [
+        "Akshay Kumar",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Ghulam-E-Mustafa",
+      "aliases": [
+        "Ghulam E Mustafa"
+      ],
+      "cast": [
+        "Nana Patekar",
+        "Raveena Tandon"
+      ]
+    },
+    {
+      "film": "Mrityudaata",
+      "aliases": [
+        "Mrityudata"
+      ],
+      "cast": [
+        "Amitabh Bachchan"
+      ]
+    },
+    {
+      "film": "Bhai",
+      "cast": [
+        "Suniel Shetty",
+        "Sunil Shetty",
+        "Sonali Bendre"
+      ]
+    },
+    {
+      "film": "Daud",
+      "cast": [
+        "Sanjay Dutt",
+        "Urmila Matondkar"
+      ]
+    },
+    {
+      "film": "Aur Pyaar Ho Gaya",
+      "aliases": [
+        "Aur Pyar Ho Gaya"
+      ],
+      "cast": [
+        "Bobby Deol",
+        "Aishwarya Rai"
+      ]
+    },
+    {
+      "film": "Sapnay",
+      "aliases": [
+        "Sapney",
+        "Sapne"
+      ],
+      "cast": [
+        "Prabhu Deva",
+        "Kajol",
+        "Arvind Swamy"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Sandese Aate Hai",
+      "film": "Border",
+      "isFilm": true,
+      "singers": [
+        "Sonu Nigam",
+        "Roop Kumar Rathod"
+      ],
+      "composer": "Anu Malik",
+      "alsoSearch": true
+    },
+    {
+      "title": "Oonchi Hai Building",
+      "film": "Judwaa",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Anu Malik",
+      "alsoSearch": true
+    },
+    {
+      "title": "Tan Tana Tan Tan Tan Tara",
+      "film": "Judwaa",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Anu Malik",
+      "matchTitle": "Tan Tana Tan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Mr. Lova Lova",
+      "film": "Ishq",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Anu Malik",
+      "matchTitle": "Lova Lova",
+      "alsoSearch": true
+    },
+    {
+      "title": "Yeh Dil Deewana",
+      "film": "Pardes",
+      "isFilm": true,
+      "singers": [
+        "Sonu Nigam",
+        "Shankar Mahadevan"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    }
+  ]
+}

@@ -49,6 +49,8 @@ interface Candidate {
   composer?: string | null
   /** Optional custom search query, used only if the channel index has no match. */
   query?: string
+  /** Search YouTube too, even when the channel index has a match (100 units). For big songs whose main upload may be outside the index. */
+  alsoSearch?: boolean
   /** Optional shorter title to match against upload titles (e.g. the hook line uploads use). */
   matchTitle?: string
   /** Other spellings of the film name (filled in from the films list). */
@@ -204,7 +206,7 @@ async function index() {
 // ---------- matching ----------
 
 // Uploads that are not "the song itself".
-const NOT_THE_SONG = /\b(cover|remix|reprise|lofi|lo-fi|slowed|reverb|karaoke|instrumental|jukebox|mashup|unplugged|8d|ringtone|status|whatsapp|dj|full album|all songs|nonstop|non-stop|medley|jhankar|revibe|recreated|recreation|female version|remake|2\.0|reaction|teaser|trailer|making of|behind the scenes|dialogue|scene)\b/i
+const NOT_THE_SONG = /\b(cover|remix|reprise|lofi|lo-fi|slowed|reverb|karaoke|instrumental|jukebox|mashup|unplugged|8d|ringtone|status|whatsapp|dj|full album|all songs|nonstop|non-stop|medley|jhankar|revibe|recreated|recreation|female version|remake|2\.0|reaction|teaser|trailer|making of|behind the scenes|dialogue|scene|scenes|full movie|hindi movie|movie in parts|birthday special|shorts|ytshorts)\b/i
 const NEW_VERSION = /\bnew\b/i
 
 const OFFICIAL = new RegExp(
@@ -212,7 +214,7 @@ const OFFICIAL = new RegExp(
     [...channels.map((c) => c.name), 'Tips Music', 'Eros Now Music', 'Shemaroo Filmi Gaane', 'Times Music', 'Speed Records', 'Goldmines Gaane Sune Ansune', 'Bollywood Classics', "90's Gaane", 'Saregama Bollywood Classics', 'Venus']
       .map((n) => n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))
       .join('|') +
-    ')$',
+    '|.*VEVO)$',
   'i',
 )
 
@@ -232,6 +234,7 @@ export function norm(t: string) {
         .replace(/z/g, 'j')
         .replace(/w/g, 'v')
         .replace(/ph/g, 'f')
+        .replace(/sh/g, 's')
         .replace(/e/g, 'i')
         .replace(/o/g, 'u'),
     )
@@ -390,7 +393,7 @@ async function resolve(years: number[]) {
       let source: ReviewEntry['source'] = c.videoId && best?.videoId === c.videoId ? 'manual' : 'index'
       // 3. Search only when the index has nothing (or a cached search exists: it's free).
       const q = c.query ?? [c.title, c.film ?? '', c.isFilm ? 'song' : c.singers[0] ?? ''].join(' ').replace(/\s+/g, ' ').trim()
-      if (!best || searchCache[q]) {
+      if (!best || c.alsoSearch || searchCache[q]) {
         if (!searchCache[q] && (!allowSearch || totalUnits() + 101 > budget)) {
           console.log(`${year}  ${c.title.padEnd(36)} → no index match; search skipped (${allowSearch ? 'budget' : '--no-search'})`)
         } else {
@@ -414,9 +417,11 @@ async function resolve(years: number[]) {
         approved: false,
         note: !best
           ? 'No plausible upload found. Paste a videoId by hand.'
-          : OFFICIAL.test(best.channel.trim())
-            ? undefined
-            : `Not a known official channel (${best.channel}). Check it.`,
+          : !OFFICIAL.test(best.channel.trim())
+            ? `Not a known official channel (${best.channel}). Check it.`
+            : ok[0] && ok[0] !== best && ok[0].views > 2 * best.views
+              ? `Unofficial upload ${ok[0].videoId} on ${ok[0].channel} has ${ok[0].views.toLocaleString()} views vs ${best.views.toLocaleString()} official.`
+              : undefined,
       })
       const also = new Set(ok.filter((v) => v !== best).map((v) => v.channel))
       console.log(
