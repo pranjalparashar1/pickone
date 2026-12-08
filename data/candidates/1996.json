@@ -1,5 +1,5 @@
 {
-  "_comment": "films: top 20 Hindi films of 1996 by India net (Bollywood Hungama), plus films with hit soundtracks outside it. songs: named songs, including non-film.",
+  "_comment": "films: top 15 of Wikipedia's 'List of Hindi films of 1996' highest-grossing table, plus the rest of Bollywood Hungama's top 20 and films with hit soundtracks. Release year comes from the film, never from the upload date. songs: named songs, including non-film.",
   "films": [
     {
       "film": "Raja Hindustani",
@@ -48,6 +48,14 @@
         "Govinda",
         "Karisma Kapoor",
         "Tabu"
+      ]
+    },
+    {
+      "film": "Jaan",
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Twinkle Khanna"
       ]
     },
     {

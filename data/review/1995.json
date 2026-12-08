@@ -542,23 +542,16 @@
     ],
     "composer": "Anand–Milind",
     "year": 1995,
-    "videoId": "I5_BhsgR9G8",
-    "channel": "Tips Official",
-    "videoTitle": "Main Toh Raste Se Ja Raha Tha | Coolie No. 1 | Govinda & Karisma Kapoor | 90's Blockbuster Song",
-    "viewsAtResolve": 63891217,
+    "videoId": "ekPjEpWKk74",
+    "channel": "Bollywood Classic Hits",
+    "videoTitle": "Main Toh Raste Se Ja Raha Tha | Kumar Sanu | Alka Yagnik | Coolie No.1 | 1995",
+    "viewsAtResolve": 76812316,
     "alternatives": [
       {
         "videoId": "EQlYzDdOLxI",
         "title": "Tujhko Mirchi Lagi Toh Main Kya Karoon | Coolie No.1 | Varun Dhawan, Sara Ali Khan | Love Song",
         "channel": "Tips Official",
         "views": 150926223,
-        "embeddable": true
-      },
-      {
-        "videoId": "ekPjEpWKk74",
-        "title": "Main Toh Raste Se Ja Raha Tha | Kumar Sanu | Alka Yagnik | Coolie No.1 | 1995",
-        "channel": "Bollywood Classic Hits",
-        "views": 76812316,
         "embeddable": true
       },
       {
@@ -581,9 +574,17 @@
         "channel": "Tips Official",
         "views": 3644191,
         "embeddable": true
+      },
+      {
+        "videoId": "I5_BhsgR9G8",
+        "title": "Main Toh Raste Se Ja Raha Tha | Coolie No. 1 | Govinda & Karisma Kapoor | 90's Blockbuster Song",
+        "channel": "Tips Official",
+        "views": 63891217,
+        "embeddable": true
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Unofficial upload (Bollywood Classic Hits); biggest upload rule."
   },
   {
     "title": "Nazrein Mili Dil Dhadka",
@@ -858,18 +859,11 @@
     ],
     "composer": "Nadeem–Shravan",
     "year": 1995,
-    "videoId": "Uk6CB2o2eY0",
-    "channel": "Tips Official",
-    "videoTitle": "Humko Sirf Tumse Pyar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik|90's Hits",
-    "viewsAtResolve": 23106236,
+    "videoId": "0YowVGUqc2Y",
+    "channel": "Music Beats",
+    "videoTitle": "Humko Sirf Tumse Pyaar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik | Sameer",
+    "viewsAtResolve": 30402725,
     "alternatives": [
-      {
-        "videoId": "0YowVGUqc2Y",
-        "title": "Humko Sirf Tumse Pyaar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik | Sameer",
-        "channel": "Music Beats",
-        "views": 30402725,
-        "embeddable": true
-      },
       {
         "videoId": "t8aOUxUpoeI",
         "title": "Humko Sirf Tumse Pyar Hai | Barsaat | Kumar Sanu | Alka Yagnik | 1995",
@@ -897,9 +891,17 @@
         "channel": "90's Gaane",
         "views": 436530,
         "embeddable": true
+      },
+      {
+        "videoId": "Uk6CB2o2eY0",
+        "title": "Humko Sirf Tumse Pyar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik|90's Hits",
+        "channel": "Tips Official",
+        "views": 23106236,
+        "embeddable": true
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Unofficial upload (Music Beats); biggest upload rule."
   },
   {
     "title": "Mera Piya Ghar Aaya",
@@ -910,23 +912,16 @@
     ],
     "composer": "Anu Malik",
     "year": 1995,
-    "videoId": "xVViRaALOLM",
-    "channel": "Zee Music Company",
-    "videoTitle": "Mera Piya Ghar Aaya | Yaraana [1995] | Madhuri Dixit | Bollywood Item Song",
-    "viewsAtResolve": 20796841,
+    "videoId": "TD722LCTwok",
+    "channel": "NH Hindi Songs",
+    "videoTitle": "Mera Piya Ghar Aaya (Original Video Song) | Yaraana (1995) | Madhuri Dixit | Kavita Krishnamurthy",
+    "viewsAtResolve": 22211697,
     "alternatives": [
       {
         "videoId": "TLHSz08c_Xo",
         "title": "Mera Piya Ghar Aaya 2.0 | Sunny Leone | Neeti Mohan | Enbee | Anu Malik | Zee Music Originals",
         "channel": "Zee Music Company",
         "views": 71237543,
-        "embeddable": true
-      },
-      {
-        "videoId": "TD722LCTwok",
-        "title": "Mera Piya Ghar Aaya (Original Video Song) | Yaraana (1995) | Madhuri Dixit | Kavita Krishnamurthy",
-        "channel": "NH Hindi Songs",
-        "views": 22211697,
         "embeddable": true
       },
       {
@@ -949,9 +944,17 @@
         "channel": "NH Hindi Songs",
         "views": 4594380,
         "embeddable": true
+      },
+      {
+        "videoId": "xVViRaALOLM",
+        "title": "Mera Piya Ghar Aaya | Yaraana [1995] | Madhuri Dixit | Bollywood Item Song",
+        "channel": "Zee Music Company",
+        "views": 20796841,
+        "embeddable": true
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Unofficial upload (NH Hindi Songs); biggest upload rule."
   },
   {
     "title": "Hai Rama",
