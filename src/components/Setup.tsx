@@ -1,13 +1,14 @@
 import { useState } from 'react'
-import { formatDate, isSample, viewsAsOf, years } from '../data'
+import { years } from '../data'
 import { loadNames } from '../storage'
 import type { GameState } from '../types'
+import { Icon } from './Icon'
 
 export const MAX_PLAYERS = 8
-const LENGTHS: { label: string; count: number | null }[] = [
-  { label: 'Play on (stop any time)', count: null },
-  { label: '10 years', count: 10 },
-  { label: '5 years', count: 5 },
+const LENGTHS: { label: string; count: number | null; tip: string }[] = [
+  { label: 'All', count: null, tip: 'Every year from the start year. End any time.' },
+  { label: '10', count: 10, tip: '10 years' },
+  { label: '5', count: 5, tip: '5 years' },
 ]
 
 interface Props {
@@ -30,14 +31,12 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
     setNames((prev) => Array.from({ length: n }, (_, i) => prev[i] ?? `Player ${i + 1}`))
   }
 
-  const remaining = years.filter((y) => y >= startYear).length
   const count = LENGTHS[lengthIdx].count
-  const rounds = count == null ? remaining : Math.min(count, remaining)
 
   if (years.length === 0) {
     return (
       <main className="setup">
-        <h1 className="logo">Save One</h1>
+        <Logo />
         <p>No song data found. Add data/songs.json (see README).</p>
       </main>
     )
@@ -46,27 +45,18 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
   return (
     <main className="setup">
       <header className="setup-head">
-        <p className="kicker">Hindi songs · {years[0]}–{years[years.length - 1]}</p>
-        <h1 className="logo">
-          Save <span>One</span>
-        </h1>
-        <p className="tagline">Hear the year's top songs. Guess which one India still plays the most.</p>
+        <Logo />
       </header>
 
       {saved && (
-        <section className="resume card-panel">
-          <p>
-            <strong>Resume game?</strong> {saved.players.join(', ')} · year {saved.years[saved.round]}
-          </p>
-          <div className="row">
-            <button className="btn primary" onClick={onResume}>
-              Resume
-            </button>
-            <button className="btn ghost" onClick={onDiscard}>
-              New game
-            </button>
-          </div>
-        </section>
+        <div className="resume row">
+          <button className="btn primary" onClick={onResume} title={saved.players.join(', ')}>
+            Resume {saved.years[saved.round]}
+          </button>
+          <button className="btn ghost" onClick={onDiscard}>
+            New game
+          </button>
+        </div>
       )}
 
       <form
@@ -84,11 +74,11 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
           <span className="label">Players</span>
           <div className="stepper">
             <button type="button" className="btn round" aria-label="Fewer players" onClick={() => setCount(names.length - 1)} disabled={names.length <= 1}>
-              −
+              <Icon name="minus" />
             </button>
             <output aria-live="polite">{names.length}</output>
             <button type="button" className="btn round" aria-label="More players" onClick={() => setCount(names.length + 1)} disabled={names.length >= MAX_PLAYERS}>
-              +
+              <Icon name="plus" />
             </button>
           </div>
         </div>
@@ -118,8 +108,8 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
         </label>
 
         <div className="field">
-          <span className="label">Length</span>
-          <div className="chips" role="radiogroup" aria-label="Game length">
+          <span className="label">Years</span>
+          <div className="chips" role="radiogroup" aria-label="Number of years">
             {LENGTHS.map((l, i) => (
               <button
                 type="button"
@@ -127,6 +117,7 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
                 role="radio"
                 aria-checked={i === lengthIdx}
                 className={'chip' + (i === lengthIdx ? ' on' : '')}
+                title={l.tip}
                 onClick={() => setLengthIdx(i)}
               >
                 {l.label}
@@ -136,14 +127,18 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
         </div>
 
         <button type="submit" className="btn primary big">
-          Start · {rounds} {rounds === 1 ? 'round' : 'rounds'}
+          Start
         </button>
       </form>
 
-      <p className="fine">
-        {isSample ? 'Sample data: titles and view counts are made up for testing. ' : ''}
-        {viewsAsOf && `Views as of ${formatDate(viewsAsOf)}.`} Clips play from the official YouTube uploads.
-      </p>
     </main>
+  )
+}
+
+export function Logo() {
+  return (
+    <h1 className="logo" aria-label="pickone">
+      pick<span>one</span>
+    </h1>
   )
 }

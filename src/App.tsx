@@ -128,7 +128,7 @@ export default function App() {
           <footer className="actions">
             {needsTap ? (
               <button className="btn primary big" onClick={(e) => (e.stopPropagation(), revealNext())}>
-                {game.revealed ? 'Continue' : 'Start round'}
+                {game.revealed ? 'Continue' : 'Play'}
               </button>
             ) : done ? (
               <button
@@ -139,11 +139,11 @@ export default function App() {
                   act({ type: 'startPredictions' })
                 }}
               >
-                Everyone ready? Start predictions
+                Start picking
               </button>
             ) : (
               <button className="btn ghost" onClick={(e) => (e.stopPropagation(), halt(), revealNext())}>
-                Next ›<span className="hint"> or tap anywhere</span>
+                Next
               </button>
             )}
           </footer>
@@ -155,13 +155,10 @@ export default function App() {
       const name = game.players[game.picker]
       body = (
         <main className="handoff">
-          <p className="kicker">
-            Prediction {game.picker + 1} of {game.players.length}
-          </p>
           <h1 className="logo">
             Pass to <span>{name}</span>
           </h1>
-          <p className="tagline">Which {year} song has the most YouTube views today?</p>
+          <p className="tagline">Pick the {year} song with the most YouTube views.</p>
           <button
             className="btn primary big"
             onClick={() => {
@@ -169,7 +166,7 @@ export default function App() {
               act({ type: 'showPicker' })
             }}
           >
-            I'm {name}, show me
+            I'm {name}
           </button>
         </main>
       )
@@ -180,7 +177,7 @@ export default function App() {
       body = (
         <main className="round-main">
           <p className="pick-prompt">
-            <b>{name}</b>, pick the most-viewed song of {year}
+            <b>{name}</b>, pick one
           </p>
           <Board
             year={year}
@@ -204,7 +201,7 @@ export default function App() {
                 setSelected(null)
               }}
             >
-              {selected == null ? 'Tap a song' : `Lock in “${songs[selected].title}”`}
+              Lock in
             </button>
           </footer>
         </main>
@@ -225,7 +222,6 @@ export default function App() {
             act({ type: 'nextYear', order: ny ? newOrder(ny) : [] })
             revealNext()
           }}
-          onEnd={endGame}
         />
       )
       break
@@ -257,7 +253,7 @@ export default function App() {
   function shell(g: GameState | null, content: React.ReactNode) {
     return (
       <div className={'app phase-' + (g?.phase ?? 'setup')}>
-        {isSample && <div className="sample-banner">Sample data · made-up titles and view counts</div>}
+        {isSample && <div className="sample-banner">Sample data</div>}
         <div className="screen">{content}</div>
         <Dock dockRef={dockRef} clip={clip} />
       </div>
