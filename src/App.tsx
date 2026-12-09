@@ -55,7 +55,14 @@ export default function App() {
     if (g.revealed >= g.order.length) return
     const idx = g.order[g.revealed]
     act({ type: 'reveal' })
-    playSong(g.years[g.round], idx, revealNext)
+    const year = g.years[g.round]
+    playSong(year, idx, revealNext)
+    // Warm up the following card's clip while this one plays.
+    const after = g.order[g.revealed + 1]
+    if (after != null) {
+      const n = songsFor(year)[after]
+      playerRef.current?.preload(songKey(year, after), n.videoId, n.clipStart)
+    }
   }, [act, playSong])
 
   const halt = () => playerRef.current?.halt()
@@ -262,6 +269,7 @@ export default function App() {
 }
 
 function Dock({ dockRef, clip }: { dockRef: React.RefObject<HTMLDivElement | null>; clip: ClipState }) {
-  const visible = clip.status === 'loading' || clip.status === 'playing'
+  // Only while sound plays: a loading player is just a black box.
+  const visible = clip.status === 'playing'
   return <div ref={dockRef} className={'dock' + (visible ? ' show' : '')} aria-hidden={!visible} />
 }
