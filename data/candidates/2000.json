@@ -1,0 +1,266 @@
+{
+ "_comment": "films: top-grossing from Wikipedia 'List of Hindi films of 2000' plus films with hit soundtracks. songs: big songs to check explicitly (searched if not in the channel index). Release year comes from the film.",
+ "films": [
+  {
+   "film": "Kaho Naa... Pyaar Hai",
+   "aliases": [
+    "Kaho Naa Pyaar Hai",
+    "Kaho Na Pyaar Hai",
+    "Kaho Naa Pyar Hai"
+   ],
+   "cast": [
+    "Hrithik Roshan",
+    "Ameesha Patel",
+    "Amisha Patel"
+   ]
+  },
+  {
+   "film": "Mohabbatein",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Amitabh Bachchan",
+    "Aishwarya Rai",
+    "Aishwarya",
+    "Uday Chopra"
+   ]
+  },
+  {
+   "film": "Mission Kashmir",
+   "cast": [
+    "Hrithik Roshan",
+    "Preity Zinta",
+    "Sanjay Dutt"
+   ]
+  },
+  {
+   "film": "Hera Pheri",
+   "cast": [
+    "Akshay Kumar",
+    "Suniel Shetty",
+    "Paresh Rawal"
+   ]
+  },
+  {
+   "film": "Dhadkan",
+   "cast": [
+    "Akshay Kumar",
+    "Shilpa Shetty",
+    "Suniel Shetty",
+    "Sunil Shetty"
+   ]
+  },
+  {
+   "film": "Kya Kehna",
+   "cast": [
+    "Preity Zinta",
+    "Saif Ali Khan",
+    "Chandrachur Singh"
+   ]
+  },
+  {
+   "film": "Har Dil Jo Pyar Karega",
+   "cast": [
+    "Salman Khan",
+    "Preity Zinta",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Josh",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Aishwarya Rai",
+    "Aishwarya",
+    "Chandrachur Singh"
+   ]
+  },
+  {
+   "film": "Fiza",
+   "cast": [
+    "Hrithik Roshan",
+    "Karisma Kapoor",
+    "Jaya Bachchan"
+   ]
+  },
+  {
+   "film": "Refugee",
+   "cast": [
+    "Abhishek Bachchan",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Hamara Dil Aapke Paas Hai",
+   "cast": [
+    "Anil Kapoor",
+    "Aishwarya Rai",
+    "Aishwarya"
+   ]
+  },
+  {
+   "film": "Chal Mere Bhai",
+   "cast": [
+    "Sanjay Dutt",
+    "Salman Khan",
+    "Karisma Kapoor"
+   ]
+  },
+  {
+   "film": "Badal",
+   "cast": [
+    "Bobby Deol",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Phir Bhi Dil Hai Hindustani",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Juhi Chawla"
+   ]
+  },
+  {
+   "film": "Dulhan Hum Le Jayenge",
+   "cast": [
+    "Salman Khan",
+    "Karisma Kapoor"
+   ]
+  },
+  {
+   "film": "Kahin Pyaar Na Ho Jaaye",
+   "aliases": [
+    "Kahin Pyar Na Ho Jaye"
+   ],
+   "cast": [
+    "Salman Khan",
+    "Rani Mukerji",
+    "Rani Mukherjee",
+    "Raveena Tandon"
+   ]
+  },
+  {
+   "film": "Hadh Kar Di Aapne",
+   "aliases": [
+    "Had Kar Di Aapne"
+   ],
+   "cast": [
+    "Govinda",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Dhaai Akshar Prem Ke",
+   "aliases": [
+    "Dhai Akshar Prem Ke"
+   ],
+   "cast": [
+    "Abhishek Bachchan",
+    "Aishwarya Rai",
+    "Aishwarya"
+   ]
+  },
+  {
+   "film": "Pukar",
+   "aliases": [
+    "Pukaar"
+   ],
+   "cast": [
+    "Anil Kapoor",
+    "Madhuri Dixit"
+   ]
+  },
+  {
+   "film": "Raju Chacha",
+   "cast": [
+    "Ajay Devgn",
+    "Ajay Devgan",
+    "Kajol"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Ek Pal Ka Jeena",
+   "film": "Kaho Naa... Pyaar Hai",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Na Tum Jaano Na Hum",
+   "film": "Kaho Naa... Pyaar Hai",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Chand Sitare",
+   "film": "Kaho Naa... Pyaar Hai",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Humko Humise Chura Lo",
+   "film": "Mohabbatein",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Dil Ne Yeh Kaha Hai Dil Se",
+   "film": "Dhadkan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Tum Dil Ki Dhadkan Mein",
+   "film": "Dhadkan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Panchhi Nadiyan",
+   "film": "Refugee",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Bumbro",
+   "film": "Mission Kashmir",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Aaja Mahiya",
+   "film": "Fiza",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Tanha Dil",
+   "film": null,
+   "isFilm": false,
+   "singers": [
+    "Shaan"
+   ],
+   "composer": null
+  }
+ ]
+}

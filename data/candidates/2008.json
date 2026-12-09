@@ -1,0 +1,256 @@
+{
+ "_comment": "films: top-grossing from Wikipedia 'List of Hindi films of 2008' plus films with hit soundtracks. songs: big songs also searched on YouTube (their main uploads are older than the T-Series index). Release year comes from the film.",
+ "films": [
+  {
+   "film": "Ghajini",
+   "cast": [
+    "Aamir Khan",
+    "Asin"
+   ]
+  },
+  {
+   "film": "Rab Ne Bana Di Jodi",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Anushka Sharma"
+   ]
+  },
+  {
+   "film": "Singh Is Kinng",
+   "aliases": [
+    "Singh Is King"
+   ],
+   "cast": [
+    "Akshay Kumar",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Race",
+   "cast": [
+    "Saif Ali Khan",
+    "Akshaye Khanna",
+    "Bipasha Basu",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Jodhaa Akbar",
+   "aliases": [
+    "Jodha Akbar"
+   ],
+   "cast": [
+    "Hrithik Roshan",
+    "Aishwarya Rai",
+    "Aishwarya"
+   ]
+  },
+  {
+   "film": "Golmaal Returns",
+   "cast": [
+    "Ajay Devgn",
+    "Ajay Devgan",
+    "Kareena Kapoor",
+    "Arshad Warsi"
+   ]
+  },
+  {
+   "film": "Dostana",
+   "cast": [
+    "Abhishek Bachchan",
+    "John Abraham",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Bachna Ae Haseeno",
+   "cast": [
+    "Ranbir Kapoor",
+    "Bipasha Basu",
+    "Deepika Padukone"
+   ]
+  },
+  {
+   "film": "Jaane Tu... Ya Jaane Na",
+   "aliases": [
+    "Jaane Tu Ya Jaane Na"
+   ],
+   "cast": [
+    "Imran Khan",
+    "Genelia"
+   ]
+  },
+  {
+   "film": "Rock On!!",
+   "aliases": [
+    "Rock On"
+   ],
+   "cast": [
+    "Farhan Akhtar",
+    "Arjun Rampal"
+   ]
+  },
+  {
+   "film": "Fashion",
+   "cast": [
+    "Priyanka Chopra",
+    "Kangana Ranaut"
+   ]
+  },
+  {
+   "film": "Jannat",
+   "cast": [
+    "Emraan Hashmi",
+    "Sonal Chauhan"
+   ]
+  },
+  {
+   "film": "Kismat Konnection",
+   "aliases": [
+    "Kismat Connection"
+   ],
+   "cast": [
+    "Shahid Kapoor",
+    "Vidya Balan"
+   ]
+  },
+  {
+   "film": "1920",
+   "cast": [
+    "Rajneesh Duggal",
+    "Adah Sharma"
+   ]
+  },
+  {
+   "film": "Yuvvraaj",
+   "cast": [
+    "Salman Khan",
+    "Katrina Kaif",
+    "Anil Kapoor"
+   ]
+  },
+  {
+   "film": "Heroes",
+   "cast": [
+    "Salman Khan",
+    "Sohail Khan",
+    "Vatsal Sheth"
+   ]
+  },
+  {
+   "film": "Welcome to Sajjanpur",
+   "cast": [
+    "Shreyas Talpade",
+    "Amrita Rao"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Guzarish",
+   "film": "Ghajini",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Behka",
+   "film": "Ghajini",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kaise Mujhe",
+   "film": "Ghajini",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Teri Ore",
+   "film": "Singh Is Kinng",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Pehli Nazar Mein",
+   "film": "Race",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Zara Zara Touch Me",
+   "film": "Race",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Jashn-E-Bahaara",
+   "film": "Jodhaa Akbar",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Khwaja Mere Khwaja",
+   "film": "Jodhaa Akbar",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Desi Girl",
+   "film": "Dostana",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kabhi Kabhi Aditi",
+   "film": "Jaane Tu... Ya Jaane Na",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Zara Sa",
+   "film": "Jannat",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Bakhuda Tumhi Ho",
+   "film": "Kismat Konnection",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Vaada Tumse Hai Vaada",
+   "film": "1920",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

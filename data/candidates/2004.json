@@ -1,0 +1,246 @@
+{
+ "_comment": "films: top-grossing from Wikipedia 'List of Hindi films of 2004' plus films with hit soundtracks. songs: big songs to check explicitly (searched if not in the channel index). Release year comes from the film.",
+ "films": [
+  {
+   "film": "Veer-Zaara",
+   "aliases": [
+    "Veer Zaara"
+   ],
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Preity Zinta",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Main Hoon Na",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Sushmita Sen",
+    "Suniel Shetty",
+    "Zayed Khan",
+    "Amrita Rao"
+   ]
+  },
+  {
+   "film": "Dhoom",
+   "cast": [
+    "Abhishek Bachchan",
+    "John Abraham",
+    "Uday Chopra",
+    "Esha Deol"
+   ]
+  },
+  {
+   "film": "Mujhse Shaadi Karogi",
+   "cast": [
+    "Salman Khan",
+    "Akshay Kumar",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Hum Tum",
+   "cast": [
+    "Saif Ali Khan",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Khakee",
+   "cast": [
+    "Amitabh Bachchan",
+    "Akshay Kumar",
+    "Ajay Devgn",
+    "Ajay Devgan",
+    "Aishwarya Rai"
+   ]
+  },
+  {
+   "film": "Aitraaz",
+   "cast": [
+    "Akshay Kumar",
+    "Priyanka Chopra",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Murder",
+   "cast": [
+    "Emraan Hashmi",
+    "Mallika Sherawat",
+    "Ashmit Patel"
+   ]
+  },
+  {
+   "film": "Masti",
+   "cast": [
+    "Vivek Oberoi",
+    "Riteish Deshmukh",
+    "Aftab Shivdasani"
+   ]
+  },
+  {
+   "film": "Swades",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Gayatri Joshi"
+   ]
+  },
+  {
+   "film": "Lakshya",
+   "cast": [
+    "Hrithik Roshan",
+    "Preity Zinta"
+   ]
+  },
+  {
+   "film": "Hulchul",
+   "cast": [
+    "Akshaye Khanna",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Tumsa Nahin Dekha",
+   "aliases": [
+    "Tumsa Nahin Dekha: A Love Story"
+   ],
+   "cast": [
+    "Emraan Hashmi",
+    "Dia Mirza"
+   ]
+  },
+  {
+   "film": "Fida",
+   "cast": [
+    "Shahid Kapoor",
+    "Kareena Kapoor",
+    "Fardeen Khan"
+   ]
+  },
+  {
+   "film": "Kyun! Ho Gaya Na...",
+   "aliases": [
+    "Kyun Ho Gaya Na"
+   ],
+   "cast": [
+    "Vivek Oberoi",
+    "Aishwarya Rai",
+    "Aishwarya"
+   ]
+  },
+  {
+   "film": "Dil Ne Jise Apna Kahaa",
+   "aliases": [
+    "Dil Ne Jise Apna Kaha"
+   ],
+   "cast": [
+    "Salman Khan",
+    "Preity Zinta",
+    "Bhumika Chawla"
+   ]
+  },
+  {
+   "film": "Ab Tumhare Hawale Watan Saathiyo",
+   "cast": [
+    "Amitabh Bachchan",
+    "Akshay Kumar",
+    "Bobby Deol"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Main Yahaan Hoon",
+   "film": "Veer-Zaara",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Tere Liye",
+   "film": "Veer-Zaara",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Do Pal",
+   "film": "Veer-Zaara",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Tumse Milke Dil Ka",
+   "film": "Main Hoon Na",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Main Hoon Na",
+   "film": "Main Hoon Na",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Dhoom Machale",
+   "film": "Dhoom",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Lal Dupatta",
+   "film": "Mujhse Shaadi Karogi",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Bheege Hont Tere",
+   "film": "Murder",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kaho Na Kaho",
+   "film": "Murder",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Gela Gela Gela",
+   "film": "Aitraaz",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Yeh Tara Woh Tara",
+   "film": "Swades",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

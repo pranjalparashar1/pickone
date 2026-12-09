@@ -1,0 +1,273 @@
+{
+ "_comment": "films: top-grossing from Wikipedia 'List of Hindi films of 2001' plus films with hit soundtracks. songs: big songs to check explicitly (searched if not in the channel index). Release year comes from the film.",
+ "films": [
+  {
+   "film": "Gadar: Ek Prem Katha",
+   "aliases": [
+    "Gadar"
+   ],
+   "cast": [
+    "Sunny Deol",
+    "Ameesha Patel",
+    "Amisha Patel"
+   ]
+  },
+  {
+   "film": "Kabhi Khushi Kabhie Gham",
+   "aliases": [
+    "Kabhi Khushi Kabhi Gham",
+    "K3G"
+   ],
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Kajol",
+    "Hrithik Roshan",
+    "Kareena Kapoor",
+    "Amitabh Bachchan"
+   ]
+  },
+  {
+   "film": "Lagaan",
+   "cast": [
+    "Aamir Khan",
+    "Gracy Singh"
+   ]
+  },
+  {
+   "film": "Dil Chahta Hai",
+   "cast": [
+    "Aamir Khan",
+    "Saif Ali Khan",
+    "Akshaye Khanna",
+    "Preity Zinta"
+   ]
+  },
+  {
+   "film": "Ajnabee",
+   "cast": [
+    "Akshay Kumar",
+    "Bobby Deol",
+    "Kareena Kapoor",
+    "Bipasha Basu"
+   ]
+  },
+  {
+   "film": "Mujhe Kucch Kehna Hai",
+   "aliases": [
+    "Mujhe Kuch Kehna Hai"
+   ],
+   "cast": [
+    "Tusshar Kapoor",
+    "Tushar Kapoor",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Yaadein",
+   "cast": [
+    "Hrithik Roshan",
+    "Kareena Kapoor",
+    "Jackie Shroff"
+   ]
+  },
+  {
+   "film": "Chori Chori Chupke Chupke",
+   "cast": [
+    "Salman Khan",
+    "Rani Mukerji",
+    "Rani Mukherjee",
+    "Preity Zinta"
+   ]
+  },
+  {
+   "film": "Rehnaa Hai Terre Dil Mein",
+   "aliases": [
+    "Rehna Hai Tere Dil Mein",
+    "RHTDM"
+   ],
+   "cast": [
+    "Madhavan",
+    "R. Madhavan",
+    "Dia Mirza",
+    "Saif Ali Khan"
+   ]
+  },
+  {
+   "film": "Kasoor",
+   "cast": [
+    "Aftab Shivdasani",
+    "Lisa Ray"
+   ]
+  },
+  {
+   "film": "Asoka",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Tum Bin",
+   "cast": [
+    "Priyanshu Chatterjee",
+    "Sandali Sinha",
+    "Himanshu Malik"
+   ]
+  },
+  {
+   "film": "Jodi No.1",
+   "aliases": [
+    "Jodi No 1"
+   ],
+   "cast": [
+    "Sanjay Dutt",
+    "Govinda",
+    "Twinkle Khanna"
+   ]
+  },
+  {
+   "film": "Nayak",
+   "aliases": [
+    "Nayak: The Real Hero"
+   ],
+   "cast": [
+    "Anil Kapoor",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Indian",
+   "cast": [
+    "Sunny Deol",
+    "Shilpa Shetty"
+   ]
+  },
+  {
+   "film": "Aks",
+   "cast": [
+    "Amitabh Bachchan",
+    "Manoj Bajpayee",
+    "Raveena Tandon"
+   ]
+  },
+  {
+   "film": "Lajja",
+   "cast": [
+    "Manisha Koirala",
+    "Madhuri Dixit",
+    "Ajay Devgn"
+   ]
+  },
+  {
+   "film": "Albela",
+   "cast": [
+    "Govinda",
+    "Aishwarya Rai",
+    "Aishwarya"
+   ]
+  },
+  {
+   "film": "Zubeidaa",
+   "cast": [
+    "Karisma Kapoor",
+    "Rekha",
+    "Manoj Bajpayee"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Udja Kale Kawan",
+   "film": "Gadar: Ek Prem Katha",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Main Nikla Gaddi Leke",
+   "film": "Gadar: Ek Prem Katha",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Bole Chudiyan",
+   "film": "Kabhi Khushi Kabhie Gham",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Suraj Hua Maddham",
+   "film": "Kabhi Khushi Kabhie Gham",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Shava Shava",
+   "film": "Kabhi Khushi Kabhie Gham",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Radha Kaise Na Jale",
+   "film": "Lagaan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Zara Zara",
+   "film": "Rehnaa Hai Terre Dil Mein",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Jaane Kyon",
+   "film": "Dil Chahta Hai",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Zindagi Ban Gaye Ho Tum",
+   "film": "Kasoor",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Koi Fariyaad",
+   "film": "Tum Bin",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Dil Chahta Hai",
+   "film": "Dil Chahta Hai",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Sach Keh Raha Hai Deewana",
+   "film": "Rehnaa Hai Terre Dil Mein",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}
