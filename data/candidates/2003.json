@@ -1,0 +1,273 @@
+{
+ "_comment": "films: top-grossing from Wikipedia 'List of Hindi films of 2003' plus films with hit soundtracks. songs: big songs to check explicitly (searched if not in the channel index). Release year comes from the film.",
+ "films": [
+  {
+   "film": "Koi... Mil Gaya",
+   "aliases": [
+    "Koi Mil Gaya"
+   ],
+   "cast": [
+    "Hrithik Roshan",
+    "Preity Zinta"
+   ]
+  },
+  {
+   "film": "Kal Ho Naa Ho",
+   "aliases": [
+    "Kal Ho Na Ho"
+   ],
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Preity Zinta",
+    "Saif Ali Khan"
+   ]
+  },
+  {
+   "film": "The Hero: Love Story of a Spy",
+   "aliases": [
+    "The Hero"
+   ],
+   "cast": [
+    "Sunny Deol",
+    "Preity Zinta",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Baghban",
+   "cast": [
+    "Amitabh Bachchan",
+    "Hema Malini",
+    "Salman Khan"
+   ]
+  },
+  {
+   "film": "Chalte Chalte",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Munna Bhai M.B.B.S.",
+   "aliases": [
+    "Munna Bhai MBBS"
+   ],
+   "cast": [
+    "Sanjay Dutt",
+    "Arshad Warsi"
+   ]
+  },
+  {
+   "film": "Tere Naam",
+   "cast": [
+    "Salman Khan",
+    "Bhumika Chawla"
+   ]
+  },
+  {
+   "film": "Ishq Vishk",
+   "cast": [
+    "Shahid Kapoor",
+    "Amrita Rao"
+   ]
+  },
+  {
+   "film": "Andaaz",
+   "cast": [
+    "Akshay Kumar",
+    "Priyanka Chopra",
+    "Lara Dutta"
+   ]
+  },
+  {
+   "film": "Jism",
+   "cast": [
+    "John Abraham",
+    "Bipasha Basu"
+   ]
+  },
+  {
+   "film": "Qayamat: City Under Threat",
+   "aliases": [
+    "Qayamat"
+   ],
+   "cast": [
+    "Ajay Devgn",
+    "Ajay Devgan",
+    "Suniel Shetty",
+    "Neha Dhupia"
+   ]
+  },
+  {
+   "film": "Hungama",
+   "cast": [
+    "Aftab Shivdasani",
+    "Akshaye Khanna",
+    "Rimi Sen"
+   ]
+  },
+  {
+   "film": "Main Prem Ki Diwani Hoon",
+   "cast": [
+    "Hrithik Roshan",
+    "Kareena Kapoor",
+    "Abhishek Bachchan"
+   ]
+  },
+  {
+   "film": "Kuch Naa Kaho",
+   "aliases": [
+    "Kuch Na Kaho"
+   ],
+   "cast": [
+    "Abhishek Bachchan",
+    "Aishwarya Rai",
+    "Aishwarya"
+   ]
+  },
+  {
+   "film": "Tujhe Meri Kasam",
+   "cast": [
+    "Riteish Deshmukh",
+    "Genelia"
+   ]
+  },
+  {
+   "film": "Dil Ka Rishta",
+   "cast": [
+    "Arjun Rampal",
+    "Aishwarya Rai",
+    "Aishwarya"
+   ]
+  },
+  {
+   "film": "Saaya",
+   "cast": [
+    "John Abraham",
+    "Tara Sharma"
+   ]
+  },
+  {
+   "film": "Khushi",
+   "cast": [
+    "Fardeen Khan",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Tehzeeb",
+   "cast": [
+    "Shabana Azmi",
+    "Urmila Matondkar"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Idhar Chala Main Udhar Chala",
+   "film": "Koi... Mil Gaya",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kal Ho Naa Ho",
+   "film": "Kal Ho Naa Ho",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Kuch To Hua Hai",
+   "film": "Kal Ho Naa Ho",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Pretty Woman",
+   "film": "Kal Ho Naa Ho",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Tere Naam",
+   "film": "Tere Naam",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kyon Kisi Ko",
+   "film": "Tere Naam",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Jadoo Hai Nasha Hai",
+   "film": "Jism",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Awarapan Banjarapan",
+   "film": "Jism",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Chalo Tumko Lekar Chalein",
+   "film": "Jism",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Suno Na Suno Na",
+   "film": "Chalte Chalte",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Holi Khele Raghuveera",
+   "film": "Baghban",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kisi Se Tum Pyaar Karo",
+   "film": "Andaaz",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "O Jaana",
+   "film": "Tere Naam",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

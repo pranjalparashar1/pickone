@@ -1,0 +1,312 @@
+{
+ "_comment": "films: top-grossing from Wikipedia 'List of Hindi films of 2006' plus films with hit soundtracks. songs: big songs to check explicitly (searched if not in the channel index). Release year comes from the film.",
+ "films": [
+  {
+   "film": "Dhoom 2",
+   "cast": [
+    "Hrithik Roshan",
+    "Aishwarya Rai",
+    "Aishwarya",
+    "Abhishek Bachchan",
+    "Bipasha Basu"
+   ]
+  },
+  {
+   "film": "Krrish",
+   "cast": [
+    "Hrithik Roshan",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Lage Raho Munna Bhai",
+   "cast": [
+    "Sanjay Dutt",
+    "Arshad Warsi",
+    "Vidya Balan"
+   ]
+  },
+  {
+   "film": "Fanaa",
+   "cast": [
+    "Aamir Khan",
+    "Kajol"
+   ]
+  },
+  {
+   "film": "Don",
+   "aliases": [
+    "Don: The Chase Begins Again"
+   ],
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Kabhi Alvida Naa Kehna",
+   "aliases": [
+    "Kabhi Alvida Na Kehna"
+   ],
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Rani Mukerji",
+    "Rani Mukherjee",
+    "Abhishek Bachchan",
+    "Preity Zinta"
+   ]
+  },
+  {
+   "film": "Rang De Basanti",
+   "cast": [
+    "Aamir Khan",
+    "Siddharth",
+    "Soha Ali Khan",
+    "Sharman Joshi",
+    "Kunal Kapoor"
+   ]
+  },
+  {
+   "film": "Golmaal: Fun Unlimited",
+   "aliases": [
+    "Golmaal"
+   ],
+   "cast": [
+    "Ajay Devgn",
+    "Ajay Devgan",
+    "Arshad Warsi",
+    "Tusshar Kapoor"
+   ]
+  },
+  {
+   "film": "Phir Hera Pheri",
+   "cast": [
+    "Akshay Kumar",
+    "Suniel Shetty",
+    "Paresh Rawal"
+   ]
+  },
+  {
+   "film": "Vivah",
+   "cast": [
+    "Shahid Kapoor",
+    "Amrita Rao"
+   ]
+  },
+  {
+   "film": "Omkara",
+   "cast": [
+    "Ajay Devgn",
+    "Ajay Devgan",
+    "Saif Ali Khan",
+    "Kareena Kapoor",
+    "Vivek Oberoi"
+   ]
+  },
+  {
+   "film": "Gangster",
+   "cast": [
+    "Kangana Ranaut",
+    "Shiney Ahuja",
+    "Emraan Hashmi"
+   ]
+  },
+  {
+   "film": "Woh Lamhe...",
+   "aliases": [
+    "Woh Lamhe"
+   ],
+   "cast": [
+    "Shiney Ahuja",
+    "Kangana Ranaut"
+   ]
+  },
+  {
+   "film": "Aksar",
+   "cast": [
+    "Emraan Hashmi",
+    "Udita Goswami",
+    "Dino Morea"
+   ]
+  },
+  {
+   "film": "The Killer",
+   "cast": [
+    "Emraan Hashmi",
+    "Irrfan Khan",
+    "Nisha Kothari"
+   ]
+  },
+  {
+   "film": "Jaan-E-Mann",
+   "aliases": [
+    "Jaan E Mann"
+   ],
+   "cast": [
+    "Salman Khan",
+    "Akshay Kumar",
+    "Preity Zinta"
+   ]
+  },
+  {
+   "film": "Bhagam Bhag",
+   "cast": [
+    "Akshay Kumar",
+    "Govinda",
+    "Paresh Rawal"
+   ]
+  },
+  {
+   "film": "Malamaal Weekly",
+   "cast": [
+    "Paresh Rawal",
+    "Riteish Deshmukh",
+    "Rajpal Yadav"
+   ]
+  },
+  {
+   "film": "36 China Town",
+   "cast": [
+    "Shahid Kapoor",
+    "Kareena Kapoor",
+    "Akshaye Khanna"
+   ]
+  },
+  {
+   "film": "Humko Deewana Kar Gaye",
+   "cast": [
+    "Akshay Kumar",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Chup Chup Ke",
+   "cast": [
+    "Shahid Kapoor",
+    "Kareena Kapoor"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Crazy Kiya Re",
+   "film": "Dhoom 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Dhoom Again",
+   "film": "Dhoom 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Dil Na Diya",
+   "film": "Krrish",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Koi Tumsa Nahin",
+   "film": "Krrish",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Chand Sifarish",
+   "film": "Fanaa",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Mitwa",
+   "film": "Kabhi Alvida Naa Kehna",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Masti Ki Paathshala",
+   "film": "Rang De Basanti",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Khaike Paan Banaraswala",
+   "film": "Don",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Ya Ali",
+   "film": "Gangster",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Bheegi Bheegi",
+   "film": "Gangster",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kya Mujhe Pyar Hai",
+   "film": "Woh Lamhe...",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Jhalak Dikhlaja",
+   "film": "Aksar",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Beedi",
+   "film": "Omkara",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Mujhe Haq Hai",
+   "film": "Vivah",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Teri Deewani",
+   "film": null,
+   "isFilm": false,
+   "singers": [
+    "Kailash Kher"
+   ],
+   "composer": null
+  }
+ ]
+}

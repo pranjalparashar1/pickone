@@ -1,0 +1,246 @@
+{
+ "_comment": "films: top-grossing from Wikipedia 'List of Hindi films of 2002' plus films with hit soundtracks. songs: big songs to check explicitly (searched if not in the channel index). Release year comes from the film.",
+ "films": [
+  {
+   "film": "Devdas",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Aishwarya Rai",
+    "Aishwarya",
+    "Madhuri Dixit"
+   ]
+  },
+  {
+   "film": "Raaz",
+   "cast": [
+    "Bipasha Basu",
+    "Dino Morea"
+   ]
+  },
+  {
+   "film": "Aankhen",
+   "cast": [
+    "Amitabh Bachchan",
+    "Akshay Kumar",
+    "Arjun Rampal",
+    "Sushmita Sen"
+   ]
+  },
+  {
+   "film": "Humraaz",
+   "cast": [
+    "Bobby Deol",
+    "Akshaye Khanna",
+    "Ameesha Patel",
+    "Amisha Patel"
+   ]
+  },
+  {
+   "film": "Kaante",
+   "cast": [
+    "Amitabh Bachchan",
+    "Sanjay Dutt",
+    "Suniel Shetty"
+   ]
+  },
+  {
+   "film": "Awara Paagal Deewana",
+   "cast": [
+    "Akshay Kumar",
+    "Suniel Shetty",
+    "Paresh Rawal"
+   ]
+  },
+  {
+   "film": "Jeena Sirf Merre Liye",
+   "aliases": [
+    "Jeena Sirf Mere Liye"
+   ],
+   "cast": [
+    "Tusshar Kapoor",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Saathiya",
+   "cast": [
+    "Vivek Oberoi",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Mujhse Dosti Karoge!",
+   "aliases": [
+    "Mujhse Dosti Karoge"
+   ],
+   "cast": [
+    "Hrithik Roshan",
+    "Rani Mukerji",
+    "Rani Mukherjee",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Hum Tumhare Hain Sanam",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Salman Khan",
+    "Madhuri Dixit"
+   ]
+  },
+  {
+   "film": "Company",
+   "cast": [
+    "Ajay Devgn",
+    "Ajay Devgan",
+    "Vivek Oberoi"
+   ]
+  },
+  {
+   "film": "Dil Hai Tumhaara",
+   "aliases": [
+    "Dil Hai Tumhara"
+   ],
+   "cast": [
+    "Preity Zinta",
+    "Mahima Chaudhry",
+    "Arjun Rampal"
+   ]
+  },
+  {
+   "film": "Tumko Na Bhool Paayenge",
+   "aliases": [
+    "Tumko Na Bhool Payenge"
+   ],
+   "cast": [
+    "Salman Khan",
+    "Sushmita Sen",
+    "Dia Mirza"
+   ]
+  },
+  {
+   "film": "Yeh Dil Aashiqanaa",
+   "aliases": [
+    "Yeh Dil Aashiqana"
+   ],
+   "cast": [
+    "Karan Nath",
+    "Jividha Sharma"
+   ]
+  },
+  {
+   "film": "Haan Maine Bhi Pyaar Kiya",
+   "cast": [
+    "Akshay Kumar",
+    "Abhishek Bachchan",
+    "Karisma Kapoor"
+   ]
+  },
+  {
+   "film": "Kyaa Dil Ne Kahaa",
+   "aliases": [
+    "Kya Dil Ne Kaha"
+   ],
+   "cast": [
+    "Tusshar Kapoor",
+    "Esha Deol"
+   ]
+  },
+  {
+   "film": "Na Tum Jaano Na Hum",
+   "cast": [
+    "Hrithik Roshan",
+    "Esha Deol",
+    "Saif Ali Khan"
+   ]
+  },
+  {
+   "film": "Kehtaa Hai Dil Baar Baar",
+   "cast": [
+    "Jimmy Shergill",
+    "Paresh Rawal"
+   ]
+  },
+  {
+   "film": "Badhaai Ho Badhaai",
+   "cast": [
+    "Anil Kapoor",
+    "Shilpa Shetty"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Dola Re Dola",
+   "film": "Devdas",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Silsila Ye Chaahat Ka",
+   "film": "Devdas",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Aapke Pyaar Mein",
+   "film": "Raaz",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Jo Bhi Kasmein",
+   "film": "Raaz",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Main Agar Saamne",
+   "film": "Raaz",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Sanam Mere Humraaz",
+   "film": "Humraaz",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Saathiya",
+   "film": "Saathiya",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kyon Khanke Teri Choodi",
+   "film": "Tumko Na Bhool Paayenge",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Dil Laga Liya",
+   "film": "Dil Hai Tumhaara",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  }
+ ]
+}

@@ -1,0 +1,279 @@
+{
+ "_comment": "films: top-grossing from Wikipedia 'List of Hindi films of 2005' plus films with hit soundtracks. songs: big songs to check explicitly (searched if not in the channel index). Release year comes from the film.",
+ "films": [
+  {
+   "film": "No Entry",
+   "cast": [
+    "Salman Khan",
+    "Anil Kapoor",
+    "Fardeen Khan",
+    "Bipasha Basu"
+   ]
+  },
+  {
+   "film": "Bunty Aur Babli",
+   "cast": [
+    "Abhishek Bachchan",
+    "Rani Mukerji",
+    "Rani Mukherjee",
+    "Amitabh Bachchan"
+   ]
+  },
+  {
+   "film": "Garam Masala",
+   "cast": [
+    "Akshay Kumar",
+    "John Abraham"
+   ]
+  },
+  {
+   "film": "Salaam Namaste",
+   "cast": [
+    "Saif Ali Khan",
+    "Preity Zinta"
+   ]
+  },
+  {
+   "film": "Maine Pyaar Kyun Kiya?",
+   "aliases": [
+    "Maine Pyaar Kyun Kiya"
+   ],
+   "cast": [
+    "Salman Khan",
+    "Sushmita Sen",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Kyaa Kool Hai Hum",
+   "aliases": [
+    "Kya Kool Hai Hum"
+   ],
+   "cast": [
+    "Tusshar Kapoor",
+    "Riteish Deshmukh"
+   ]
+  },
+  {
+   "film": "Waqt: The Race Against Time",
+   "aliases": [
+    "Waqt"
+   ],
+   "cast": [
+    "Amitabh Bachchan",
+    "Akshay Kumar",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Parineeta",
+   "cast": [
+    "Saif Ali Khan",
+    "Vidya Balan",
+    "Sanjay Dutt"
+   ]
+  },
+  {
+   "film": "Dus",
+   "cast": [
+    "Abhishek Bachchan",
+    "Zayed Khan",
+    "Shilpa Shetty",
+    "Sanjay Dutt"
+   ]
+  },
+  {
+   "film": "Aashiq Banaya Aapne",
+   "aliases": [
+    "Aashiq Banaya Apne"
+   ],
+   "cast": [
+    "Emraan Hashmi",
+    "Tanushree Dutta",
+    "Sonu Sood"
+   ]
+  },
+  {
+   "film": "Zeher",
+   "cast": [
+    "Emraan Hashmi",
+    "Shamita Shetty",
+    "Udita Goswami"
+   ]
+  },
+  {
+   "film": "Kalyug",
+   "cast": [
+    "Kunal Khemu",
+    "Deepal Shaw",
+    "Emraan Hashmi"
+   ]
+  },
+  {
+   "film": "Bluffmaster!",
+   "aliases": [
+    "Bluffmaster"
+   ],
+   "cast": [
+    "Abhishek Bachchan",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Barsaat",
+   "cast": [
+    "Bobby Deol",
+    "Priyanka Chopra",
+    "Bipasha Basu"
+   ]
+  },
+  {
+   "film": "Bewafaa",
+   "cast": [
+    "Akshay Kumar",
+    "Kareena Kapoor",
+    "Anil Kapoor"
+   ]
+  },
+  {
+   "film": "Paheli",
+   "cast": [
+    "Shah Rukh Khan",
+    "Shahrukh Khan",
+    "SRK",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Mangal Pandey: The Rising",
+   "aliases": [
+    "Mangal Pandey"
+   ],
+   "cast": [
+    "Aamir Khan",
+    "Rani Mukerji",
+    "Rani Mukherjee"
+   ]
+  },
+  {
+   "film": "Silsiilay",
+   "cast": [
+    "Bhumika Chawla",
+    "Celina Jaitley",
+    "Rahul Bose"
+   ]
+  },
+  {
+   "film": "Shaadi No. 1",
+   "aliases": [
+    "Shaadi No 1"
+   ],
+   "cast": [
+    "Fardeen Khan",
+    "Zayed Khan",
+    "Sohail Khan"
+   ]
+  },
+  {
+   "film": "Rog",
+   "cast": [
+    "Irrfan Khan",
+    "Ilene Hamann"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Kajra Re",
+   "film": "Bunty Aur Babli",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Chup Chup Ke",
+   "film": "Bunty Aur Babli",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Ishq Di Galli",
+   "film": "No Entry",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Piyu Bole",
+   "film": "Parineeta",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Aashiq Banaya Aapne",
+   "film": "Aashiq Banaya Aapne",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Woh Lamhe",
+   "film": "Zeher",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Agar Tum Mil Jao",
+   "film": "Zeher",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Jiya Dhadak Dhadak",
+   "film": "Kalyug",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Aadat",
+   "film": "Kalyug",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Maine Dil Se Kaha",
+   "film": "Rog",
+   "isFilm": true,
+   "singers": [],
+   "composer": null
+  },
+  {
+   "title": "Dus Bahane",
+   "film": "Dus",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Just Chill",
+   "film": "Maine Pyaar Kyun Kiya?",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}
