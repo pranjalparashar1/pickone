@@ -13,18 +13,12 @@ export function Header({ year, round, totalRounds, players, scores, onEnd }: Pro
   const [confirm, setConfirm] = useState(false)
   return (
     <header className="game-head">
-      <div className="year-wrap">
-        <span className="year" aria-label={`Year ${year}`}>
-          {year}
-        </span>
-        <span className="round">
-          Round {round + 1}
-          <small> of {totalRounds}</small>
-        </span>
-      </div>
+      <span className="year" aria-label={`Year ${year}, round ${round + 1} of ${totalRounds}`} title={`Round ${round + 1} of ${totalRounds}`}>
+        {year}
+      </span>
       <ul className="strip" aria-label="Scores">
         {players.map((p, i) => (
-          <li key={i}>
+          <li key={i} title={p}>
             <span className="pn">{p}</span>
             <b>{scores[i]}</b>
           </li>

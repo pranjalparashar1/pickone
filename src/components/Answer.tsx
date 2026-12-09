@@ -1,8 +1,8 @@
-import { formatDate, formatViews, viewsAsOf } from '../data'
-import { roundPoints, scores } from '../game'
+import { formatViews } from '../data'
 import type { GameState, Song } from '../types'
 import type { ClipState } from '../youtube'
 import { songKey } from './Board'
+import { Icon } from './Icon'
 
 interface Props {
   game: GameState
@@ -10,17 +10,13 @@ interface Props {
   clip: ClipState
   onPlay: (song: number) => void
   onNext: () => void
-  onEnd: () => void
 }
 
-const initial = (name: string) => name.trim().charAt(0).toUpperCase() || '?'
 
-export function Answer({ game, songs, clip, onPlay, onNext, onEnd }: Props) {
+export function Answer({ game, songs, clip, onPlay, onNext }: Props) {
   const result = game.results[game.results.length - 1]
   const top = Math.max(...songs.map((s) => s.views))
   const ranked = songs.map((s, i) => ({ s, i })).sort((a, b) => b.s.views - a.s.views)
-  const total = scores(game)
-  const leaderboard = game.players.map((name, p) => ({ name, p, score: total[p] })).sort((a, b) => b.score - a.score)
   const last = game.round + 1 >= game.years.length
 
   return (
@@ -42,57 +38,28 @@ export function Answer({ game, songs, clip, onPlay, onNext, onEnd }: Props) {
                 <div className="bar">
                   <i style={{ width: `${Math.max(2, (s.views / top) * 100)}%` }} />
                 </div>
-                <div className="rk-meta">
-                  <span className="film">{s.isFilm ? s.film : 'Non-film'}</span>
-                  <span className="pickers">
-                    {pickers.map((n) => (
-                      <span key={n} className="pick-chip" title={n}>
-                        {initial(n)}
+                {pickers.length > 0 && (
+                  <div className="pickers">
+                    {pickers.map((n, k) => (
+                      <span key={k} className="pick-chip">
+                        {n}
                       </span>
                     ))}
-                  </span>
-                </div>
+                  </div>
+                )}
               </div>
-              <button className={'play' + (playing ? ' on' : '')} aria-label={`Play 10 seconds of ${s.title}`} onClick={() => onPlay(i)}>
-                ▶
+              <button className={'play' + (playing ? ' on' : '')} aria-label={`Play 10 seconds of ${s.title}`} title="Play 10 seconds" onClick={() => onPlay(i)}>
+                <Icon name="play" size={16} />
               </button>
             </li>
           )
         })}
       </ol>
 
-      <section className="card-panel scores">
-        <h2>Round {game.round + 1}</h2>
-        <ul className="round-scores">
-          {game.players.map((name, p) => {
-            const pts = roundPoints(result, p)
-            return (
-              <li key={p} className={pts ? 'got' : ''}>
-                <span>{name}</span>
-                <span className="pick-of">{songs[result.picks[p]].title}</span>
-                <b>{pts ? '+1' : '0'}</b>
-              </li>
-            )
-          })}
-        </ul>
-        <h2>Leaderboard</h2>
-        <ol className="leader">
-          {leaderboard.map((l) => (
-            <li key={l.p}>
-              <span>{l.name}</span>
-              <b>{l.score}</b>
-            </li>
-          ))}
-        </ol>
-        <p className="fine">Views as of {formatDate(viewsAsOf)}. Songs within 1% of the top count as correct. ▶ plays 10 seconds.</p>
-      </section>
 
       <footer className="actions">
-        <button className="btn ghost" onClick={onEnd}>
-          End game
-        </button>
         <button className="btn primary" onClick={onNext}>
-          {last ? 'Finish' : `Next year · ${game.years[game.round + 1]}`}
+          {last ? 'Finish' : `Next · ${game.years[game.round + 1]}`}
         </button>
       </footer>
     </main>

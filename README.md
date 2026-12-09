@@ -1,4 +1,4 @@
-# Save One · Hindi songs
+# pickone
 
 A pass-and-play party game. Each round is one year. The year's top 10 Hindi songs flip onto
 the board one at a time, each with a 3 second clip, then every player secretly predicts which

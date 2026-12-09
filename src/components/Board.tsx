@@ -1,5 +1,6 @@
 import type { Song } from '../types'
 import type { ClipState } from '../youtube'
+import { Icon } from './Icon'
 
 interface Props {
   year: number
@@ -23,23 +24,18 @@ export function Board({ year, songs, order, revealed, clip, unavailable, selecte
       {order.map((songIdx, slot) => {
         if (slot >= revealed) {
           return (
-            <li key={slot} className="slot empty" aria-label="Not revealed yet">
-              <span className="slot-num">{slot + 1}</span>
-            </li>
+            <li key={slot} className="slot empty" aria-label="Not revealed yet" />
           )
         }
         const s = songs[songIdx]
         const key = songKey(year, songIdx)
         const playing = clip.key === key && (clip.status === 'playing' || clip.status === 'loading')
         const isNew = animateLast && slot === revealed - 1
+        const noClip = unavailable.has(key) || (clip.key === key && clip.status === 'unavailable')
         const face = (
           <>
             <span className="title">{s.title}</span>
-            <span className="film">{s.isFilm ? s.film : 'Non-film'}</span>
-            <span className="singers">{s.singers.join(', ')}</span>
-            {(unavailable.has(key) || (clip.key === key && clip.status === 'unavailable')) && (
-              <span className="unavail">Clip unavailable</span>
-            )}
+            {s.isFilm && <span className="film">{s.film}</span>}
           </>
         )
         return (
@@ -52,14 +48,15 @@ export function Board({ year, songs, order, revealed, clip, unavailable, selecte
               <div className="face">{face}</div>
             )}
             <button
-              className={'play' + (playing ? ' on' : '')}
-              aria-label={`Play clip of ${s.title}`}
+              className={'play' + (playing ? ' on' : '') + (noClip ? ' off' : '')}
+              aria-label={noClip ? 'Clip unavailable' : `Play clip of ${s.title}`}
+              title={noClip ? 'Clip unavailable' : 'Play clip'}
               onClick={(e) => {
                 e.stopPropagation()
                 onPlay(songIdx)
               }}
             >
-              {playing ? <Bars /> : '▶'}
+              {playing ? <Bars /> : <Icon name="play" size={18} />}
             </button>
           </li>
         )
