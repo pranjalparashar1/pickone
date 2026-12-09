@@ -1,0 +1,224 @@
+{
+  "_comment": "films: top 15 of Wikipedia's 'List of Hindi films of 1998' highest-grossing table, plus films with hit soundtracks (Satya, Kareeb, Bandhan, Dushman, Doli Saja Ke Rakhna). Release year comes from the film.",
+  "films": [
+    {
+      "film": "Kuch Kuch Hota Hai",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Sharukh Khan",
+        "SRK",
+        "Kajol",
+        "Rani Mukerji",
+        "Rani Mukherjee",
+        "Salman Khan"
+      ]
+    },
+    {
+      "film": "Soldier",
+      "cast": [
+        "Bobby Deol",
+        "Preity Zinta"
+      ]
+    },
+    {
+      "film": "Pyaar To Hona Hi Tha",
+      "aliases": [
+        "Pyar To Hona Hi Tha",
+        "Pyaar Toh Hona Hi Tha"
+      ],
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Kajol"
+      ]
+    },
+    {
+      "film": "Bade Miyan Chote Miyan",
+      "cast": [
+        "Amitabh Bachchan",
+        "Govinda",
+        "Raveena Tandon"
+      ]
+    },
+    {
+      "film": "Pyaar Kiya To Darna Kya",
+      "aliases": [
+        "Pyar Kiya To Darna Kya",
+        "Pyaar Kiya Toh Darna Kya"
+      ],
+      "cast": [
+        "Salman Khan",
+        "Kajol",
+        "Arbaaz Khan"
+      ]
+    },
+    {
+      "film": "Dil Se..",
+      "aliases": [
+        "Dil Se"
+      ],
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Sharukh Khan",
+        "SRK",
+        "Manisha Koirala",
+        "Preity Zinta"
+      ]
+    },
+    {
+      "film": "Ghulam",
+      "cast": [
+        "Aamir Khan",
+        "Rani Mukerji",
+        "Rani Mukherjee"
+      ]
+    },
+    {
+      "film": "Major Saab",
+      "cast": [
+        "Amitabh Bachchan",
+        "Sonali Bendre",
+        "Ajay Devgn",
+        "Ajay Devgan"
+      ]
+    },
+    {
+      "film": "Dulhe Raja",
+      "cast": [
+        "Govinda",
+        "Raveena Tandon"
+      ]
+    },
+    {
+      "film": "China Gate",
+      "cast": [
+        "Samir Soni",
+        "Mamta Kulkarni",
+        "Urmila Matondkar"
+      ]
+    },
+    {
+      "film": "Jab Pyaar Kisise Hota Hai",
+      "aliases": [
+        "Jab Pyar Kisise Hota Hai",
+        "Jab Pyaar Kisi Se Hota Hai"
+      ],
+      "cast": [
+        "Salman Khan",
+        "Twinkle Khanna"
+      ]
+    },
+    {
+      "film": "Duplicate",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Sharukh Khan",
+        "SRK",
+        "Juhi Chawla",
+        "Sonali Bendre"
+      ]
+    },
+    {
+      "film": "Zor",
+      "cast": [
+        "Sunny Deol",
+        "Sushmita Sen"
+      ]
+    },
+    {
+      "film": "Salaakhen",
+      "aliases": [
+        "Salakhen"
+      ],
+      "cast": [
+        "Sunny Deol",
+        "Raveena Tandon"
+      ]
+    },
+    {
+      "film": "Zakhm",
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Pooja Bhatt",
+        "Sonali Bendre"
+      ]
+    },
+    {
+      "film": "Satya",
+      "cast": [
+        "J. D. Chakravarthy",
+        "Urmila Matondkar",
+        "Manoj Bajpayee"
+      ]
+    },
+    {
+      "film": "Kareeb",
+      "cast": [
+        "Bobby Deol",
+        "Neha"
+      ]
+    },
+    {
+      "film": "Bandhan",
+      "cast": [
+        "Salman Khan",
+        "Jackie Shroff",
+        "Rambha"
+      ]
+    },
+    {
+      "film": "Dushman",
+      "cast": [
+        "Kajol",
+        "Sanjay Dutt",
+        "Ashutosh Rana"
+      ]
+    },
+    {
+      "film": "Doli Saja Ke Rakhna",
+      "cast": [
+        "Akshaye Khanna",
+        "Jyothika"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Chaiyya Chaiyya",
+      "film": "Dil Se..",
+      "isFilm": true,
+      "singers": [
+        "Sukhwinder Singh",
+        "Sapna Awasthi"
+      ],
+      "composer": "A. R. Rahman",
+      "alsoSearch": true,
+      "filmAliases": [
+        "Dil Se"
+      ]
+    },
+    {
+      "title": "O O Jaane Jaana",
+      "film": "Pyaar Kiya To Darna Kya",
+      "isFilm": true,
+      "singers": [
+        "Kamaal Khan"
+      ],
+      "composer": "Himesh Reshammiya",
+      "alsoSearch": true,
+      "matchTitle": "Jaane Jaana"
+    },
+    {
+      "title": "Sapne Mein Milti Hai",
+      "film": "Satya",
+      "isFilm": true,
+      "singers": [],
+      "composer": "Vishal Bhardwaj",
+      "alsoSearch": true
+    }
+  ]
+}

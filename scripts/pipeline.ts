@@ -206,7 +206,7 @@ async function index() {
 // ---------- matching ----------
 
 // Uploads that are not "the song itself".
-const NOT_THE_SONG = /\b(cover|remix|reprise|lofi|lo-fi|slowed|reverb|karaoke|instrumental|jukebox|mashup|unplugged|8d|ringtone|status|whatsapp|dj|full album|all songs|nonstop|non-stop|medley|jhankar|revibe|recreated|recreation|female version|remake|2\.0|reaction|teaser|trailer|making of|behind the scenes|dialogue|scene|scenes|full movie|hindi movie|movie in parts|birthday special|shorts|ytshorts)\b/i
+const NOT_THE_SONG = /\b(cover|remix|reprise|lofi|lo-fi|slowed|reverb|karaoke|instrumental|jukebox|mashup|unplugged|8d|ringtone|status|whatsapp|dj|full album|all songs|nonstop|non-stop|medley|jhankar|revibe|recreated|recreation|female version|remake|2\.0|reaction|teaser|trailer|making of|behind the scenes|dialogue|scene|scenes|full movie|full movies|hindi movie|fight|movie in parts|birthday special|shorts|ytshorts)\b/i
 const NEW_VERSION = /\bnew\b/i
 
 const OFFICIAL = new RegExp(
@@ -297,11 +297,11 @@ interface CandidateFile {
 
 const MAX_PER_FILM = 8
 /** Singer and composer names that upload titles put where a song name would be. */
-const ARTISTS = ['Sonu Nigam', 'Udit Narayan', 'Alka Yagnik', 'Kumar Sanu', 'Nadeem Shravan', 'Anu Malik', 'Lata Mangeshkar', 'Asha Bhosle', 'Kavita Krishnamurthy', 'Abhijeet', 'Jatin Lalit', 'Anand Milind', 'Sadhana Sargam', 'Vinod Rathod', 'Poornima', 'Hariharan', 'A R Rahman', 'AR Rahman', 'Kishore Kumar', 'Mohammed Rafi', 'Rajesh Roshan', 'Viju Shah', 'Himesh Reshammiya', 'Shaan', 'KK', 'Sukhwinder Singh', 'Ila Arun', 'Anuradha Paudwal', 'Kavita Paudwal', 'Babul Supriyo', '90s', '90 s']
+const ARTISTS = ['Sonu Nigam', 'Udit Narayan', 'Alka Yagnik', 'Kumar Sanu', 'Nadeem Shravan', 'Anu Malik', 'Lata Mangeshkar', 'Asha Bhosle', 'Kavita Krishnamurthy', 'Abhijeet', 'Jatin Lalit', 'Anand Milind', 'Sadhana Sargam', 'Vinod Rathod', 'Poornima', 'Hariharan', 'A R Rahman', 'AR Rahman', 'Kishore Kumar', 'Mohammed Rafi', 'Rajesh Roshan', 'Viju Shah', 'Himesh Reshammiya', 'Shaan', 'KK', 'Sukhwinder Singh', 'Sudesh Bhosle', 'Jaspinder Narula', 'Kamaal Khan', 'Sapna Awasthi', 'Lata', 'Alka', 'Udit', 'Ila Arun', 'Anuradha Paudwal', 'Kavita Paudwal', 'Babul Supriyo', '90s', '90 s']
 const MIN_FILM_VIEWS = 100_000
 const SEP = /\s*(?:\||｜|–|—|\s-\s|:|\(|\)|\[|\]|,|\bfrom\b|\bft\.?|\bfeat\.?)\s*/i
 const FILLER = /\b(full|video|song|songs|lyrical|lyric|lyrics|audio|official|hd|4k|1080p|720p|movie|film|with lyrics|evergreen|hindi|bollywood|romantic|superhit|hit|hits|90s|90 s|old|classic|music)\b/gi
-const clean = (seg: string) => seg.replace(FILLER, ' ').replace(/\b(19|20)\d\d\b/g, ' ').replace(/\s+/g, ' ').trim()
+const clean = (seg: string) => seg.replace(FILLER, ' ').replace(/\b(19|20)\d\d\b/g, ' ').replace(/\s+/g, ' ').trim().replace(/[\s\-–—.:|!]+$/, '')
 const segments = (title: string) => title.split(SEP).map((x) => x.trim()).filter(Boolean)
 
 /** True when a segment of the upload title is the film name (not just contains a word of it). */
@@ -324,6 +324,10 @@ export function songTitleOf(f: FilmCandidate, title: string) {
     if (f.cast?.some((a) => overlap(c, norm(a)) === 1 || overlap(a, norm(c)) === 1)) continue
     if (/^(version|album|popular|original lp recording|best of\b.*|.*\bjukebox)$/i.test(c)) continue
     if (ARTISTS.some((a) => norm(a) === norm(c))) continue
+    // Segments made only of singer/composer names, e.g. "Udit Narayan & Alka Yagnik".
+    const artistWords = new Set(ARTISTS.flatMap((a) => words(a)))
+    if (words(c).every((w) => artistWords.has(w))) continue
+    if (/^title (track|song)$/i.test(c)) return f.film
     return c
   }
   return null
@@ -386,7 +390,8 @@ async function resolve(years: number[]) {
     // 2. Views for every match, batched across the whole year.
     await videos([...localIds.values()].flat())
 
-    const out = new Map(prev)
+    // Keep approved entries; everything else is rebuilt so stale guesses do not linger.
+    const out = new Map([...prev].filter(([, e]) => e.approved && !flag("force")))
     for (const c of todo) {
       const id = `${c.title}|${c.film}`
       let found = await videos(localIds.get(c)!)
