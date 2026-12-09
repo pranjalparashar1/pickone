@@ -1,0 +1,278 @@
+{
+  "_comment": "films: top 10 of Wikipedia's 'List of Hindi films of 1999' highest-grossing table, plus films with hit soundtracks. songs: non-film. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Hum Saath-Saath Hain",
+      "aliases": [
+        "Hum Saath Saath Hain"
+      ],
+      "cast": [
+        "Salman Khan",
+        "Saif Ali Khan",
+        "Karisma Kapoor",
+        "Sonali Bendre",
+        "Tabu",
+        "Mohnish Bahl"
+      ]
+    },
+    {
+      "film": "Hum Dil De Chuke Sanam",
+      "cast": [
+        "Salman Khan",
+        "Aishwarya Rai",
+        "Aishwarya",
+        "Ajay Devgn",
+        "Ajay Devgan"
+      ]
+    },
+    {
+      "film": "Taal",
+      "cast": [
+        "Akshaye Khanna",
+        "Anil Kapoor",
+        "Aishwarya Rai",
+        "Aishwarya"
+      ]
+    },
+    {
+      "film": "Biwi No.1",
+      "aliases": [
+        "Biwi No 1",
+        "Biwi Number 1"
+      ],
+      "cast": [
+        "Salman Khan",
+        "Karisma Kapoor",
+        "Sushmita Sen",
+        "Anil Kapoor"
+      ]
+    },
+    {
+      "film": "Hum Aapke Dil Mein Rehte Hain",
+      "cast": [
+        "Kajol",
+        "Anil Kapoor"
+      ]
+    },
+    {
+      "film": "Mann",
+      "cast": [
+        "Aamir Khan",
+        "Manisha Koirala"
+      ]
+    },
+    {
+      "film": "Sarfarosh",
+      "cast": [
+        "Aamir Khan",
+        "Sonali Bendre",
+        "Naseeruddin Shah"
+      ]
+    },
+    {
+      "film": "Baadshah",
+      "aliases": [
+        "Badshah"
+      ],
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Sharukh Khan",
+        "SRK",
+        "Twinkle Khanna"
+      ]
+    },
+    {
+      "film": "Kachche Dhaage",
+      "aliases": [
+        "Kachche Dhage"
+      ],
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Saif Ali Khan",
+        "Manisha Koirala"
+      ]
+    },
+    {
+      "film": "Haseena Maan Jaayegi",
+      "aliases": [
+        "Haseena Maan Jayegi"
+      ],
+      "cast": [
+        "Govinda",
+        "Sanjay Dutt",
+        "Karisma Kapoor",
+        "Pooja Batra"
+      ]
+    },
+    {
+      "film": "Sirf Tum",
+      "cast": [
+        "Sanjay Kapoor",
+        "Priya Gill",
+        "Sushmita Sen"
+      ]
+    },
+    {
+      "film": "Hello Brother",
+      "cast": [
+        "Salman Khan",
+        "Arbaaz Khan",
+        "Rani Mukerji",
+        "Rani Mukherjee"
+      ]
+    },
+    {
+      "film": "Jaanwar",
+      "cast": [
+        "Akshay Kumar",
+        "Karisma Kapoor",
+        "Shilpa Shetty"
+      ]
+    },
+    {
+      "film": "Arjun Pandit",
+      "cast": [
+        "Sunny Deol",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Daag: The Fire",
+      "aliases": [
+        "Daag"
+      ],
+      "cast": [
+        "Sanjay Dutt",
+        "Chandrachur Singh",
+        "Mahima Chaudhry",
+        "Mahima Chaudhary"
+      ]
+    },
+    {
+      "film": "Aa Ab Laut Chalen",
+      "cast": [
+        "Akshaye Khanna",
+        "Aishwarya Rai",
+        "Aishwarya"
+      ]
+    },
+    {
+      "film": "Vaastav",
+      "aliases": [
+        "Vaastav: The Reality"
+      ],
+      "cast": [
+        "Sanjay Dutt",
+        "Namrata Shirodkar"
+      ]
+    },
+    {
+      "film": "Sooryavansham",
+      "cast": [
+        "Amitabh Bachchan",
+        "Soundarya"
+      ]
+    },
+    {
+      "film": "Jaanam Samjha Karo",
+      "cast": [
+        "Salman Khan",
+        "Urmila Matondkar"
+      ]
+    },
+    {
+      "film": "Mast",
+      "cast": [
+        "Aftab Shivdasani",
+        "Urmila Matondkar"
+      ]
+    },
+    {
+      "film": "Aarzoo",
+      "cast": [
+        "Akshay Kumar",
+        "Madhuri Dixit",
+        "Saif Ali Khan"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Ab Mujhe Raat Din",
+      "film": null,
+      "isFilm": false,
+      "singers": [
+        "Sonu Nigam"
+      ],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Ab Ke Sawan",
+      "film": null,
+      "isFilm": false,
+      "singers": [
+        "Shubha Mudgal"
+      ],
+      "composer": "Shantanu Moitra"
+    },
+    {
+      "title": "Aankhon Ki Gustakhiyan",
+      "film": "Hum Dil De Chuke Sanam",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Ismail Darbar",
+      "alsoSearch": true
+    },
+    {
+      "title": "Chand Chhupa Badal Mein",
+      "film": "Hum Dil De Chuke Sanam",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik"
+      ],
+      "composer": "Ismail Darbar",
+      "alsoSearch": true,
+      "matchTitle": "Chand Chupa Badal Mein"
+    },
+    {
+      "title": "Dholi Taro Dhol Baaje",
+      "film": "Hum Dil De Chuke Sanam",
+      "isFilm": true,
+      "singers": [
+        "Kavita Krishnamurthy",
+        "Vinod Rathod",
+        "Karsan Sagathia"
+      ],
+      "composer": "Ismail Darbar",
+      "alsoSearch": true
+    },
+    {
+      "title": "Pehli Pehli Baar Mohabbat Ki",
+      "film": "Sirf Tum",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Alka Yagnik"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Ruki Ruki Si Zindagi",
+      "film": "Mast",
+      "isFilm": true,
+      "singers": [
+        "Sunidhi Chauhan"
+      ],
+      "composer": "Sandeep Chowta",
+      "alsoSearch": true
+    }
+  ]
+}
