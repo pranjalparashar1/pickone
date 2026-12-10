@@ -1,2892 +1,3121 @@
 [
-  {
-    "title": "Saiyaara",
-    "film": "Ek Tha Tiger",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "A5pSnIwbpaM",
+ {
+  "title": "Saiyaara",
+  "film": "Ek Tha Tiger",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "A5pSnIwbpaM",
+  "channel": "YRF",
+  "videoTitle": "Saiyaara Full Song | Ek Tha Tiger | Salman Khan, Katrina Kaif | Mohit Chauhan, Tarannum, Sohail Sen",
+  "viewsAtResolve": 987010133,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "XwmsxKJpCw4",
+    "title": "Lyrical: Saiyaara Full Song with Lyrics | Ek Tha Tiger | Salman Khan | Katrina Kaif | Kausar Munir",
     "channel": "YRF",
-    "videoTitle": "Saiyaara Full Song | Ek Tha Tiger | Salman Khan, Katrina Kaif | Mohit Chauhan, Tarannum, Sohail Sen",
-    "viewsAtResolve": 987010133,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "XwmsxKJpCw4",
-        "title": "Lyrical: Saiyaara Full Song with Lyrics | Ek Tha Tiger | Salman Khan | Katrina Kaif | Kausar Munir",
-        "channel": "YRF",
-        "views": 74328829,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "pzlv-KfL3ik",
-        "title": "Saiyaara Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Mohit Chauhan | Tarannum Malik Jain",
-        "channel": "YRF",
-        "views": 45431031,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "nW2q0XnTpws",
-        "title": "Saiyaara Song | Ek Tha Tiger | Salman Khan, Katrina Kaif | Mohit Chauhan, Tarannum Malik Jain",
-        "channel": "YRF",
-        "views": 512921,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Radha",
-    "film": "Student of the Year",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "kZqH9Kfv6BI",
+    "views": 74328829,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "pzlv-KfL3ik",
+    "title": "Saiyaara Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Mohit Chauhan | Tarannum Malik Jain",
+    "channel": "YRF",
+    "views": 45431031,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "nW2q0XnTpws",
+    "title": "Saiyaara Song | Ek Tha Tiger | Salman Khan, Katrina Kaif | Mohit Chauhan, Tarannum Malik Jain",
+    "channel": "YRF",
+    "views": 512921,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Radha",
+  "film": "Student of the Year",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "kZqH9Kfv6BI",
+  "channel": "Sony Music India",
+  "videoTitle": "Radha - SOTY | Alia Bhatt | Sidharth Malhotra | Varun Dhawan | Shreya Ghosal | Udit Narayan",
+  "viewsAtResolve": 624446447,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "52deq20h6Q4",
+    "title": "Radha - SOTY | Alia Bhatt | Sidharth Malhotra | Varun Dhawan | Udit Narayan | Shreya Ghoshal | 4K",
     "channel": "Sony Music India",
-    "videoTitle": "Radha - SOTY | Alia Bhatt | Sidharth Malhotra | Varun Dhawan | Shreya Ghosal | Udit Narayan",
-    "viewsAtResolve": 624446447,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "52deq20h6Q4",
-        "title": "Radha - SOTY | Alia Bhatt | Sidharth Malhotra | Varun Dhawan | Udit Narayan | Shreya Ghoshal | 4K",
-        "channel": "Sony Music India",
-        "views": 257976560,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hook Up",
-    "film": "Student of the Year",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "zuaLWHiRXkg",
+    "views": 257976560,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Hook Up",
+  "film": "Student of the Year",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "zuaLWHiRXkg",
+  "channel": "Zee Music Company",
+  "videoTitle": "Hook Up Song -  Student Of The Year 2 | Tiger Shroff & Alia Bhatt | Vishal & Shekhar | Neha Kakkar",
+  "viewsAtResolve": 583206129,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "01LtgI1XfPM",
+    "title": "Hook Up Song 8K Video | Student Of The Year 2| Tiger Shroff, Alia Bhatt |Vishal-Sheykhar,Neha Kakkar",
     "channel": "Zee Music Company",
-    "videoTitle": "Hook Up Song -  Student Of The Year 2 | Tiger Shroff & Alia Bhatt | Vishal & Shekhar | Neha Kakkar",
-    "viewsAtResolve": 583206129,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "01LtgI1XfPM",
-        "title": "Hook Up Song 8K Video | Student Of The Year 2| Tiger Shroff, Alia Bhatt |Vishal-Sheykhar,Neha Kakkar",
-        "channel": "Zee Music Company",
-        "views": 620100,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Yaar Badal Na Jaana",
-    "film": "Talaash",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "vXh0QDAti0A",
-    "channel": "Ishtar Music",
-    "videoTitle": "Yaar Badal Na Jaana Full Song With Lyrics | Talaash | Akshay Kumar & Kareena Kapoor",
-    "viewsAtResolve": 364605903,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "qhz-ghBCDok",
-        "title": "Yaar Badal Na Jaana 💕 | Talaash | Akshay Kumar & Kareena Kapoor",
-        "channel": "Ishtar Music",
-        "views": 44309,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "ZdWqD_Jr1nY",
-        "title": "Yaar Badal Na Jaana Song | Talaash | Akshay Kumar & Kareena Kapoor",
-        "channel": "Ishtar Music",
-        "views": 40038,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "gX21nUvZ7ac",
-        "title": "Yaar badal naJaana mausam ki tarah  | Talaash | Akshay Kumar & Kareena Kapoor",
-        "channel": "Ishtar Music",
-        "views": 37495,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tumhi Ho Bandhu",
-    "film": "Cocktail",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "o1RducJbUdc",
-    "channel": "Sony Music India",
-    "videoTitle": "Tumhi Ho Bandhu - Full Video Song | Cocktail | Saif Ai Khan, Deepika Padukone & Diana Penty | Pritam",
-    "viewsAtResolve": 331639107,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "fyno2GRGgVg",
-        "title": "Tumhi Ho Bandhu - 8K/4K Music Video | Saif Ai Khan, Deepika Padukone, Diana | Pritam | Cocktail",
-        "channel": "Sony Music India",
-        "views": 19476275,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mashallah",
-    "film": "Ek Tha Tiger",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "9_BUZaTcozs",
-    "channel": "YRF",
-    "videoTitle": "Mashallah Song | Ek Tha Tiger | Salman Khan, Katrina Kaif, Shreya Ghoshal, Sajid-Wajid, Kausar Munir",
-    "viewsAtResolve": 319256747,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "f4BiCOIWNC8",
-        "title": "Mashallah Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Wajid | Shreya Ghoshal",
-        "channel": "YRF",
-        "views": 42257930,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-F5Q3RsRKXg",
-        "title": "Lyrical: Mashallah Full Song with Lyrics | Ek Tha Tiger | Salman Khan | Katrina Kaif | Kausar Munir",
-        "channel": "YRF",
-        "views": 2365146,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "The Disco",
-    "film": "Student of the Year",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "mcL6ZErM49Q",
-    "channel": "Sony Music India",
-    "videoTitle": "The Disco Song Full Song - SOTY|Alia Bhatt,Sidharth Malhotra,Varun Dhawan|Sunidhi Chauhan",
-    "viewsAtResolve": 287796600,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "FeTcYh1spU4",
-        "title": "The Disco Song - Official Lyrical | ‬Alia Bhatt, Siddharth M, Varun D | Sunidhi C, Benny D | SOTY",
-        "channel": "Sony Music India",
-        "views": 1488991,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "5EHUp_jtdn4",
-        "title": "The Disco Song - Lyrical Video | Alia Bhatt, Sidharth, Varun | Vishal- Shekhar | Student Of The Year",
-        "channel": "Sony Music India",
-        "views": 111973,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Deva Shree Ganesha",
-    "film": "Agneepath",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "RYqJ5w-GrfM",
-    "channel": "Sony Music India",
-    "videoTitle": "Deva Shree Ganesha - Full Video | Agneepath | Hrithik Roshan, Priyanka Chopra | Ajay - Atul",
-    "viewsAtResolve": 274193405,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "KYUURuT4W5Y",
-        "title": "Deva Shree Ganesha- Official 4K Video | Agneepath | Priyanka Chopra | Hrithik Roshan | Ganpati Song",
-        "channel": "Sony Music India",
-        "views": 256603752,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "RCCYorPLJmQ",
-        "title": "Deva Shree Ganesha - Official Full Video | Agneepath | Hrithik Roshan, Priyanka Chopra | Ajay Atul",
-        "channel": "Sony Music India",
-        "views": 25886336,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "eGHv7mXEpHk",
-        "title": "Deva Shree Ganesha - 8K/4K Video | Ganpati Song 2025 | Agneepath | Priyanka Chopra | Hrithik Roshan",
-        "channel": "Sony Music India",
-        "views": 15291058,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "6HlH6q9yIr0",
-        "title": "Deva Shree Ganesha - Official Making - Agneepath feat Hrithik Roshan and Priyanka Chopra",
-        "channel": "Sony Music India",
-        "views": 180305,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Saans",
-    "film": "Jab Tak Hai Jaan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "VAt6TO2gdko",
-    "channel": "YRF",
-    "videoTitle": "Saans Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina Kaif | A R Rahman, Gulzar | Shreya, Mohit",
-    "viewsAtResolve": 270821317,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "WLXkcfvc4Lk",
-        "title": "Lyrical | Saans | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina | A R Rahman, Gulzar",
-        "channel": "YRF",
-        "views": 68629564,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "px7tG5PBAD4",
-        "title": "Saans Song | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | Shreya Ghoshal | Mohit Chauhan",
-        "channel": "YRF",
-        "views": 12673059,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "I4El8MvqeR4",
-        "title": "Saans:3 | Masters | Jab Tak Hai Jaan | Shah Rukh Khan  | Katrina Kaif",
-        "channel": "YRF",
-        "views": 112097,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "2TDs9V-BXYo",
-        "title": "Saans:1 | Musical Masterpiece | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif",
-        "channel": "YRF",
-        "views": 106295,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aa Re Pritam Pyaare",
-    "film": "Rowdy Rathore",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "EY8oryof0bU",
-    "channel": "Sony Music India",
-    "videoTitle": "Aa Re Pritam Pyaare - Lyrical Video | Rowdy Rathore | Akshay Kumar | Mamta Sharma | Sajid Wajid",
-    "viewsAtResolve": 270731856,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "ljF4BrbFijg",
-        "title": "Aa Re Pritam Pyare - Full Video Song | Rowdy Rathore | Akshay Kumar | Sajid Wajid",
-        "channel": "Sony Music India",
-        "views": 69703923,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "e3ddIO8W6V4",
-        "title": "Aa Re Pritam Pyare - Official Full Video Song | Akshay Kumar | Sonakshi | Prabhudeva | Rowdy Rathore",
-        "channel": "Sony Music India",
-        "views": 14338696,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "8s8owwv9Cb4",
-        "title": "Aa Re Pritam Pyaare | Official 4K Video - Rowdy Rathore|Akshay Kumar|Mamta Sharma|Sajid Wajid 🕺💃",
-        "channel": "Sony Music India",
-        "views": 2320075,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-46ZTzohlKo",
-        "title": "Aa Re Pritam Pyaare | Lyrical Song | Akshay Kumar | Rowdy Rathore | Sajid Wajid",
-        "channel": "Sony Music India",
-        "views": 124364,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Deewana kar Raha Hai",
-    "film": "Raaz 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "3O6eYd8pUM8",
-    "channel": "T-Series",
-    "videoTitle": "Deewana kar Raha Hai Lyrical | Raaz 3 | Emraan Hashmi, Esha Gupta",
-    "viewsAtResolve": 253235801,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "dzm_a6yTcVA",
-        "title": "Deewana Kar Raha Hai (Full Song Lyrics) Javed Ali | Emraan Hashmi, Esha Gupta, Bipasha Basu | Raaz 3",
-        "channel": "T-Series",
-        "views": 50691347,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "EYXBWSPXcZw",
-        "title": "Deewana Kar Raha Hai 8K Full Song | Emraan Hashmi | Javed Ali | Esha Gupta | Bipasha Basu | Raaz 3",
-        "channel": "T-Series",
-        "views": 561006,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chandaniya Lori Lori",
-    "film": "Rowdy Rathore",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "uFKK3q9lxNA",
-    "channel": "Sony Music India",
-    "videoTitle": "Chandaniya Lori Lori - Official Full Song | Rowdy Rathore | Akshay Kumar, Sonakshi Sinha, Prabhudeva",
-    "viewsAtResolve": 231493333,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "ikAsAz3PXTw",
-        "title": "Chandaniya Lori Lori - Lyrical Audio | Akshay Kumar, Sonakshi Sinha, Prabhudeva | Rowdy Rathore",
-        "channel": "Sony Music India",
-        "views": 112597696,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "6Zgpp86yiHk",
-        "title": "Chandaniya Lori Lori - Audio Lyrical | Akshay Kumar | Shreya Ghoshal, Sajid Wajid | Rowdy Rathore",
-        "channel": "Sony Music India",
-        "views": 4148381,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jhalla Wallah",
-    "film": "Ishaqzaade",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "fqjXS7X9_5s",
-    "channel": "YRF",
-    "videoTitle": "Jhalla Wallah | Song | Ishaqzaade | Parineeti Chopra | Gauahar Khan | Shreya Ghoshal | Amit Trivedi",
-    "viewsAtResolve": 219994348,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "CHIGJ8sRWIM",
-        "title": "Lyrical: Jhalla Wallah Full Song with Lyrics | Ishaqzaade | Arjun Kapoor | Parineeti | Kausar Munir",
-        "channel": "YRF",
-        "views": 13322310,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "d0W_d8zXRmw",
-        "title": "Jhalla Wallah Song | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Shreya Ghoshal",
-        "channel": "YRF",
-        "views": 8541172,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "XG24q9JlASI",
-        "title": "Jhalla Wallah Song Promo | Ishaqzaade | Arjun Kapoor, Parineeti Chopra | Amit Trivedi, Kausar Munir",
-        "channel": "YRF",
-        "views": 634862,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ajay-Atul",
-    "film": "Agneepath",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "oWKgpB2zpgw",
-    "channel": "Sony Music India",
-    "videoTitle": "Ajay-Atul - Abhi Mujh Mein Kahin Best Lyric|Agneepath|Priyanka Chopra,Hrithik|Sonu Nigam",
-    "viewsAtResolve": 218852555,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chokra Jawaan",
-    "film": "Ishaqzaade",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "T4tedh_11hg",
-    "channel": "YRF",
-    "videoTitle": "Chokra Jawaan | Full Song | Ishaqzaade | Arjun Kapoor, Gauhar Khan | Amit Trivedi | Sunidhi, Vishal",
-    "viewsAtResolve": 196752990,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "H6JIV9Cxf-U",
-        "title": "Lyrical: Chokra Jawaan Full Song with Lyrics | Ishaqzaade | Arjun Kapoor | Habib Faisal",
-        "channel": "YRF",
-        "views": 38735728,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "KDtmnszVJYs",
-        "title": "Chokra Jawaan Song | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Sunidhi | Vishal",
-        "channel": "YRF",
-        "views": 3357332,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "zWRt2K03Iyg",
-        "title": "Dance like a Chokra Jawaan | Song Promo | Ishaqzaade | Arjun Kapoor",
-        "channel": "YRF",
-        "views": 104919,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "o52DoNpDeI0",
-        "title": "Chokra Jawaan | Song Promo| Ishaqzaade | Arjun Kapoor | Parineeti Chopra",
-        "channel": "YRF",
-        "views": 103979,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ishq Shava",
-    "film": "Jab Tak Hai Jaan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "iEJPDYrLtsI",
-    "channel": "YRF",
-    "videoTitle": "Ishq Shava | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina | A R Rahman, Gulzar, Shilpa Rao",
-    "viewsAtResolve": 196645172,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "6TYMDP84L74",
-        "title": "Lyrical | Ishq Shava | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina | Gulzar",
-        "channel": "YRF",
-        "views": 15381628,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "fZHR_5ActLk",
-        "title": "Ishq Shava Song | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | Raghav | Shilpa | A. R. Rahman",
-        "channel": "YRF",
-        "views": 13727294,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "5RCFua0QLtc",
-        "title": "Ishq Shava:3 | Masters | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif",
-        "channel": "YRF",
-        "views": 116765,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Challa",
-    "film": "Jab Tak Hai Jaan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "9a4izd3Rvdw",
-    "channel": "YRF",
-    "videoTitle": "Challa | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina Kaif | Rabbi | A. R. Rahman | Gulzar",
-    "viewsAtResolve": 166011099,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "GzRIYs3ZpfM",
-        "title": "Lyrical | Challa | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan | A. R. Rahman | Gulzar",
-        "channel": "YRF",
-        "views": 15903452,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "_q5duWVfDJo",
-        "title": "Challa Song | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | Rabbi | A. R. Rahman | Gulzar",
-        "channel": "YRF",
-        "views": 9149951,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "dJkM9jMKQ3M",
-        "title": "Audio | Challa | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina Kaif | Rabbi | A. R. Rahman",
-        "channel": "YRF",
-        "views": 137548,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Gd7nRMQstAg",
-        "title": "Challa:3 | Masters | Jab Tak Hai Jaan | Shah Rukh Khan",
-        "channel": "YRF",
-        "views": 115215,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tujhe Sochta Hoon",
-    "film": "Jannat 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "PkhfKq9m0Uo",
-    "channel": "Sony Music India",
-    "videoTitle": "Tujhe Sochta Hoon (Lyrical Audio) | KK | Emraan Hashmi | Esha Gupta | Pritam | Jannat 2",
-    "viewsAtResolve": 163030949,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "NKEdoK41O6o",
-        "title": "Tujhe Sochta Hoon - Full Video | Jannat 2 | Emraan Hashmi | Esha Gupta | KK | Pritam | Sayeed Quadri",
-        "channel": "Sony Music India",
-        "views": 19683807,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "cZBFVrp3qgw",
-        "title": "💭 Tujhe Sochta Hoon 4K Video | Jannat 2 | Emraan Hashmi | Esha Gupta | KK | Pritam | Sayeed Quadri 🌙",
-        "channel": "Sony Music India",
-        "views": 4938607,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "76bHXlozrZ4",
-        "title": "KK | Tujhe Sochta Hoon - 8K/4K Music Video | Emraan Hashmi | Esha Gupta | Pritam | Jannat 2",
-        "channel": "Sony Music India",
-        "views": 3660077,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "rZ3yPoTc6BQ",
-        "title": "Tujhe Sochta Hoon - Jannat 2 | Emraan Hashmi | Pritam | KK",
-        "channel": "Sony Music India",
-        "views": 383029,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Ar2Co16wEgU",
-        "title": "Tujhe Sochta Hoon - Jannat 2 | Emraan Hashmi | Pritam | KK | Official Audio",
-        "channel": "Sony Music India",
-        "views": 155442,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jiya Re",
-    "film": "Jab Tak Hai Jaan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "smn3mDBOUy4",
-    "channel": "YRF",
-    "videoTitle": "Jiya Re Song | Jab Tak Hai Jaan | Shah Rukh Khan, Anushka Sharma | A R Rahman | Gulzar | Neeti Mohan",
-    "viewsAtResolve": 149932244,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "xdOumVBRKp8",
-        "title": "Jiya Re Song | Jab Tak Hai Jaan | Shah Rukh Khan | Anushka | Neeti Mohan | A. R. Rahman",
-        "channel": "YRF",
-        "views": 25012282,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "fKApKn9gqtM",
-        "title": "Lyrical | Jiya Re | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan | Anushka Sharma | Gulzar",
-        "channel": "YRF",
-        "views": 10729753,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Laapata",
-    "film": "Ek Tha Tiger",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "3PqxT1VqyNc",
-    "channel": "YRF",
-    "videoTitle": "Laapata - Full Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | KK | Palak Muchhal",
-    "viewsAtResolve": 131026907,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "AQaBjcOp3H0",
-        "title": "Laapata Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | KK | Palak Muchhal",
-        "channel": "YRF",
-        "views": 10199612,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Banjaara",
-    "film": "Ek Tha Tiger",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "7QF7z76ehyo",
-    "channel": "YRF",
-    "videoTitle": "Banjaara - Full Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Sukhwinder Singh | Sohail Sen",
-    "viewsAtResolve": 127080025,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "DB3AI8Wz-Js",
-        "title": "Banjaara Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Sukhwinder Singh",
-        "channel": "YRF",
-        "views": 26896989,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "bYIH4wcqFqI",
-        "title": "Lyrical: Banjaara Full Song with Lyrics | Ek Tha Tiger | Salman Khan | Katrina Kaif | Neelesh Misra",
-        "channel": "YRF",
-        "views": 1157332,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ishq Wala Love",
-    "film": "Student of the Year",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "VmH8tELQ3aE",
-    "channel": "Sony Music India",
-    "videoTitle": "Ishq Wala Love - Full Video | Alia Bhatt, Sidharth Malhotra, Varun Dhawan| Neeti Mohan | SOTY",
-    "viewsAtResolve": 113585680,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "xUeyXwYDX0M",
-        "title": "Ishq Wala Love - Full Audio Song | Alia Bhatt, Sidharth Malhotra, Varun Dhawan | Neeti Mohan | SOTY",
-        "channel": "Sony Music India",
-        "views": 6267186,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "MFJ7rzDT7LM",
-        "title": "Ishq Wala Love Lyrical Video | SOTY | Alia Bhatt | Sidharth Malhotra | Varun Dhawan",
-        "channel": "Sony Music India",
-        "views": 891815,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "KGtQ4pXY7Zg",
-        "title": "Ishq Wala Love - Lyrical Video | Alia Bhatt, Sidharth Malhotra, Varun Dhawan | Neeti Mohan | SOTY",
-        "channel": "Sony Music India",
-        "views": 99932,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Zindagi Se Churake",
-    "film": "Raaz 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "2CAz5cP-4wg",
-    "channel": "T-Series",
-    "videoTitle": "Zindagi Se Churake Lyrical |  Raaz 3 I Emraan Hashmi I Bipasha Basu I Esha Gupta",
-    "viewsAtResolve": 89277867,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "8trgLxgsY_g",
-        "title": "Zindagi Se Churake 🌹❣️| Raaz 3 I Emraan Hashmi I Bipasha Basu I Esha Gupta",
-        "channel": "T-Series",
-        "views": 134102,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Daru Desi",
-    "film": "Cocktail",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "3nA1hmKCRpE",
-    "channel": "Sony Music India",
-    "videoTitle": "Daru Desi - Full Video Song | Cocktail | Saif Ali Khan, Deepika Padukone & Diana Penty | Pritam",
-    "viewsAtResolve": 89107903,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "yGDnKfrPTdU",
-        "title": "Daaru Desi - 8K/4K Music Video | Cocktail | Saif Ali Khan | Deepika | Pritam | Diana Penty",
-        "channel": "Sony Music India",
-        "views": 2267580,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Second Hand Jawaani",
-    "film": "Cocktail",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "-nnm9JXRZQ8",
-    "channel": "Sony Music India",
-    "videoTitle": "Second Hand Jawaani | Cocktail | Saif Ai Khan, Deepika Padukone & Diana Penty | Pritam",
-    "viewsAtResolve": 87543477,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "mDlmtKWqkVI",
-        "title": "Second Hand Jawaani - Full Video Song | Cocktail | Saif Ali Khan, Deepika Padukone | Pritam",
-        "channel": "Sony Music India",
-        "views": 30306166,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "uHCK_9jsTKY",
-        "title": "Second Hand Jawaani - 8K/4K Music Video | Saif Ali Khan | Deepika | Diana P | Pritam | Cocktail",
-        "channel": "Sony Music India",
-        "views": 404564,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jee Le Zaraa",
-    "film": "Talaash",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "fhs6wYi4Jr0",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical : Jee Le Zaraa Song | Talaash  | Aamir Khan, Rani Mukherjee, Kareena Kapoor",
-    "viewsAtResolve": 74143847,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "HLm61p-VwIs",
-        "title": "Jee Le Zaraa - Trending Version (Lyrics) | Talaash  | Aamir Khan |Rani Mukherjee,Kareena Kapoor Khan",
-        "channel": "T-Series",
-        "views": 19971817,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Q2JB6ctyYQg",
-        "title": "Jee Le Zaraa 8K Full Song | Talaash | Aamir Khan | Rani Mukherjee |  Kareena Kapoor | Vishal Dadlani",
-        "channel": "T-Series",
-        "views": 222208,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dhadang Dhadang",
-    "film": "Rowdy Rathore",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "uc8eEpo6Mts",
-    "channel": "Sony Music India",
-    "videoTitle": "Dhadang Dhadang  -- Official Video | Rowdy Rathore | Akshay Kumar, Sonakshi Sinha | Prabhudeva.",
-    "viewsAtResolve": 53786224,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Title",
-    "film": "Ishaqzaade",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Lf1M-XJpUpQ",
-    "channel": "YRF",
-    "videoTitle": "Ishaqzaade - Full Title Song | Arjun Kapoor | Parineeti Chopra | Javed Ali",
-    "viewsAtResolve": 53667614,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "DCBWFFnNNMM",
-        "title": "Ishaqzaade - Title Song | Arjun Kapoor | Parineeti Chopra | Javed Ali | Shreya Ghoshal",
-        "channel": "YRF",
-        "views": 3463963,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Angreji Beat",
-    "film": "Cocktail",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "q0LehEw6EpM",
-    "channel": "Sony Music India",
-    "videoTitle": "Angreji Beat - Full Song | Honey Singh | Cocktail | Deepika Padukone | Saif Ali Khan | Pritam",
-    "viewsAtResolve": 47035491,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jugni",
-    "film": "Cocktail",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "x_NoA_Fp2Rc",
-    "channel": "Sony Music India",
-    "videoTitle": "Jugni - Full Video Song | Cocktail | Saif Ai Khan, Deepika Padukone & Diana Penty | Pritam",
-    "viewsAtResolve": 46499558,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "5YMbCMr9dzM",
-        "title": "Jugni (Song Promo) | Cocktail | Saif Ai Khan, Deepika Padukone & Diana Penty",
-        "channel": "Sony Music India",
-        "views": 1071058,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "6CzSl_E4ioM",
-        "title": "Jugni - Audio Lyrical | Saif Ai Khan, Deepika Padukone, Diana P | Cocktail | Arif Lohar, Harshdeep K",
-        "channel": "Sony Music India",
-        "views": 88697,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "360jWhYx6dk",
-        "title": "Jugni - Video Lyrical | Saif Ai Khan, Deepika Padukone & Diana Penty | Cocktail | Pritam",
-        "channel": "Sony Music India",
-        "views": 73177,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chikni Chameli",
-    "film": "Agneepath",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Y-uMPL5qcKE",
-    "channel": "Sony Music India",
-    "videoTitle": "Chikni Chameli | Agneepath | Katrina Kaif, Hrithik Roshan | Shreya Ghoshal | Ajay-Atul | 4K",
-    "viewsAtResolve": 44997272,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tu Kamaal Di",
-    "film": "Son of Sardaar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "XZ2Eo2-GwqA",
-    "channel": "T-Series",
-    "videoTitle": "Tu Kamaal Di  Lyrical Video | Son Of Sardaar | Ajay Devgn, Sonakshi Sinha, Sanjay Dutt",
-    "viewsAtResolve": 42769892,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Heer",
-    "film": "Jab Tak Hai Jaan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Ei1RDCs6fOw",
-    "channel": "YRF",
-    "videoTitle": "Lyrical | Heer | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina | A R Rahman | Gulzar",
-    "viewsAtResolve": 40470640,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "nd3ATvRsEN0",
-        "title": "Heer | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina Kaif | A R Rahman, Gulzar | Harshdeep",
-        "channel": "YRF",
-        "views": 33643807,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "kLNIrxOEooQ",
-        "title": "Heer Song | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | Harshdeep Kaur | A. R. Rahman, Gulzar",
-        "channel": "YRF",
-        "views": 8842013,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "IVk7uq6c56w",
-        "title": "Audio | Heer | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan | Harshdeep Kaur | A. R. Rahman, Gulzar",
-        "channel": "YRF",
-        "views": 786874,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Pareshaan",
-    "film": "Ishaqzaade",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "zQl7zYkEP6M",
-    "channel": "YRF",
-    "videoTitle": "Pareshaan | Full Song | Ishaqzaade | Parineeti Chopra, Arjun Kapoor, Shalmali Kholgade, Amit Trivedi",
-    "viewsAtResolve": 39217045,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "k5TRnHHQ57U",
-        "title": "Lyrical: Pareshaan Song with Lyrics | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Kausar Munir",
-        "channel": "YRF",
-        "views": 13041701,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "B6E01IatDm0",
-        "title": "Pareshaan Song | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Shalmali Kholgade",
-        "channel": "YRF",
-        "views": 7323822,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Yaariyaan",
-    "film": "Cocktail",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "RIGTU4yWLd0",
-    "channel": "Sony Music India",
-    "videoTitle": "Yaariyaan - Lyrical Song | Cocktail | Saif Ali Khan, Deepika Padukone & Diana Penty | Pritam",
-    "viewsAtResolve": 37767366,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "_s34am0K5Ag",
-        "title": "Yaariyaan - 8K/4K Music Video | Cocktail | Deepika Padukone, Saif Ali Khan, Diana Penty | Pritam",
-        "channel": "Sony Music India",
-        "views": 188970,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "ZonboD6N85o",
-        "title": "Yaariyaan - Lyrical Video | Cocktail | Saif Ai Khan, Deepika P & Diana Penty | Mohan K, Shilpa Rao",
-        "channel": "Sony Music India",
-        "views": 80436,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Shah Ka Rutba",
-    "film": "Agneepath",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "uoiiZPOHqvU",
-    "channel": "Sony Music India",
-    "videoTitle": "Shah Ka Rutba - Lyrical Video | Agneepath | Hrithik Roshan | Rishi Kapoor | Ajay Atul",
-    "viewsAtResolve": 36336832,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tu Hi Mera",
-    "film": "Jannat 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "mfNnCKMx-tk",
-    "channel": "Sony Music India",
-    "videoTitle": "Tu Hi Mera - Audio Lyrical | Emraan Hashmi, Esha Gupta | Jannat 2 | Shafqat Amanat Ali | Pritam",
-    "viewsAtResolve": 32107606,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "N8refaSnaD8",
-        "title": "Tu Hi Mera - 8K/4K Music Video | Emraan Hashmi, Esha Gupta | Jannat 2 | Shafqat Amanat Ali | Pritam",
-        "channel": "Sony Music India",
-        "views": 3377931,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "BLxI_1iKYgc",
-        "title": "Tu Hi Mera - Full Video | Jannat 2 | Emraan Hashmi | Esha Gupta | Pritam | Romantic Bollywood Song",
-        "channel": "Sony Music India",
-        "views": 3301564,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "cTqgLaoOUVs",
-        "title": "Tu Hi Mera - Jannat 2| Emraan Hashmi, Esha Gupta | Shafqat Amanat Ali | Pritam",
-        "channel": "Sony Music India",
-        "views": 909759,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-4iOdsEarNQ",
-        "title": "🌟 Tu Hi Mera | 4K Video | Jannat 2 | Emraan Hashmi, Esha Gupta | Shafqat Amanat Ali | Pritam 🎶",
-        "channel": "Sony Music India",
-        "views": 254974,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Phir Le Aya Dil",
-    "film": "Barfi!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "2AO2Utn2eoU",
-    "channel": "Sony Music India",
-    "videoTitle": "Phir Le Aya Dil - Lyrical Video | Rekha Bhardwaj | Ranbir, Priyanka, Ileana D'Cruz | Pritam | Barfi",
-    "viewsAtResolve": 28478960,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "s9q_82OQsJE",
-        "title": "Phir Le Aya Dil - Audio Lyrical | Arijit Singh | Ranbir Kapoor, Priyanka Chopra | Pritam | Barfi",
-        "channel": "Sony Music India",
-        "views": 5276850,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "OHqJRf94xrc",
-        "title": "Phir Le Aya Dil  |Video Song| Barfi | Arijit Singh | Pritam | Ranbir Kapoor | Priyanka Chopra|Ileana",
-        "channel": "Sony Music India",
-        "views": 3051975,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "R4YeD7aoOmU",
-        "title": "🌟 Phir Le Aya Dil | 4K Video | Barfi | Pritam | Arijit Singh | Ranbir | Priyanka | Ileana D'Cruz 🎵",
-        "channel": "Sony Music India",
-        "views": 2643562,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Halkat Jawani",
-    "film": "Heroine",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "PzcSrkMKDdk",
-    "channel": "Sony Music India",
-    "videoTitle": "Halkat Jawani - 8K/4K Music Video | Kareena Kapoor | Sunidhi Chauhan | Salim - Sulaiman | Heroine",
-    "viewsAtResolve": 27796454,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "KStmDXnGXUc",
-        "title": "Halkat Jawani | Official Full Song | Heroine | Kareena Kapoor | Sunidhi Chauhan Hit Song",
-        "channel": "Sony Music India",
-        "views": 7903325,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Fevicol Se 8K",
-    "film": "Dabangg 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
+    "views": 620100,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": false,
+  "note": "Wrong film: Student of the Year 2 (2019) song."
+ },
+ {
+  "title": "Fevicol Se",
+  "film": "Dabangg 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2012,
+  "videoId": "zE7Pwgl6sLA",
+  "channel": "T-Series",
+  "videoTitle": "Fevicol Se Full Video Song Dabangg 2 (Official) ★ Kareena Kapoor ★ Salman Khan",
+  "viewsAtResolve": 556790041,
+  "source": "search",
+  "alternatives": [
+   {
     "videoId": "Svspj4Q6-5g",
+    "title": "Dabangg 2: Fevicol Se 8K Full Song | Salman Khan | Kareena Kapoor | Sonakshi Sinha",
     "channel": "T-Series",
-    "videoTitle": "Dabangg 2: Fevicol Se 8K Full Song | Salman Khan | Kareena Kapoor | Sonakshi Sinha",
-    "viewsAtResolve": 27477249,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dil Le Gaya Pardesi",
-    "film": "Talaash",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "qgab_ap1V-Y",
+    "views": 27477249,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Svspj4Q6-5g",
+    "title": "Dabangg 2: Fevicol Se 8K Full Song | Salman Khan | Kareena Kapoor | Sonakshi Sinha",
+    "channel": "T-Series",
+    "views": 27477249,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "_CZjglXWADQ",
+    "title": "Fevicol Se Full Video Song Dabangg 2 (Kareena KapoorOfficial)★Salman Khan",
+    "channel": " MOHAN OFFICIAL ",
+    "views": 6599180,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "3cqPV0o4bX8",
+    "title": "Fevicol Se Dabangg 2 Official Video Song ᴴᴰ | Salman Khan, Sonakshi Sinha Feat. Kareena Kapoor",
+    "channel": "T-Series",
+    "views": 6183999,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "AyibAkUYAiA",
+    "title": "Fevicol Se - Dabangg 2 Chipmunk Version",
+    "channel": "binit2009",
+    "views": 3306659,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6SyPHAA2zrY",
+    "title": "Fevicol Se Full Video Song Dabangg 2",
+    "channel": "S4 MOX YT",
+    "views": 1418387,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Chikni Chameli",
+  "film": "Agneepath",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2012,
+  "videoId": "QcQpqWhTBCE",
+  "channel": "Sony Music India",
+  "videoTitle": "Chikni Chameli - 8K/4k Music Video | Katrina Kaif, Hrithik | Agneepath | Shreya Ghoshal | Ajay-Atul",
+  "viewsAtResolve": 553497870,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "MQM7CNoAsBI",
+    "title": "Chikni Chameli - Full Video | Agneepath | Katrina, Hrithik | Shreya | Ajay-Atul",
+    "channel": "Sony Music India",
+    "views": 528177613,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "MQM7CNoAsBI",
+    "title": "Chikni Chameli - Full Video | Agneepath | Katrina, Hrithik | Shreya | Ajay-Atul",
+    "channel": "Sony Music India",
+    "views": 528177613,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "o1ARBxpp4Ss",
+    "title": "Chikni Chameli - Agneepath |Best Lyric Video |Katrina, Hrithik | Shreya, Ajay-Atul",
+    "channel": "SonyMusicIndiaVEVO",
+    "views": 58591272,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Y-uMPL5qcKE",
+    "title": "Chikni Chameli | Agneepath | Katrina Kaif, Hrithik Roshan | Shreya Ghoshal | Ajay-Atul | 4K",
+    "channel": "Sony Music India",
+    "views": 44997272,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Y-uMPL5qcKE",
+    "title": "Chikni Chameli | Agneepath | Katrina Kaif, Hrithik Roshan | Shreya Ghoshal | Ajay-Atul | 4K",
+    "channel": "Sony Music India",
+    "views": 44997272,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "UW2-mqQaua8",
+    "title": "Chikni Chameli - Agneepath | Katrina, Hrithik | Dance | Choreo | ABCD Dance Factory | Viral Girls",
+    "channel": "ABCD DANCE FACTORY",
+    "views": 43310054,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Yaar Badal Na Jaana",
+  "film": "Talaash",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "vXh0QDAti0A",
+  "channel": "Ishtar Music",
+  "videoTitle": "Yaar Badal Na Jaana Full Song With Lyrics | Talaash | Akshay Kumar & Kareena Kapoor",
+  "viewsAtResolve": 364605903,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "qhz-ghBCDok",
+    "title": "Yaar Badal Na Jaana 💕 | Talaash | Akshay Kumar & Kareena Kapoor",
     "channel": "Ishtar Music",
-    "videoTitle": "Dil Le Gaya Pardesi Full Lyrical Video Song | Talaash | Akshay Kumar, Kareena Kapoor |",
-    "viewsAtResolve": 27312987,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Pehla Tu Duja Tu",
-    "film": "Son of Sardaar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "-l9cw02Epio",
-    "channel": "T-Series",
-    "videoTitle": "SON OF SARDAAR 2 | Pehla Tu Duja Tu (Song) | Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani",
-    "viewsAtResolve": 25852895,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "T-2UvVhd6sU",
-        "title": "Pehla Tu Duja Tu (Full Video): Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani | SON OF SARDAAR 2",
-        "channel": "T-Series",
-        "views": 4086822,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "07QE-Eg8uwM",
-        "title": "Pehla Tu Duja Tu (Lyrics) | Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani | SON OF SARDAAR 2",
-        "channel": "T-Series",
-        "views": 2248909,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Ps4kghGtN5A",
-        "title": "Pehla Tu Duja Tu🤞 - Ajay Devgn | Mrunal Thakur | SON OF SARDAAR 2 | Vishal Mishra, Jaani",
-        "channel": "T-Series",
-        "views": 1486445,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "uLWvnw7lyyM",
-        "title": "Pehla Tu Duja Tu (Song)😍 from SON OF SARDAAR 2 | Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani",
-        "channel": "T-Series",
-        "views": 977908,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "huS_kRIU0Bk",
-        "title": "Pehla Tu Duja Tu (Audio) | Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani | SON OF SARDAAR 2",
-        "channel": "T-Series",
-        "views": 362383,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tera Deedar Hua",
-    "film": "Jannat 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "BQSMgvwrilI",
-    "channel": "Sony Music India",
-    "videoTitle": "Tera Deedar Hua - Lyrical Song | Emraan Hashmi, Esha | Jannat 2 | Javed Ali | Rahat Fateh Ali Khan",
-    "viewsAtResolve": 24212493,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "5jOqWOZTusg",
-        "title": "Tera Deedar Hua (From The Heart) - Lyrical Video | Emraan Hashmi | Esha Gupta | Javed Ali | Jannat 2",
-        "channel": "Sony Music India",
-        "views": 13358731,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "WsjDqz-tT6g",
-        "title": "Tera Deedar Hua | Jannat 2 | Emraan Hashmi, Esha | Javed Ali | Pritam | Bollywood Love Song",
-        "channel": "Sony Music India",
-        "views": 1206693,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "d3mmTZbuRpg",
-        "title": "🌹 Tera Deedar Hua 4K Video | Jannat 2 | Emraan Hashmi, Esha | Javed Ali | Pritam 🌟",
-        "channel": "Sony Music India",
-        "views": 214665,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "izUs8W0VeWg",
-        "title": "Tera Deedar Hua - Full Song | Emraan Hashmi, Esha | Javed Ali | Rahat Fateh Ali Khan | Jannat 2",
-        "channel": "Sony Music India",
-        "views": 133290,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Gun Gun Guna",
-    "film": "Agneepath",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "a25MOFKAtNo",
-    "channel": "Sony Music India",
-    "videoTitle": "Agneepath  - Gun Gun Guna | Priyanka Chopra | Hrithik | Sunidhi Chauhan | Ajay-Atul | 4K Video",
-    "viewsAtResolve": 23792193,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "0TNgdqgnia4",
-        "title": "Gun Gun Guna - Audio Lyrical | Hrithik Roshan | Priyanka Chopra | Sunidhi Chauhan | Agneepath",
-        "channel": "Sony Music India",
-        "views": 4828995,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Masoom Chehra",
-    "film": "Talaash",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "8x25Qik9Gvo",
+    "views": 44309,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "ZdWqD_Jr1nY",
+    "title": "Yaar Badal Na Jaana Song | Talaash | Akshay Kumar & Kareena Kapoor",
     "channel": "Ishtar Music",
-    "videoTitle": "Masoom Chehra (Female) Full Song With Lyrics | Talaash | Akshay Kumar & Kareena Kapoor",
-    "viewsAtResolve": 23622995,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "3oX60Bcytzc",
-        "title": "Masoom Chehra Full Lyrical Video Song | Talaash | Akshay Kumar, Kareena Kapoor | Kumar Sanu",
-        "channel": "Ishtar Music",
-        "views": 1374709,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Nachdi",
-    "film": "Son of Sardaar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "wLGL61iwo7k",
-    "channel": "T-Series",
-    "videoTitle": "SON OF SARDAAR 2 | Nachdi (Song) | Ajay Devgn | Mrunal Thakur | Neha Kakkar",
-    "viewsAtResolve": 21855428,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "vuQ4v5MdOGs",
-        "title": "NACHDI (Full Video): | Ajay Devgn | Mrunal Thakur | Neha Kakkar | SON OF SARDAAR 2",
-        "channel": "T-Series",
-        "views": 3362730,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "5zoqzYj4b-Y",
-        "title": "SON OF SARDAAR 2 | Nachdi 💃🔥 | Ajay Devgn | Mrunal Thakur | Neha Kakkar",
-        "channel": "T-Series",
-        "views": 1839665,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "XRAU2YA5LNs",
-        "title": "SON OF SARDAAR 2 | Nachdi (Lyrical Video) | Ajay Devgn | Mrunal Thakur | Neha Kakkar",
-        "channel": "T-Series",
-        "views": 348707,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "y3pBBc9mBfQ",
-        "title": "SON OF SARDAAR 2 | Nachdi (Audio) | Ajay Devgn | Mrunal Thakur | Neha Kakkar",
-        "channel": "T-Series",
-        "views": 92289,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kukkad",
-    "film": "Student of the Year",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "UKIgfp3H_kE",
-    "channel": "Sony Music India",
-    "videoTitle": "Kukkad - SOTY|@aliabhatt | Sidharth Malhotra |@varundhawan | Shahid Mallya | Vishal & Shekhar | 4K",
-    "viewsAtResolve": 21345051,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "X_arhXGX8KU",
-        "title": "Kukkad - Official Full Song  | Student of the Year | Alia Bhatt | Varun Dhawan | Sidharth Malhotra",
-        "channel": "Sony Music India",
-        "views": 1829205,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "WOvn1kmn8TI",
-        "title": "Kukkad - Lyrical Video | SOTY |‪ Alia Bhatt | Sidharth Malhotra |‪ Varun Dhawan‬ | Vishal & Shekhar",
-        "channel": "Sony Music India",
-        "views": 371289,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Baaga Ma Jab Mor",
-    "film": "Talaash",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "qlR-g4bIn10",
+    "views": 40038,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "gX21nUvZ7ac",
+    "title": "Yaar badal naJaana mausam ki tarah  | Talaash | Akshay Kumar & Kareena Kapoor",
     "channel": "Ishtar Music",
-    "videoTitle": "Baaga Ma Jab Mor - Lyrical Video | Talaash  | Akshay Kumar, Kareena Kapoor | Ishtar Music",
-    "viewsAtResolve": 20710043,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ishq Dance",
-    "film": "Jab Tak Hai Jaan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "LgEZSNXIBaA",
+    "views": 37495,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tumhi Ho Bandhu",
+  "film": "Cocktail",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "o1RducJbUdc",
+  "channel": "Sony Music India",
+  "videoTitle": "Tumhi Ho Bandhu - Full Video Song | Cocktail | Saif Ai Khan, Deepika Padukone & Diana Penty | Pritam",
+  "viewsAtResolve": 331639107,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "fyno2GRGgVg",
+    "title": "Tumhi Ho Bandhu - 8K/4K Music Video | Saif Ai Khan, Deepika Padukone, Diana | Pritam | Cocktail",
+    "channel": "Sony Music India",
+    "views": 19476275,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Mashallah",
+  "film": "Ek Tha Tiger",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "9_BUZaTcozs",
+  "channel": "YRF",
+  "videoTitle": "Mashallah Song | Ek Tha Tiger | Salman Khan, Katrina Kaif, Shreya Ghoshal, Sajid-Wajid, Kausar Munir",
+  "viewsAtResolve": 319256747,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "f4BiCOIWNC8",
+    "title": "Mashallah Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Wajid | Shreya Ghoshal",
     "channel": "YRF",
-    "videoTitle": "Ishq Dance | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | A. R. Rahman",
-    "viewsAtResolve": 19955792,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mein Sharabi",
-    "film": "Cocktail",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "uflTkwrd8pA",
-    "channel": "Sony Music India",
-    "videoTitle": "Mein Sharabi (Full Video Song) | Cocktail | Deepika Padukone, Saif Ali khan | Yo Yo Honey Singh",
-    "viewsAtResolve": 19618582,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chinta Ta Ta Chita Chita",
-    "film": "Rowdy Rathore",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "5dmwtnQBkLk",
-    "channel": "Sony Music India",
-    "videoTitle": "Chinta Ta Ta Chita Chita - Rowdy Rathore Official Full Song Video Akshay Kumar, Sonakshi Sinha, Mika",
-    "viewsAtResolve": 18731017,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "v0Xbc8Jjf-I",
-        "title": "Chinta Ta Ta Chita Chita - Lyrical Song | Rowdy Rathore | Akshay Kumar, Kareena Kapoor | Sajid Wajid",
-        "channel": "Sony Music India",
-        "views": 187199,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Poem with Opening Credits",
-    "film": "Jab Tak Hai Jaan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Z1kW1MbNI5Y",
+    "views": 42257930,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-F5Q3RsRKXg",
+    "title": "Lyrical: Mashallah Full Song with Lyrics | Ek Tha Tiger | Salman Khan | Katrina Kaif | Kausar Munir",
     "channel": "YRF",
-    "videoTitle": "Jab Tak Hai Jaan | Poem with Opening Credits | Shah Rukh Khan | Yash Chopra",
-    "viewsAtResolve": 17748318,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Abhi Mujh Mein Kahin",
-    "film": "Agneepath",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "usSA3mPzOJY",
+    "views": 2365146,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "The Disco",
+  "film": "Student of the Year",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "mcL6ZErM49Q",
+  "channel": "Sony Music India",
+  "videoTitle": "The Disco Song Full Song - SOTY|Alia Bhatt,Sidharth Malhotra,Varun Dhawan|Sunidhi Chauhan",
+  "viewsAtResolve": 287796600,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "FeTcYh1spU4",
+    "title": "The Disco Song - Official Lyrical | ‬Alia Bhatt, Siddharth M, Varun D | Sunidhi C, Benny D | SOTY",
     "channel": "Sony Music India",
-    "videoTitle": "Abhi Mujh Mein Kahin Lyric Video | Agneepath | Hrithik Roshan, Priyanka C | Sonu Nigam | Ajay-Atul",
-    "viewsAtResolve": 17705052,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "AdY_KpBmi6k",
-        "title": "Abhi Mujh Mein Kahin | Agneepath | Priyanka Chopra, Hrithik Roshan | Sonu Nigam | Ajay-Atul | 4K",
-        "channel": "Sony Music India",
-        "views": 6163678,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "FGzBXRhkWmg",
-        "title": "Agneepath | Abhi Mujh Mein Kahin | Priyanka Chopra, Hrithik Roshan | Sonu Nigam | Ajay-Atul",
-        "channel": "Sony Music India",
-        "views": 1007343,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Awabh-aMMMY",
-        "title": "Abhi Mujh Mein Kahin | Chikni Chameli | O Saiyyan | Hrithik Roshan | Priyanka Chopra | Agneepath",
-        "channel": "Sony Music India",
-        "views": 69447,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Son of Sardaar",
-    "film": "Son of Sardaar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Pml6Q7mhrDg",
-    "channel": "T-Series",
-    "videoTitle": "SON OF SARDAAR 2 (Title Track): Ajay Devgn | Neeru Bajwa | Romy, Sudhir Yaduvanshi | Harsh Upadhyay",
-    "viewsAtResolve": 17278879,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "01qo7sHnRGc",
-        "title": "Lyrical Video: Son of Sardaar Title Song | Ajay Devgn, Sonakshi Sinha",
-        "channel": "T-Series",
-        "views": 11518407,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-hejUAMzVKU",
-        "title": "SON OF SARDAAR 2 (Title Track) (Full Video): Ajay Devgn | Neeru Bajwa | Romy, Sudhir Y | Harsh U",
-        "channel": "T-Series",
-        "views": 527350,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "yoViCKw4HEs",
-        "title": "SON OF SARDAAR 2 (Title Track) Lyrics: Ajay Devgn | Neeru Bajwa | Romy, Sudhir Y | Harsh",
-        "channel": "T-Series",
-        "views": 352067,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "z0vIlfWoeKs",
-        "title": "SON OF SARDAAR 2 (Title Track) (Audio): Ajay Devgn|Neeru Bajwa|Romy,Sudhir Yaduvanshi|Harsh Upadhyay",
-        "channel": "T-Series",
-        "views": 72109,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "THE PO PO",
-    "film": "Son of Sardaar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "KNjm7YhOgwI",
-    "channel": "T-Series",
-    "videoTitle": "SON OF SARDAAR 2 | THE PO PO SONG | Ajay Devgn | Mrunal Thakur | Guru Randhawa | Tanishk Bagchi",
-    "viewsAtResolve": 16762359,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "59SEzgyAURY",
-        "title": "SON OF SARDAAR 2 | THE PO PO SONG🔥 | Ajay Devgn | Mrunal Thakur | Guru Randhawa | Tanishk Bagchi",
-        "channel": "T-Series",
-        "views": 1596289,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-Q0uDtxgjXA",
-        "title": "THE PO PO SONG (Full Video): Ajay Devgn | Mrunal Thakur | Guru Randhawa | Tanishk | SON OF SARDAAR 2",
-        "channel": "T-Series",
-        "views": 684280,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "VEgW4OspyVw",
-        "title": "THE PO PO SONG (Lyrics) | Ajay Devgn | Mrunal Thakur | Guru Randhawa | Tanishk B | SON OF SARDAAR 2",
-        "channel": "T-Series",
-        "views": 256768,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "QUcH7NXriJI",
-        "title": "Son of Sardaar 2: The Po Po Song (Audio) Ajay Devgn | Mrunal Thakur | Guru Randhawa, Tanishk, Armaan",
-        "channel": "T-Series",
-        "views": 32020,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Rowdy Rathore",
-    "film": "Rowdy Rathore",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "KwepZi1W3EE",
+    "views": 1488991,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "5EHUp_jtdn4",
+    "title": "The Disco Song - Lyrical Video | Alia Bhatt, Sidharth, Varun | Vishal- Shekhar | Student Of The Year",
     "channel": "Sony Music India",
-    "videoTitle": "Chinta Ta Ta Chita Chita- Rowdy Rathore Official HD Full Song Video Akshay Kumar Sonakshi Sinha Mika",
-    "viewsAtResolve": 16531115,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Rafta Rafta",
-    "film": "Raaz 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "UG5Ciy3nMmw",
-    "channel": "T-Series",
-    "videoTitle": "Rafta Rafta Lyrical |  Raaz 3 I Emraan Hashmi I Esha Gupta I Bipasha Basu",
-    "viewsAtResolve": 14503910,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chalao Na Naino Se",
-    "film": "Bol Bachchan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "qMYICPUKLf8",
-    "channel": "T-Series",
-    "videoTitle": "Bol Bachchan: Chalao Na Naino Se (Lyrics) | Ajay Devgn, Asin | Himesh Reshammiya, Shreya Ghoshal",
-    "viewsAtResolve": 14274068,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "84dS0YXhMSw",
-        "title": "Chalao Na Naino Se - 8K Video Song | Bol Bachchan| Ajay Devgn,Asin| Himesh Reshammiya,Shreya Ghoshal",
-        "channel": "T-Series",
-        "views": 441791,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ek Main Aur Ekk Tu",
-    "film": "Ek Main Aur Ekk Tu",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "pw59ySNWAjs",
-    "channel": "T-Series",
-    "videoTitle": "Ek Main Aur Ekk Tu (Title Track) lyrical Video | Benny Dayal, Anushka | Imran Khan | Kareena Kapoor",
-    "viewsAtResolve": 11973071,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chamak Challo Chel Chabeli",
-    "film": "Rowdy Rathore",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "H5FomT7Mh-0",
+    "views": 111973,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Deva Shree Ganesha",
+  "film": "Agneepath",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "RYqJ5w-GrfM",
+  "channel": "Sony Music India",
+  "videoTitle": "Deva Shree Ganesha - Full Video | Agneepath | Hrithik Roshan, Priyanka Chopra | Ajay - Atul",
+  "viewsAtResolve": 274193405,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "KYUURuT4W5Y",
+    "title": "Deva Shree Ganesha- Official 4K Video | Agneepath | Priyanka Chopra | Hrithik Roshan | Ganpati Song",
     "channel": "Sony Music India",
-    "videoTitle": "Chamak Challo Chel Chabeli - Official Video Rowdy Rathore Akshay Kumar Sonakshi Sinha Prabhudeva",
-    "viewsAtResolve": 9623236,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "IroP2fpKxmg",
-        "title": "Chamak Challo Chel Chabeli - Audio Lyrical | Akshay Kumar, Sonakshi Sinha | Rowdy Rathore",
-        "channel": "Sony Music India",
-        "views": 4009182,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "e0nf7Ftk0kE",
-        "title": "Chamak Challo Chel Chabeli|4K Video|Rowdy Rathore|Akshay, Sonakshi Kumar Sanu, Shreya Ghoshal ✨🎶",
-        "channel": "Sony Music India",
-        "views": 2272814,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "FhJXFbvUdMo",
-        "title": "Chamak Challo Chel Chabeli - 8K/4K Music Video | Akshay, Sonakshi | Kumar S, Shreya | Rowdy Rathore",
-        "channel": "Sony Music India",
-        "views": 630409,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Right Now",
-    "film": "Housefull 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Pe8ZvLPARdE",
-    "channel": "T-Series",
-    "videoTitle": "Right Now Song With Lyrics | Housefull 2 | Akshay Kumar, John Abraham",
-    "viewsAtResolve": 8530472,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Yash Chopra",
-    "film": "Jab Tak Hai Jaan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "EnrY5LinNH0",
+    "views": 256603752,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "RCCYorPLJmQ",
+    "title": "Deva Shree Ganesha - Official Full Video | Agneepath | Hrithik Roshan, Priyanka Chopra | Ajay Atul",
+    "channel": "Sony Music India",
+    "views": 25886336,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "eGHv7mXEpHk",
+    "title": "Deva Shree Ganesha - 8K/4K Video | Ganpati Song 2025 | Agneepath | Priyanka Chopra | Hrithik Roshan",
+    "channel": "Sony Music India",
+    "views": 15291058,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6HlH6q9yIr0",
+    "title": "Deva Shree Ganesha - Official Making - Agneepath feat Hrithik Roshan and Priyanka Chopra",
+    "channel": "Sony Music India",
+    "views": 180305,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Saans",
+  "film": "Jab Tak Hai Jaan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "VAt6TO2gdko",
+  "channel": "YRF",
+  "videoTitle": "Saans Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina Kaif | A R Rahman, Gulzar | Shreya, Mohit",
+  "viewsAtResolve": 270821317,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "WLXkcfvc4Lk",
+    "title": "Lyrical | Saans | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina | A R Rahman, Gulzar",
     "channel": "YRF",
-    "videoTitle": "Jab Tak Hai Jaan Title Song | Yash Chopra | Shah Rukh Khan, Katrina, Anushka | A. R. Rahman | Gulzar",
-    "viewsAtResolve": 7477161,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Oh My Love",
-    "film": "Raaz 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "MdMACkSw9t0",
-    "channel": "T-Series",
-    "videoTitle": "Oh My Love With Lyrics |  Raaz 3 I Emraan Hashmi, Esha Gupta, Bipasha Basu",
-    "viewsAtResolve": 6816405,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Yeh Jo Halki Halki Khumariya",
-    "film": "Son of Sardaar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "utmSky40VCc",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Yeh Jo Halki Halki Khumariya | Son Of Sardaar | Ajay Devgn, Sonakshi Sinha",
-    "viewsAtResolve": 6789291,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aunty Ji",
-    "film": "Ek Main Aur Ekk Tu",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "YYn8d1HYJoI",
-    "channel": "T-Series",
-    "videoTitle": "Aunty Ji Lyrical Video | Ek Main Aur Ekk Tu | Imran Khan, Kareena Kapoor",
-    "viewsAtResolve": 5255711,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Nazar Battu",
-    "film": "Son of Sardaar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "a15yp0ZPwSY",
-    "channel": "T-Series",
-    "videoTitle": "SON OF SARDAAR 2 | Nazar Battu (Song) | Ajay Devgn | Mrunal Thakur | Jubin Nautiyal | Harsh, Pranav",
-    "viewsAtResolve": 4808225,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "uAxdyoXfHQQ",
-        "title": "Nazar Battu🧿 (Song) from SON OF SARDAAR 2 | Ajay Devgn | Mrunal Thakur | Jubin Nautiyal",
-        "channel": "T-Series",
-        "views": 420116,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "YFkQe4SAem4",
-        "title": "SON OF SARDAAR 2: Nazar Battu (Full Video) | Ajay Devgn | Mrunal T | Jubin Nautiyal | Harsh, Pranav",
-        "channel": "T-Series",
-        "views": 380963,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "RoUsG03mpMI",
-        "title": "SON OF SARDAAR 2 | Nazar Battu (Lyrics) | Ajay Devgn | Mrunal Thakur | Jubin Nautiyal | Harsh,Pranav",
-        "channel": "T-Series",
-        "views": 326158,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "hAByQNMl6Bw",
-        "title": "SON OF SARDAAR 2: Nazar Battu🧿 - Ajay Devgn, Mrunal Thakur | Jubin Nautiyal",
-        "channel": "T-Series",
-        "views": 139998,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "ULQ1S74WGq0",
-        "title": "SON OF SARDAAR 2 | Nazar Battu (Audio) | Ajay Devgn | Jubin Nautiyal | Mrunal | Harsh, Pranav",
-        "channel": "T-Series",
-        "views": 65842,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ratta Maar",
-    "film": "Student of the Year",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "rTvKWZCy0aY",
-    "channel": "Sony Music India",
-    "videoTitle": "Ratta Maar - Lyric Video | SOTY | Alia Bhatt | Sidharth Malhotra | Varun Dhawan",
-    "viewsAtResolve": 4333317,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "225EPJFLL_E",
-        "title": "Ratta Maar | Student Of The Year | Alia Bhatt | Varun Dhawan | Sidharth Malhotra",
-        "channel": "Sony Music India",
-        "views": 387750,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "anLIz4s0ekA",
-        "title": "Ratta Maar | Student Of The Year | Alia Bhatt | Varun Dhawan | Sidharth Malhotra",
-        "channel": "Sony Music India",
-        "views": 379280,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "oG1zS-ZlAN8",
-        "title": "Ratta Maar - Audio Lyrical | Alia Bhatt, Sidharth Malhotra, Varun Dhawan | SOTY|Shefali A & Vishal D",
-        "channel": "Sony Music India",
-        "views": 60489,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aafaton Ke Parinde",
-    "film": "Ishaqzaade",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "aSl73rs5t0k",
+    "views": 68629564,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "px7tG5PBAD4",
+    "title": "Saans Song | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | Shreya Ghoshal | Mohit Chauhan",
     "channel": "YRF",
-    "videoTitle": "Aafaton Ke Parinde - Song | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Suraj | Divya",
-    "viewsAtResolve": 4299631,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "uWNExzo59Wg",
-        "title": "Lyrical: Aafaton Ke Parinde Song with Lyrics | Ishaqzaade | Arjun Kapoor | Parineeti | Kausar Munir",
-        "channel": "YRF",
-        "views": 2586565,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "KvaIBOu0GiA",
-        "title": "Aafaton Ke Parinde - Full Song | Ishaqzaade | Arjun Kapoor, Parineeti Chopra | Amit Trivedi, Kausar",
-        "channel": "YRF",
-        "views": 198093,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tune Kaha Jab Se Haan",
-    "film": "Talaash",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "418OpMZRxFA",
+    "views": 12673059,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "I4El8MvqeR4",
+    "title": "Saans:3 | Masters | Jab Tak Hai Jaan | Shah Rukh Khan  | Katrina Kaif",
+    "channel": "YRF",
+    "views": 112097,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "2TDs9V-BXYo",
+    "title": "Saans:1 | Musical Masterpiece | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif",
+    "channel": "YRF",
+    "views": 106295,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Aa Re Pritam Pyaare",
+  "film": "Rowdy Rathore",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "EY8oryof0bU",
+  "channel": "Sony Music India",
+  "videoTitle": "Aa Re Pritam Pyaare - Lyrical Video | Rowdy Rathore | Akshay Kumar | Mamta Sharma | Sajid Wajid",
+  "viewsAtResolve": 270731856,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "ljF4BrbFijg",
+    "title": "Aa Re Pritam Pyare - Full Video Song | Rowdy Rathore | Akshay Kumar | Sajid Wajid",
+    "channel": "Sony Music India",
+    "views": 69703923,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "e3ddIO8W6V4",
+    "title": "Aa Re Pritam Pyare - Official Full Video Song | Akshay Kumar | Sonakshi | Prabhudeva | Rowdy Rathore",
+    "channel": "Sony Music India",
+    "views": 14338696,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "8s8owwv9Cb4",
+    "title": "Aa Re Pritam Pyaare | Official 4K Video - Rowdy Rathore|Akshay Kumar|Mamta Sharma|Sajid Wajid 🕺💃",
+    "channel": "Sony Music India",
+    "views": 2320075,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-46ZTzohlKo",
+    "title": "Aa Re Pritam Pyaare | Lyrical Song | Akshay Kumar | Rowdy Rathore | Sajid Wajid",
+    "channel": "Sony Music India",
+    "views": 124364,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Deewana kar Raha Hai",
+  "film": "Raaz 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "3O6eYd8pUM8",
+  "channel": "T-Series",
+  "videoTitle": "Deewana kar Raha Hai Lyrical | Raaz 3 | Emraan Hashmi, Esha Gupta",
+  "viewsAtResolve": 253235801,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "dzm_a6yTcVA",
+    "title": "Deewana Kar Raha Hai (Full Song Lyrics) Javed Ali | Emraan Hashmi, Esha Gupta, Bipasha Basu | Raaz 3",
+    "channel": "T-Series",
+    "views": 50691347,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "EYXBWSPXcZw",
+    "title": "Deewana Kar Raha Hai 8K Full Song | Emraan Hashmi | Javed Ali | Esha Gupta | Bipasha Basu | Raaz 3",
+    "channel": "T-Series",
+    "views": 561006,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Dagabaaz Re",
+  "film": "Dabangg 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2012,
+  "videoId": "0KozfDYK1EU",
+  "channel": "T-Series",
+  "videoTitle": "Dagabaaz Re Dabangg 2 Full Video Song ᴴᴰ | Salman Khan, Sonakshi Sinha",
+  "viewsAtResolve": 252709285,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "RpKtbMPPfbw",
+    "title": "Dagabaaz Re Full Song (Audio) Dabangg 2  Feat. Salman Khan, Sonakshi Sinha",
+    "channel": "T-Series",
+    "views": 22616296,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "3m2-HuJKO3k",
+    "title": "Dagabaaz Re Dabangg 2 Song Feat. Salman Khan, Sonakshi Sinha",
+    "channel": "T-Series",
+    "views": 10089012,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "rSuVm402d_8",
+    "title": "Dagabaaz Re (LYRICS) -  Dabangg 2 | Lyrical Bam Hindi",
+    "channel": "LYRICAL BAM HINDI",
+    "views": 9611888,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "KiWeFSb0azE",
+    "title": "Dagabaaz Re (Lyrics) - Rahat Fateh Ali Khan, Shreya Ghoshal | Dabangg 2 |",
+    "channel": "D-Muze India",
+    "views": 3703094,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "NRYlZqvTSSs",
+    "title": "Dagabaaz Re Full Song with Lyrics Dabangg 2 | Salman Khan, Sonakshi Sinha",
+    "channel": "T-Series",
+    "views": 1722496,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "SeyCNRxiua4",
+    "title": "Dagabaaz Re | Full HD Song | Dabangg 2 | Salman Khan | Sonakshi Sinha | L-Series",
+    "channel": "L-Series",
+    "views": 1666269,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Chandaniya Lori Lori",
+  "film": "Rowdy Rathore",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "uFKK3q9lxNA",
+  "channel": "Sony Music India",
+  "videoTitle": "Chandaniya Lori Lori - Official Full Song | Rowdy Rathore | Akshay Kumar, Sonakshi Sinha, Prabhudeva",
+  "viewsAtResolve": 231493333,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "ikAsAz3PXTw",
+    "title": "Chandaniya Lori Lori - Lyrical Audio | Akshay Kumar, Sonakshi Sinha, Prabhudeva | Rowdy Rathore",
+    "channel": "Sony Music India",
+    "views": 112597696,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6Zgpp86yiHk",
+    "title": "Chandaniya Lori Lori - Audio Lyrical | Akshay Kumar | Shreya Ghoshal, Sajid Wajid | Rowdy Rathore",
+    "channel": "Sony Music India",
+    "views": 4148381,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Jhalla Wallah",
+  "film": "Ishaqzaade",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "fqjXS7X9_5s",
+  "channel": "YRF",
+  "videoTitle": "Jhalla Wallah | Song | Ishaqzaade | Parineeti Chopra | Gauahar Khan | Shreya Ghoshal | Amit Trivedi",
+  "viewsAtResolve": 219994348,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "CHIGJ8sRWIM",
+    "title": "Lyrical: Jhalla Wallah Full Song with Lyrics | Ishaqzaade | Arjun Kapoor | Parineeti | Kausar Munir",
+    "channel": "YRF",
+    "views": 13322310,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "d0W_d8zXRmw",
+    "title": "Jhalla Wallah Song | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Shreya Ghoshal",
+    "channel": "YRF",
+    "views": 8541172,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "XG24q9JlASI",
+    "title": "Jhalla Wallah Song Promo | Ishaqzaade | Arjun Kapoor, Parineeti Chopra | Amit Trivedi, Kausar Munir",
+    "channel": "YRF",
+    "views": 634862,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Abhi Mujh Mein Kahin",
+  "film": "Agneepath",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "oWKgpB2zpgw",
+  "channel": "Sony Music India",
+  "videoTitle": "Ajay-Atul - Abhi Mujh Mein Kahin Best Lyric|Agneepath|Priyanka Chopra,Hrithik|Sonu Nigam",
+  "viewsAtResolve": 218852555,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Anarkali Disco Chali",
+  "film": "Housefull 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2012,
+  "videoId": "sONw3dihCRs",
+  "channel": "T-Series",
+  "videoTitle": "\"Anarkali Disco Chali Full Song\" | Housefull 2 | Malaika Arora Khan",
+  "viewsAtResolve": 209128177,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "ZGlwjFJExPQ",
+    "title": "\"Anarkali Disco Chali Song Housefull 2\" | Malaika Arora Khan",
+    "channel": "T-Series",
+    "views": 11558231,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "TDNh7V2OI8c",
+    "title": "Anarkali Disco Chali - Video Song | Housefull 2 | Mamta Sharma, Sukhwinder Singh | Malaika Arora",
+    "channel": "T-Series Bollywood Classics",
+    "views": 6999723,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "0GnYX3pDGrc",
+    "title": "Lyrical : Anarkali Disco Chali Song | Housefull 2 | Malaika Arora Khan",
+    "channel": "T-Series",
+    "views": 1626476,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "0GnYX3pDGrc",
+    "title": "Lyrical : Anarkali Disco Chali Song | Housefull 2 | Malaika Arora Khan",
+    "channel": "T-Series",
+    "views": 1626476,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "CYeMyHBHQF4",
+    "title": "Anarkali Disco Challi Full Video Song | HouseFull 2 | Malaika Arora Khan",
+    "channel": "T-Series",
+    "views": 665351,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "F5Rgk_Ijfy8",
+    "title": "Anarkali disco Chali - Housefull-2 - Bollywood Dance Fitness - Master Deepak",
+    "channel": "Deepak Mangeshkar",
+    "views": 391958,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Chokra Jawaan",
+  "film": "Ishaqzaade",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "T4tedh_11hg",
+  "channel": "YRF",
+  "videoTitle": "Chokra Jawaan | Full Song | Ishaqzaade | Arjun Kapoor, Gauhar Khan | Amit Trivedi | Sunidhi, Vishal",
+  "viewsAtResolve": 196752990,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "H6JIV9Cxf-U",
+    "title": "Lyrical: Chokra Jawaan Full Song with Lyrics | Ishaqzaade | Arjun Kapoor | Habib Faisal",
+    "channel": "YRF",
+    "views": 38735728,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "KDtmnszVJYs",
+    "title": "Chokra Jawaan Song | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Sunidhi | Vishal",
+    "channel": "YRF",
+    "views": 3357332,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "zWRt2K03Iyg",
+    "title": "Dance like a Chokra Jawaan | Song Promo | Ishaqzaade | Arjun Kapoor",
+    "channel": "YRF",
+    "views": 104919,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "o52DoNpDeI0",
+    "title": "Chokra Jawaan | Song Promo| Ishaqzaade | Arjun Kapoor | Parineeti Chopra",
+    "channel": "YRF",
+    "views": 103979,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Ishq Shava",
+  "film": "Jab Tak Hai Jaan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "iEJPDYrLtsI",
+  "channel": "YRF",
+  "videoTitle": "Ishq Shava | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina | A R Rahman, Gulzar, Shilpa Rao",
+  "viewsAtResolve": 196645172,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "6TYMDP84L74",
+    "title": "Lyrical | Ishq Shava | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina | Gulzar",
+    "channel": "YRF",
+    "views": 15381628,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "fZHR_5ActLk",
+    "title": "Ishq Shava Song | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | Raghav | Shilpa | A. R. Rahman",
+    "channel": "YRF",
+    "views": 13727294,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "5RCFua0QLtc",
+    "title": "Ishq Shava:3 | Masters | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif",
+    "channel": "YRF",
+    "views": 116765,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Challa",
+  "film": "Jab Tak Hai Jaan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "9a4izd3Rvdw",
+  "channel": "YRF",
+  "videoTitle": "Challa | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina Kaif | Rabbi | A. R. Rahman | Gulzar",
+  "viewsAtResolve": 166011099,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "GzRIYs3ZpfM",
+    "title": "Lyrical | Challa | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan | A. R. Rahman | Gulzar",
+    "channel": "YRF",
+    "views": 15903452,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "_q5duWVfDJo",
+    "title": "Challa Song | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | Rabbi | A. R. Rahman | Gulzar",
+    "channel": "YRF",
+    "views": 9149951,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "dJkM9jMKQ3M",
+    "title": "Audio | Challa | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina Kaif | Rabbi | A. R. Rahman",
+    "channel": "YRF",
+    "views": 137548,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Gd7nRMQstAg",
+    "title": "Challa:3 | Masters | Jab Tak Hai Jaan | Shah Rukh Khan",
+    "channel": "YRF",
+    "views": 115215,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tujhe Sochta Hoon",
+  "film": "Jannat 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "PkhfKq9m0Uo",
+  "channel": "Sony Music India",
+  "videoTitle": "Tujhe Sochta Hoon (Lyrical Audio) | KK | Emraan Hashmi | Esha Gupta | Pritam | Jannat 2",
+  "viewsAtResolve": 163030949,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "NKEdoK41O6o",
+    "title": "Tujhe Sochta Hoon - Full Video | Jannat 2 | Emraan Hashmi | Esha Gupta | KK | Pritam | Sayeed Quadri",
+    "channel": "Sony Music India",
+    "views": 19683807,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "cZBFVrp3qgw",
+    "title": "💭 Tujhe Sochta Hoon 4K Video | Jannat 2 | Emraan Hashmi | Esha Gupta | KK | Pritam | Sayeed Quadri 🌙",
+    "channel": "Sony Music India",
+    "views": 4938607,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "76bHXlozrZ4",
+    "title": "KK | Tujhe Sochta Hoon - 8K/4K Music Video | Emraan Hashmi | Esha Gupta | Pritam | Jannat 2",
+    "channel": "Sony Music India",
+    "views": 3660077,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "rZ3yPoTc6BQ",
+    "title": "Tujhe Sochta Hoon - Jannat 2 | Emraan Hashmi | Pritam | KK",
+    "channel": "Sony Music India",
+    "views": 383029,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Ar2Co16wEgU",
+    "title": "Tujhe Sochta Hoon - Jannat 2 | Emraan Hashmi | Pritam | KK | Official Audio",
+    "channel": "Sony Music India",
+    "views": 155442,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Jiya Re",
+  "film": "Jab Tak Hai Jaan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "smn3mDBOUy4",
+  "channel": "YRF",
+  "videoTitle": "Jiya Re Song | Jab Tak Hai Jaan | Shah Rukh Khan, Anushka Sharma | A R Rahman | Gulzar | Neeti Mohan",
+  "viewsAtResolve": 149932244,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "xdOumVBRKp8",
+    "title": "Jiya Re Song | Jab Tak Hai Jaan | Shah Rukh Khan | Anushka | Neeti Mohan | A. R. Rahman",
+    "channel": "YRF",
+    "views": 25012282,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "fKApKn9gqtM",
+    "title": "Lyrical | Jiya Re | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan | Anushka Sharma | Gulzar",
+    "channel": "YRF",
+    "views": 10729753,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Laapata",
+  "film": "Ek Tha Tiger",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "3PqxT1VqyNc",
+  "channel": "YRF",
+  "videoTitle": "Laapata - Full Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | KK | Palak Muchhal",
+  "viewsAtResolve": 131026907,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "AQaBjcOp3H0",
+    "title": "Laapata Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | KK | Palak Muchhal",
+    "channel": "YRF",
+    "views": 10199612,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Banjaara",
+  "film": "Ek Tha Tiger",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "7QF7z76ehyo",
+  "channel": "YRF",
+  "videoTitle": "Banjaara - Full Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Sukhwinder Singh | Sohail Sen",
+  "viewsAtResolve": 127080025,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "DB3AI8Wz-Js",
+    "title": "Banjaara Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Sukhwinder Singh",
+    "channel": "YRF",
+    "views": 26896989,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "bYIH4wcqFqI",
+    "title": "Lyrical: Banjaara Full Song with Lyrics | Ek Tha Tiger | Salman Khan | Katrina Kaif | Neelesh Misra",
+    "channel": "YRF",
+    "views": 1157332,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Ishq Wala Love",
+  "film": "Student of the Year",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "VmH8tELQ3aE",
+  "channel": "Sony Music India",
+  "videoTitle": "Ishq Wala Love - Full Video | Alia Bhatt, Sidharth Malhotra, Varun Dhawan| Neeti Mohan | SOTY",
+  "viewsAtResolve": 113585680,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "xUeyXwYDX0M",
+    "title": "Ishq Wala Love - Full Audio Song | Alia Bhatt, Sidharth Malhotra, Varun Dhawan | Neeti Mohan | SOTY",
+    "channel": "Sony Music India",
+    "views": 6267186,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "MFJ7rzDT7LM",
+    "title": "Ishq Wala Love Lyrical Video | SOTY | Alia Bhatt | Sidharth Malhotra | Varun Dhawan",
+    "channel": "Sony Music India",
+    "views": 891815,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "KGtQ4pXY7Zg",
+    "title": "Ishq Wala Love - Lyrical Video | Alia Bhatt, Sidharth Malhotra, Varun Dhawan | Neeti Mohan | SOTY",
+    "channel": "Sony Music India",
+    "views": 99932,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Zindagi Se Churake",
+  "film": "Raaz 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "2CAz5cP-4wg",
+  "channel": "T-Series",
+  "videoTitle": "Zindagi Se Churake Lyrical |  Raaz 3 I Emraan Hashmi I Bipasha Basu I Esha Gupta",
+  "viewsAtResolve": 89277867,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "8trgLxgsY_g",
+    "title": "Zindagi Se Churake 🌹❣️| Raaz 3 I Emraan Hashmi I Bipasha Basu I Esha Gupta",
+    "channel": "T-Series",
+    "views": 134102,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Daru Desi",
+  "film": "Cocktail",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "3nA1hmKCRpE",
+  "channel": "Sony Music India",
+  "videoTitle": "Daru Desi - Full Video Song | Cocktail | Saif Ali Khan, Deepika Padukone & Diana Penty | Pritam",
+  "viewsAtResolve": 89107903,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "yGDnKfrPTdU",
+    "title": "Daaru Desi - 8K/4K Music Video | Cocktail | Saif Ali Khan | Deepika | Pritam | Diana Penty",
+    "channel": "Sony Music India",
+    "views": 2267580,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Second Hand Jawaani",
+  "film": "Cocktail",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "-nnm9JXRZQ8",
+  "channel": "Sony Music India",
+  "videoTitle": "Second Hand Jawaani | Cocktail | Saif Ai Khan, Deepika Padukone & Diana Penty | Pritam",
+  "viewsAtResolve": 87543477,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "mDlmtKWqkVI",
+    "title": "Second Hand Jawaani - Full Video Song | Cocktail | Saif Ali Khan, Deepika Padukone | Pritam",
+    "channel": "Sony Music India",
+    "views": 30306166,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "uHCK_9jsTKY",
+    "title": "Second Hand Jawaani - 8K/4K Music Video | Saif Ali Khan | Deepika | Diana P | Pritam | Cocktail",
+    "channel": "Sony Music India",
+    "views": 404564,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Jee Le Zaraa",
+  "film": "Talaash",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "fhs6wYi4Jr0",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical : Jee Le Zaraa Song | Talaash  | Aamir Khan, Rani Mukherjee, Kareena Kapoor",
+  "viewsAtResolve": 74143847,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "HLm61p-VwIs",
+    "title": "Jee Le Zaraa - Trending Version (Lyrics) | Talaash  | Aamir Khan |Rani Mukherjee,Kareena Kapoor Khan",
+    "channel": "T-Series",
+    "views": 19971817,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Q2JB6ctyYQg",
+    "title": "Jee Le Zaraa 8K Full Song | Talaash | Aamir Khan | Rani Mukherjee |  Kareena Kapoor | Vishal Dadlani",
+    "channel": "T-Series",
+    "views": 222208,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Dhadang Dhadang",
+  "film": "Rowdy Rathore",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "uc8eEpo6Mts",
+  "channel": "Sony Music India",
+  "videoTitle": "Dhadang Dhadang  -- Official Video | Rowdy Rathore | Akshay Kumar, Sonakshi Sinha | Prabhudeva.",
+  "viewsAtResolve": 53786224,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Wajah Tum Ho",
+  "film": "Ishaqzaade",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Lf1M-XJpUpQ",
+  "channel": "YRF",
+  "videoTitle": "Ishaqzaade - Full Title Song | Arjun Kapoor | Parineeti Chopra | Javed Ali",
+  "viewsAtResolve": 53667614,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "DCBWFFnNNMM",
+    "title": "Ishaqzaade - Title Song | Arjun Kapoor | Parineeti Chopra | Javed Ali | Shreya Ghoshal",
+    "channel": "YRF",
+    "views": 3463963,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Angreji Beat",
+  "film": "Cocktail",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "q0LehEw6EpM",
+  "channel": "Sony Music India",
+  "videoTitle": "Angreji Beat - Full Song | Honey Singh | Cocktail | Deepika Padukone | Saif Ali Khan | Pritam",
+  "viewsAtResolve": 47035491,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Jugni",
+  "film": "Cocktail",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "x_NoA_Fp2Rc",
+  "channel": "Sony Music India",
+  "videoTitle": "Jugni - Full Video Song | Cocktail | Saif Ai Khan, Deepika Padukone & Diana Penty | Pritam",
+  "viewsAtResolve": 46499558,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "5YMbCMr9dzM",
+    "title": "Jugni (Song Promo) | Cocktail | Saif Ai Khan, Deepika Padukone & Diana Penty",
+    "channel": "Sony Music India",
+    "views": 1071058,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6CzSl_E4ioM",
+    "title": "Jugni - Audio Lyrical | Saif Ai Khan, Deepika Padukone, Diana P | Cocktail | Arif Lohar, Harshdeep K",
+    "channel": "Sony Music India",
+    "views": 88697,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "360jWhYx6dk",
+    "title": "Jugni - Video Lyrical | Saif Ai Khan, Deepika Padukone & Diana Penty | Cocktail | Pritam",
+    "channel": "Sony Music India",
+    "views": 73177,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tu Kamaal Di",
+  "film": "Son of Sardaar",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "XZ2Eo2-GwqA",
+  "channel": "T-Series",
+  "videoTitle": "Tu Kamaal Di  Lyrical Video | Son Of Sardaar | Ajay Devgn, Sonakshi Sinha, Sanjay Dutt",
+  "viewsAtResolve": 42769892,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Heer",
+  "film": "Jab Tak Hai Jaan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Ei1RDCs6fOw",
+  "channel": "YRF",
+  "videoTitle": "Lyrical | Heer | Song with Lyrics | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina | A R Rahman | Gulzar",
+  "viewsAtResolve": 40470640,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "nd3ATvRsEN0",
+    "title": "Heer | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan, Katrina Kaif | A R Rahman, Gulzar | Harshdeep",
+    "channel": "YRF",
+    "views": 33643807,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "kLNIrxOEooQ",
+    "title": "Heer Song | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | Harshdeep Kaur | A. R. Rahman, Gulzar",
+    "channel": "YRF",
+    "views": 8842013,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "IVk7uq6c56w",
+    "title": "Audio | Heer | Full Song | Jab Tak Hai Jaan | Shah Rukh Khan | Harshdeep Kaur | A. R. Rahman, Gulzar",
+    "channel": "YRF",
+    "views": 786874,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Pareshaan",
+  "film": "Ishaqzaade",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "zQl7zYkEP6M",
+  "channel": "YRF",
+  "videoTitle": "Pareshaan | Full Song | Ishaqzaade | Parineeti Chopra, Arjun Kapoor, Shalmali Kholgade, Amit Trivedi",
+  "viewsAtResolve": 39217045,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "k5TRnHHQ57U",
+    "title": "Lyrical: Pareshaan Song with Lyrics | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Kausar Munir",
+    "channel": "YRF",
+    "views": 13041701,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "B6E01IatDm0",
+    "title": "Pareshaan Song | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Shalmali Kholgade",
+    "channel": "YRF",
+    "views": 7323822,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Yaariyaan",
+  "film": "Cocktail",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "RIGTU4yWLd0",
+  "channel": "Sony Music India",
+  "videoTitle": "Yaariyaan - Lyrical Song | Cocktail | Saif Ali Khan, Deepika Padukone & Diana Penty | Pritam",
+  "viewsAtResolve": 37767366,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "_s34am0K5Ag",
+    "title": "Yaariyaan - 8K/4K Music Video | Cocktail | Deepika Padukone, Saif Ali Khan, Diana Penty | Pritam",
+    "channel": "Sony Music India",
+    "views": 188970,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "ZonboD6N85o",
+    "title": "Yaariyaan - Lyrical Video | Cocktail | Saif Ai Khan, Deepika P & Diana Penty | Mohan K, Shilpa Rao",
+    "channel": "Sony Music India",
+    "views": 80436,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Shah Ka Rutba",
+  "film": "Agneepath",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "uoiiZPOHqvU",
+  "channel": "Sony Music India",
+  "videoTitle": "Shah Ka Rutba - Lyrical Video | Agneepath | Hrithik Roshan | Rishi Kapoor | Ajay Atul",
+  "viewsAtResolve": 36336832,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Tu Hi Mera",
+  "film": "Jannat 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "mfNnCKMx-tk",
+  "channel": "Sony Music India",
+  "videoTitle": "Tu Hi Mera - Audio Lyrical | Emraan Hashmi, Esha Gupta | Jannat 2 | Shafqat Amanat Ali | Pritam",
+  "viewsAtResolve": 32107606,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "N8refaSnaD8",
+    "title": "Tu Hi Mera - 8K/4K Music Video | Emraan Hashmi, Esha Gupta | Jannat 2 | Shafqat Amanat Ali | Pritam",
+    "channel": "Sony Music India",
+    "views": 3377931,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "BLxI_1iKYgc",
+    "title": "Tu Hi Mera - Full Video | Jannat 2 | Emraan Hashmi | Esha Gupta | Pritam | Romantic Bollywood Song",
+    "channel": "Sony Music India",
+    "views": 3301564,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "cTqgLaoOUVs",
+    "title": "Tu Hi Mera - Jannat 2| Emraan Hashmi, Esha Gupta | Shafqat Amanat Ali | Pritam",
+    "channel": "Sony Music India",
+    "views": 909759,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-4iOdsEarNQ",
+    "title": "🌟 Tu Hi Mera | 4K Video | Jannat 2 | Emraan Hashmi, Esha Gupta | Shafqat Amanat Ali | Pritam 🎶",
+    "channel": "Sony Music India",
+    "views": 254974,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Phir Le Aya Dil",
+  "film": "Barfi!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "2AO2Utn2eoU",
+  "channel": "Sony Music India",
+  "videoTitle": "Phir Le Aya Dil - Lyrical Video | Rekha Bhardwaj | Ranbir, Priyanka, Ileana D'Cruz | Pritam | Barfi",
+  "viewsAtResolve": 28478960,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "s9q_82OQsJE",
+    "title": "Phir Le Aya Dil - Audio Lyrical | Arijit Singh | Ranbir Kapoor, Priyanka Chopra | Pritam | Barfi",
+    "channel": "Sony Music India",
+    "views": 5276850,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "OHqJRf94xrc",
+    "title": "Phir Le Aya Dil  |Video Song| Barfi | Arijit Singh | Pritam | Ranbir Kapoor | Priyanka Chopra|Ileana",
+    "channel": "Sony Music India",
+    "views": 3051975,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "R4YeD7aoOmU",
+    "title": "🌟 Phir Le Aya Dil | 4K Video | Barfi | Pritam | Arijit Singh | Ranbir | Priyanka | Ileana D'Cruz 🎵",
+    "channel": "Sony Music India",
+    "views": 2643562,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Halkat Jawani",
+  "film": "Heroine",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "PzcSrkMKDdk",
+  "channel": "Sony Music India",
+  "videoTitle": "Halkat Jawani - 8K/4K Music Video | Kareena Kapoor | Sunidhi Chauhan | Salim - Sulaiman | Heroine",
+  "viewsAtResolve": 27796454,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "KStmDXnGXUc",
+    "title": "Halkat Jawani | Official Full Song | Heroine | Kareena Kapoor | Sunidhi Chauhan Hit Song",
+    "channel": "Sony Music India",
+    "views": 7903325,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Dil Le Gaya Pardesi",
+  "film": "Talaash",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "qgab_ap1V-Y",
+  "channel": "Ishtar Music",
+  "videoTitle": "Dil Le Gaya Pardesi Full Lyrical Video Song | Talaash | Akshay Kumar, Kareena Kapoor |",
+  "viewsAtResolve": 27312987,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Pehla Tu Duja Tu",
+  "film": "Son of Sardaar",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "-l9cw02Epio",
+  "channel": "T-Series",
+  "videoTitle": "SON OF SARDAAR 2 | Pehla Tu Duja Tu (Song) | Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani",
+  "viewsAtResolve": 25852895,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "T-2UvVhd6sU",
+    "title": "Pehla Tu Duja Tu (Full Video): Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani | SON OF SARDAAR 2",
+    "channel": "T-Series",
+    "views": 4086822,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "07QE-Eg8uwM",
+    "title": "Pehla Tu Duja Tu (Lyrics) | Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani | SON OF SARDAAR 2",
+    "channel": "T-Series",
+    "views": 2248909,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Ps4kghGtN5A",
+    "title": "Pehla Tu Duja Tu🤞 - Ajay Devgn | Mrunal Thakur | SON OF SARDAAR 2 | Vishal Mishra, Jaani",
+    "channel": "T-Series",
+    "views": 1486445,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "uLWvnw7lyyM",
+    "title": "Pehla Tu Duja Tu (Song)😍 from SON OF SARDAAR 2 | Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani",
+    "channel": "T-Series",
+    "views": 977908,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "huS_kRIU0Bk",
+    "title": "Pehla Tu Duja Tu (Audio) | Ajay Devgn | Mrunal Thakur | Vishal Mishra | Jaani | SON OF SARDAAR 2",
+    "channel": "T-Series",
+    "views": 362383,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tera Deedar Hua",
+  "film": "Jannat 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "BQSMgvwrilI",
+  "channel": "Sony Music India",
+  "videoTitle": "Tera Deedar Hua - Lyrical Song | Emraan Hashmi, Esha | Jannat 2 | Javed Ali | Rahat Fateh Ali Khan",
+  "viewsAtResolve": 24212493,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "5jOqWOZTusg",
+    "title": "Tera Deedar Hua (From The Heart) - Lyrical Video | Emraan Hashmi | Esha Gupta | Javed Ali | Jannat 2",
+    "channel": "Sony Music India",
+    "views": 13358731,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "WsjDqz-tT6g",
+    "title": "Tera Deedar Hua | Jannat 2 | Emraan Hashmi, Esha | Javed Ali | Pritam | Bollywood Love Song",
+    "channel": "Sony Music India",
+    "views": 1206693,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "d3mmTZbuRpg",
+    "title": "🌹 Tera Deedar Hua 4K Video | Jannat 2 | Emraan Hashmi, Esha | Javed Ali | Pritam 🌟",
+    "channel": "Sony Music India",
+    "views": 214665,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "izUs8W0VeWg",
+    "title": "Tera Deedar Hua - Full Song | Emraan Hashmi, Esha | Javed Ali | Rahat Fateh Ali Khan | Jannat 2",
+    "channel": "Sony Music India",
+    "views": 133290,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Gun Gun Guna",
+  "film": "Agneepath",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "a25MOFKAtNo",
+  "channel": "Sony Music India",
+  "videoTitle": "Agneepath  - Gun Gun Guna | Priyanka Chopra | Hrithik | Sunidhi Chauhan | Ajay-Atul | 4K Video",
+  "viewsAtResolve": 23792193,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "0TNgdqgnia4",
+    "title": "Gun Gun Guna - Audio Lyrical | Hrithik Roshan | Priyanka Chopra | Sunidhi Chauhan | Agneepath",
+    "channel": "Sony Music India",
+    "views": 4828995,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Masoom Chehra",
+  "film": "Talaash",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "8x25Qik9Gvo",
+  "channel": "Ishtar Music",
+  "videoTitle": "Masoom Chehra (Female) Full Song With Lyrics | Talaash | Akshay Kumar & Kareena Kapoor",
+  "viewsAtResolve": 23622995,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "3oX60Bcytzc",
+    "title": "Masoom Chehra Full Lyrical Video Song | Talaash | Akshay Kumar, Kareena Kapoor | Kumar Sanu",
     "channel": "Ishtar Music",
-    "videoTitle": "Tune Kaha Jab Se Haan Full Lyrical Video Song | Talaash | Akshay Kumar, Kareena Kapoor |",
-    "viewsAtResolve": 4054362,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Saaiyaan",
-    "film": "Heroine",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "LyyTMD0QhOk",
-    "channel": "Sony Music India",
-    "videoTitle": "Saaiyaan - Official Full Song | Heroine | Kareena Kapoor, Arjun Rampal | Rahat Fateh Ali Khan",
-    "viewsAtResolve": 3850832,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "VAbOkPvGhbY",
-        "title": "Saaiyaan -  Lyrical Audio | Kareena Kapoor | Rahat Fateh Ali Khan | Salim-Sulaiman | Heroine",
-        "channel": "Sony Music India",
-        "views": 51275,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Vele",
-    "film": "Student of the Year",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Su7O6R9fjDc",
-    "channel": "Sony Music India",
-    "videoTitle": "Vele Full Video - SOTY | Sidharth Malhotra, Varun Dhawan | Vishal Dadlani, Shekhar Ravjiani | 4K",
-    "viewsAtResolve": 3831618,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "3KsWAtbge-4",
-        "title": "Vele | Full Audio | Student of the Year | Alia Bhatt | Sidharth Malhotra | Varun Dhawan",
-        "channel": "Sony Music India",
-        "views": 1987686,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "🎶 Kyon",
-    "film": "Barfi!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "NwFDtsk729s",
-    "channel": "Sony Music India",
-    "videoTitle": "🎶 Kyon | 4K Video | Barfi | Pritam | Papon | Sunidhi Chauhan | Ranbir Kapoor | Priyanka Chopra 🎭",
-    "viewsAtResolve": 3658885,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "-NK7Erg5c0M",
-        "title": "Kyon | Barfi | Pritam | Papon | Sunidhi Chauhan | Ranbir Kapoor | Priyanka Chopra",
-        "channel": "Sony Music India",
-        "views": 693220,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-ci6ZmZK3dU",
-        "title": "Kyon - Audio Lyrical | Ranbir Kapoor, Priyanka Chopra | Pritam Chakraborty | Papon, Sunidhi | Barfi",
-        "channel": "Sony Music India",
-        "views": 265420,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tera Ishq Bada Teekha",
-    "film": "Rowdy Rathore",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "QFt7u15H3aA",
-    "channel": "Sony Music India",
-    "videoTitle": "Tera Ishq Bada Teekha - Full Audio Song | Rowdy Rathore | Akshay Kumar | Javed Ali & Shreya Ghoshal",
-    "viewsAtResolve": 2563849,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "NEERU BAJWA",
-    "film": "Son of Sardaar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "orw4qrTCVPw",
+    "views": 1374709,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Nachdi",
+  "film": "Son of Sardaar",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "wLGL61iwo7k",
+  "channel": "T-Series",
+  "videoTitle": "SON OF SARDAAR 2 | Nachdi (Song) | Ajay Devgn | Mrunal Thakur | Neha Kakkar",
+  "viewsAtResolve": 21855428,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "vuQ4v5MdOGs",
+    "title": "NACHDI (Full Video): | Ajay Devgn | Mrunal Thakur | Neha Kakkar | SON OF SARDAAR 2",
     "channel": "T-Series",
-    "videoTitle": "AA GAYA HAI \"SON OF SARDAAR🔥🔥🔥\" - AJAY DEVGN | NEERU BAJWA | SON OF SARDAAR 2",
-    "viewsAtResolve": 2449482,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Khayalon Mein Bhi",
-    "film": "Raaz 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "-OuM8mM4PP4",
+    "views": 3362730,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "5zoqzYj4b-Y",
+    "title": "SON OF SARDAAR 2 | Nachdi 💃🔥 | Ajay Devgn | Mrunal Thakur | Neha Kakkar",
     "channel": "T-Series",
-    "videoTitle": "Khayalon Mein Bhi With Lyrics | Raaz 3 | Emraan Hashmi, Esha Gupta | Shreya Ghoshal",
-    "viewsAtResolve": 2373768,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aashiyan",
-    "film": "Barfi!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "4RBIwnM0ulk",
+    "views": 1839665,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "XRAU2YA5LNs",
+    "title": "SON OF SARDAAR 2 | Nachdi (Lyrical Video) | Ajay Devgn | Mrunal Thakur | Neha Kakkar",
+    "channel": "T-Series",
+    "views": 348707,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "y3pBBc9mBfQ",
+    "title": "SON OF SARDAAR 2 | Nachdi (Audio) | Ajay Devgn | Mrunal Thakur | Neha Kakkar",
+    "channel": "T-Series",
+    "views": 92289,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Kukkad",
+  "film": "Student of the Year",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "UKIgfp3H_kE",
+  "channel": "Sony Music India",
+  "videoTitle": "Kukkad - SOTY|@aliabhatt | Sidharth Malhotra |@varundhawan | Shahid Mallya | Vishal & Shekhar | 4K",
+  "viewsAtResolve": 21345051,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "X_arhXGX8KU",
+    "title": "Kukkad - Official Full Song  | Student of the Year | Alia Bhatt | Varun Dhawan | Sidharth Malhotra",
     "channel": "Sony Music India",
-    "videoTitle": "Aashiyan Official Video | Barfi | Ranbir Kapoor | Priyanka Chopra | Pritam|Shreya|Nikhil Paul George",
-    "viewsAtResolve": 2368716,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "VY3F_2iT_to",
-        "title": "Aashiyan | 4K Video | Barfi |Pritam| Shreya Ghoshal |Nikhil Paul | Ranbir Kapoor | Priyanka Chopra 🌈",
-        "channel": "Sony Music India",
-        "views": 1153618,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "6tuDz7ejNLA",
-        "title": "Aashiyan - Barfi | Ranbir Kapoor | Priyanka Chopra | Pritam | Shreya Ghoshal | Nikhil Paul George",
-        "channel": "Sony Music India",
-        "views": 979893,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-chGzt0D4LQ",
-        "title": "Aashiyan - Lyrical Video | Barfi | Ranbir Kapoor | Priyanka Chopra | Shreya Ghoshal | Pritam",
-        "channel": "Sony Music India",
-        "views": 172622,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "fp4suvNmc8o",
-        "title": "Aashiyan - Barfi | Priyanka Chopra | Ranbir Kapoor | Nikhil Paul George | Official Full Song",
-        "channel": "Sony Music India",
-        "views": 36032,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "COUSCV6IwZw",
-        "title": "Aashiyan (Audio Lyrical) | Barfi! | Shreya Ghoshal | Ranbir Kapoor, Priyanka Chopra | Pritam",
-        "channel": "Sony Music India",
-        "views": 34925,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tiger on a mission",
-    "film": "Ek Tha Tiger",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Mba8qPq9jcs",
+    "views": 1829205,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "WOvn1kmn8TI",
+    "title": "Kukkad - Lyrical Video | SOTY |‪ Alia Bhatt | Sidharth Malhotra |‪ Varun Dhawan‬ | Vishal & Shekhar",
+    "channel": "Sony Music India",
+    "views": 371289,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Baaga Ma Jab Mor",
+  "film": "Talaash",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "qlR-g4bIn10",
+  "channel": "Ishtar Music",
+  "videoTitle": "Baaga Ma Jab Mor - Lyrical Video | Talaash  | Akshay Kumar, Kareena Kapoor | Ishtar Music",
+  "viewsAtResolve": 20710043,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Ishq Dance",
+  "film": "Jab Tak Hai Jaan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "LgEZSNXIBaA",
+  "channel": "YRF",
+  "videoTitle": "Ishq Dance | Jab Tak Hai Jaan | Shah Rukh Khan | Katrina Kaif | A. R. Rahman",
+  "viewsAtResolve": 19955792,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Mein Sharabi",
+  "film": "Cocktail",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "uflTkwrd8pA",
+  "channel": "Sony Music India",
+  "videoTitle": "Mein Sharabi (Full Video Song) | Cocktail | Deepika Padukone, Saif Ali khan | Yo Yo Honey Singh",
+  "viewsAtResolve": 19618582,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Chinta Ta Ta Chita Chita",
+  "film": "Rowdy Rathore",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "5dmwtnQBkLk",
+  "channel": "Sony Music India",
+  "videoTitle": "Chinta Ta Ta Chita Chita - Rowdy Rathore Official Full Song Video Akshay Kumar, Sonakshi Sinha, Mika",
+  "viewsAtResolve": 18731017,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "v0Xbc8Jjf-I",
+    "title": "Chinta Ta Ta Chita Chita - Lyrical Song | Rowdy Rathore | Akshay Kumar, Kareena Kapoor | Sajid Wajid",
+    "channel": "Sony Music India",
+    "views": 187199,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Poem with Opening Credits",
+  "film": "Jab Tak Hai Jaan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Z1kW1MbNI5Y",
+  "channel": "YRF",
+  "videoTitle": "Jab Tak Hai Jaan | Poem with Opening Credits | Shah Rukh Khan | Yash Chopra",
+  "viewsAtResolve": 17748318,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Abhi Mujh Mein Kahin",
+  "film": "Agneepath",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "usSA3mPzOJY",
+  "channel": "Sony Music India",
+  "videoTitle": "Abhi Mujh Mein Kahin Lyric Video | Agneepath | Hrithik Roshan, Priyanka C | Sonu Nigam | Ajay-Atul",
+  "viewsAtResolve": 17705052,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "AdY_KpBmi6k",
+    "title": "Abhi Mujh Mein Kahin | Agneepath | Priyanka Chopra, Hrithik Roshan | Sonu Nigam | Ajay-Atul | 4K",
+    "channel": "Sony Music India",
+    "views": 6163678,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "FGzBXRhkWmg",
+    "title": "Agneepath | Abhi Mujh Mein Kahin | Priyanka Chopra, Hrithik Roshan | Sonu Nigam | Ajay-Atul",
+    "channel": "Sony Music India",
+    "views": 1007343,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Awabh-aMMMY",
+    "title": "Abhi Mujh Mein Kahin | Chikni Chameli | O Saiyyan | Hrithik Roshan | Priyanka Chopra | Agneepath",
+    "channel": "Sony Music India",
+    "views": 69447,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": false,
+  "note": "Duplicate of Abhi Mujh Mein Kahin."
+ },
+ {
+  "title": "Son of Sardaar",
+  "film": "Son of Sardaar",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Pml6Q7mhrDg",
+  "channel": "T-Series",
+  "videoTitle": "SON OF SARDAAR 2 (Title Track): Ajay Devgn | Neeru Bajwa | Romy, Sudhir Yaduvanshi | Harsh Upadhyay",
+  "viewsAtResolve": 17278879,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "01qo7sHnRGc",
+    "title": "Lyrical Video: Son of Sardaar Title Song | Ajay Devgn, Sonakshi Sinha",
+    "channel": "T-Series",
+    "views": 11518407,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-hejUAMzVKU",
+    "title": "SON OF SARDAAR 2 (Title Track) (Full Video): Ajay Devgn | Neeru Bajwa | Romy, Sudhir Y | Harsh U",
+    "channel": "T-Series",
+    "views": 527350,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "yoViCKw4HEs",
+    "title": "SON OF SARDAAR 2 (Title Track) Lyrics: Ajay Devgn | Neeru Bajwa | Romy, Sudhir Y | Harsh",
+    "channel": "T-Series",
+    "views": 352067,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "z0vIlfWoeKs",
+    "title": "SON OF SARDAAR 2 (Title Track) (Audio): Ajay Devgn|Neeru Bajwa|Romy,Sudhir Yaduvanshi|Harsh Upadhyay",
+    "channel": "T-Series",
+    "views": 72109,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "The Po Po",
+  "film": "Son of Sardaar",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "KNjm7YhOgwI",
+  "channel": "T-Series",
+  "videoTitle": "SON OF SARDAAR 2 | THE PO PO SONG | Ajay Devgn | Mrunal Thakur | Guru Randhawa | Tanishk Bagchi",
+  "viewsAtResolve": 16762359,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "59SEzgyAURY",
+    "title": "SON OF SARDAAR 2 | THE PO PO SONG🔥 | Ajay Devgn | Mrunal Thakur | Guru Randhawa | Tanishk Bagchi",
+    "channel": "T-Series",
+    "views": 1596289,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-Q0uDtxgjXA",
+    "title": "THE PO PO SONG (Full Video): Ajay Devgn | Mrunal Thakur | Guru Randhawa | Tanishk | SON OF SARDAAR 2",
+    "channel": "T-Series",
+    "views": 684280,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "VEgW4OspyVw",
+    "title": "THE PO PO SONG (Lyrics) | Ajay Devgn | Mrunal Thakur | Guru Randhawa | Tanishk B | SON OF SARDAAR 2",
+    "channel": "T-Series",
+    "views": 256768,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "QUcH7NXriJI",
+    "title": "Son of Sardaar 2: The Po Po Song (Audio) Ajay Devgn | Mrunal Thakur | Guru Randhawa, Tanishk, Armaan",
+    "channel": "T-Series",
+    "views": 32020,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Rowdy Rathore",
+  "film": "Rowdy Rathore",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "KwepZi1W3EE",
+  "channel": "Sony Music India",
+  "videoTitle": "Chinta Ta Ta Chita Chita- Rowdy Rathore Official HD Full Song Video Akshay Kumar Sonakshi Sinha Mika",
+  "viewsAtResolve": 16531115,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Rafta Rafta",
+  "film": "Raaz 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "UG5Ciy3nMmw",
+  "channel": "T-Series",
+  "videoTitle": "Rafta Rafta Lyrical |  Raaz 3 I Emraan Hashmi I Esha Gupta I Bipasha Basu",
+  "viewsAtResolve": 14503910,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Chalao Na Naino Se",
+  "film": "Bol Bachchan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "qMYICPUKLf8",
+  "channel": "T-Series",
+  "videoTitle": "Bol Bachchan: Chalao Na Naino Se (Lyrics) | Ajay Devgn, Asin | Himesh Reshammiya, Shreya Ghoshal",
+  "viewsAtResolve": 14274068,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "84dS0YXhMSw",
+    "title": "Chalao Na Naino Se - 8K Video Song | Bol Bachchan| Ajay Devgn,Asin| Himesh Reshammiya,Shreya Ghoshal",
+    "channel": "T-Series",
+    "views": 441791,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Ek Main Aur Ekk Tu",
+  "film": "Ek Main Aur Ekk Tu",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "pw59ySNWAjs",
+  "channel": "T-Series",
+  "videoTitle": "Ek Main Aur Ekk Tu (Title Track) lyrical Video | Benny Dayal, Anushka | Imran Khan | Kareena Kapoor",
+  "viewsAtResolve": 11973071,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Main Kya Karoon",
+  "film": "Barfi!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "filmAliases": [
+   "Barfi"
+  ],
+  "year": 2012,
+  "videoId": "wqQ6BF50AT4",
+  "channel": "Sony Music India",
+  "videoTitle": "Main Kya Karoon | Official Full Song Video | Barfi | @pritam7415 | Nikhil Paul George | Ranbir",
+  "viewsAtResolve": 11413344,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "dBU90z8xZXk",
+    "title": "Main Kya Karoon - Official Full Song (Audio) | Barfi | Pritam Hit Song",
+    "channel": "Sony Music India",
+    "views": 5323433,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "dBU90z8xZXk",
+    "title": "Main Kya Karoon - Official Full Song (Audio) | Barfi | Pritam Hit Song",
+    "channel": "Sony Music India",
+    "views": 5323433,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "5q_Ms8QKta0",
+    "title": "Main Kya Karoon - Barfi | Pritam | Nikhil Paul George | Ranbir | Ileana D'Cruz",
+    "channel": "SonyMusicIndiaVEVO",
+    "views": 4698217,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "m4VI3nqYDT0",
+    "title": "Main Kya Karoon - Video Edit - Barfi|Pritam|Nikhil Paul George|Ranbir|Ileana D'Cruz",
+    "channel": "SonyMusicIndiaVEVO",
+    "views": 719845,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-baCtmMJLdM",
+    "title": "Main Kya Karoon -lyrics || Barfi || Nikhil Paul George ||@cinephiles_corner",
+    "channel": "Cinephile's Corner",
+    "views": 160300,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Ma-LzVwLjl0",
+    "title": "🤔 Main Kya Karoon | 4K Video | Barfi | Pritam | Nikhil Paul George | Ranbir Kapoor | Ileana D'Cruz 🌈",
+    "channel": "Sony Music India",
+    "views": 83325,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Chamak Challo Chel Chabeli",
+  "film": "Rowdy Rathore",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "H5FomT7Mh-0",
+  "channel": "Sony Music India",
+  "videoTitle": "Chamak Challo Chel Chabeli - Official Video Rowdy Rathore Akshay Kumar Sonakshi Sinha Prabhudeva",
+  "viewsAtResolve": 9623236,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "IroP2fpKxmg",
+    "title": "Chamak Challo Chel Chabeli - Audio Lyrical | Akshay Kumar, Sonakshi Sinha | Rowdy Rathore",
+    "channel": "Sony Music India",
+    "views": 4009182,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "e0nf7Ftk0kE",
+    "title": "Chamak Challo Chel Chabeli|4K Video|Rowdy Rathore|Akshay, Sonakshi Kumar Sanu, Shreya Ghoshal ✨🎶",
+    "channel": "Sony Music India",
+    "views": 2272814,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "FhJXFbvUdMo",
+    "title": "Chamak Challo Chel Chabeli - 8K/4K Music Video | Akshay, Sonakshi | Kumar S, Shreya | Rowdy Rathore",
+    "channel": "Sony Music India",
+    "views": 630409,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Right Now",
+  "film": "Housefull 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Pe8ZvLPARdE",
+  "channel": "T-Series",
+  "videoTitle": "Right Now Song With Lyrics | Housefull 2 | Akshay Kumar, John Abraham",
+  "viewsAtResolve": 8530472,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Yash Chopra",
+  "film": "Jab Tak Hai Jaan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "EnrY5LinNH0",
+  "channel": "YRF",
+  "videoTitle": "Jab Tak Hai Jaan Title Song | Yash Chopra | Shah Rukh Khan, Katrina, Anushka | A. R. Rahman | Gulzar",
+  "viewsAtResolve": 7477161,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Oh My Love",
+  "film": "Raaz 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "MdMACkSw9t0",
+  "channel": "T-Series",
+  "videoTitle": "Oh My Love With Lyrics |  Raaz 3 I Emraan Hashmi, Esha Gupta, Bipasha Basu",
+  "viewsAtResolve": 6816405,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Yeh Jo Halki Halki Khumariya",
+  "film": "Son of Sardaar",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "utmSky40VCc",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Yeh Jo Halki Halki Khumariya | Son Of Sardaar | Ajay Devgn, Sonakshi Sinha",
+  "viewsAtResolve": 6789291,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Aunty Ji",
+  "film": "Ek Main Aur Ekk Tu",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "YYn8d1HYJoI",
+  "channel": "T-Series",
+  "videoTitle": "Aunty Ji Lyrical Video | Ek Main Aur Ekk Tu | Imran Khan, Kareena Kapoor",
+  "viewsAtResolve": 5255711,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Nazar Battu",
+  "film": "Son of Sardaar",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "a15yp0ZPwSY",
+  "channel": "T-Series",
+  "videoTitle": "SON OF SARDAAR 2 | Nazar Battu (Song) | Ajay Devgn | Mrunal Thakur | Jubin Nautiyal | Harsh, Pranav",
+  "viewsAtResolve": 4808225,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "uAxdyoXfHQQ",
+    "title": "Nazar Battu🧿 (Song) from SON OF SARDAAR 2 | Ajay Devgn | Mrunal Thakur | Jubin Nautiyal",
+    "channel": "T-Series",
+    "views": 420116,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "YFkQe4SAem4",
+    "title": "SON OF SARDAAR 2: Nazar Battu (Full Video) | Ajay Devgn | Mrunal T | Jubin Nautiyal | Harsh, Pranav",
+    "channel": "T-Series",
+    "views": 380963,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "RoUsG03mpMI",
+    "title": "SON OF SARDAAR 2 | Nazar Battu (Lyrics) | Ajay Devgn | Mrunal Thakur | Jubin Nautiyal | Harsh,Pranav",
+    "channel": "T-Series",
+    "views": 326158,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "hAByQNMl6Bw",
+    "title": "SON OF SARDAAR 2: Nazar Battu🧿 - Ajay Devgn, Mrunal Thakur | Jubin Nautiyal",
+    "channel": "T-Series",
+    "views": 139998,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "ULQ1S74WGq0",
+    "title": "SON OF SARDAAR 2 | Nazar Battu (Audio) | Ajay Devgn | Jubin Nautiyal | Mrunal | Harsh, Pranav",
+    "channel": "T-Series",
+    "views": 65842,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Ratta Maar",
+  "film": "Student of the Year",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "rTvKWZCy0aY",
+  "channel": "Sony Music India",
+  "videoTitle": "Ratta Maar - Lyric Video | SOTY | Alia Bhatt | Sidharth Malhotra | Varun Dhawan",
+  "viewsAtResolve": 4333317,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "225EPJFLL_E",
+    "title": "Ratta Maar | Student Of The Year | Alia Bhatt | Varun Dhawan | Sidharth Malhotra",
+    "channel": "Sony Music India",
+    "views": 387750,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "anLIz4s0ekA",
+    "title": "Ratta Maar | Student Of The Year | Alia Bhatt | Varun Dhawan | Sidharth Malhotra",
+    "channel": "Sony Music India",
+    "views": 379280,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "oG1zS-ZlAN8",
+    "title": "Ratta Maar - Audio Lyrical | Alia Bhatt, Sidharth Malhotra, Varun Dhawan | SOTY|Shefali A & Vishal D",
+    "channel": "Sony Music India",
+    "views": 60489,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Aafaton Ke Parinde",
+  "film": "Ishaqzaade",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "aSl73rs5t0k",
+  "channel": "YRF",
+  "videoTitle": "Aafaton Ke Parinde - Song | Ishaqzaade | Arjun Kapoor | Parineeti Chopra | Suraj | Divya",
+  "viewsAtResolve": 4299631,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "uWNExzo59Wg",
+    "title": "Lyrical: Aafaton Ke Parinde Song with Lyrics | Ishaqzaade | Arjun Kapoor | Parineeti | Kausar Munir",
     "channel": "YRF",
-    "videoTitle": "Tiger on a mission | Salman Khan | Ek Tha Tiger | Tiger Zinda Hai | YRF Spy Universe",
-    "viewsAtResolve": 2102658,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "\"Teri Aahatein\"",
-    "film": "Ek Main Aur Ekk Tu",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "h7GTOEw_JU4",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical Video: \"Teri Aahatein\" | Ek main Aur Ekk Tu | Imran Khan, Kareena Kapoor | Hindi Love Songs",
-    "viewsAtResolve": 2027341,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "🌌 Jannatein Kahan",
-    "film": "Jannat 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "BqVq573Bq40",
-    "channel": "Sony Music India",
-    "videoTitle": "🌌 Jannatein Kahan 4K | Jannat 2 | Emraan Hashmi, Esha Gupta | KK | Pritam | Mayur Puri 🌠",
-    "viewsAtResolve": 2013792,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "bYxI4GeVuOc",
-        "title": "Jannatein Kahan - Lyrical Song | Jannat 2 | Emraan Hashmi, Esha Gupta | Pritam | KK Superhit Song",
-        "channel": "Sony Music India",
-        "views": 632840,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "fe0ziyI3m-c",
-        "title": "Jannatein Kahan (Power Ballad) - Jannat 2 Official Full Song | Pritam | Emraan Hashmi",
-        "channel": "Sony Music India",
-        "views": 197803,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "RhWYKHr42nc",
-        "title": "Jannatein Kahan Full Lyric Video - Jannat 2 | Emraan Hashmi | Esha Gupta | KK | Pritam | Mayur Puri",
-        "channel": "Sony Music India",
-        "views": 112132,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "O Saiyyan",
-    "film": "Agneepath",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Br9tGO0uOW4",
-    "channel": "Sony Music India",
-    "videoTitle": "O Saiyyan - Audio Lyrical | Hrithik Roshan, Priyanka Chopra | Agneepath | Roop Kumar Rathod",
-    "viewsAtResolve": 1853498,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "jjvRb3bKEho",
-        "title": "O Saiyyan - HD Music Video | Hrithik Roshan, Priyanka C | Roop Kumar Rathod | Agneepath | Dekho HD",
-        "channel": "Sony Music India",
-        "views": 168400,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Papa Toh Band Bajaye",
-    "film": "Housefull 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "ltwMFKXyTPQ",
-    "channel": "T-Series",
-    "videoTitle": "Papa Toh Band Bajaye  Lyrical Video | Housefull 2 | Akshay Kumar, John Abraham, Ritesh Deshmukh",
-    "viewsAtResolve": 1366413,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Rab Ka Shukrana",
-    "film": "Jannat 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "UeaO8uEXp0c",
-    "channel": "Sony Music India",
-    "videoTitle": "Rab Ka Shukrana | Jannat 2 | Emraan Hashmi, Esha Gupta | Mohit Chauhan | Pritam | Romantic songs",
-    "viewsAtResolve": 1186423,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "LWMeKhH_GHo",
-        "title": "🙏 Rab Ka Shukrana | 4K Video | Jannat 2 | Emraan Hashmi, Esha Gupta | Mohit Chauhan | Pritam 🌌",
-        "channel": "Sony Music India",
-        "views": 441994,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Gubbare",
-    "film": "Ek Main Aur Ekk Tu",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "pOsa_pTV7Co",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical Video: Gubbare |  Ek Main Aur Ekk Tu | Imran Khan, Kareena Kapoor",
-    "viewsAtResolve": 1106368,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kya Raaz Hai",
-    "film": "Raaz 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Y-zqy08W4sE",
-    "channel": "T-Series",
-    "videoTitle": "Kya Raaz Hai Lyrical Video | Raaz 3 | Bipasha Basu, Emraan Hashmi",
-    "viewsAtResolve": 1039173,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Digital Motion Poster",
-    "film": "Ek Tha Tiger",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "tYLmDEDXbU4",
+    "views": 2586565,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "KvaIBOu0GiA",
+    "title": "Aafaton Ke Parinde - Full Song | Ishaqzaade | Arjun Kapoor, Parineeti Chopra | Amit Trivedi, Kausar",
     "channel": "YRF",
-    "videoTitle": "Digital Motion Poster | Salman Khan | EK THA TIGER",
-    "viewsAtResolve": 1022690,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "nMYnhz-Codc",
-        "title": "Digital Motion Poster | EK THA TIGER | Salman Khan | Katrina Kaif",
-        "channel": "YRF",
-        "views": 673440,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "fQpiDxtM2-c",
-        "title": "Digital Motion Poster | Katrina Kaif | EK THA TIGER",
-        "channel": "YRF",
-        "views": 351917,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ab Tumhari Umar Shaadi Ki Ho Gayi Hai",
-    "film": "Ek Tha Tiger",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "7ccz0OhnFqQ",
+    "views": 198093,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tune Kaha Jab Se Haan",
+  "film": "Talaash",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "418OpMZRxFA",
+  "channel": "Ishtar Music",
+  "videoTitle": "Tune Kaha Jab Se Haan Full Lyrical Video Song | Talaash | Akshay Kumar, Kareena Kapoor |",
+  "viewsAtResolve": 4054362,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Saaiyaan",
+  "film": "Heroine",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "LyyTMD0QhOk",
+  "channel": "Sony Music India",
+  "videoTitle": "Saaiyaan - Official Full Song | Heroine | Kareena Kapoor, Arjun Rampal | Rahat Fateh Ali Khan",
+  "viewsAtResolve": 3850832,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "VAbOkPvGhbY",
+    "title": "Saaiyaan -  Lyrical Audio | Kareena Kapoor | Rahat Fateh Ali Khan | Salim-Sulaiman | Heroine",
+    "channel": "Sony Music India",
+    "views": 51275,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Vele",
+  "film": "Student of the Year",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Su7O6R9fjDc",
+  "channel": "Sony Music India",
+  "videoTitle": "Vele Full Video - SOTY | Sidharth Malhotra, Varun Dhawan | Vishal Dadlani, Shekhar Ravjiani | 4K",
+  "viewsAtResolve": 3831618,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "3KsWAtbge-4",
+    "title": "Vele | Full Audio | Student of the Year | Alia Bhatt | Sidharth Malhotra | Varun Dhawan",
+    "channel": "Sony Music India",
+    "views": 1987686,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Kyon",
+  "film": "Barfi!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "NwFDtsk729s",
+  "channel": "Sony Music India",
+  "videoTitle": "🎶 Kyon | 4K Video | Barfi | Pritam | Papon | Sunidhi Chauhan | Ranbir Kapoor | Priyanka Chopra 🎭",
+  "viewsAtResolve": 3658885,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "-NK7Erg5c0M",
+    "title": "Kyon | Barfi | Pritam | Papon | Sunidhi Chauhan | Ranbir Kapoor | Priyanka Chopra",
+    "channel": "Sony Music India",
+    "views": 693220,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-ci6ZmZK3dU",
+    "title": "Kyon - Audio Lyrical | Ranbir Kapoor, Priyanka Chopra | Pritam Chakraborty | Papon, Sunidhi | Barfi",
+    "channel": "Sony Music India",
+    "views": 265420,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tera Ishq Bada Teekha",
+  "film": "Rowdy Rathore",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "QFt7u15H3aA",
+  "channel": "Sony Music India",
+  "videoTitle": "Tera Ishq Bada Teekha - Full Audio Song | Rowdy Rathore | Akshay Kumar | Javed Ali & Shreya Ghoshal",
+  "viewsAtResolve": 2563849,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Neeru Bajwa",
+  "film": "Son of Sardaar",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "orw4qrTCVPw",
+  "channel": "T-Series",
+  "videoTitle": "AA GAYA HAI \"SON OF SARDAAR🔥🔥🔥\" - AJAY DEVGN | NEERU BAJWA | SON OF SARDAAR 2",
+  "viewsAtResolve": 2449482,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Khayalon Mein Bhi",
+  "film": "Raaz 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "-OuM8mM4PP4",
+  "channel": "T-Series",
+  "videoTitle": "Khayalon Mein Bhi With Lyrics | Raaz 3 | Emraan Hashmi, Esha Gupta | Shreya Ghoshal",
+  "viewsAtResolve": 2373768,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Aashiyan",
+  "film": "Barfi!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "4RBIwnM0ulk",
+  "channel": "Sony Music India",
+  "videoTitle": "Aashiyan Official Video | Barfi | Ranbir Kapoor | Priyanka Chopra | Pritam|Shreya|Nikhil Paul George",
+  "viewsAtResolve": 2368716,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "VY3F_2iT_to",
+    "title": "Aashiyan | 4K Video | Barfi |Pritam| Shreya Ghoshal |Nikhil Paul | Ranbir Kapoor | Priyanka Chopra 🌈",
+    "channel": "Sony Music India",
+    "views": 1153618,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6tuDz7ejNLA",
+    "title": "Aashiyan - Barfi | Ranbir Kapoor | Priyanka Chopra | Pritam | Shreya Ghoshal | Nikhil Paul George",
+    "channel": "Sony Music India",
+    "views": 979893,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-chGzt0D4LQ",
+    "title": "Aashiyan - Lyrical Video | Barfi | Ranbir Kapoor | Priyanka Chopra | Shreya Ghoshal | Pritam",
+    "channel": "Sony Music India",
+    "views": 172622,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "fp4suvNmc8o",
+    "title": "Aashiyan - Barfi | Priyanka Chopra | Ranbir Kapoor | Nikhil Paul George | Official Full Song",
+    "channel": "Sony Music India",
+    "views": 36032,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "COUSCV6IwZw",
+    "title": "Aashiyan (Audio Lyrical) | Barfi! | Shreya Ghoshal | Ranbir Kapoor, Priyanka Chopra | Pritam",
+    "channel": "Sony Music India",
+    "views": 34925,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tiger on a mission",
+  "film": "Ek Tha Tiger",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Mba8qPq9jcs",
+  "channel": "YRF",
+  "videoTitle": "Tiger on a mission | Salman Khan | Ek Tha Tiger | Tiger Zinda Hai | YRF Spy Universe",
+  "viewsAtResolve": 2102658,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Teri Aahatein",
+  "film": "Ek Main Aur Ekk Tu",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "h7GTOEw_JU4",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical Video: \"Teri Aahatein\" | Ek main Aur Ekk Tu | Imran Khan, Kareena Kapoor | Hindi Love Songs",
+  "viewsAtResolve": 2027341,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Jannatein Kahan",
+  "film": "Jannat 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "BqVq573Bq40",
+  "channel": "Sony Music India",
+  "videoTitle": "🌌 Jannatein Kahan 4K | Jannat 2 | Emraan Hashmi, Esha Gupta | KK | Pritam | Mayur Puri 🌠",
+  "viewsAtResolve": 2013792,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "bYxI4GeVuOc",
+    "title": "Jannatein Kahan - Lyrical Song | Jannat 2 | Emraan Hashmi, Esha Gupta | Pritam | KK Superhit Song",
+    "channel": "Sony Music India",
+    "views": 632840,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "fe0ziyI3m-c",
+    "title": "Jannatein Kahan (Power Ballad) - Jannat 2 Official Full Song | Pritam | Emraan Hashmi",
+    "channel": "Sony Music India",
+    "views": 197803,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "RhWYKHr42nc",
+    "title": "Jannatein Kahan Full Lyric Video - Jannat 2 | Emraan Hashmi | Esha Gupta | KK | Pritam | Mayur Puri",
+    "channel": "Sony Music India",
+    "views": 112132,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "O Saiyyan",
+  "film": "Agneepath",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Br9tGO0uOW4",
+  "channel": "Sony Music India",
+  "videoTitle": "O Saiyyan - Audio Lyrical | Hrithik Roshan, Priyanka Chopra | Agneepath | Roop Kumar Rathod",
+  "viewsAtResolve": 1853498,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "jjvRb3bKEho",
+    "title": "O Saiyyan - HD Music Video | Hrithik Roshan, Priyanka C | Roop Kumar Rathod | Agneepath | Dekho HD",
+    "channel": "Sony Music India",
+    "views": 168400,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Papa Toh Band Bajaye",
+  "film": "Housefull 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "ltwMFKXyTPQ",
+  "channel": "T-Series",
+  "videoTitle": "Papa Toh Band Bajaye  Lyrical Video | Housefull 2 | Akshay Kumar, John Abraham, Ritesh Deshmukh",
+  "viewsAtResolve": 1366413,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Rab Ka Shukrana",
+  "film": "Jannat 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "UeaO8uEXp0c",
+  "channel": "Sony Music India",
+  "videoTitle": "Rab Ka Shukrana | Jannat 2 | Emraan Hashmi, Esha Gupta | Mohit Chauhan | Pritam | Romantic songs",
+  "viewsAtResolve": 1186423,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "LWMeKhH_GHo",
+    "title": "🙏 Rab Ka Shukrana | 4K Video | Jannat 2 | Emraan Hashmi, Esha Gupta | Mohit Chauhan | Pritam 🌌",
+    "channel": "Sony Music India",
+    "views": 441994,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Gubbare",
+  "film": "Ek Main Aur Ekk Tu",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "pOsa_pTV7Co",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical Video: Gubbare |  Ek Main Aur Ekk Tu | Imran Khan, Kareena Kapoor",
+  "viewsAtResolve": 1106368,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Kya Raaz Hai",
+  "film": "Raaz 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Y-zqy08W4sE",
+  "channel": "T-Series",
+  "videoTitle": "Kya Raaz Hai Lyrical Video | Raaz 3 | Bipasha Basu, Emraan Hashmi",
+  "viewsAtResolve": 1039173,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Digital Motion Poster",
+  "film": "Ek Tha Tiger",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "tYLmDEDXbU4",
+  "channel": "YRF",
+  "videoTitle": "Digital Motion Poster | Salman Khan | EK THA TIGER",
+  "viewsAtResolve": 1022690,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "nMYnhz-Codc",
+    "title": "Digital Motion Poster | EK THA TIGER | Salman Khan | Katrina Kaif",
     "channel": "YRF",
-    "videoTitle": "Ab Tumhari Umar Shaadi Ki Ho Gayi Hai... | Salman Khan & Katrina Kaif | Ek Tha Tiger",
-    "viewsAtResolve": 999886,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sang Hoon Tere",
-    "film": "Jannat 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "dznJcA5y6gc",
-    "channel": "Sony Music India",
-    "videoTitle": "Sang Hoon Tere - Lyrical Video | Emraan Hashmi, Esha | Nikhil Dsouza | Pritam Chakraborty | Jannat 2",
-    "viewsAtResolve": 901506,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Buddhi Do Bhagwaan",
-    "film": "Players",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Nq-6XJJKYF0",
-    "channel": "T-Series",
-    "videoTitle": "Buddhi Do Bhagwaan LYRICAL | Players | Abhishek Bachchan | Sonam Kapoor | Pritam",
-    "viewsAtResolve": 841598,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Back 2 Back",
-    "film": "Ek Tha Tiger",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Yt3m3kctkVs",
+    "views": 673440,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "fQpiDxtM2-c",
+    "title": "Digital Motion Poster | Katrina Kaif | EK THA TIGER",
     "channel": "YRF",
-    "videoTitle": "Back 2 Back: Ek Tha Tiger | Salman Khan | Katrina Kaif | Sohail Sen | Sajid-Wajid",
-    "viewsAtResolve": 825873,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dhadhang Dhang",
-    "film": "Rowdy Rathore",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "1RI9hbzIdPg",
+    "views": 351917,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": false,
+  "note": "Not a song upload / unclear title."
+ },
+ {
+  "title": "Ab Tumhari Umar Shaadi Ki Ho Gayi Hai",
+  "film": "Ek Tha Tiger",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "7ccz0OhnFqQ",
+  "channel": "YRF",
+  "videoTitle": "Ab Tumhari Umar Shaadi Ki Ho Gayi Hai... | Salman Khan & Katrina Kaif | Ek Tha Tiger",
+  "viewsAtResolve": 999886,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Sang Hoon Tere",
+  "film": "Jannat 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "dznJcA5y6gc",
+  "channel": "Sony Music India",
+  "videoTitle": "Sang Hoon Tere - Lyrical Video | Emraan Hashmi, Esha | Nikhil Dsouza | Pritam Chakraborty | Jannat 2",
+  "viewsAtResolve": 901506,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Buddhi Do Bhagwaan",
+  "film": "Players",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Nq-6XJJKYF0",
+  "channel": "T-Series",
+  "videoTitle": "Buddhi Do Bhagwaan LYRICAL | Players | Abhishek Bachchan | Sonam Kapoor | Pritam",
+  "viewsAtResolve": 841598,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Back 2 Back",
+  "film": "Ek Tha Tiger",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Yt3m3kctkVs",
+  "channel": "YRF",
+  "videoTitle": "Back 2 Back: Ek Tha Tiger | Salman Khan | Katrina Kaif | Sohail Sen | Sajid-Wajid",
+  "viewsAtResolve": 825873,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Dhadhang Dhang",
+  "film": "Rowdy Rathore",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "1RI9hbzIdPg",
+  "channel": "Sony Music India",
+  "videoTitle": "Dhadhang Dhang - Lyrical Video | Rowdy Rathore | Akshay Kumar | Sonakshi | Shreya G | Sajid Wajid",
+  "viewsAtResolve": 810372,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Kar Chalna Shuru Tu",
+  "film": "Ek Main Aur Ekk Tu",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "ZDcS0CGikVE",
+  "channel": "T-Series",
+  "videoTitle": "Kar Chalna Shuru Tu Lyrical | \"Ek Main Aur Ekk Tu\" | Kareena Kapoor, Imran Khan",
+  "viewsAtResolve": 761651,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Tera Naam Japdi Phiran",
+  "film": "Cocktail",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "r0oCLOQBvj4",
+  "channel": "Sony Music India",
+  "videoTitle": "Tera Naam Japdi Phiran - Audio Lyrical | Saif Ali Khan, Deepika Padukone | Cocktail | Pritam",
+  "viewsAtResolve": 583498,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "Nfsb37Lu1Ns",
+    "title": "Tera Naam Japdi Phiran - Lyrical Video | Saif Ali Khan, Deepika, Diana | Pritam | Cocktail",
     "channel": "Sony Music India",
-    "videoTitle": "Dhadhang Dhang - Lyrical Video | Rowdy Rathore | Akshay Kumar | Sonakshi | Shreya G | Sajid Wajid",
-    "viewsAtResolve": 810372,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kar Chalna Shuru Tu",
-    "film": "Ek Main Aur Ekk Tu",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "ZDcS0CGikVE",
-    "channel": "T-Series",
-    "videoTitle": "Kar Chalna Shuru Tu Lyrical | \"Ek Main Aur Ekk Tu\" | Kareena Kapoor, Imran Khan",
-    "viewsAtResolve": 761651,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tera Naam Japdi Phiran",
-    "film": "Cocktail",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "r0oCLOQBvj4",
+    "views": 525111,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Kyun Le Raha Hai Panga",
+  "film": "Ishaqzaade",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "Od7pW6Iuiwg",
+  "channel": "YRF",
+  "videoTitle": "Kyun Le Raha Hai Panga... - Ishaqzaade | Arjun Kapoor | Parineeti Chopra",
+  "viewsAtResolve": 510460,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Khwahishein",
+  "film": "Heroine",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "YOlZdYHqhOQ",
+  "channel": "Sony Music India",
+  "videoTitle": "Khwahishein -  Official Full Song Video from Heroine feat Kareena Kapoor,Arjun Rampal,Randeep Hooda",
+  "viewsAtResolve": 454224,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Zoya ka Parma... Parma ki Zoya",
+  "film": "Ishaqzaade",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "SXIKTGzWQso",
+  "channel": "YRF",
+  "videoTitle": "Zoya ka Parma... Parma ki Zoya... -  Ishaqzaade | Arjun Kapoor | Parineeti Chopra",
+  "viewsAtResolve": 441466,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Saawali Si Raat",
+  "film": "Barfi!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "ux5ZYkgY8UU",
+  "channel": "Sony Music India",
+  "videoTitle": "Saawali Si Raat | Barfi | Arijit Singh | Ranbir Kapoor | Priyanka Chopra | Ileana D'Cruz |Audio Song",
+  "viewsAtResolve": 431973,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "HOxKup7s31k",
+    "title": "Saawali Si Raat | 4K Video | Barfi | Pritam | Arijit Singh | Ranbir Kapoor | Priyanka Chopra 🎶",
     "channel": "Sony Music India",
-    "videoTitle": "Tera Naam Japdi Phiran - Audio Lyrical | Saif Ali Khan, Deepika Padukone | Cocktail | Pritam",
-    "viewsAtResolve": 583498,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "Nfsb37Lu1Ns",
-        "title": "Tera Naam Japdi Phiran - Lyrical Video | Saif Ali Khan, Deepika, Diana | Pritam | Cocktail",
-        "channel": "Sony Music India",
-        "views": 525111,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kyun Le Raha Hai Panga",
-    "film": "Ishaqzaade",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "Od7pW6Iuiwg",
-    "channel": "YRF",
-    "videoTitle": "Kyun Le Raha Hai Panga... - Ishaqzaade | Arjun Kapoor | Parineeti Chopra",
-    "viewsAtResolve": 510460,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Khwahishein",
-    "film": "Heroine",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "YOlZdYHqhOQ",
-    "channel": "Sony Music India",
-    "videoTitle": "Khwahishein -  Official Full Song Video from Heroine feat Kareena Kapoor,Arjun Rampal,Randeep Hooda",
-    "viewsAtResolve": 454224,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Zoya ka Parma... Parma ki Zoya",
-    "film": "Ishaqzaade",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "SXIKTGzWQso",
-    "channel": "YRF",
-    "videoTitle": "Zoya ka Parma... Parma ki Zoya... -  Ishaqzaade | Arjun Kapoor | Parineeti Chopra",
-    "viewsAtResolve": 441466,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Saawali Si Raat",
-    "film": "Barfi!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "ux5ZYkgY8UU",
-    "channel": "Sony Music India",
-    "videoTitle": "Saawali Si Raat | Barfi | Arijit Singh | Ranbir Kapoor | Priyanka Chopra | Ileana D'Cruz |Audio Song",
-    "viewsAtResolve": 431973,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "HOxKup7s31k",
-        "title": "Saawali Si Raat | 4K Video | Barfi | Pritam | Arijit Singh | Ranbir Kapoor | Priyanka Chopra 🎶",
-        "channel": "Sony Music India",
-        "views": 47430,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Manmauji",
-    "film": "Gangs of Wasseypur",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "rqlMk73L8xM",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Manmauji Song | Gangs Of Wasseypur | Manoj Bajpai, Piyush Mishra, Nawazuddin Siddiqui",
-    "viewsAtResolve": 372923,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Amitabh Bachchan",
-    "film": "Bol Bachchan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "QUfglW2z23c",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: \"Bol Bachchan\" Title Song | Amitabh Bachchan, Abhishek Bachchan, Ajay Devgn",
-    "viewsAtResolve": 317021,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Bhangra Paa Le",
-    "film": "Talaash",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "CFLb_HFF2dI",
-    "channel": "Ishtar Music",
-    "videoTitle": "Bhangra Paa Le | Lyrical Video Song | Talaash | Akshay Kumar & Kareena Kapoor",
-    "viewsAtResolve": 283044,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tain Tain To To 8K",
-    "film": "Gangs of Wasseypur",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "qHch-QnnJZ8",
-    "channel": "T-Series",
-    "videoTitle": "Tain Tain To To 8K Full Song | Gangs of Wasseypur | Manoj Bajpai | Nawazuddin Siddiqui",
-    "viewsAtResolve": 202202,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Allah Jaane",
-    "film": "Teri Meri Kahaani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "vH4U51iAB7E",
-    "channel": "Sony Music India",
-    "videoTitle": "Allah Jaane | Shahid Kapoor | Priyanka Chopra | Rahat Fateh Ali Khan | Teri Meri Kahaani",
-    "viewsAtResolve": 191735,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Title Promo",
-    "film": "Ishaqzaade",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "5t-z9GCg0uY",
-    "channel": "YRF",
-    "videoTitle": "Title Song Promo - ISHAQZAADE | Arjun Kapoor | Parineeti Chopra",
-    "viewsAtResolve": 186679,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Main Heroine Hoon",
-    "film": "Heroine",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "ObsokIGLOsM",
-    "channel": "Sony Music India",
-    "videoTitle": "Main Heroine Hoon - 8K/4K Music Video | Kareena Kapoor | Salim - Sulaiman | Aditi Singh | Heroine",
-    "viewsAtResolve": 150974,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Thats All I Really Wanna Do",
-    "film": "Teri Meri Kahaani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "fgT5_8cKsho",
-    "channel": "Sony Music India",
-    "videoTitle": "Thats All I Really Wanna Do | Shahid Kapoor & Priyanka Chopra | Shaan & Shreya G | Teri Meri Kahaani",
-    "viewsAtResolve": 110831,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mukhtasar",
-    "film": "Teri Meri Kahaani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "3qVHJbIxDwQ",
-    "channel": "Sony Music India",
-    "videoTitle": "Mukhtasar | Shahid Kapoor & Priyanka Chopra | Sajid-Wajid | Teri Meri Kahaani | Romatic Songs",
-    "viewsAtResolve": 108546,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Pritam",
-    "film": "Jannat 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2012,
-    "videoId": "TwsFcRFKl_g",
-    "channel": "Sony Music India",
-    "videoTitle": "Jannatein Kahan- Jannat 2 Official Full Song performed by KK | Pritam | Emraan Hashmi",
-    "viewsAtResolve": 107782,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  }
+    "views": 47430,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Manmauji",
+  "film": "Gangs of Wasseypur",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "rqlMk73L8xM",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Manmauji Song | Gangs Of Wasseypur | Manoj Bajpai, Piyush Mishra, Nawazuddin Siddiqui",
+  "viewsAtResolve": 372923,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Amitabh Bachchan",
+  "film": "Bol Bachchan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "QUfglW2z23c",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: \"Bol Bachchan\" Title Song | Amitabh Bachchan, Abhishek Bachchan, Ajay Devgn",
+  "viewsAtResolve": 317021,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Bhangra Paa Le",
+  "film": "Talaash",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "CFLb_HFF2dI",
+  "channel": "Ishtar Music",
+  "videoTitle": "Bhangra Paa Le | Lyrical Video Song | Talaash | Akshay Kumar & Kareena Kapoor",
+  "viewsAtResolve": 283044,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Tain Tain To To",
+  "film": "Gangs of Wasseypur",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "qHch-QnnJZ8",
+  "channel": "T-Series",
+  "videoTitle": "Tain Tain To To 8K Full Song | Gangs of Wasseypur | Manoj Bajpai | Nawazuddin Siddiqui",
+  "viewsAtResolve": 202202,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Allah Jaane",
+  "film": "Teri Meri Kahaani",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "vH4U51iAB7E",
+  "channel": "Sony Music India",
+  "videoTitle": "Allah Jaane | Shahid Kapoor | Priyanka Chopra | Rahat Fateh Ali Khan | Teri Meri Kahaani",
+  "viewsAtResolve": 191735,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Title Promo",
+  "film": "Ishaqzaade",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "5t-z9GCg0uY",
+  "channel": "YRF",
+  "videoTitle": "Title Song Promo - ISHAQZAADE | Arjun Kapoor | Parineeti Chopra",
+  "viewsAtResolve": 186679,
+  "source": "index",
+  "alternatives": [],
+  "approved": false,
+  "note": "Not a song upload / unclear title."
+ },
+ {
+  "title": "Main Heroine Hoon",
+  "film": "Heroine",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "ObsokIGLOsM",
+  "channel": "Sony Music India",
+  "videoTitle": "Main Heroine Hoon - 8K/4K Music Video | Kareena Kapoor | Salim - Sulaiman | Aditi Singh | Heroine",
+  "viewsAtResolve": 150974,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Thats All I Really Wanna Do",
+  "film": "Teri Meri Kahaani",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "fgT5_8cKsho",
+  "channel": "Sony Music India",
+  "videoTitle": "Thats All I Really Wanna Do | Shahid Kapoor & Priyanka Chopra | Shaan & Shreya G | Teri Meri Kahaani",
+  "viewsAtResolve": 110831,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Mukhtasar",
+  "film": "Teri Meri Kahaani",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "3qVHJbIxDwQ",
+  "channel": "Sony Music India",
+  "videoTitle": "Mukhtasar | Shahid Kapoor & Priyanka Chopra | Sajid-Wajid | Teri Meri Kahaani | Romatic Songs",
+  "viewsAtResolve": 108546,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Mat Aazma Re",
+  "film": "Jannat 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2012,
+  "videoId": "TwsFcRFKl_g",
+  "channel": "Sony Music India",
+  "videoTitle": "Jannatein Kahan- Jannat 2 Official Full Song performed by KK | Pritam | Emraan Hashmi",
+  "viewsAtResolve": 107782,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Pandeyji Seeti",
+  "film": "Dabangg 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2012,
+  "videoId": "mMwc1ycIS20",
+  "channel": "srbachchan70",
+  "videoTitle": "Pandeyji Seeti Full Song from Dabangg 2",
+  "viewsAtResolve": 85250,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "syZkeYe8hcI",
+    "title": "Pandeyjee Seeti | Dabangg 2 | Salman Khan & Sonakshi Sinha",
+    "channel": "YourHindiSongs",
+    "views": 19545,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-_chWr2nUTM",
+    "title": "Pandeyjee Seeti | Dabangg 2 | 1080p HD Blu-ray",
+    "channel": "A.K Music",
+    "views": 1618,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ }
 ]

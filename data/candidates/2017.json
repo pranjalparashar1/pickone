@@ -1,0 +1,228 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2017' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Secret Superstar",
+   "cast": [
+    "Zaira Wasim",
+    "Aamir Khan"
+   ]
+  },
+  {
+   "film": "Tiger Zinda Hai",
+   "cast": [
+    "Salman Khan",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Hindi Medium",
+   "cast": [
+    "Irrfan Khan",
+    "Saba Qamar"
+   ]
+  },
+  {
+   "film": "Toilet: Ek Prem Katha",
+   "aliases": [
+    "Toilet Ek Prem Katha"
+   ],
+   "cast": [
+    "Akshay Kumar",
+    "Bhumi Pednekar"
+   ]
+  },
+  {
+   "film": "Golmaal Again",
+   "cast": [
+    "Ajay Devgn",
+    "Parineeti Chopra"
+   ]
+  },
+  {
+   "film": "Raees",
+   "cast": [
+    "Shah Rukh Khan",
+    "Mahira Khan"
+   ]
+  },
+  {
+   "film": "Judwaa 2",
+   "cast": [
+    "Varun Dhawan",
+    "Jacqueline Fernandez",
+    "Taapsee Pannu"
+   ]
+  },
+  {
+   "film": "Tubelight",
+   "cast": [
+    "Salman Khan",
+    "Sohail Khan"
+   ]
+  },
+  {
+   "film": "Kaabil",
+   "cast": [
+    "Hrithik Roshan",
+    "Yami Gautam"
+   ]
+  },
+  {
+   "film": "Badrinath Ki Dulhania",
+   "cast": [
+    "Varun Dhawan",
+    "Alia Bhatt"
+   ]
+  },
+  {
+   "film": "Half Girlfriend",
+   "cast": [
+    "Arjun Kapoor",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Mubarakan",
+   "cast": [
+    "Anil Kapoor",
+    "Arjun Kapoor",
+    "Ileana"
+   ]
+  },
+  {
+   "film": "Jab Harry Met Sejal",
+   "cast": [
+    "Shah Rukh Khan",
+    "Anushka Sharma"
+   ]
+  },
+  {
+   "film": "Ok Jaanu",
+   "aliases": [
+    "OK Jaanu"
+   ],
+   "cast": [
+    "Aditya Roy Kapur",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Bareilly Ki Barfi",
+   "cast": [
+    "Kriti Sanon",
+    "Ayushmann Khurrana",
+    "Rajkummar Rao"
+   ]
+  },
+  {
+   "film": "Shubh Mangal Saavdhan",
+   "cast": [
+    "Ayushmann Khurrana",
+    "Bhumi Pednekar"
+   ]
+  },
+  {
+   "film": "Jagga Jasoos",
+   "cast": [
+    "Ranbir Kapoor",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Machine",
+   "cast": [
+    "Mustafa",
+    "Kiara Advani"
+   ]
+  },
+  {
+   "film": "Haseena Parkar",
+   "aliases": [
+    "Haseena"
+   ],
+   "cast": [
+    "Shraddha Kapoor",
+    "Siddhanth Kapoor"
+   ]
+  },
+  {
+   "film": "Noor",
+   "cast": [
+    "Sonakshi Sinha"
+   ]
+  },
+  {
+   "film": "A Gentleman",
+   "cast": [
+    "Sidharth Malhotra",
+    "Jacqueline Fernandez"
+   ]
+  },
+  {
+   "film": "Commando 2",
+   "cast": [
+    "Vidyut Jammwal",
+    "Adah Sharma"
+   ]
+  },
+  {
+   "film": "Baadshaho",
+   "cast": [
+    "Ajay Devgn",
+    "Emraan Hashmi",
+    "Ileana"
+   ]
+  },
+  {
+   "film": "Fukrey Returns",
+   "cast": [
+    "Pulkit Samrat",
+    "Varun Sharma",
+    "Richa Chadha"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Suit Suit",
+   "film": "Hindi Medium",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Badri Ki Dulhania",
+   "film": "Badrinath Ki Dulhania",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Tamma Tamma Again",
+   "film": "Badrinath Ki Dulhania",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Roke Na Ruke Naina",
+   "film": "Badrinath Ki Dulhania",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Phir Bhi Tumko Chaahunga",
+   "film": "Half Girlfriend",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

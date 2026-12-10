@@ -1,2110 +1,2702 @@
 [
-  {
-    "title": "Tune Maari Entriyaan",
-    "film": "Gunday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "2I3NgxDAiqE",
+ {
+  "title": "Banjaara",
+  "film": "Ek Villain",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "0NFxcNheoLc",
+  "channel": "T-Series",
+  "videoTitle": "Banjaara Full Video Song | Ek Villain | Shraddha Kapoor, Siddharth Malhotra",
+  "viewsAtResolve": 697313182,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "7QF7z76ehyo",
+    "title": "Banjaara - Full Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Sukhwinder Singh | Sohail Sen",
     "channel": "YRF",
-    "videoTitle": "Tune Maari Entriyaan | Full Song | Gunday | Priyanka Chopra, Ranveer Singh, Arjun Kapoor, Sohail Sen",
-    "viewsAtResolve": 320470907,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "-8SlOkUAW-4",
-        "title": "Tune Maari Entriyaan Song | Gunday | Priyanka Chopra, Ranveer Singh, Arjun, Sohail Sen, Irshad Kamil",
-        "channel": "YRF",
-        "views": 101745427,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "CxH5ooKSk7Y",
-        "title": "Lyrical: Tune Maari Entriyaan Song with Lyrics | Gunday | Ranveer | Arjun Kapoor | Irshad Kamil",
-        "channel": "YRF",
-        "views": 1618888,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Vishal Shekhar",
-    "film": "Bang Bang!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "jZyAB2KFDls",
-    "channel": "Zee Music Company",
-    "videoTitle": "Bang Bang Title Track Full Video | BANG BANG|Hrithik Roshan Katrina Kaif |Vishal Shekhar,Benny,Neeti",
-    "viewsAtResolve": 295333779,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "9aKMtGSY-Jc",
-        "title": "Bang Bang The Song - Full Audio | Hrithik Roshan & Katrina Kaif | Vishal-Shekhar",
-        "channel": "Zee Music Company",
-        "views": 1342667,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "E4F6semAeao",
-        "title": "Bang Bang Musical Moments | Hrithik Roshan & Katrina Kaif | Vishal-Shekhar | Siddharth Anand",
-        "channel": "Zee Music Company",
-        "views": 260296,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tu Meri",
-    "film": "Bang Bang!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "YAOIbHBEvi0",
-    "channel": "Zee Music Company",
-    "videoTitle": "Tu Meri Full Video | BANG BANG! | Hrithik Roshan & Katrina Kaif | Vishal Shekhar | Dance Party Song",
-    "viewsAtResolve": 268271231,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "5Uls9v1nnss",
-        "title": "Bang Bang - Tu Meri feat Hrithik Roshan & Katrina Kaif | Vishal Shekhar | HD",
-        "channel": "Zee Music Company",
-        "views": 24170379,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "WDGRIn8Avao",
-        "title": "Tu Meri | BANG BANG! | Hrithik Roshan & Katrina Kaif | Vishal Shekhar | Dance Party Song | Lyrical",
-        "channel": "Zee Music Company",
-        "views": 9201052,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "VThLsNIk9WQ",
-        "title": "Tu Meri - Lyrical Video - Bang Bang | Hrithik Roshan & Katrina Kaif | Vishal Shekhar | HD",
-        "channel": "Zee Music Company",
-        "views": 1154591,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "VyHO5zCjA5g",
-        "title": "Tu Meri - 8K Video | Hrithik Roshan & Katrina Kaif | BANG BANG! | Vishal Shekhar | Romantic Song",
-        "channel": "Zee Music Company",
-        "views": 231508,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Saturday Saturday",
-    "film": "Humpty Sharma Ki Dulhania",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "rW9_-dVCmrM",
-    "channel": "Sony Music India",
-    "videoTitle": "Saturday Saturday | Humpty Sharma Ki Dulhania | Varun Dhawan, Alia Bhatt |Badshah, Akriti Kakkar| 4K",
-    "viewsAtResolve": 194625949,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Saaiyaan",
-    "film": "Gunday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "FvVXaDOuaV0",
+    "views": 127080025,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "7QF7z76ehyo",
+    "title": "Banjaara - Full Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Sukhwinder Singh | Sohail Sen",
     "channel": "YRF",
-    "videoTitle": "Saaiyaan Full Song | Gunday | Arjun Kapoor, Priyanka Chopra, Shahid Mallya, Sohail Sen, Irshad Kamil",
-    "viewsAtResolve": 193673031,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "MYR4ZwzXaoM",
-        "title": "Lyrical: Saaiyaan Song with Lyrics | Gunday | Arjun Kapoor | Priyanka Chopra | Irshad Kamil",
-        "channel": "YRF",
-        "views": 7750971,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "5HFCzd-8zX0",
-        "title": "Saaiyaan - Full Song Audio | Gunday | Arjun Kapoor, Priyanka Chopra | Shahid Mallya | Sohail Sen",
-        "channel": "YRF",
-        "views": 4195281,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "zsEJ0lAZOgc",
-        "title": "Saaiyaan Song | Gunday | Arjun Kapoor | Priyanka Chopra | Shahid Mallya | Sohail Sen | Irshad Kamil",
-        "channel": "YRF",
-        "views": 1769084,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dhoom Dhaam",
-    "film": "Action Jackson",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "wJWwPJj9gIw",
-    "channel": "Sony Music India",
-    "videoTitle": "Dhoom Dhaam - Lyrical Song | Action Jackson | Ajay Devgn | Yami Gautam | Ankit Tiwari, Palak Muchhal",
-    "viewsAtResolve": 187813998,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "F-MhHpT5vWw",
-        "title": "Dhoom Dhaam - Video Song | Action Jackson | Ajay Devgn & Yami Gautam | Himesh Reshammiya",
-        "channel": "Sony Music India",
-        "views": 25159180,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "FCApGDYkRe8",
-        "title": "Dhoom Dhaam - Lyrical Video | Ajay Devgn, Yami Gautam | Ankit Tiwari, Palak Muchhal | Action Jackson",
-        "channel": "Sony Music India",
-        "views": 6688044,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "kC6IOrntrpo",
-        "title": "Dhoom Dhaam (Lyrical Full Song) | Action Jackson | Ajay Devgn & Yami Gautam",
-        "channel": "Sony Music India",
-        "views": 1784524,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "X6s3iqDkX4I",
-        "title": "Dhoom Dhaam (Uncut Audio Song) | Action Jackson | Ajay Devgn & Yami Gautam",
-        "channel": "Sony Music India",
-        "views": 16285,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "UFF",
-    "film": "Bang Bang!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "K8KAbu45-kE",
-    "channel": "Zee Music Company",
-    "videoTitle": "UFF Full Video | BANG BANG! | Hrithik Roshan & Katrina Kaif | HD",
-    "viewsAtResolve": 145297646,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "yvcSsQ6rxgA",
-        "title": "UFF | Bang Bang | Hrithik Roshan & Katrina Kaif | HD",
-        "channel": "Zee Music Company",
-        "views": 23216297,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "RxShhriQBf4",
-        "title": "UFF FULL AUDIO | Bang Bang! | Hrithik Roshan & Katrina Kaif | Harshdeep Kaur & Benny Dayal",
-        "channel": "Zee Music Company",
-        "views": 2292810,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "rzLLwIANi-I",
-        "title": "UFF Lyrical Video | BANG BANG! | Hrithik Roshan & Katrina Kaif",
-        "channel": "Zee Music Company",
-        "views": 959784,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "rqrx4gviGaw",
-        "title": "UFF - 8K Video | Bang Bang | Hrithik Roshan & Katrina Kaif | Harshdeep, Benny Dayal | Vishal-Shekhar",
-        "channel": "Zee Music Company",
-        "views": 583846,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "HvsA-N7o2jc",
-        "title": "UFF | Bang Bang | Hrithik Roshan & Katrina Kaif | Harshdeep K, Benny Dayal | Vishal-Shekhar |Lyrical",
-        "channel": "Zee Music Company",
-        "views": 204797,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Meherbaan",
-    "film": "Bang Bang!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "_JND3HuOmDM",
-    "channel": "Zee Music Company",
-    "videoTitle": "Meherbaan Full Video | BANG BANG! | feat Hrithik Roshan & Katrina Kaif | Vishal Shekhar",
-    "viewsAtResolve": 115523475,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "BHPaDY735GU",
-        "title": "Bang Bang - Meherbaan | feat Hrithik Roshan & Katrina Kaif | Vishal Shekhar | HD",
-        "channel": "Zee Music Company",
-        "views": 12684129,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "cSALq5b2Qhg",
-        "title": "Meherbaan | Bang Bang | Hrithik Roshan, Katrina Kaif | Ash King, Shilpa Rao |Vishal-Shekhar |Lyrical",
-        "channel": "Zee Music Company",
-        "views": 133179,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Whistle Baja",
-    "film": "Heropanti",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "H880uwEm9Dg",
-    "channel": "Saregama Music",
-    "videoTitle": "Whistle Baja | Heropanti | Lyrical Video | Tiger Shroff | Kriti Sanon | Raftaar | Manj | Nindy Kaur",
-    "viewsAtResolve": 115358637,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "zQcDB1iCpWw",
-        "title": "Whistle Baja | Heropanti | Tiger Shroff | Kriti Sanon I Official Music Video | Sajid Nadiadwala",
-        "channel": "Saregama Music",
-        "views": 46966283,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "CqCd7S6jg5w",
-        "title": "Whistle Baja Lyrical | Heropanti |Tiger Shroff | Kriti Sanon | Manj Musik | Raftaar",
-        "channel": "Saregama Music",
-        "views": 223960,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sajde",
-    "film": "Kill Dil",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "P4fzOSVy6-o",
-    "channel": "YRF",
-    "videoTitle": "Sajde | Full Song | Kill Dil | Ranveer, Parineeti, Arijit Singh, Nihira | Shankar-Ehsaan-Loy, Gulzar",
-    "viewsAtResolve": 112787333,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "fj2hNnuZgpA",
-        "title": "Lyrical: Sajde Song with Lyrics | Kill Dil | Ranveer Singh, Parineeti | Shankar-Ehsaan-Loy, Gulzar",
-        "channel": "YRF",
-        "views": 19230818,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Yt1Uglgv5cY",
-        "title": "Sajde Song | Kill Dil | Ranveer Singh, Parineeti | Arijit Singh, Nihira | Shankar-Ehsaan-Loy, Gulzar",
-        "channel": "YRF",
-        "views": 13964341,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Abhi Toh Party Shuru Hui Hai 8K",
-    "film": "Khoobsurat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "mPMcSc5bvkc",
+    "views": 127080025,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "HDnLm1197oc",
+    "title": "Ek Villain: Banjaara Full Song (Audio) | Shraddha Kapoor, Siddharth Malhotra",
     "channel": "T-Series",
-    "videoTitle": "Abhi Toh Party Shuru Hui Hai 8K Video: Badshah | Sonam Kapoor | Aastha | Khoobsurat | Dance Song",
-    "viewsAtResolve": 109031192,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "9d1y8UR9G2Q",
-        "title": "'Abhi Toh Party Shuru Hui Hai' Lyrical | Khoobsurat | Badshah | Aastha | Sonam Kapoor",
-        "channel": "T-Series",
-        "views": 3458987,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Asalaam-e-Ishqum",
-    "film": "Gunday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "BGU3FkUGH0M",
+    "views": 42758691,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "DB3AI8Wz-Js",
+    "title": "Banjaara Song | Ek Tha Tiger | Salman Khan | Katrina Kaif | Sukhwinder Singh",
     "channel": "YRF",
-    "videoTitle": "Asalaam-e-Ishqum Song | Gunday | Ranveer Singh, Arjun Kapoor, Priyanka | Neha Bhasin, Bappi Lahiri",
-    "viewsAtResolve": 106142367,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "51c40TNRYMo",
-        "title": "Lyrical: Asalaam-e-Ishqum Full Song with Lyrics | Gunday |Priyanka Chopra |Neha Bhasin, Bappi Lahiri",
-        "channel": "YRF",
-        "views": 34206576,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "qHMBkwKt2-4",
-        "title": "Asalaam-e-Ishqum Song | Gunday | Ranveer | Arjun Kapoor | Priyanka | Neha Bhasin | Bappi Lahiri",
-        "channel": "YRF",
-        "views": 3716590,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Naina Ashq Na Ho",
-    "film": "Holiday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "yLI2k4Ffc8M",
-    "channel": "Zee Music Company",
-    "videoTitle": "Naina Ashq Na Ho - Arijit Singh | Akshay Kumar & Sonakshi Sinha | Holiday | Pritam",
-    "viewsAtResolve": 84626291,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "hWJxJhsVWio",
-        "title": "Ashq Na Ho - Arijit Singh | Akshay Kumar, Sonakshi Sinha | Holiday | Full Video",
-        "channel": "Zee Music Company",
-        "views": 32347491,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "6UD1DFktKQ8",
-        "title": "Ashq Na Ho - Lyrical | Arijit Singh | Akshay Kumar, Sonakshi Sinha | Holiday | Pritam",
-        "channel": "Zee Music Company",
-        "views": 1912528,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jashn-e-Ishqa",
-    "film": "Gunday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "kQBtlb9gl5s",
+    "views": 26896989,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-yNlgMX2LjA",
+    "title": "Banjaara - Full Song Audio | Ek Tha Tiger | Sukhwinder Singh | Sohail Sen",
     "channel": "YRF",
-    "videoTitle": "Jashn-e-Ishqa | Full Song | Gunday | Ranveer | Arjun Kapoor | Priyanka | Javed Ali | Shadab Faridi",
-    "viewsAtResolve": 79891209,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "azllGBkJqBo",
-        "title": "Jashn-e-Ishqa | Full Song Audio | Gunday | Ranveer Singh, Arjun Kapoor | Javed Ali, Shadab Faridi",
-        "channel": "YRF",
-        "views": 8116903,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "hglPiiRvUj0",
-        "title": "Jashn-e-Ishqa Song | Gunday | Ranveer Singh | Arjun Kapoor | Javed Ali, Shadab Faridi | Sohail Sen",
-        "channel": "YRF",
-        "views": 3983633,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "dMstWyEJ_1A",
-        "title": "Lyrical: Jashn-e-Ishqa Song with Lyrics | Gunday | Ranveer Singh | Arjun Kapoor | Irshad Kamil",
-        "channel": "YRF",
-        "views": 1164028,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aaj dil Shaayraana",
-    "film": "Holiday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "6HUYAfCB728",
-    "channel": "Zee Music Company",
-    "videoTitle": "Aaj dil Shaayraana - Arijit Singh | Holiday | Akshay Kumar & Sonakshi Sinha | Pritam | Irshad K",
-    "viewsAtResolve": 72783872,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "IBEDvIlpB7k",
-        "title": "Aaj Dil Shaayraana - 8K Video | Arijit Singh | Akshay Kumar & Sonakshi Sinha | Pritam | Holiday",
-        "channel": "Zee Music Company",
-        "views": 317719,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Arijit Singh",
-    "film": "CityLights",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "2ltGXfmI6mk",
-    "channel": "Sony Music India",
-    "videoTitle": "Arijit Singh | Muskurane Ki Wajah Tum Ho (Lyrical Video) Rajkummar Rao | Jeet Gannguli | CityLights",
-    "viewsAtResolve": 71873742,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "37d5PYAKfr8",
-        "title": "Arijit Singh | Ek Charraiya (Audio Lyrical) Rajkummar Rao | Patralekha | Jeet Gannguli | Citylights",
-        "channel": "Sony Music India",
-        "views": 29060,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tu Hi Toh Hai",
-    "film": "Holiday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "1JLWzJxG2Ac",
-    "channel": "Zee Music Company",
-    "videoTitle": "Tu Hi Toh Hai | Akshay Kumar & Sonakshi Sinha | Holiday | Pritam | Benny Dayal",
-    "viewsAtResolve": 58548182,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "VR6ve6am6OU",
-        "title": "Tu Hi Toh Hai - Lyric Video | Holiday | Akshay Kumar , Sonakshi Sinha | Pritam , Benny Dayal",
-        "channel": "Zee Music Company",
-        "views": 1300891,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "g-30VEqfIQQ",
-        "title": "Tu Hi Toh Hai - Full Audio Song | Holiday | Akshay Kumar & Sonakshi Sinha | Pritam | Benny Dayal",
-        "channel": "Zee Music Company",
-        "views": 233411,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Locha",
-    "film": "2 States",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "9tYngcASnTA",
-    "channel": "T-Series",
-    "videoTitle": "Locha - E - Ulfat (Lyrical) | 2 States | Arjun Kapoor, Alia Bhatt | Shankar Ehsaan Loy | Benny Dayal",
-    "viewsAtResolve": 35314037,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "oCmtBKoU8GI",
-        "title": "2 States: Locha - E - Ulfat 8K Full Song | Arjun Kapoor,Alia Bhatt | Shankar Ehsaan Loy,Benny Dayal",
-        "channel": "T-Series",
-        "views": 137999,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Blame The Night",
-    "film": "Holiday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "E45hHSWOtqk",
-    "channel": "Zee Music Company",
-    "videoTitle": "Blame The Night - Arijit Singh | Holiday | Akshay Kumar, Sonakshi Sinha | Aditi Singh Sharma",
-    "viewsAtResolve": 34297272,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "ujb83SbQ-sA",
-        "title": "Blame The Night - Lyrical | Holiday | Akshay Kumar, Sonakshi | Pritam & Arijit Singh",
-        "channel": "Zee Music Company",
-        "views": 1588468,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-TRGXYL5tDE",
-        "title": "Blame The Night - Full Audio | Arijit Singh | Akshay Kumar, Sonakshi | Pritam | Holiday",
-        "channel": "Zee Music Company",
-        "views": 393312,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Keeda",
-    "film": "Action Jackson",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "YYDf_E9oBsA",
-    "channel": "Sony Music India",
-    "videoTitle": "Keeda - Full Video Song | Action Jackson | Ajay Devgn & Sonakshi Sinha | Himesh Reshammiya",
-    "viewsAtResolve": 31846571,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "z4IOP2RabuE",
-        "title": "Keeda (Full Lyrical Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-        "channel": "Sony Music India",
-        "views": 683901,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "hTODIw2si5k",
-        "title": "Keeda (Uncut Video Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-        "channel": "Sony Music India",
-        "views": 309590,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "25pkWmEQzIc",
-        "title": "Keeda (Uncut Audio Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-        "channel": "Sony Music India",
-        "views": 175713,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "WPNUzB_apLk",
-        "title": "Keeda (Uncut Audio Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-        "channel": "Sony Music India",
-        "views": 8924,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jiya",
-    "film": "Gunday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "5eLK7KX_ubw",
-    "channel": "YRF",
-    "videoTitle": "Jiya Full Song | Gunday | Ranveer Singh, Priyanka Chopra | Arijit Singh | Sohail Sen | Irshad Kamil",
-    "viewsAtResolve": 29862684,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "f_0wDKtMlr0",
-        "title": "Lyrical: Jiya Song with Lyrics | Gunday | Ranveer Singh, Priyanka Chopra | Sohail Sen | Irshad Kamil",
-        "channel": "YRF",
-        "views": 9903735,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "zlbWbcstXk4",
-        "title": "Jiya Song | Gunday | Ranveer Singh | Priyanka Chopra | Arijit Singh | Sohail Sen",
-        "channel": "YRF",
-        "views": 2533820,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Punjabi Mast",
-    "film": "Action Jackson",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "qlemX0mWP2A",
-    "channel": "Sony Music India",
-    "videoTitle": "Punjabi Mast | Action Jackson | Ajay Devgn & Sonakshi Sinha | Ankit Tiwari, Himesh Reshammiya",
-    "viewsAtResolve": 26716742,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "PWtJSN7xvDs",
-        "title": "Punjabi Mast (Uncut Video Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-        "channel": "Sony Music India",
-        "views": 665031,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "S00sfdrEPZA",
-        "title": "Punjabi Mast - Lyrical Video | Ajay Devgn, Sonakshi Sinha | Ankit Tiwari, Himesh R | Action Jackson",
-        "channel": "Sony Music India",
-        "views": 310092,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "_sn5fJhzh68",
-        "title": "Punjabi Mast (Lyrical Full Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-        "channel": "Sony Music India",
-        "views": 250196,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "PSd0bT20Dc8",
-        "title": "Punjabi Mast (Uncut Audio Song) | Action Jackson | Ajay Devgn & Sonakshi SInha",
-        "channel": "Sony Music India",
-        "views": 42635,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mann Kunto Maula",
-    "film": "Gunday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "-Dby8p6mZhY",
-    "channel": "YRF",
-    "videoTitle": "Mann Kunto Maula | Full Song | Gunday | Ranveer Singh | Arjun Kapoor | Shadab Faridi | Altamash",
-    "viewsAtResolve": 21298755,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "XZVKvU3C8m8",
-        "title": "Lyrical: Mann Kunto Maula Song with Lyrics | Gunday | Ranveer Singh | Arjun Kapoor | Irshad Kamil",
-        "channel": "YRF",
-        "views": 2277427,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Govinda",
-    "film": "Kill Dil",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "Rn6HPDltaWk",
-    "channel": "YRF",
-    "videoTitle": "Kill Dil Title Song | Govinda, Ranveer Singh, Ali Zafar | Sonu Nigam | Shankar-Ehsaan-Loy | Gulzar",
-    "viewsAtResolve": 15830906,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "X3Qr2fuZ2P4",
-        "title": "Kill Dil Title Song | Ranveer Singh | Ali Zafar | Govinda | Sonu Nigam | Shankar Mahadevan | Gulzar",
-        "channel": "YRF",
-        "views": 2142682,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "amQ7v8IuNBM",
-        "title": "Lyrical: Kill Dil Title Song with Lyrics | Kill Dil | Ranveer Singh | Ali Zafar | Govinda | Gulzar",
-        "channel": "YRF",
-        "views": 939492,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "E6Nlr7Q17Bc",
-        "title": "Kill Dil - Full Song Audio | Kill Dil | Ranveer Singh | Ali Zafar | Govinda",
-        "channel": "YRF",
-        "views": 391336,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "BABY DOLL",
-    "film": "Ragini MMS 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "U-o5jaxPL-M",
-    "channel": "T-Series",
-    "videoTitle": "BABY DOLL [8K] Full Video Song | Sunny Leone | Ragini MMS 2 | Meet Bros Anjjan Feat. Kanika Kapoor",
-    "viewsAtResolve": 14313565,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Samjhawan",
-    "film": "Humpty Sharma Ki Dulhania",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "VvSYysNbMyE",
-    "channel": "Sony Music India",
-    "videoTitle": "Samjhawan | Humpty Sharma Ki Dulhania | Varun Dhawan, Alia Bhatt | Arijit Singh, Shreya Ghoshal | 4K",
-    "viewsAtResolve": 13762975,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "PLF6WMIB7Xw",
-        "title": "Samjhawan - Sitar Version | Alia Bhatt, Varun Dhawan | Humpty Sharma Ki Dulhania",
-        "channel": "Sony Music India",
-        "views": 81048,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Bang Bang!",
-    "film": "Bang Bang!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "SCsdXuGHw6g",
-    "channel": "Zee Music Company",
-    "videoTitle": "Bang Bang The Song | Bang Bang | Hrithik Roshan & Katrina Kaif | HD",
-    "viewsAtResolve": 12649866,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "4pDyz4HBh4I",
-        "title": "Bang Bang Title Track - Lyrical | BANG BANG! | Hrithik Roshan & Katrina Kaif | HD",
-        "channel": "Zee Music Company",
-        "views": 6625032,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "7UhWfDK1btc",
-        "title": "Bang Bang - Title Track | Full Song | BANG BANG! | Hrithik Roshan & Katrina Kaif | Vishal & Sheykhar",
-        "channel": "Zee Music Company",
-        "views": 6305858,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "vBe3ys7mJp4",
-        "title": "BANG BANG (Title Track) - 8K Video | Hrithik Roshan, Katrina Kaif | Vishal-Shekhar | Dance Song",
-        "channel": "Zee Music Company",
-        "views": 784294,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Palang Tod",
-    "film": "Holiday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "2cdwvFefE_g",
-    "channel": "Zee Music Company",
-    "videoTitle": "Palang Tod - Ft. Govinda, Akshay Kumar & Sonakshi Sinha | Holiday | Full Video Song",
-    "viewsAtResolve": 12421761,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "I4aqXE37Mh0",
-        "title": "Palang Tod - (Version 2) Full Video | Holiday | Govinda, Akshay Kumar & Sonakshi Sinha | Mika Singh",
-        "channel": "Zee Music Company",
-        "views": 282600,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Galat Baat Hai 8K",
-    "film": "Main Tera Hero",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
+    "views": 22249624,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6qwect3_VSE",
+    "title": "Banjaara Song lyrics | Mohammed Irfan | Movie - Ek Villain | Full Song | Mithoon",
+    "channel": "All time Music",
+    "views": 17064862,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Galat Baat Hai",
+  "film": "Main Tera Hero",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "videoId": "coQ95u7w_18",
+  "year": 2014,
+  "channel": "T-Series",
+  "videoTitle": "Main Tera Hero | Galat Baat Hai Full Video Song | Varun Dhawan, Ileana D'Cruz, Nargis Fakhri",
+  "viewsAtResolve": 645634599,
+  "source": "manual",
+  "alternatives": [
+   {
     "videoId": "MwVobP0QFic",
+    "title": "Galat Baat Hai 8K Full Song | Varun Dhawan | Ileana D'Cruz | Nargis Fakhri | Main Tera Hero",
     "channel": "T-Series",
-    "videoTitle": "Galat Baat Hai 8K Full Song | Varun Dhawan | Ileana D'Cruz | Nargis Fakhri | Main Tera Hero",
-    "viewsAtResolve": 10148286,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Happy Budday",
-    "film": "Kill Dil",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "t9QjNLpBj5A",
-    "channel": "YRF",
-    "videoTitle": "Happy Budday Song | Kill Dil | Ranveer Singh, Parineeti Chopra, Ali, Sukhwinder, Happy Birthday Song",
-    "viewsAtResolve": 7441080,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "xs_QyY30JQ0",
-        "title": "Happy Budday Song | Kill Dil | Ranveer Singh, Ali Zafar, Parineeti Chopra | Sukhwinder Singh",
-        "channel": "YRF",
-        "views": 5114617,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "t4VkeL7YaqM",
-        "title": "Lyrical: Happy Budday Song with Lyrics | Kill Dil | Ranveer | Ali Zafar | Parineeti Chopra | Gulzar",
-        "channel": "YRF",
-        "views": 144415,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Nakhriley",
-    "film": "Kill Dil",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "ljdE6z0S_Y0",
-    "channel": "YRF",
-    "videoTitle": "Nakhriley - Full Song | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Shankar-Ehsaan-Loy",
-    "viewsAtResolve": 6836532,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "pCi3osjZFyw",
-        "title": "Nakhriley Song | Kill Dil | Ranveer Singh | Parineeti Chopra | Ali Zafar",
-        "channel": "YRF",
-        "views": 2781805,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "pnP0AVAJggs",
-        "title": "Lyrical: Nakhriley Song with Lyrics | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti | Gulzar",
-        "channel": "YRF",
-        "views": 758150,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "H0UFH20P_UU",
-        "title": "Nakhriley | Song Launch Event | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Govinda",
-        "channel": "YRF",
-        "views": 46076,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Galliyan 8K",
-    "film": "Ek Villain",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "QPE6WHhX7HQ",
+    "views": 10148286,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Galliyan",
+  "film": "Ek Villain",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "FxAG_11PzCk",
+  "channel": "T-Series",
+  "videoTitle": "Full Video: Galliyan Song | Ek Villain | Ankit Tiwari | Sidharth Malhotra | Shraddha Kapoor",
+  "viewsAtResolve": 601077994,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "fzOPc-VtcTE",
+    "title": "Galliyan Returns Song: Ek Villain Returns | John,Disha,Arjun,Tara | Ankit T,Manoj M, Mohit S,Ektaa K",
     "channel": "T-Series",
-    "videoTitle": "Ek Villain: Galliyan 8K Full Song | Ankit Tiwari | Sidharth Malhotra | Shraddha Kapoor",
-    "viewsAtResolve": 6452734,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "v4-FbKDZ72k",
-        "title": "Ek Villain: Galliyan 8K Full Song | Ankit Tiwari | Sidharth Malhotra | Shraddha Kapoor",
-        "channel": "T-Series",
-        "views": 322995,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Shaayraana",
-    "film": "Holiday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "EbVTWV_O7XU",
-    "channel": "Zee Music Company",
-    "videoTitle": "Shaayraana - Lyrical | Holiday | Arijit Singh | Akshay Kumar, Sonakshi Sinha | Pritam | Irshad Kamil",
-    "viewsAtResolve": 6251695,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "71yuegaa4SY",
-        "title": "Shaayraana - Full Audio | Holiday | Akshay Kumar, Sonakshi Sinha | Pritam | Arijit Singh | Irshad K",
-        "channel": "Zee Music Company",
-        "views": 1083710,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mast Magan",
-    "film": "2 States",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "1BLF5dXRzlA",
+    "views": 102539972,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "fzOPc-VtcTE",
+    "title": "Galliyan Returns Song: Ek Villain Returns | John,Disha,Arjun,Tara | Ankit T,Manoj M, Mohit S,Ektaa K",
     "channel": "T-Series",
-    "videoTitle": "2 States: Mast Magan (Full Song) Lyrics | Arijit Singh |Alia Bhatt, Arjun Kapoor |Shankar Ehsaan Loy",
-    "viewsAtResolve": 6181180,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "LRjKWJUouwo",
-        "title": "2 States: Mast Magan 8K Video Song | Arijit Singh | Alia Bhatt, Arjun Kapoor | Shankar Ehsaan Loy",
-        "channel": "T-Series",
-        "views": 208341,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Rabba 8K",
-    "film": "Heropanti",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "OfWfvPhbUh0",
+    "views": 102539972,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "PL8X5gq9ZlQ",
+    "title": "Lyrical: Galliyan Full Song with Lyrics | Ek Villain | Ankit Tiwari | Sidharth Malhotra",
     "channel": "T-Series",
-    "videoTitle": "Heropanti: Rabba 8K Video Song | Mohit Chauhan | Tiger Shroff | Kriti Sanon",
-    "viewsAtResolve": 6013419,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "London Thumakda 8K",
-    "film": "Queen",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "OqlQ5eVxbX0",
+    "views": 94489965,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "cev4Jfa6rP8",
+    "title": "Galliyan Returns Full Song: Ek Villain Returns | John,Disha,Arjun,Tara | Ankit, Manoj, Mohit, Ektaa",
     "channel": "T-Series",
-    "videoTitle": "Queen: London Thumakda 8K Video Song | Kangana Ranaut | Raj Kumar Rao | Amit Trivedi | Wedding Song",
-    "viewsAtResolve": 4453276,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "I7V8olec7lM",
-        "title": "Queen: London Thumakda (Lyrical Video) - Trending Version | Kangana Ranaut | Amit Trivedi | T-Series",
-        "channel": "T-Series",
-        "views": 458184,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sun Le Zara",
-    "film": "Singham Returns",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "ahKgTvgQ-oA",
+    "views": 64490291,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "cev4Jfa6rP8",
+    "title": "Galliyan Returns Full Song: Ek Villain Returns | John,Disha,Arjun,Tara | Ankit, Manoj, Mohit, Ektaa",
     "channel": "T-Series",
-    "videoTitle": "Sun Le Zara Full Lyrical Video Song | Singham Returns | Ajay Devgn  Kareena Kapoor",
-    "viewsAtResolve": 4276140,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "OFFO",
-    "film": "2 States",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "CtABUndA7tU",
+    "views": 64490291,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "oPS-ayK43zI",
+    "title": "Galliyan Returns Lyrical: Ek Villain Returns | John,Disha,Arjun,Tara | Ankit, Manoj, Mohit, Ektaa K",
     "channel": "T-Series",
-    "videoTitle": "OFFO! (Lyrical) | 2 States | Arjun Kapoor, Alia Bhatt | Shankar Ehsaan Loy | Aditi S S, Amitabh B",
-    "viewsAtResolve": 3645498,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Title",
-    "film": "Gunday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "xcHf6asJFg0",
-    "channel": "YRF",
-    "videoTitle": "Gunday - Full Title Song | Gunday | Ranveer Singh | Arjun Kapoor | Sohail Sen",
-    "viewsAtResolve": 3380815,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chaar Botal Vodka 8K",
-    "film": "Ragini MMS 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "mQ41YEAdnr4",
+    "views": 53934038,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Sunny Sunny",
+  "film": "Yaariyan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "MXJCnccDLA0",
+  "channel": "T-Series",
+  "videoTitle": "\"Sunny Sunny Yaariyan\" Full Video Song (Film Version) |Divya Khosla Kumar|Himansh Kohli, Rakul Preet",
+  "viewsAtResolve": 576697908,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "UY60WDVMyR0",
+    "title": "Sunny Sunny Yaariyan | Kids Dance Video | Yo Yo Honey Singh | Riyansh Kumar Choreography",
+    "channel": "Gurucool Dance Studio",
+    "views": 112951822,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "62g9Mhe5tPQ",
+    "title": "\"Sunny Sunny Yaariyan\" Feat.Yo Yo Honey Singh Video Song | Divya Khosla Kumar | Himansh K, Rakul P",
     "channel": "T-Series",
-    "videoTitle": "Chaar Botal Vodka 8K Full Song | Yo Yo Honey Singh | Sunny Leone | Ragini MMS 2 | T-Series",
-    "viewsAtResolve": 2928063,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Wo Tujhe Like Karne Lagi Hai",
-    "film": "Yaariyan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "oCFD8OpAxUQ",
+    "views": 34541049,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "uSBEpXYwP7o",
+    "title": "\"Sunny Sunny Yaariyan\" Lyric Video | Ft.Yo Yo Honey Singh | Divya Khosla Kumar |Himansh K, Rakul P",
     "channel": "T-Series",
-    "videoTitle": "Wo Tujhe Like Karne Lagi Hai | Yaariyan |Movie Clip |Himansh Kohli,Rakul Preet S |Divya Khosla Kumar",
-    "viewsAtResolve": 2412083,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ranjha",
-    "film": "Queen",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "_y6-MihVSC8",
+    "views": 13955821,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "w7Bsb-0IVmg",
+    "title": "Yaariyan: Sunny Sunny - Trending Version (Lyrics) | Yo Yo Honey Singh | Neha K | Divya K | Himansh K",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Ranjha | Queen | Kangana Ranaut, Raj Kumar Rao | Rupesh Kumar Ram | T-Series",
-    "viewsAtResolve": 2396628,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Bol Beliya",
-    "film": "Kill Dil",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "XGzyuy4dyXk",
-    "channel": "YRF",
-    "videoTitle": "Bol Beliya Song | Kill Dil | Ranveer Singh | Parineeti Chopra | Govinda | Sunidhi | Siddharth",
-    "viewsAtResolve": 2344097,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "z721mCi7f2Q",
-        "title": "Lyrical: Bol Beliya Song with Lyrics | Kill Dil | Ranveer | Ali Zafar | Parineeti | Govinda | Gulzar",
-        "channel": "YRF",
-        "views": 589108,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Gangster Baby",
-    "film": "Action Jackson",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "kh2V9kJlimo",
+    "views": 5500039,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "w7Bsb-0IVmg",
+    "title": "Yaariyan: Sunny Sunny - Trending Version (Lyrics) | Yo Yo Honey Singh | Neha K | Divya K | Himansh K",
+    "channel": "T-Series",
+    "views": 5500039,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "0pvxhVRaIgk",
+    "title": "Sunny Sunny - Video Song | Yo Yo Honey Singh,Neha Kakkar |Yaariyan | Himansh Kohli,Rakul Preet Singh",
+    "channel": "T-Series Bollywood Classics",
+    "views": 4982044,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Samjhawan",
+  "film": "Humpty Sharma Ki Dulhania",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "H2f7MZaw3Yo",
+  "channel": "Sony Music India",
+  "videoTitle": "Arijit Singh, Shreya Ghoshal - Samjhawan - Lyric video | Alia B, Varun D | Humpty Sharma Ki Dulhania",
+  "viewsAtResolve": 497349156,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "wO5j3lv_9Fs",
+    "title": "Arijit Singh, Shreya Ghoshal - Samjhawan | Varun, Alia | Humpty Sharma Ki Dulhania",
+    "channel": "SonyMusicIndiaVEVO",
+    "views": 88132162,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6XGdeSKL6eE",
+    "title": "Samjhawan - Humpty Sharma Ki Dulhania | Varun Dhawan and Alia Bhatt - Arijit Singh, Shreya Ghoshal",
+    "channel": "Dharma Productions",
+    "views": 41573652,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "EY3Q5EgEaYM",
+    "title": "Samjhawan - Lyrical Song | Humpty Sharma Ki Dulhania | Alia, Varun | Arijit Singh, Shreya Ghoshal",
     "channel": "Sony Music India",
-    "videoTitle": "Gangster Baby (Video Song) | Action Jackson | Ajay Devgn, Manasvi Mamgai",
-    "viewsAtResolve": 2027005,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "L8MmAsmUuaE",
-        "title": "Gangster Baby (Lyrical Full Song) | Action Jackson | Ajay Devgn & Manasvi Mamgai",
-        "channel": "Sony Music India",
-        "views": 1243216,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "njF4xHZreB0",
-        "title": "Gangster Baby (Uncut Video Song) | Action Jackson | Ajay Devgn & Manasvi Mamgai",
-        "channel": "Sony Music India",
-        "views": 303707,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "IQqlp9MK2rg",
-        "title": "Gangster Baby Song Video | Action Jackson | Ajay Devgn, Manasvi Mamgai",
-        "channel": "Sony Music India",
-        "views": 38503,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "DGF3VIdfpbU",
-        "title": "Gangster Baby (Uncut Audio Song) | Action Jackson | Sonakshi Sinha & Manasvi Mamgai",
-        "channel": "Sony Music India",
-        "views": 18016,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "D Se Dance",
-    "film": "Humpty Sharma Ki Dulhania",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "_ovXzWhix8E",
+    "views": 18748689,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "EY3Q5EgEaYM",
+    "title": "Samjhawan - Lyrical Song | Humpty Sharma Ki Dulhania | Alia, Varun | Arijit Singh, Shreya Ghoshal",
     "channel": "Sony Music India",
-    "videoTitle": "D Se Dance 4K Music Video | Humpty Sharma Ki Dulhania |Varun Dhawan, Alia Bhatt | Sachin Jigar",
-    "viewsAtResolve": 1989254,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "OSf44kBS0Pw",
-        "title": "D Se Dance - Humpty Sharma Ki Dulhania | Alia Bhatt, Varun Dhawan",
-        "channel": "Sony Music India",
-        "views": 29826,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sweeta",
-    "film": "Kill Dil",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "FLWR8baTG-M",
-    "channel": "YRF",
-    "videoTitle": "Sweeta Song | Kill Dil | Ranveer Singh | Parineeti Chopra | Adnan Sami",
-    "viewsAtResolve": 1879264,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "yK-1lxhdnhQ",
-        "title": "Sweeta - Full Song | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Adnan Sami",
-        "channel": "YRF",
-        "views": 1026704,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "DkpEw579ofE",
-        "title": "Lyrical: Sweeta Song with Lyrics | Kill Dil | Ranveer Singh | Parineeti Chopra | Gulzar",
-        "channel": "YRF",
-        "views": 71267,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Baawra",
-    "film": "Kill Dil",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "pxaDJYJ57ck",
-    "channel": "YRF",
-    "videoTitle": "Baawra Full Song | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Shankar, Nihira, Gulzar",
-    "viewsAtResolve": 1687420,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Bhai Tu Mujhe Maa Ke Paas Le Chal",
-    "film": "Yaariyan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "EMZWpZVFZMc",
-    "channel": "T-Series",
-    "videoTitle": "Bhai Tu Mujhe Maa Ke Paas Le Chal |Yaariyan | Movie Clip | Himansh Kohli,Rakul P |Divya Khosla Kumar",
-    "viewsAtResolve": 1526331,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Devil",
-    "film": "Kick",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "QqlQQ98BNrA",
-    "channel": "T-Series",
-    "videoTitle": "KICK: Devil - Yaar Naa Miley 8K Full Video Song | Salman Khan | Yo Yo Honey Singh | Jasmine Sandlas",
-    "viewsAtResolve": 1349348,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chichora Piya",
-    "film": "Action Jackson",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "xZY_zA0JE2I",
+    "views": 18748689,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Ic2HO9bAJJM",
+    "title": "Samjhawan | Humpty Sharma Ki Dulhania | Varun, Alia| Arijit Singh | Shreya Ghoshal | 4K",
     "channel": "Sony Music India",
-    "videoTitle": "Chichora Piya (Official Full Song Video) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-    "viewsAtResolve": 1323523,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "Puj0kF9NLJc",
-        "title": "Chichora Piya Fulll Video Song | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-        "channel": "Sony Music India",
-        "views": 162298,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "JKzgxKArDA4",
-        "title": "Chichora Piya (Lyrical Full Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-        "channel": "Sony Music India",
-        "views": 147313,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "_iHNB2gj8U4",
-        "title": "Chichora Piya - Lyrical Video | Ajay Devgan, Sonakshi Sinha | Himesh Reshammiya | Action Jackson",
-        "channel": "Sony Music India",
-        "views": 102111,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "rLsfiOqzde8",
-        "title": "Chichora Piya (Uncut Audio Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
-        "channel": "Sony Music India",
-        "views": 11204,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Naina",
-    "film": "Khoobsurat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "kftFCL2bBbU",
-    "channel": "T-Series",
-    "videoTitle": "Naina Lyrical | KHOOBSURAT | Sonam Kapoor, Fawad Khan | Sona Mohapatra, Armaan Malik | Amaal Mallik",
-    "viewsAtResolve": 1305467,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "wiH4rQNT50k",
-        "title": "Naina | Khoobsurat | Sonam Kapoor, Fawad Khan | Sona Mohapatra, Armaan Malik | Amaal Mallik",
-        "channel": "T-Series",
-        "views": 122131,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Banjaara 8K",
-    "film": "Ek Villain",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "iqVn6C-g88A",
-    "channel": "T-Series",
-    "videoTitle": "Banjaara 8K Full Video Song | Ek Villain | Shraddha Kapoor, Siddharth Malhotra | Mithoon | T-Series",
-    "viewsAtResolve": 1216584,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Muskurane ki Wajah Tum Ho",
-    "film": "CityLights",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "4gNu8LsfYP8",
+    "views": 17140324,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Ic2HO9bAJJM",
+    "title": "Samjhawan | Humpty Sharma Ki Dulhania | Varun, Alia| Arijit Singh | Shreya Ghoshal | 4K",
     "channel": "Sony Music India",
-    "videoTitle": "Citylights - Muskurane ki Wajah Tum Ho Lyric Video | Arijit Singh | Rajkummar Rao",
-    "viewsAtResolve": 1185692,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "_Olt3tqwjuE",
-        "title": "Muskurane Ki Wajah Tum Ho|Citylights | Arijit Singh | Rajkummar Rao, Patralekha | Jeet Gannguli | 4K",
-        "channel": "Sony Music India",
-        "views": 265686,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hangover 8K",
-    "film": "Kick",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "UYZV_khzbmM",
-    "channel": "T-Series",
-    "videoTitle": "KICK: Hangover 8K Full Song | Salman Khan, Jacqueline Fernandez | Meet Bros Anjjan | Shreya Ghoshal",
-    "viewsAtResolve": 1142364,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "HdGcyrDqF4w",
-        "title": "KICK: Hangover- MBA Swag 8K Video Song | Salman Khan | Jacqueline Fernandez | Meet Bros Anjjan",
-        "channel": "T-Series",
-        "views": 187472,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Besharmi Ki Height 8K",
-    "film": "Main Tera Hero",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "83XIUM-WSUY",
-    "channel": "T-Series",
-    "videoTitle": "Besharmi Ki Height 8K Full Video Song | Main Tera Hero | Varun Dhawan, Ileana D'Cruz, Nargis Fakhri",
-    "viewsAtResolve": 957582,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Iski Uski",
-    "film": "2 States",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "D1ZMZoYz4Ds",
-    "channel": "T-Series",
-    "videoTitle": "Iski Uski (Lyrical) | 2 States | Arjun Kapoor, Alia Bhatt | Shankar Ehsaan Loy | Akriti K, Shahid M",
-    "viewsAtResolve": 936319,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "ajAygCpswks",
-        "title": "Iski Uski 8K Full Song | 2 States | Arjun Kapoor,Alia Bhatt | Shankar Ehsaan Loy | Akriti K,Shahid M",
-        "channel": "T-Series",
-        "views": 48833,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Daiyya Maiyya",
-    "film": "Kill Dil",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "pIgqU8ZjYPQ",
-    "channel": "YRF",
-    "videoTitle": "Daiyya Maiyya - Full Song | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Jaaved Jaaferi",
-    "viewsAtResolve": 860365,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Raat Bhar 8K",
-    "film": "Heropanti",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "U8GiwaR4zBU",
-    "channel": "T-Series",
-    "videoTitle": "Heropanti: Raat Bhar 8K Video Song | Tiger Shroff | Kriti Sanon | Arijit Singh | Shreya Ghoshal",
-    "viewsAtResolve": 859625,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Palat Tera Hero Idhar Hai 8K",
-    "film": "Main Tera Hero",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
+    "views": 17140324,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Palat - Tera Hero Idhar Hai",
+  "film": "Main Tera Hero",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "videoId": "9vkcYxbGdTE",
+  "year": 2014,
+  "channel": "T-Series",
+  "videoTitle": "Palat Tera Hero Idhar Hai (Full Video) Song Main Tera Hero | Arijit Singh | Varun Dhawan",
+  "viewsAtResolve": 342273544,
+  "source": "manual",
+  "alternatives": [
+   {
     "videoId": "Y8gYX3mrJN8",
+    "title": "Palat Tera Hero Idhar Hai 8K Full Video Song | Varun Dhawan | Main Tera Hero | Arijit Singh",
     "channel": "T-Series",
-    "videoTitle": "Palat Tera Hero Idhar Hai 8K Full Video Song | Varun Dhawan | Main Tera Hero | Arijit Singh",
-    "viewsAtResolve": 827671,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hate Story 2",
-    "film": "Hate Story 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "nYfgr3SJ1cw",
-    "channel": "T-Series",
-    "videoTitle": "HATE STORY 2 MOVIE CLIPS - Surveen Chawla's Innocent Behavior",
-    "viewsAtResolve": 787839,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "Pz5dz0jF4DA",
-        "title": "HATE STORY 2 MOVIE CLIPS  - Surveen Chawla Refuses to Sign Paper",
-        "channel": "T-Series",
-        "views": 729013,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Maa Ka Phone",
-    "film": "Khoobsurat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "wwzxR2fK-4U",
-    "channel": "T-Series",
-    "videoTitle": "Maa Ka Phone Lyrical | Khoobsurat | Sonam Kapoor, Fawad Khan | Priya Panchal | T-Series",
-    "viewsAtResolve": 766168,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Meherbaan 8K",
-    "film": "Bang Bang!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "_PrrHrhW4io",
-    "channel": "Zee Music Company",
-    "videoTitle": "Meherbaan 8K Video | Bang Bang | Hrithik Roshan, Katrina Kaif | Ash King, Shilpa Rao |Vishal-Shekhar",
-    "viewsAtResolve": 734512,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Maine Khud Ko 8K",
-    "film": "Ragini MMS 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "T4oZkOenaQ0",
-    "channel": "T-Series",
-    "videoTitle": "Maine Khud Ko 8K Video Song | Sunny Leone | Mustafa Zahid | Ragini MMS 2 | Pranay Rijia | Kumaar",
-    "viewsAtResolve": 680704,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "\"Preet\"",
-    "film": "Khoobsurat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "ZrQI4lF5Yz0",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: \"Preet\" Song | Khoobsurat | Jasleen Royal | Sonam Kapoor, Fawad Khan",
-    "viewsAtResolve": 677018,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Humdard",
-    "film": "Ek Villain",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "cf8eijMlRrU",
-    "channel": "T-Series",
-    "videoTitle": "Ek Villain: Humdard (Lyrics) Arijit Singh | Sidharth Malhotra | Shraddha Kapoor |Mithoon",
-    "viewsAtResolve": 642629,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Meet Bros Anjjan",
-    "film": "Singham Returns",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "CviFBYQlcio",
-    "channel": "T-Series",
-    "videoTitle": "Singham Returns Theme(Lyrical) | Meet Bros Anjjan feat. Mika Singh | Ajay Devgn, Kareena Kapoor",
-    "viewsAtResolve": 556754,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Looks of Bikram & Bala",
-    "film": "Gunday",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "oCt5Gy6nH-I",
+    "views": 827671,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tune Maari Entriyaan",
+  "film": "Gunday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "2I3NgxDAiqE",
+  "channel": "YRF",
+  "videoTitle": "Tune Maari Entriyaan | Full Song | Gunday | Priyanka Chopra, Ranveer Singh, Arjun Kapoor, Sohail Sen",
+  "viewsAtResolve": 320470907,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "-8SlOkUAW-4",
+    "title": "Tune Maari Entriyaan Song | Gunday | Priyanka Chopra, Ranveer Singh, Arjun, Sohail Sen, Irshad Kamil",
     "channel": "YRF",
-    "videoTitle": "Looks of Bikram & Bala | Gunday | Ranveer Singh | Arjun Kapoor",
-    "viewsAtResolve": 556342,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hai Yehi Zindagi 8K",
-    "film": "Kick",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "K0YhzjCAbu0",
-    "channel": "T-Series",
-    "videoTitle": "KICK: Hai Yehi Zindagi 8K Video Song | Salman Khan | Mohd. Irfan | Meet Bros Anjjan",
-    "viewsAtResolve": 523349,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "4nNHwK1FQSI",
-        "title": "Kick: Hai Yehi Zindagi (Lyrical Video) | Salman Khan | Meet Bros Anjjan | Mohammed Irfan | Kumaar",
-        "channel": "T-Series",
-        "views": 183694,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Engine Ki Seeti",
-    "film": "Khoobsurat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "82XUOIg0nbI",
-    "channel": "T-Series",
-    "videoTitle": "Engine Ki Seeti Lyrical | Khoobsurat | Sonam Kapoor, Fawad Khan | Sunidhi Chauhan, Resmi Sateesh",
-    "viewsAtResolve": 499575,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "XguoiNri7iw",
-        "title": "Engine Ki Seeti 8K Video | Khoobsurat | Sonam Kapoor, Fawad Khan | Sunidhi Chauhan, Resmi Sateesh",
-        "channel": "T-Series",
-        "views": 74944,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "All Time",
-    "film": "Bang Bang!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "OwQewZsWYpQ",
+    "views": 101745427,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "CxH5ooKSk7Y",
+    "title": "Lyrical: Tune Maari Entriyaan Song with Lyrics | Gunday | Ranveer | Arjun Kapoor | Irshad Kamil",
+    "channel": "YRF",
+    "views": 1618888,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Bang Bang",
+  "film": "Bang Bang!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "jZyAB2KFDls",
+  "channel": "Zee Music Company",
+  "videoTitle": "Bang Bang Title Track Full Video | BANG BANG|Hrithik Roshan Katrina Kaif |Vishal Shekhar,Benny,Neeti",
+  "viewsAtResolve": 295333779,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "9aKMtGSY-Jc",
+    "title": "Bang Bang The Song - Full Audio | Hrithik Roshan & Katrina Kaif | Vishal-Shekhar",
     "channel": "Zee Music Company",
-    "videoTitle": "Hrithik Roshan - All Time Hits | Jugraafiya, Kaho Naa Pyaar Hai, Bang Bang, Ek Pal Ka Jeena & More",
-    "viewsAtResolve": 370785,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Teri Galliyan",
-    "film": "Ek Villain",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "Q7tImMf3t04",
-    "channel": "T-Series",
-    "videoTitle": "Teri Galliyan | Ek Villain | Ankit Tiwari | Sidharth Malhotra | Shraddha Kapoor",
-    "viewsAtResolve": 359169,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Lori of Death",
-    "film": "Ragini MMS 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "Exppryo9SdA",
-    "channel": "T-Series",
-    "videoTitle": "Ragini MMS 2: Lori of Death (Lyrics) | Sunny Leone | Arpita Chakraborty,Chirrantan Bhatt,Manoj Yadav",
-    "viewsAtResolve": 350256,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "\"Baal Khade\"",
-    "film": "Khoobsurat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "cd7sf4uI3aE",
-    "channel": "T-Series",
-    "videoTitle": "\"Baal Khade\" Lyrical Video | Khoobsurat | Sonam Kapoor, Fawad Khan, Sunidhi Chauhan",
-    "viewsAtResolve": 333549,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "En Kaiyil",
-    "film": "Bang Bang!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "5_lPYZVpPb8",
+    "views": 1342667,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "E4F6semAeao",
+    "title": "Bang Bang Musical Moments | Hrithik Roshan & Katrina Kaif | Vishal-Shekhar | Siddharth Anand",
     "channel": "Zee Music Company",
-    "videoTitle": "En Kaiyil (Tu Meri - Tamil Version) | Benny Dayal | Bang Bang | Hrithik Roshan & Katrina",
-    "viewsAtResolve": 309518,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sawan Aaya Hai 8K",
-    "film": "Creature 3D",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "UPxKI6pgyBQ",
-    "channel": "T-Series",
-    "videoTitle": "Sawan Aaya Hai 8K Video Song | Arijit Singh | Bipasha Basu | Imran Abbas Naqvi | Creature 3D",
-    "viewsAtResolve": 300024,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tere Naina Maar Hi Daalenge 8K",
-    "film": "Jai Ho",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "s2wfMI2Go4I",
-    "channel": "T-Series",
-    "videoTitle": "Tere Naina Maar Hi Daalenge 8K Full Song | Salman Khan | Daisy Shah | Jai Ho | Shaan, Shreya Ghoshal",
-    "viewsAtResolve": 275039,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Humdard 8K",
-    "film": "Ek Villain",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "jESCI7f8To0",
-    "channel": "T-Series",
-    "videoTitle": "Ek Villain: Humdard 8K Full Song | Arijit Singh | Sidharth Malhotra | Shraddha Kapoor |Mithoon",
-    "viewsAtResolve": 259345,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Galliyan 💘✨",
-    "film": "Ek Villain",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "2kamRjlLUhQ",
-    "channel": "T-Series",
-    "videoTitle": "Ek Villain: Galliyan 💘✨| Shraddha Kapoor | Sidharth Malhotra | Ankit Tiwari",
-    "viewsAtResolve": 257746,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tere Binaa 8K",
-    "film": "Heropanti",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "yFFTi3CqnII",
-    "channel": "T-Series",
-    "videoTitle": "Heropanti: Tere Binaa 8K Video Song | Tiger Shroff | Kriti Sanon | Mustafa Zahid",
-    "viewsAtResolve": 244558,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chaar Kadam",
-    "film": "PK",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "vjDzDCc65dM",
-    "channel": "T-Series",
-    "videoTitle": "Chaar Kadam - Trending Version (Lyrics) | PK | Sushant Singh Rajput | Anushka Sharma | Shaan, Shreya",
-    "viewsAtResolve": 216214,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tu Hi Tu",
-    "film": "Kick",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "C4DVCa6jMZA",
-    "channel": "T-Series",
-    "videoTitle": "Kick: Tu Hi Tu (Lyrical Video) | Salman Khan | Jacqueline Fernandez | Himesh Reshammiya | Mayur Puri",
-    "viewsAtResolve": 208995,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Shanivaar Raati 8K",
-    "film": "Main Tera Hero",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
+    "views": 260296,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Shanivaar Raati",
+  "film": "Main Tera Hero",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "videoId": "Ee_9J9lGgS0",
+  "year": 2014,
+  "channel": "T-Series",
+  "videoTitle": "Main Tera Hero | Shanivaar Raati | Full Video Song | Arijit Singh | Varun Dhawan",
+  "viewsAtResolve": 284864909,
+  "source": "manual",
+  "alternatives": [
+   {
     "videoId": "XAgH2tSNQrw",
+    "title": "Shanivaar Raati Song 8K Full Song | Main Tera Hero | Arijit Singh | Varun Dhawan, Ileana, Nargis",
     "channel": "T-Series",
-    "videoTitle": "Shanivaar Raati Song 8K Full Song | Main Tera Hero | Arijit Singh | Varun Dhawan, Ileana, Nargis",
-    "viewsAtResolve": 190120,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hungama Ho Gaya",
-    "film": "Queen",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "wiEhWLVsAuU",
+    "views": 190120,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Aaj Phir",
+  "film": "Hate Story 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "LWna8JKjfiQ",
+  "channel": "T-Series",
+  "videoTitle": "Aaj Phir Full Video Song | Hate Story 2 | Arijit Singh | Jay Bhanushali | Surveen Chawla",
+  "viewsAtResolve": 276491339,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "RalvLaiSZa0",
+    "title": "Aaj Phir Video Song | Hate Story 2 | Arijit Singh | Jay Bhanushali | Surveen Chawla",
+    "channel": "T-Series",
+    "views": 202099235,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "HDiOdc1TXJw",
+    "title": "Hate Story 2 : Aaj Phir Tumpe Gujarati Version | Aman Trikha | Jay Bhanushali, Surveen Chawla",
+    "channel": "T-Series Regional",
+    "views": 19026524,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "43-iAj5PMNo",
+    "title": "Lyrical: Aaj Phir Full Song with Lyrics | Hate Story 2 | Arijit Singh",
+    "channel": "T-Series",
+    "views": 16626473,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "NEixXJDemOc",
+    "title": "Aaj Phir Full Audio Song | Hate Story 2 | Arijit Singh",
+    "channel": "T-Series",
+    "views": 7140954,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "881WAM4PQ9A",
+    "title": "Aaj Phir Tum Pe Pyar Aaya l Hate Story 2 l Arijit Singh l Hindi Romantic Song",
+    "channel": "Audio Jukebox",
+    "views": 1539562,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "mMchMNCS0as",
+    "title": "Aaj Phir Video Song | Hate Story 2 | Arijit Singh | Jay Bhanushali | Surveen Chawla",
+    "channel": "HD BaBa G Gaming",
+    "views": 615798,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tu Meri",
+  "film": "Bang Bang!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "YAOIbHBEvi0",
+  "channel": "Zee Music Company",
+  "videoTitle": "Tu Meri Full Video | BANG BANG! | Hrithik Roshan & Katrina Kaif | Vishal Shekhar | Dance Party Song",
+  "viewsAtResolve": 268271231,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "5Uls9v1nnss",
+    "title": "Bang Bang - Tu Meri feat Hrithik Roshan & Katrina Kaif | Vishal Shekhar | HD",
+    "channel": "Zee Music Company",
+    "views": 24170379,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "WDGRIn8Avao",
+    "title": "Tu Meri | BANG BANG! | Hrithik Roshan & Katrina Kaif | Vishal Shekhar | Dance Party Song | Lyrical",
+    "channel": "Zee Music Company",
+    "views": 9201052,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "VThLsNIk9WQ",
+    "title": "Tu Meri - Lyrical Video - Bang Bang | Hrithik Roshan & Katrina Kaif | Vishal Shekhar | HD",
+    "channel": "Zee Music Company",
+    "views": 1154591,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "VyHO5zCjA5g",
+    "title": "Tu Meri - 8K Video | Hrithik Roshan & Katrina Kaif | BANG BANG! | Vishal Shekhar | Romantic Song",
+    "channel": "Zee Music Company",
+    "views": 231508,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Hangover",
+  "film": "Kick",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "1gqBb4Y7LJA",
+  "channel": "T-Series",
+  "videoTitle": "Hangover Full Video Song | Kick | Salman Khan, Jacqueline Fernandez | Meet Bros Anjjan",
+  "viewsAtResolve": 259136373,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "O-I1VniQcvA",
+    "title": "Hangover Full Song with LYRICS | Kick | Salman Khan, Jacqueline Fernandez | Meet Bros Anjjan",
+    "channel": "T-Series",
+    "views": 58637511,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "SuZJan9EnDg",
+    "title": "KICK: Hangover Video Song | Salman Khan, Jacqueline Fernandez | Meet Bros Anjjan",
+    "channel": "T-Series",
+    "views": 12047621,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "tL6zeA-tIxQ",
+    "title": "KICK: Hangover Full Audio Song | Salman Khan | Meet Bros Anjjan | Shreya Ghoshal",
+    "channel": "T-Series",
+    "views": 8549241,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6ppPwxR3N70",
+    "title": "Hangover (Lyrics) - Salman Khan, Meet Bros, Shreya Ghoshal |Kick|",
+    "channel": "D-Muze India",
+    "views": 3619131,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "UYZV_khzbmM",
+    "title": "KICK: Hangover 8K Full Song | Salman Khan, Jacqueline Fernandez | Meet Bros Anjjan | Shreya Ghoshal",
+    "channel": "T-Series",
+    "views": 1142364,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "UYZV_khzbmM",
+    "title": "KICK: Hangover 8K Full Song | Salman Khan, Jacqueline Fernandez | Meet Bros Anjjan | Shreya Ghoshal",
+    "channel": "T-Series",
+    "views": 1142364,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Yaar Naa Miley",
+  "film": "Kick",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "iMmKHLFZn10",
+  "channel": "T-Series",
+  "videoTitle": "Devil-Yaar Naa Miley FULL VIDEO SONG | Salman Khan | Yo Yo Honey Singh | Kick",
+  "viewsAtResolve": 235254462,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "Zti5s48tc7k",
+    "title": "Official: Devil-Yaar Naa Miley | Salman Khan | Yo Yo Honey Singh | Kick",
+    "channel": "T-Series",
+    "views": 92479333,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "KEB5SMkmS_g",
+    "title": "Devil \"Yaar Naa Miley\" Song with LYRICS | Salman Khan | Yo Yo Honey Singh | Kick",
+    "channel": "T-Series",
+    "views": 63748713,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "RKvEtL4etmA",
+    "title": "Exclusive: Yaar Na Miley | Kick | Jacqueline Fernandez | Salman Khan",
+    "channel": "T-Series",
+    "views": 21880767,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "XDCuS2mvaW8",
+    "title": "\"Devil Song\" Yaar Naa Miley Full Audio | Kick | Salman Khan | Yo Yo Honey Singh",
+    "channel": "T-Series",
+    "views": 1450496,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "QqlQQ98BNrA",
+    "title": "KICK: Devil - Yaar Naa Miley 8K Full Video Song | Salman Khan | Yo Yo Honey Singh | Jasmine Sandlas",
+    "channel": "T-Series",
+    "views": 1349348,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "QqlQQ98BNrA",
+    "title": "KICK: Devil - Yaar Naa Miley 8K Full Video Song | Salman Khan | Yo Yo Honey Singh | Jasmine Sandlas",
+    "channel": "T-Series",
+    "views": 1349348,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Saturday Saturday",
+  "film": "Humpty Sharma Ki Dulhania",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "rW9_-dVCmrM",
+  "channel": "Sony Music India",
+  "videoTitle": "Saturday Saturday | Humpty Sharma Ki Dulhania | Varun Dhawan, Alia Bhatt |Badshah, Akriti Kakkar| 4K",
+  "viewsAtResolve": 194625949,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Saaiyaan",
+  "film": "Gunday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "FvVXaDOuaV0",
+  "channel": "YRF",
+  "videoTitle": "Saaiyaan Full Song | Gunday | Arjun Kapoor, Priyanka Chopra, Shahid Mallya, Sohail Sen, Irshad Kamil",
+  "viewsAtResolve": 193673031,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "MYR4ZwzXaoM",
+    "title": "Lyrical: Saaiyaan Song with Lyrics | Gunday | Arjun Kapoor | Priyanka Chopra | Irshad Kamil",
+    "channel": "YRF",
+    "views": 7750971,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "5HFCzd-8zX0",
+    "title": "Saaiyaan - Full Song Audio | Gunday | Arjun Kapoor, Priyanka Chopra | Shahid Mallya | Sohail Sen",
+    "channel": "YRF",
+    "views": 4195281,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "zsEJ0lAZOgc",
+    "title": "Saaiyaan Song | Gunday | Arjun Kapoor | Priyanka Chopra | Shahid Mallya | Sohail Sen | Irshad Kamil",
+    "channel": "YRF",
+    "views": 1769084,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Dhoom Dhaam",
+  "film": "Action Jackson",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "wJWwPJj9gIw",
+  "channel": "Sony Music India",
+  "videoTitle": "Dhoom Dhaam - Lyrical Song | Action Jackson | Ajay Devgn | Yami Gautam | Ankit Tiwari, Palak Muchhal",
+  "viewsAtResolve": 187813998,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "F-MhHpT5vWw",
+    "title": "Dhoom Dhaam - Video Song | Action Jackson | Ajay Devgn & Yami Gautam | Himesh Reshammiya",
+    "channel": "Sony Music India",
+    "views": 25159180,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "FCApGDYkRe8",
+    "title": "Dhoom Dhaam - Lyrical Video | Ajay Devgn, Yami Gautam | Ankit Tiwari, Palak Muchhal | Action Jackson",
+    "channel": "Sony Music India",
+    "views": 6688044,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "kC6IOrntrpo",
+    "title": "Dhoom Dhaam (Lyrical Full Song) | Action Jackson | Ajay Devgn & Yami Gautam",
+    "channel": "Sony Music India",
+    "views": 1784524,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "X6s3iqDkX4I",
+    "title": "Dhoom Dhaam (Uncut Audio Song) | Action Jackson | Ajay Devgn & Yami Gautam",
+    "channel": "Sony Music India",
+    "views": 16285,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Mast Magan",
+  "film": "2 States",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "fXRvluHnjxE",
+  "channel": "T-Series",
+  "videoTitle": "Mast Magan Full Song with Lyrics | 2 States | Arijit Singh | Arjun Kapoor, Alia Bhatt",
+  "viewsAtResolve": 178734612,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "xitd9mEZIHk",
+    "title": "Mast Magan FULL Video Song | 2 States | Arijit Singh | Arjun Kapoor, Alia Bhatt",
+    "channel": "T-Series",
+    "views": 120994670,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "n0L6uHhzWIw",
+    "title": "Mast Magan | 2 States (2014) | Full Song Story HD | Arijit Singh & Chinmayi Sripada",
+    "channel": "Yuvika Mathur",
+    "views": 73639919,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "tmWL-JxUGZc",
+    "title": "Mast Magan 2 States Full Song by Arijit Singh (Audio) | Arjun Kapoor, Alia Bhatt",
+    "channel": "T-Series",
+    "views": 19916346,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "bYy_bjsy8Y0",
+    "title": "Mast Magan Lyrics | Arijit Singh | 2 States | Arjun Kapoor, Alia Bhatt |",
+    "channel": "Superhit Music",
+    "views": 13657416,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Cz7TfFrFojU",
+    "title": "Mast Magan lyrics  | 2 States | ArijitSingh | Arjun Kapoor, Alia Bhatt",
+    "channel": "lyrics",
+    "views": 9165596,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "1BLF5dXRzlA",
+    "title": "2 States: Mast Magan (Full Song) Lyrics | Arijit Singh |Alia Bhatt, Arjun Kapoor |Shankar Ehsaan Loy",
+    "channel": "T-Series",
+    "views": 6181180,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Uff",
+  "film": "Bang Bang!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "K8KAbu45-kE",
+  "channel": "Zee Music Company",
+  "videoTitle": "UFF Full Video | BANG BANG! | Hrithik Roshan & Katrina Kaif | HD",
+  "viewsAtResolve": 145297646,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "yvcSsQ6rxgA",
+    "title": "UFF | Bang Bang | Hrithik Roshan & Katrina Kaif | HD",
+    "channel": "Zee Music Company",
+    "views": 23216297,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "RxShhriQBf4",
+    "title": "UFF FULL AUDIO | Bang Bang! | Hrithik Roshan & Katrina Kaif | Harshdeep Kaur & Benny Dayal",
+    "channel": "Zee Music Company",
+    "views": 2292810,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "rzLLwIANi-I",
+    "title": "UFF Lyrical Video | BANG BANG! | Hrithik Roshan & Katrina Kaif",
+    "channel": "Zee Music Company",
+    "views": 959784,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "rqrx4gviGaw",
+    "title": "UFF - 8K Video | Bang Bang | Hrithik Roshan & Katrina Kaif | Harshdeep, Benny Dayal | Vishal-Shekhar",
+    "channel": "Zee Music Company",
+    "views": 583846,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "HvsA-N7o2jc",
+    "title": "UFF | Bang Bang | Hrithik Roshan & Katrina Kaif | Harshdeep K, Benny Dayal | Vishal-Shekhar |Lyrical",
+    "channel": "Zee Music Company",
+    "views": 204797,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Awari",
+  "film": "Ek Villain",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "-S1IhJ_DHjw",
+  "channel": "T-Series",
+  "videoTitle": "LYRICAL: Awari Song | Ek Villain | Sidharth Malhotra | Shraddha Kapoor",
+  "viewsAtResolve": 125927021,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "b5WdL51te0A",
+    "title": "Awari Full Video Song | Ek Villain | Sidharth Malhotra | Shraddha Kapoor",
+    "channel": "T-Series",
+    "views": 81428571,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "SkzjBUvRTQk",
+    "title": "Awari Full Audio Song | Ek Villain | Sidharth Malhotra | Shraddha Kapoor",
+    "channel": "T-Series",
+    "views": 17488300,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "AzU7_eCxv9U",
+    "title": "Awari Video Song | Ek Villain | Sidharth Malhotra | Shraddha Kapoor",
+    "channel": "T-Series",
+    "views": 5716382,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "SwoD4XxkW0o",
+    "title": "Awari -Lyrical| Ek Villain| Sidharth Malhotra|Shraddha |Adnan|Momina|PrachiDesai |Riteish Deshmukh ",
+    "channel": "Lyrical ",
+    "views": 2198840,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6PfCzo9Oobg",
+    "title": "Awari ek villain original song by Soch band",
+    "channel": "Yo G",
+    "views": 1023507,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "efELTyOZSpI",
+    "title": "Awari ( From-Ek Villain )- Adnan Dhool, Momina Mustehsan | Shraddha Kapoor, Sidharth Malhotra |",
+    "channel": "A I O",
+    "views": 788164,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Meherbaan",
+  "film": "Bang Bang!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "_JND3HuOmDM",
+  "channel": "Zee Music Company",
+  "videoTitle": "Meherbaan Full Video | BANG BANG! | feat Hrithik Roshan & Katrina Kaif | Vishal Shekhar",
+  "viewsAtResolve": 115523475,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "BHPaDY735GU",
+    "title": "Bang Bang - Meherbaan | feat Hrithik Roshan & Katrina Kaif | Vishal Shekhar | HD",
+    "channel": "Zee Music Company",
+    "views": 12684129,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "cSALq5b2Qhg",
+    "title": "Meherbaan | Bang Bang | Hrithik Roshan, Katrina Kaif | Ash King, Shilpa Rao |Vishal-Shekhar |Lyrical",
+    "channel": "Zee Music Company",
+    "views": 133179,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Whistle Baja",
+  "film": "Heropanti",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "H880uwEm9Dg",
+  "channel": "Saregama Music",
+  "videoTitle": "Whistle Baja | Heropanti | Lyrical Video | Tiger Shroff | Kriti Sanon | Raftaar | Manj | Nindy Kaur",
+  "viewsAtResolve": 115358637,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "zQcDB1iCpWw",
+    "title": "Whistle Baja | Heropanti | Tiger Shroff | Kriti Sanon I Official Music Video | Sajid Nadiadwala",
     "channel": "Saregama Music",
-    "videoTitle": "Hungama Ho Gaya - Lyrical | Queen | Kangana Ranaut | Asha Bhosle | Arijit Singh | Amit Trivedi",
-    "viewsAtResolve": 145288,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hullaare",
-    "film": "2 States",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "Ai2t331I1G0",
+    "views": 46966283,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "CqCd7S6jg5w",
+    "title": "Whistle Baja Lyrical | Heropanti |Tiger Shroff | Kriti Sanon | Manj Musik | Raftaar",
+    "channel": "Saregama Music",
+    "views": 223960,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Sajde",
+  "film": "Kill Dil",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "P4fzOSVy6-o",
+  "channel": "YRF",
+  "videoTitle": "Sajde | Full Song | Kill Dil | Ranveer, Parineeti, Arijit Singh, Nihira | Shankar-Ehsaan-Loy, Gulzar",
+  "viewsAtResolve": 112787333,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "fj2hNnuZgpA",
+    "title": "Lyrical: Sajde Song with Lyrics | Kill Dil | Ranveer Singh, Parineeti | Shankar-Ehsaan-Loy, Gulzar",
+    "channel": "YRF",
+    "views": 19230818,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Yt1Uglgv5cY",
+    "title": "Sajde Song | Kill Dil | Ranveer Singh, Parineeti | Arijit Singh, Nihira | Shankar-Ehsaan-Loy, Gulzar",
+    "channel": "YRF",
+    "views": 13964341,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Abhi Toh Party Shuru Hui Hai",
+  "film": "Khoobsurat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "mPMcSc5bvkc",
+  "channel": "T-Series",
+  "videoTitle": "Abhi Toh Party Shuru Hui Hai 8K Video: Badshah | Sonam Kapoor | Aastha | Khoobsurat | Dance Song",
+  "viewsAtResolve": 109031192,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "9d1y8UR9G2Q",
+    "title": "'Abhi Toh Party Shuru Hui Hai' Lyrical | Khoobsurat | Badshah | Aastha | Sonam Kapoor",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Hullaare | 2 States | Arjun Kapoor | Alia Bhatt | Shankar Mahadevan",
-    "viewsAtResolve": 108886,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Love is a Waste of Time 8K",
-    "film": "PK",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2014,
-    "videoId": "Lb7IHbU5s2w",
+    "views": 3458987,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Asalaam-e-Ishqum",
+  "film": "Gunday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "BGU3FkUGH0M",
+  "channel": "YRF",
+  "videoTitle": "Asalaam-e-Ishqum Song | Gunday | Ranveer Singh, Arjun Kapoor, Priyanka | Neha Bhasin, Bappi Lahiri",
+  "viewsAtResolve": 106142367,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "51c40TNRYMo",
+    "title": "Lyrical: Asalaam-e-Ishqum Full Song with Lyrics | Gunday |Priyanka Chopra |Neha Bhasin, Bappi Lahiri",
+    "channel": "YRF",
+    "views": 34206576,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "qHMBkwKt2-4",
+    "title": "Asalaam-e-Ishqum Song | Gunday | Ranveer | Arjun Kapoor | Priyanka | Neha Bhasin | Bappi Lahiri",
+    "channel": "YRF",
+    "views": 3716590,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Naina Ashq Na Ho",
+  "film": "Holiday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "yLI2k4Ffc8M",
+  "channel": "Zee Music Company",
+  "videoTitle": "Naina Ashq Na Ho - Arijit Singh | Akshay Kumar & Sonakshi Sinha | Holiday | Pritam",
+  "viewsAtResolve": 84626291,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "hWJxJhsVWio",
+    "title": "Ashq Na Ho - Arijit Singh | Akshay Kumar, Sonakshi Sinha | Holiday | Full Video",
+    "channel": "Zee Music Company",
+    "views": 32347491,
+    "embeddable": true,
+    "fetchedAt": "2026-12-09"
+   },
+   {
+    "videoId": "6UD1DFktKQ8",
+    "title": "Ashq Na Ho - Lyrical | Arijit Singh | Akshay Kumar, Sonakshi Sinha | Holiday | Pritam",
+    "channel": "Zee Music Company",
+    "views": 1912528,
+    "embeddable": true,
+    "fetchedAt": "2026-12-09"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Jashn-e-Ishqa",
+  "film": "Gunday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "kQBtlb9gl5s",
+  "channel": "YRF",
+  "videoTitle": "Jashn-e-Ishqa | Full Song | Gunday | Ranveer | Arjun Kapoor | Priyanka | Javed Ali | Shadab Faridi",
+  "viewsAtResolve": 79891209,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "azllGBkJqBo",
+    "title": "Jashn-e-Ishqa | Full Song Audio | Gunday | Ranveer Singh, Arjun Kapoor | Javed Ali, Shadab Faridi",
+    "channel": "YRF",
+    "views": 8116903,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "hglPiiRvUj0",
+    "title": "Jashn-e-Ishqa Song | Gunday | Ranveer Singh | Arjun Kapoor | Javed Ali, Shadab Faridi | Sohail Sen",
+    "channel": "YRF",
+    "views": 3983633,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "dMstWyEJ_1A",
+    "title": "Lyrical: Jashn-e-Ishqa Song with Lyrics | Gunday | Ranveer Singh | Arjun Kapoor | Irshad Kamil",
+    "channel": "YRF",
+    "views": 1164028,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Aaj dil Shaayraana",
+  "film": "Holiday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "6HUYAfCB728",
+  "channel": "Zee Music Company",
+  "videoTitle": "Aaj dil Shaayraana - Arijit Singh | Holiday | Akshay Kumar & Sonakshi Sinha | Pritam | Irshad K",
+  "viewsAtResolve": 72783872,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "IBEDvIlpB7k",
+    "title": "Aaj Dil Shaayraana - 8K Video | Arijit Singh | Akshay Kumar & Sonakshi Sinha | Pritam | Holiday",
+    "channel": "Zee Music Company",
+    "views": 317719,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Arijit Singh",
+  "film": "CityLights",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "2ltGXfmI6mk",
+  "channel": "Sony Music India",
+  "videoTitle": "Arijit Singh | Muskurane Ki Wajah Tum Ho (Lyrical Video) Rajkummar Rao | Jeet Gannguli | CityLights",
+  "viewsAtResolve": 71873742,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "37d5PYAKfr8",
+    "title": "Arijit Singh | Ek Charraiya (Audio Lyrical) Rajkummar Rao | Patralekha | Jeet Gannguli | Citylights",
+    "channel": "Sony Music India",
+    "views": 29060,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": false,
+  "note": "Not a song upload / unclear title."
+ },
+ {
+  "title": "Tu Hi Toh Hai",
+  "film": "Holiday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "1JLWzJxG2Ac",
+  "channel": "Zee Music Company",
+  "videoTitle": "Tu Hi Toh Hai | Akshay Kumar & Sonakshi Sinha | Holiday | Pritam | Benny Dayal",
+  "viewsAtResolve": 58548182,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "VR6ve6am6OU",
+    "title": "Tu Hi Toh Hai - Lyric Video | Holiday | Akshay Kumar , Sonakshi Sinha | Pritam , Benny Dayal",
+    "channel": "Zee Music Company",
+    "views": 1300891,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "g-30VEqfIQQ",
+    "title": "Tu Hi Toh Hai - Full Audio Song | Holiday | Akshay Kumar & Sonakshi Sinha | Pritam | Benny Dayal",
+    "channel": "Zee Music Company",
+    "views": 233411,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tharki Chokro",
+  "film": "PK",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "filmAliases": [
+   "P.K."
+  ],
+  "year": 2014,
+  "videoId": "nd4wsdUMorY",
+  "channel": "T-Series",
+  "videoTitle": "'Tharki Chokro' FULL VIDEO Song | PK | Aamir Khan, Sanjay Dutt | T-Series",
+  "viewsAtResolve": 57311837,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "NkJHEj0oPV0",
+    "title": "Exclusive: 'Tharki Chokro' Video Song | PK | Aamir Khan, Sanjay Dutt | T-Series",
     "channel": "T-Series",
-    "videoTitle": "PK: Love is a Waste of Time 8K Full Song | Aamir Khan | Anushka Sharma | Sonu Nigam | Shreya Ghoshal",
-    "viewsAtResolve": 101197,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  }
+    "views": 4103216,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "wHlGTYGATHE",
+    "title": "Guess who’s back, back again!! || Tharki Chokro from PK",
+    "channel": "Ananya Sharma",
+    "views": 2577556,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "ZpzxWLazd08",
+    "title": "Exclusive: 'Tharki Chokro' Full Song with LYRICS | PK | Aamir Khan, Sanjay Dutt | T-Series",
+    "channel": "T-Series",
+    "views": 1646185,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "nwwuMb3r2BE",
+    "title": "Tharki Chokro I Swaroop Khan I PK",
+    "channel": "All Time Movies",
+    "views": 1524744,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "MlGWe9onA9M",
+    "title": "OFFICIAL: 'Tharki Chokro' FULL AUDIO Song | PK | Aamir Khan, Sanjay Dutt | T-Series",
+    "channel": "T-Series",
+    "views": 670569,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "fnL2zaUHuDo",
+    "title": "PK in Weeding Function | Tharki Chokro Aayo Re | Aayo Re Maro Rangeelo Mehmaan Song",
+    "channel": "Jaha Jau Video Banau",
+    "views": 339266,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Love Is A Waste Of Time",
+  "film": "PK",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "filmAliases": [
+   "P.K."
+  ],
+  "year": 2014,
+  "videoId": "jAmzBv3oq8M",
+  "channel": "T-Series",
+  "videoTitle": "'Love is a Waste of Time' FULL VIDEO SONG | PK | Aamir Khan | Anushka Sharma | T-series",
+  "viewsAtResolve": 52649032,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "KNZ4oPIlZ9M",
+    "title": "Exclusive: 'Love is a Waste of Time' VIDEO SONG | PK | Aamir Khan | Anushka Sharma | T-series",
+    "channel": "T-Series",
+    "views": 5145299,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "xfjP63fasj8",
+    "title": "Love is a Waste of Time FULL VIDEO SONG | PK 2014",
+    "channel": "videos ondemand",
+    "views": 3904324,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "cCaQZP2FsAc",
+    "title": "'Love is a Waste of Time' Full Song with LYRICS | PK | Aamir Khan | Anushka Sharma | T-series",
+    "channel": "T-Series",
+    "views": 1851953,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "hVj1IRqnwTU",
+    "title": "'Love is a Waste of Time' FULL AUDIO Song | PK | Aamir Khan | Anushka Sharma | T-series",
+    "channel": "T-Series",
+    "views": 1214770,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "pSXw--ni58w",
+    "title": "Love Is A Waste Of Time (Lyrics) - Sonu Nigam & Shreya Ghoshal | PK |",
+    "channel": "D-Muze India",
+    "views": 382113,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "L0hGYUfVhvg",
+    "title": "Pyar Vyar Waste Of Time | Love Is Waste Of Time | PK | Amir Khan, Anushka Sharma #loveiswasteoftime",
+    "channel": "Lyrical_omkar18",
+    "views": 259696,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Locha",
+  "film": "2 States",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "9tYngcASnTA",
+  "channel": "T-Series",
+  "videoTitle": "Locha - E - Ulfat (Lyrical) | 2 States | Arjun Kapoor, Alia Bhatt | Shankar Ehsaan Loy | Benny Dayal",
+  "viewsAtResolve": 35314037,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "oCmtBKoU8GI",
+    "title": "2 States: Locha - E - Ulfat 8K Full Song | Arjun Kapoor,Alia Bhatt | Shankar Ehsaan Loy,Benny Dayal",
+    "channel": "T-Series",
+    "views": 137999,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Blame The Night",
+  "film": "Holiday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "E45hHSWOtqk",
+  "channel": "Zee Music Company",
+  "videoTitle": "Blame The Night - Arijit Singh | Holiday | Akshay Kumar, Sonakshi Sinha | Aditi Singh Sharma",
+  "viewsAtResolve": 34297272,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "ujb83SbQ-sA",
+    "title": "Blame The Night - Lyrical | Holiday | Akshay Kumar, Sonakshi | Pritam & Arijit Singh",
+    "channel": "Zee Music Company",
+    "views": 1588468,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-TRGXYL5tDE",
+    "title": "Blame The Night - Full Audio | Arijit Singh | Akshay Kumar, Sonakshi | Pritam | Holiday",
+    "channel": "Zee Music Company",
+    "views": 393312,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Keeda",
+  "film": "Action Jackson",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "YYDf_E9oBsA",
+  "channel": "Sony Music India",
+  "videoTitle": "Keeda - Full Video Song | Action Jackson | Ajay Devgn & Sonakshi Sinha | Himesh Reshammiya",
+  "viewsAtResolve": 31846571,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "z4IOP2RabuE",
+    "title": "Keeda (Full Lyrical Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+    "channel": "Sony Music India",
+    "views": 683901,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "hTODIw2si5k",
+    "title": "Keeda (Uncut Video Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+    "channel": "Sony Music India",
+    "views": 309590,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "25pkWmEQzIc",
+    "title": "Keeda (Uncut Audio Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+    "channel": "Sony Music India",
+    "views": 175713,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "WPNUzB_apLk",
+    "title": "Keeda (Uncut Audio Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+    "channel": "Sony Music India",
+    "views": 8924,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Jiya",
+  "film": "Gunday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "5eLK7KX_ubw",
+  "channel": "YRF",
+  "videoTitle": "Jiya Full Song | Gunday | Ranveer Singh, Priyanka Chopra | Arijit Singh | Sohail Sen | Irshad Kamil",
+  "viewsAtResolve": 29862684,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "f_0wDKtMlr0",
+    "title": "Lyrical: Jiya Song with Lyrics | Gunday | Ranveer Singh, Priyanka Chopra | Sohail Sen | Irshad Kamil",
+    "channel": "YRF",
+    "views": 9903735,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "zlbWbcstXk4",
+    "title": "Jiya Song | Gunday | Ranveer Singh | Priyanka Chopra | Arijit Singh | Sohail Sen",
+    "channel": "YRF",
+    "views": 2533820,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Jumme Ki Raat",
+  "film": "Kick",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": "zHPvJrfti4A",
+  "channel": "T-Series",
+  "videoTitle": "Kick: Jumme Ki Raat Video Song | Salman Khan | Jacqueline Fernandez | Mika Singh",
+  "viewsAtResolve": 29222450,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "3-THje9ZmJU",
+    "title": "Kick: Jumme Ki Raat Full Audio Song | Salman Khan | Jacqueline Fernandez | Mika Singh",
+    "channel": "T-Series",
+    "views": 4836226,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "j69YuPeXMbk",
+    "title": "Jumme Ki Raat Full Audio Song | Kick | Salman Khan, Jacqueline Fernandez",
+    "channel": "T-Series",
+    "views": 874504,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "EwxnQKyBFPA",
+    "title": "Jumme Ki Raat | Kick | Intermediate Level Fitness Dance | Akshay Jain Choreography | DGM",
+    "channel": "AJ DanceFit ",
+    "views": 579255,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "eI23t3Nyw14",
+    "title": "8K Remastered - Jumme ki Raat | Jacqueline Fernandez, Salman Khan | Kick",
+    "channel": "Music Remastered ♪",
+    "views": 309293,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "qIZUDkhpAKk",
+    "title": "Jumme Ki Raat Video Song (Kannada Version Aman Trikha) | Kick | Salman Khan, Jacqueline Fernandez",
+    "channel": "T-Series Regional",
+    "views": 245513,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "gRcr9_X1_eI",
+    "title": "kick | Jumme Ki Raat | BASS BOOSTED |Hindi song |BASS BOOSTED CENTER |",
+    "channel": "BASS BOOSTED CENTRE",
+    "views": 33999,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Punjabi Mast",
+  "film": "Action Jackson",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "qlemX0mWP2A",
+  "channel": "Sony Music India",
+  "videoTitle": "Punjabi Mast | Action Jackson | Ajay Devgn & Sonakshi Sinha | Ankit Tiwari, Himesh Reshammiya",
+  "viewsAtResolve": 26716742,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "PWtJSN7xvDs",
+    "title": "Punjabi Mast (Uncut Video Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+    "channel": "Sony Music India",
+    "views": 665031,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "S00sfdrEPZA",
+    "title": "Punjabi Mast - Lyrical Video | Ajay Devgn, Sonakshi Sinha | Ankit Tiwari, Himesh R | Action Jackson",
+    "channel": "Sony Music India",
+    "views": 310092,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "_sn5fJhzh68",
+    "title": "Punjabi Mast (Lyrical Full Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+    "channel": "Sony Music India",
+    "views": 250196,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "PSd0bT20Dc8",
+    "title": "Punjabi Mast (Uncut Audio Song) | Action Jackson | Ajay Devgn & Sonakshi SInha",
+    "channel": "Sony Music India",
+    "views": 42635,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Mann Kunto Maula",
+  "film": "Gunday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "-Dby8p6mZhY",
+  "channel": "YRF",
+  "videoTitle": "Mann Kunto Maula | Full Song | Gunday | Ranveer Singh | Arjun Kapoor | Shadab Faridi | Altamash",
+  "viewsAtResolve": 21298755,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "XZVKvU3C8m8",
+    "title": "Lyrical: Mann Kunto Maula Song with Lyrics | Gunday | Ranveer Singh | Arjun Kapoor | Irshad Kamil",
+    "channel": "YRF",
+    "views": 2277427,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Govinda",
+  "film": "Kill Dil",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "Rn6HPDltaWk",
+  "channel": "YRF",
+  "videoTitle": "Kill Dil Title Song | Govinda, Ranveer Singh, Ali Zafar | Sonu Nigam | Shankar-Ehsaan-Loy | Gulzar",
+  "viewsAtResolve": 15830906,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "X3Qr2fuZ2P4",
+    "title": "Kill Dil Title Song | Ranveer Singh | Ali Zafar | Govinda | Sonu Nigam | Shankar Mahadevan | Gulzar",
+    "channel": "YRF",
+    "views": 2142682,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "amQ7v8IuNBM",
+    "title": "Lyrical: Kill Dil Title Song with Lyrics | Kill Dil | Ranveer Singh | Ali Zafar | Govinda | Gulzar",
+    "channel": "YRF",
+    "views": 939492,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "E6Nlr7Q17Bc",
+    "title": "Kill Dil - Full Song Audio | Kill Dil | Ranveer Singh | Ali Zafar | Govinda",
+    "channel": "YRF",
+    "views": 391336,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Baby Doll",
+  "film": "Ragini MMS 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "U-o5jaxPL-M",
+  "channel": "T-Series",
+  "videoTitle": "BABY DOLL [8K] Full Video Song | Sunny Leone | Ragini MMS 2 | Meet Bros Anjjan Feat. Kanika Kapoor",
+  "viewsAtResolve": 14313565,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Bang Bang!",
+  "film": "Bang Bang!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "SCsdXuGHw6g",
+  "channel": "Zee Music Company",
+  "videoTitle": "Bang Bang The Song | Bang Bang | Hrithik Roshan & Katrina Kaif | HD",
+  "viewsAtResolve": 12649866,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "4pDyz4HBh4I",
+    "title": "Bang Bang Title Track - Lyrical | BANG BANG! | Hrithik Roshan & Katrina Kaif | HD",
+    "channel": "Zee Music Company",
+    "views": 6625032,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "7UhWfDK1btc",
+    "title": "Bang Bang - Title Track | Full Song | BANG BANG! | Hrithik Roshan & Katrina Kaif | Vishal & Sheykhar",
+    "channel": "Zee Music Company",
+    "views": 6305858,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "vBe3ys7mJp4",
+    "title": "BANG BANG (Title Track) - 8K Video | Hrithik Roshan, Katrina Kaif | Vishal-Shekhar | Dance Song",
+    "channel": "Zee Music Company",
+    "views": 784294,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Palang Tod",
+  "film": "Holiday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "2cdwvFefE_g",
+  "channel": "Zee Music Company",
+  "videoTitle": "Palang Tod - Ft. Govinda, Akshay Kumar & Sonakshi Sinha | Holiday | Full Video Song",
+  "viewsAtResolve": 12421761,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "I4aqXE37Mh0",
+    "title": "Palang Tod - (Version 2) Full Video | Holiday | Govinda, Akshay Kumar & Sonakshi Sinha | Mika Singh",
+    "channel": "Zee Music Company",
+    "views": 282600,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Happy Budday",
+  "film": "Kill Dil",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "t9QjNLpBj5A",
+  "channel": "YRF",
+  "videoTitle": "Happy Budday Song | Kill Dil | Ranveer Singh, Parineeti Chopra, Ali, Sukhwinder, Happy Birthday Song",
+  "viewsAtResolve": 7441080,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "xs_QyY30JQ0",
+    "title": "Happy Budday Song | Kill Dil | Ranveer Singh, Ali Zafar, Parineeti Chopra | Sukhwinder Singh",
+    "channel": "YRF",
+    "views": 5114617,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "t4VkeL7YaqM",
+    "title": "Lyrical: Happy Budday Song with Lyrics | Kill Dil | Ranveer | Ali Zafar | Parineeti Chopra | Gulzar",
+    "channel": "YRF",
+    "views": 144415,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Nakhriley",
+  "film": "Kill Dil",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "ljdE6z0S_Y0",
+  "channel": "YRF",
+  "videoTitle": "Nakhriley - Full Song | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Shankar-Ehsaan-Loy",
+  "viewsAtResolve": 6836532,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "pCi3osjZFyw",
+    "title": "Nakhriley Song | Kill Dil | Ranveer Singh | Parineeti Chopra | Ali Zafar",
+    "channel": "YRF",
+    "views": 2781805,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "pnP0AVAJggs",
+    "title": "Lyrical: Nakhriley Song with Lyrics | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti | Gulzar",
+    "channel": "YRF",
+    "views": 758150,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "H0UFH20P_UU",
+    "title": "Nakhriley | Song Launch Event | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Govinda",
+    "channel": "YRF",
+    "views": 46076,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Shaayraana",
+  "film": "Holiday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "EbVTWV_O7XU",
+  "channel": "Zee Music Company",
+  "videoTitle": "Shaayraana - Lyrical | Holiday | Arijit Singh | Akshay Kumar, Sonakshi Sinha | Pritam | Irshad Kamil",
+  "viewsAtResolve": 6251695,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "71yuegaa4SY",
+    "title": "Shaayraana - Full Audio | Holiday | Akshay Kumar, Sonakshi Sinha | Pritam | Arijit Singh | Irshad K",
+    "channel": "Zee Music Company",
+    "views": 1083710,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Rabba",
+  "film": "Heropanti",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "OfWfvPhbUh0",
+  "channel": "T-Series",
+  "videoTitle": "Heropanti: Rabba 8K Video Song | Mohit Chauhan | Tiger Shroff | Kriti Sanon",
+  "viewsAtResolve": 6013419,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "London Thumakda",
+  "film": "Queen",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "OqlQ5eVxbX0",
+  "channel": "T-Series",
+  "videoTitle": "Queen: London Thumakda 8K Video Song | Kangana Ranaut | Raj Kumar Rao | Amit Trivedi | Wedding Song",
+  "viewsAtResolve": 4453276,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "I7V8olec7lM",
+    "title": "Queen: London Thumakda (Lyrical Video) - Trending Version | Kangana Ranaut | Amit Trivedi | T-Series",
+    "channel": "T-Series",
+    "views": 458184,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Sun Le Zara",
+  "film": "Singham Returns",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "ahKgTvgQ-oA",
+  "channel": "T-Series",
+  "videoTitle": "Sun Le Zara Full Lyrical Video Song | Singham Returns | Ajay Devgn  Kareena Kapoor",
+  "viewsAtResolve": 4276140,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Offo",
+  "film": "2 States",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "CtABUndA7tU",
+  "channel": "T-Series",
+  "videoTitle": "OFFO! (Lyrical) | 2 States | Arjun Kapoor, Alia Bhatt | Shankar Ehsaan Loy | Aditi S S, Amitabh B",
+  "viewsAtResolve": 3645498,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Wajah Tum Ho",
+  "film": "Gunday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "xcHf6asJFg0",
+  "channel": "YRF",
+  "videoTitle": "Gunday - Full Title Song | Gunday | Ranveer Singh | Arjun Kapoor | Sohail Sen",
+  "viewsAtResolve": 3380815,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Chaar Botal Vodka",
+  "film": "Ragini MMS 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "mQ41YEAdnr4",
+  "channel": "T-Series",
+  "videoTitle": "Chaar Botal Vodka 8K Full Song | Yo Yo Honey Singh | Sunny Leone | Ragini MMS 2 | T-Series",
+  "viewsAtResolve": 2928063,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Wo Tujhe Like Karne Lagi Hai",
+  "film": "Yaariyan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "oCFD8OpAxUQ",
+  "channel": "T-Series",
+  "videoTitle": "Wo Tujhe Like Karne Lagi Hai | Yaariyan |Movie Clip |Himansh Kohli,Rakul Preet S |Divya Khosla Kumar",
+  "viewsAtResolve": 2412083,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Ranjha",
+  "film": "Queen",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "_y6-MihVSC8",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Ranjha | Queen | Kangana Ranaut, Raj Kumar Rao | Rupesh Kumar Ram | T-Series",
+  "viewsAtResolve": 2396628,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Bol Beliya",
+  "film": "Kill Dil",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "XGzyuy4dyXk",
+  "channel": "YRF",
+  "videoTitle": "Bol Beliya Song | Kill Dil | Ranveer Singh | Parineeti Chopra | Govinda | Sunidhi | Siddharth",
+  "viewsAtResolve": 2344097,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "z721mCi7f2Q",
+    "title": "Lyrical: Bol Beliya Song with Lyrics | Kill Dil | Ranveer | Ali Zafar | Parineeti | Govinda | Gulzar",
+    "channel": "YRF",
+    "views": 589108,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Gangster Baby",
+  "film": "Action Jackson",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "kh2V9kJlimo",
+  "channel": "Sony Music India",
+  "videoTitle": "Gangster Baby (Video Song) | Action Jackson | Ajay Devgn, Manasvi Mamgai",
+  "viewsAtResolve": 2027005,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "L8MmAsmUuaE",
+    "title": "Gangster Baby (Lyrical Full Song) | Action Jackson | Ajay Devgn & Manasvi Mamgai",
+    "channel": "Sony Music India",
+    "views": 1243216,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "njF4xHZreB0",
+    "title": "Gangster Baby (Uncut Video Song) | Action Jackson | Ajay Devgn & Manasvi Mamgai",
+    "channel": "Sony Music India",
+    "views": 303707,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "IQqlp9MK2rg",
+    "title": "Gangster Baby Song Video | Action Jackson | Ajay Devgn, Manasvi Mamgai",
+    "channel": "Sony Music India",
+    "views": 38503,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "DGF3VIdfpbU",
+    "title": "Gangster Baby (Uncut Audio Song) | Action Jackson | Sonakshi Sinha & Manasvi Mamgai",
+    "channel": "Sony Music India",
+    "views": 18016,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "D Se Dance",
+  "film": "Humpty Sharma Ki Dulhania",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "_ovXzWhix8E",
+  "channel": "Sony Music India",
+  "videoTitle": "D Se Dance 4K Music Video | Humpty Sharma Ki Dulhania |Varun Dhawan, Alia Bhatt | Sachin Jigar",
+  "viewsAtResolve": 1989254,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "OSf44kBS0Pw",
+    "title": "D Se Dance - Humpty Sharma Ki Dulhania | Alia Bhatt, Varun Dhawan",
+    "channel": "Sony Music India",
+    "views": 29826,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Sweeta",
+  "film": "Kill Dil",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "FLWR8baTG-M",
+  "channel": "YRF",
+  "videoTitle": "Sweeta Song | Kill Dil | Ranveer Singh | Parineeti Chopra | Adnan Sami",
+  "viewsAtResolve": 1879264,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "yK-1lxhdnhQ",
+    "title": "Sweeta - Full Song | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Adnan Sami",
+    "channel": "YRF",
+    "views": 1026704,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "DkpEw579ofE",
+    "title": "Lyrical: Sweeta Song with Lyrics | Kill Dil | Ranveer Singh | Parineeti Chopra | Gulzar",
+    "channel": "YRF",
+    "views": 71267,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Baawra",
+  "film": "Kill Dil",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "pxaDJYJ57ck",
+  "channel": "YRF",
+  "videoTitle": "Baawra Full Song | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Shankar, Nihira, Gulzar",
+  "viewsAtResolve": 1687420,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Bhai Tu Mujhe Maa Ke Paas Le Chal",
+  "film": "Yaariyan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "EMZWpZVFZMc",
+  "channel": "T-Series",
+  "videoTitle": "Bhai Tu Mujhe Maa Ke Paas Le Chal |Yaariyan | Movie Clip | Himansh Kohli,Rakul P |Divya Khosla Kumar",
+  "viewsAtResolve": 1526331,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Chichora Piya",
+  "film": "Action Jackson",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "xZY_zA0JE2I",
+  "channel": "Sony Music India",
+  "videoTitle": "Chichora Piya (Official Full Song Video) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+  "viewsAtResolve": 1323523,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "Puj0kF9NLJc",
+    "title": "Chichora Piya Fulll Video Song | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+    "channel": "Sony Music India",
+    "views": 162298,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "JKzgxKArDA4",
+    "title": "Chichora Piya (Lyrical Full Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+    "channel": "Sony Music India",
+    "views": 147313,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "_iHNB2gj8U4",
+    "title": "Chichora Piya - Lyrical Video | Ajay Devgan, Sonakshi Sinha | Himesh Reshammiya | Action Jackson",
+    "channel": "Sony Music India",
+    "views": 102111,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "rLsfiOqzde8",
+    "title": "Chichora Piya (Uncut Audio Song) | Action Jackson | Ajay Devgn & Sonakshi Sinha",
+    "channel": "Sony Music India",
+    "views": 11204,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Naina",
+  "film": "Khoobsurat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "kftFCL2bBbU",
+  "channel": "T-Series",
+  "videoTitle": "Naina Lyrical | KHOOBSURAT | Sonam Kapoor, Fawad Khan | Sona Mohapatra, Armaan Malik | Amaal Mallik",
+  "viewsAtResolve": 1305467,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "wiH4rQNT50k",
+    "title": "Naina | Khoobsurat | Sonam Kapoor, Fawad Khan | Sona Mohapatra, Armaan Malik | Amaal Mallik",
+    "channel": "T-Series",
+    "views": 122131,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Muskurane ki Wajah Tum Ho",
+  "film": "CityLights",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "4gNu8LsfYP8",
+  "channel": "Sony Music India",
+  "videoTitle": "Citylights - Muskurane ki Wajah Tum Ho Lyric Video | Arijit Singh | Rajkummar Rao",
+  "viewsAtResolve": 1185692,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "_Olt3tqwjuE",
+    "title": "Muskurane Ki Wajah Tum Ho|Citylights | Arijit Singh | Rajkummar Rao, Patralekha | Jeet Gannguli | 4K",
+    "channel": "Sony Music India",
+    "views": 265686,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Besharmi Ki Height",
+  "film": "Main Tera Hero",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "83XIUM-WSUY",
+  "channel": "T-Series",
+  "videoTitle": "Besharmi Ki Height 8K Full Video Song | Main Tera Hero | Varun Dhawan, Ileana D'Cruz, Nargis Fakhri",
+  "viewsAtResolve": 957582,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Iski Uski",
+  "film": "2 States",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "D1ZMZoYz4Ds",
+  "channel": "T-Series",
+  "videoTitle": "Iski Uski (Lyrical) | 2 States | Arjun Kapoor, Alia Bhatt | Shankar Ehsaan Loy | Akriti K, Shahid M",
+  "viewsAtResolve": 936319,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "ajAygCpswks",
+    "title": "Iski Uski 8K Full Song | 2 States | Arjun Kapoor,Alia Bhatt | Shankar Ehsaan Loy | Akriti K,Shahid M",
+    "channel": "T-Series",
+    "views": 48833,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Daiyya Maiyya",
+  "film": "Kill Dil",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "pIgqU8ZjYPQ",
+  "channel": "YRF",
+  "videoTitle": "Daiyya Maiyya - Full Song | Kill Dil | Ranveer Singh | Ali Zafar | Parineeti Chopra | Jaaved Jaaferi",
+  "viewsAtResolve": 860365,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Raat Bhar",
+  "film": "Heropanti",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "U8GiwaR4zBU",
+  "channel": "T-Series",
+  "videoTitle": "Heropanti: Raat Bhar 8K Video Song | Tiger Shroff | Kriti Sanon | Arijit Singh | Shreya Ghoshal",
+  "viewsAtResolve": 859625,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Hate Story 2",
+  "film": "Hate Story 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "nYfgr3SJ1cw",
+  "channel": "T-Series",
+  "videoTitle": "HATE STORY 2 MOVIE CLIPS - Surveen Chawla's Innocent Behavior",
+  "viewsAtResolve": 787839,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "Pz5dz0jF4DA",
+    "title": "HATE STORY 2 MOVIE CLIPS  - Surveen Chawla Refuses to Sign Paper",
+    "channel": "T-Series",
+    "views": 729013,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Maa Ka Phone",
+  "film": "Khoobsurat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "wwzxR2fK-4U",
+  "channel": "T-Series",
+  "videoTitle": "Maa Ka Phone Lyrical | Khoobsurat | Sonam Kapoor, Fawad Khan | Priya Panchal | T-Series",
+  "viewsAtResolve": 766168,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Meherbaan",
+  "film": "Bang Bang!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "_PrrHrhW4io",
+  "channel": "Zee Music Company",
+  "videoTitle": "Meherbaan 8K Video | Bang Bang | Hrithik Roshan, Katrina Kaif | Ash King, Shilpa Rao |Vishal-Shekhar",
+  "viewsAtResolve": 734512,
+  "source": "index",
+  "alternatives": [],
+  "approved": false,
+  "note": "Duplicate of Meherbaan."
+ },
+ {
+  "title": "Maine Khud Ko",
+  "film": "Ragini MMS 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "T4oZkOenaQ0",
+  "channel": "T-Series",
+  "videoTitle": "Maine Khud Ko 8K Video Song | Sunny Leone | Mustafa Zahid | Ragini MMS 2 | Pranay Rijia | Kumaar",
+  "viewsAtResolve": 680704,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Preet",
+  "film": "Khoobsurat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "ZrQI4lF5Yz0",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: \"Preet\" Song | Khoobsurat | Jasleen Royal | Sonam Kapoor, Fawad Khan",
+  "viewsAtResolve": 677018,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Humdard",
+  "film": "Ek Villain",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "cf8eijMlRrU",
+  "channel": "T-Series",
+  "videoTitle": "Ek Villain: Humdard (Lyrics) Arijit Singh | Sidharth Malhotra | Shraddha Kapoor |Mithoon",
+  "viewsAtResolve": 642629,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Meet Bros Anjjan",
+  "film": "Singham Returns",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "CviFBYQlcio",
+  "channel": "T-Series",
+  "videoTitle": "Singham Returns Theme(Lyrical) | Meet Bros Anjjan feat. Mika Singh | Ajay Devgn, Kareena Kapoor",
+  "viewsAtResolve": 556754,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Looks of Bikram & Bala",
+  "film": "Gunday",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "oCt5Gy6nH-I",
+  "channel": "YRF",
+  "videoTitle": "Looks of Bikram & Bala | Gunday | Ranveer Singh | Arjun Kapoor",
+  "viewsAtResolve": 556342,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Hai Yehi Zindagi",
+  "film": "Kick",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "K0YhzjCAbu0",
+  "channel": "T-Series",
+  "videoTitle": "KICK: Hai Yehi Zindagi 8K Video Song | Salman Khan | Mohd. Irfan | Meet Bros Anjjan",
+  "viewsAtResolve": 523349,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "4nNHwK1FQSI",
+    "title": "Kick: Hai Yehi Zindagi (Lyrical Video) | Salman Khan | Meet Bros Anjjan | Mohammed Irfan | Kumaar",
+    "channel": "T-Series",
+    "views": 183694,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Engine Ki Seeti",
+  "film": "Khoobsurat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "82XUOIg0nbI",
+  "channel": "T-Series",
+  "videoTitle": "Engine Ki Seeti Lyrical | Khoobsurat | Sonam Kapoor, Fawad Khan | Sunidhi Chauhan, Resmi Sateesh",
+  "viewsAtResolve": 499575,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "XguoiNri7iw",
+    "title": "Engine Ki Seeti 8K Video | Khoobsurat | Sonam Kapoor, Fawad Khan | Sunidhi Chauhan, Resmi Sateesh",
+    "channel": "T-Series",
+    "views": 74944,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "All Time",
+  "film": "Bang Bang!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "OwQewZsWYpQ",
+  "channel": "Zee Music Company",
+  "videoTitle": "Hrithik Roshan - All Time Hits | Jugraafiya, Kaho Naa Pyaar Hai, Bang Bang, Ek Pal Ka Jeena & More",
+  "viewsAtResolve": 370785,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Lori of Death",
+  "film": "Ragini MMS 2",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "Exppryo9SdA",
+  "channel": "T-Series",
+  "videoTitle": "Ragini MMS 2: Lori of Death (Lyrics) | Sunny Leone | Arpita Chakraborty,Chirrantan Bhatt,Manoj Yadav",
+  "viewsAtResolve": 350256,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Baal Khade",
+  "film": "Khoobsurat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "cd7sf4uI3aE",
+  "channel": "T-Series",
+  "videoTitle": "\"Baal Khade\" Lyrical Video | Khoobsurat | Sonam Kapoor, Fawad Khan, Sunidhi Chauhan",
+  "viewsAtResolve": 333549,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "En Kaiyil",
+  "film": "Bang Bang!",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "5_lPYZVpPb8",
+  "channel": "Zee Music Company",
+  "videoTitle": "En Kaiyil (Tu Meri - Tamil Version) | Benny Dayal | Bang Bang | Hrithik Roshan & Katrina",
+  "viewsAtResolve": 309518,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Sawan Aaya Hai",
+  "film": "Creature 3D",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "UPxKI6pgyBQ",
+  "channel": "T-Series",
+  "videoTitle": "Sawan Aaya Hai 8K Video Song | Arijit Singh | Bipasha Basu | Imran Abbas Naqvi | Creature 3D",
+  "viewsAtResolve": 300024,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Tere Naina Maar Hi Daalenge",
+  "film": "Jai Ho",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "s2wfMI2Go4I",
+  "channel": "T-Series",
+  "videoTitle": "Tere Naina Maar Hi Daalenge 8K Full Song | Salman Khan | Daisy Shah | Jai Ho | Shaan, Shreya Ghoshal",
+  "viewsAtResolve": 275039,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Humdard",
+  "film": "Ek Villain",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "jESCI7f8To0",
+  "channel": "T-Series",
+  "videoTitle": "Ek Villain: Humdard 8K Full Song | Arijit Singh | Sidharth Malhotra | Shraddha Kapoor |Mithoon",
+  "viewsAtResolve": 259345,
+  "source": "index",
+  "alternatives": [],
+  "approved": false,
+  "note": "Duplicate of Humdard."
+ },
+ {
+  "title": "Tere Binaa",
+  "film": "Heropanti",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "yFFTi3CqnII",
+  "channel": "T-Series",
+  "videoTitle": "Heropanti: Tere Binaa 8K Video Song | Tiger Shroff | Kriti Sanon | Mustafa Zahid",
+  "viewsAtResolve": 244558,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Chaar Kadam",
+  "film": "PK",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "vjDzDCc65dM",
+  "channel": "T-Series",
+  "videoTitle": "Chaar Kadam - Trending Version (Lyrics) | PK | Sushant Singh Rajput | Anushka Sharma | Shaan, Shreya",
+  "viewsAtResolve": 216214,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Tu Hi Tu",
+  "film": "Kick",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "C4DVCa6jMZA",
+  "channel": "T-Series",
+  "videoTitle": "Kick: Tu Hi Tu (Lyrical Video) | Salman Khan | Jacqueline Fernandez | Himesh Reshammiya | Mayur Puri",
+  "viewsAtResolve": 208995,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Hungama Ho Gaya",
+  "film": "Queen",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "wiEhWLVsAuU",
+  "channel": "Saregama Music",
+  "videoTitle": "Hungama Ho Gaya - Lyrical | Queen | Kangana Ranaut | Asha Bhosle | Arijit Singh | Amit Trivedi",
+  "viewsAtResolve": 145288,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Hullaare",
+  "film": "2 States",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2014,
+  "videoId": "Ai2t331I1G0",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Hullaare | 2 States | Arjun Kapoor | Alia Bhatt | Shankar Mahadevan",
+  "viewsAtResolve": 108886,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "India Waale",
+  "film": "Happy New Year",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": null,
+  "channel": null,
+  "videoTitle": null,
+  "viewsAtResolve": null,
+  "alternatives": [],
+  "approved": false,
+  "note": "No upload found."
+ },
+ {
+  "title": "Manwa Laage",
+  "film": "Happy New Year",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2014,
+  "videoId": null,
+  "channel": null,
+  "videoTitle": null,
+  "viewsAtResolve": null,
+  "alternatives": [],
+  "approved": false,
+  "note": "No upload found."
+ }
 ]

@@ -1,1993 +1,1916 @@
 [
-  {
-    "title": "Tum Jo Aaye",
-    "film": "Once Upon a Time in Mumbaai",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "kTXilT_KbUM",
+ {
+  "title": "Tum Jo Aaye",
+  "film": "Once Upon a Time in Mumbaai",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "kTXilT_KbUM",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical:Tum Jo Aaye |Once Upon A Time In Mumbai| Ajay Devgn,Rahat Fateh Ali Khan,Tulsi Kumar, Pritam",
+  "viewsAtResolve": 733153065,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "4lqVHWjb0wM",
+    "title": "Tum Jo Aaye 8K Video Song | Once Upon A Time In Mumbai | Ajay Devgn | Kangana Ranaut | Pritam",
     "channel": "T-Series",
-    "videoTitle": "Lyrical:Tum Jo Aaye |Once Upon A Time In Mumbai| Ajay Devgn,Rahat Fateh Ali Khan,Tulsi Kumar, Pritam",
-    "viewsAtResolve": 733153065,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "4lqVHWjb0wM",
-        "title": "Tum Jo Aaye 8K Video Song | Once Upon A Time In Mumbai | Ajay Devgn | Kangana Ranaut | Pritam",
-        "channel": "T-Series",
-        "views": 135099,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sheila Ki Jawani",
-    "film": "Tees Maar Khan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2010,
-    "videoId": "ZTmF2v59CtI",
+    "views": 135099,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Sheila Ki Jawani",
+  "film": "Tees Maar Khan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2010,
+  "videoId": "ZTmF2v59CtI",
+  "channel": "T-Series",
+  "videoTitle": "\"Sheila Ki Jawani\" Full Song | Tees Maar Khan | Katrina Kaif | Vishal Dadlani, Sunidhi Chauhan",
+  "viewsAtResolve": 478233370,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "wNGZXBd2NhY",
+    "title": "Sheila Ki Jawani - Video Song | Sunidhi Chauhan, Vishal Dadlani | Tees Maar Khan | Akshay, Katrina",
+    "channel": "T-Series Bollywood Classics",
+    "views": 5348716,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "ITD8Lkp4PLo",
+    "title": "Sheila Ki Jawani 8K Full Song | Katrina Kaif | Akshay Kumar | Tees Maar Khan | Vishal D | Sunidhi",
     "channel": "T-Series",
-    "videoTitle": "\"Sheila Ki Jawani\" Full Song | Tees Maar Khan | Katrina Kaif | Vishal Dadlani, Sunidhi Chauhan",
-    "viewsAtResolve": 478233370,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "wNGZXBd2NhY",
-        "title": "Sheila Ki Jawani - Video Song | Sunidhi Chauhan, Vishal Dadlani | Tees Maar Khan | Akshay, Katrina",
-        "channel": "T-Series Bollywood Classics",
-        "views": 5348716,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "ITD8Lkp4PLo",
-        "title": "Sheila Ki Jawani 8K Full Song | Katrina Kaif | Akshay Kumar | Tees Maar Khan | Vishal D | Sunidhi",
-        "channel": "T-Series",
-        "views": 1141569,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "ITD8Lkp4PLo",
-        "title": "Sheila Ki Jawani 8K Full Song | Katrina Kaif | Akshay Kumar | Tees Maar Khan | Vishal D | Sunidhi",
-        "channel": "T-Series",
-        "views": 1141569,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "6oEt-5AsWD8",
-        "title": "\"Shiela Ki Jawaani\" Full Song | Tees Maar Khan | Katrina Kaif",
-        "channel": "T-Series",
-        "views": 999487,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "xrnUBlpQt3Q",
-        "title": "8K Remastered - Sheila Ki Jawani | Katrina Kaif | Tees Maar Khan",
-        "channel": "Music Remastered ♪",
-        "views": 489327,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-KKGmgmHjFM",
-        "title": "Sheila Ki Jawani (Song) | Tees Maar Khan | Katrina Kaif, Akshay Kumar, Sunidhi Chauhan( Dark Music )",
-        "channel": "7x Dark Music",
-        "views": 415755,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false
-  },
-  {
-    "title": "\"Pee Loon\"",
-    "film": "Once Upon a Time in Mumbaai",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "WCTro3qabjE",
+    "views": 1141569,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "ITD8Lkp4PLo",
+    "title": "Sheila Ki Jawani 8K Full Song | Katrina Kaif | Akshay Kumar | Tees Maar Khan | Vishal D | Sunidhi",
     "channel": "T-Series",
-    "videoTitle": "\"Pee Loon\" Lyrical Song | Once Upon A Time in Mumbai | Pritam | Emraan Hashmi, Prachi Desai",
-    "viewsAtResolve": 350661471,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "ovR_7R9I_vI",
-        "title": "Pee Loon 8K Full Song | Emraan Hashmi, Prachi | Once Upon A Time in Mumbai | Pritam | Mohit Chauhan",
-        "channel": "T-Series",
-        "views": 667341,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Munni Badnaam Hui",
-    "film": "Dabangg",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2010,
-    "videoId": "Jn5hsfbhWx4",
+    "views": 1141569,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "6oEt-5AsWD8",
+    "title": "\"Shiela Ki Jawaani\" Full Song | Tees Maar Khan | Katrina Kaif",
     "channel": "T-Series",
-    "videoTitle": "Munni Badnaam Hui Full Song | Feat. Malaika Arora | Dabangg | Salman Khan",
-    "viewsAtResolve": 269817451,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "83XfpQQ5qVA",
-        "title": "Munni Badnam Hui Full Song Dabangg | Lyrical Video | Salman Khan, Malaika Arora Khan",
-        "channel": "T-Series",
-        "views": 58234708,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "em0yWq3Garo",
-        "title": "Malaika Arora: Munni Badnaam Hui 8K Song | Dabangg | Salman Khan | Sonu Sood | Lalit Pandit",
-        "channel": "T-Series",
-        "views": 24395685,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "em0yWq3Garo",
-        "title": "Malaika Arora: Munni Badnaam Hui 8K Song | Dabangg | Salman Khan | Sonu Sood | Lalit Pandit",
-        "channel": "T-Series",
-        "views": 24395685,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "eoRMObjVhQM",
-        "title": "Munni badnaam hui - Dabangg Movie Song - Mika Singh-Malaika Arora - Salman Khan - HD.flv",
-        "channel": "deepusingh420",
-        "views": 6277758,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "qKzjgvxy7EI",
-        "title": "Tu atom bomb hui darling mere liye 🔥🔥🔥 munni badnaam hui  | Salman Khan | dabangg iconic gaana",
-        "channel": "HOBBS GYM",
-        "views": 1989287,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "qp6hUnk6p78",
-        "title": "Munni Badnaam Hui Full Video Song 4k 60fps | Dabangg 2010 | Salman Khan| Malaika Arora| Mamta Sharma",
-        "channel": "4k 60 FPS Songs",
-        "views": 678092,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false
-  },
-  {
-    "title": "Mere Bina",
-    "film": "Crook",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "XvUSsh3gdO4",
+    "views": 999487,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "xrnUBlpQt3Q",
+    "title": "8K Remastered - Sheila Ki Jawani | Katrina Kaif | Tees Maar Khan",
+    "channel": "Music Remastered ♪",
+    "views": 489327,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-KKGmgmHjFM",
+    "title": "Sheila Ki Jawani (Song) | Tees Maar Khan | Katrina Kaif, Akshay Kumar, Sunidhi Chauhan( Dark Music )",
+    "channel": "7x Dark Music",
+    "views": 415755,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Pee Loon",
+  "film": "Once Upon a Time in Mumbaai",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "WCTro3qabjE",
+  "channel": "T-Series",
+  "videoTitle": "\"Pee Loon\" Lyrical Song | Once Upon A Time in Mumbai | Pritam | Emraan Hashmi, Prachi Desai",
+  "viewsAtResolve": 350661471,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "ovR_7R9I_vI",
+    "title": "Pee Loon 8K Full Song | Emraan Hashmi, Prachi | Once Upon A Time in Mumbai | Pritam | Mohit Chauhan",
+    "channel": "T-Series",
+    "views": 667341,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Munni Badnaam Hui",
+  "film": "Dabangg",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2010,
+  "videoId": "Jn5hsfbhWx4",
+  "channel": "T-Series",
+  "videoTitle": "Munni Badnaam Hui Full Song | Feat. Malaika Arora | Dabangg | Salman Khan",
+  "viewsAtResolve": 269817451,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "83XfpQQ5qVA",
+    "title": "Munni Badnam Hui Full Song Dabangg | Lyrical Video | Salman Khan, Malaika Arora Khan",
+    "channel": "T-Series",
+    "views": 58234708,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "em0yWq3Garo",
+    "title": "Malaika Arora: Munni Badnaam Hui 8K Song | Dabangg | Salman Khan | Sonu Sood | Lalit Pandit",
+    "channel": "T-Series",
+    "views": 24395685,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "em0yWq3Garo",
+    "title": "Malaika Arora: Munni Badnaam Hui 8K Song | Dabangg | Salman Khan | Sonu Sood | Lalit Pandit",
+    "channel": "T-Series",
+    "views": 24395685,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "eoRMObjVhQM",
+    "title": "Munni badnaam hui - Dabangg Movie Song - Mika Singh-Malaika Arora - Salman Khan - HD.flv",
+    "channel": "deepusingh420",
+    "views": 6277758,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "qKzjgvxy7EI",
+    "title": "Tu atom bomb hui darling mere liye 🔥🔥🔥 munni badnaam hui  | Salman Khan | dabangg iconic gaana",
+    "channel": "HOBBS GYM",
+    "views": 1989287,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "qp6hUnk6p78",
+    "title": "Munni Badnaam Hui Full Video Song 4k 60fps | Dabangg 2010 | Salman Khan| Malaika Arora| Mamta Sharma",
+    "channel": "4k 60 FPS Songs",
+    "views": 678092,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Mere Bina",
+  "film": "Crook",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "XvUSsh3gdO4",
+  "channel": "Sony Music India",
+  "videoTitle": "Mere Bina Full Video - Crook| Emraan Hashmi, Neha Sharma | Nikhil D'Souza | Pritam | Mukesh Bhatt",
+  "viewsAtResolve": 227969797,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "eaylDzP0NPg",
+    "title": "Mere Bina - Audio Lyrical | Emraan Hashmi, Neha Sharma | Nikhil D'Souza | Pritam | Crook",
     "channel": "Sony Music India",
-    "videoTitle": "Mere Bina Full Video - Crook| Emraan Hashmi, Neha Sharma | Nikhil D'Souza | Pritam | Mukesh Bhatt",
-    "viewsAtResolve": 227969797,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "eaylDzP0NPg",
-        "title": "Mere Bina - Audio Lyrical | Emraan Hashmi, Neha Sharma | Nikhil D'Souza | Pritam | Crook",
-        "channel": "Sony Music India",
-        "views": 9209447,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Y1l9oWW9X7I",
-        "title": "Mere Bina - Crook | 4K Music Video | Emraan Hashmi, Neha S | Nikhil D'Souza | Pritam | Mukesh Bhatt",
-        "channel": "Sony Music India",
-        "views": 563782,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "jNApc96BLkQ",
-        "title": "Mere Bina - Vocals Only | Nikhil D'Souza | Emraan Hashmi, Neha Sharma | Pritam | Crook",
-        "channel": "Sony Music India",
-        "views": 43954,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tujhe Bhula Diya",
-    "film": "Anjaana Anjaani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2010,
-    "videoId": "-Hb2DeHvvEg",
-    "channel": "T-Series",
-    "videoTitle": "''Tujhe Bhula Diya\" (Full Song) Anjaana Anjaani | Ranbir Kapoor, Priyanka Chopra",
-    "viewsAtResolve": 189323251,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "dyi-Qh_HeTI",
-        "title": "Tujhe Bhula Diya HD - Full Song (Anjaana Anjaani).mp4",
-        "channel": "Akhil Dogra",
-        "views": 22038792,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Gh5wHtqW9Ek",
-        "title": "Lyrical: Tujhe Bhula Diya | Anjaana Anjaani | Ranbir Kapoor, Priyanka Chopra | Vishal - Shekhar",
-        "channel": "T-Series",
-        "views": 14292461,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "GiITe-843xE",
-        "title": "Tujhe Bhula Diya Lyrics Full Song Lyrics Movie - Anjaana Anjaani  (2010)",
-        "channel": "Chatadda Root",
-        "views": 1951694,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "nRBWpbpBTcU",
-        "title": "Tujhe Bhula Diya (Film Version) Video Song | Anjaana Anjaani | Ranbir Kapoor, Priyanka Chopra",
-        "channel": "T-Series",
-        "views": 903538,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Fjm2b6hnhCs",
-        "title": "Tujhe Bhula Diya - Lyrics Edit | Mohit Chauhan, Shekhar Ravjiani, Shruti Pathak | Anjaana Anjaani |",
-        "channel": "Dev Sharma",
-        "views": 823091,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "1uxNOf-ACTE",
-        "title": "Anjaana Anjaani Tujhe Bhula Diya Ranbir Kapoor Priyanka Chopra HD مترجمة للعربية",
-        "channel": "BollywoodMusicHD",
-        "views": 505921,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false
-  },
-  {
-    "title": "Dum Dum",
-    "film": "Band Baaja Baaraat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "w3MMMgxjLFk",
-    "channel": "YRF",
-    "videoTitle": "Dum Dum | Full Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma, Benny Dayal, Himani Kapoor",
-    "viewsAtResolve": 173411251,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "zeTRIs82iDg",
-        "title": "Dum Dum Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Benny Dayal | Himani Kapoor",
-        "channel": "YRF",
-        "views": 1890465,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tere Mast Mast Do Nain",
-    "film": "Dabangg",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2010,
-    "videoId": "oyLVu753XJw",
-    "channel": "T-Series",
-    "videoTitle": "\"Tere Mast Mast Do Nain\" ( With Lyrics) Full Song Dabangg | Salman Khan",
-    "viewsAtResolve": 141721460,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "qTxpIeyo-_g",
-        "title": "Dabangg: Tere Mast Mast Do Nain 8K Song | Salman Khan | Sonakshi | Rahat Fateh Ali Khan, Shreya",
-        "channel": "T-Series",
-        "views": 19568951,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "qTxpIeyo-_g",
-        "title": "Dabangg: Tere Mast Mast Do Nain 8K Song | Salman Khan | Sonakshi | Rahat Fateh Ali Khan, Shreya",
-        "channel": "T-Series",
-        "views": 19568951,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "zPVEdWXH5dU",
-        "title": "\"Tere Mast Mast Do Nain\" ( With Lyrics) Full Song Dabangg | Salman Khan",
-        "channel": "Old Melody",
-        "views": 17531706,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "4EHNgvt8Nuc",
-        "title": "Tere Mast Mast Do Nain - Dabangg (1080p Song)",
-        "channel": "PremGatha 1080p Songs",
-        "views": 5920358,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "67trpG8M-Hs",
-        "title": "Tere mast mast do nain or dagabaazre songs from #dabangg#rahatfatehalikhan#sajidwajid#javedali#viral",
-        "channel": "I'm an Artist Artist",
-        "views": 3960895,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Cjecd85oMqw",
-        "title": "Tere Mast Mast Do Nain FULLHD | Takte Rehte Tujhko Saanjh Savere | Dabangg Song",
-        "channel": "Raaj73music",
-        "views": 3058624,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false
-  },
-  {
-    "title": "Ainvayi Ainvayi",
-    "film": "Band Baaja Baaraat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "pElk1ShPrcE",
-    "channel": "YRF",
-    "videoTitle": "Ainvayi Ainvayi Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma |  Sunidhi Chauhan, Salim",
-    "viewsAtResolve": 116446720,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "uvf0bsywl4A",
-        "title": "Ainvayi Ainvayi | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Salim | Sunidhi",
-        "channel": "YRF",
-        "views": 15147563,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "-Rnfls0OqtE",
-        "title": "Ainvayi Ainvayi Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Salim | Sunidhi Chauhan",
-        "channel": "YRF",
-        "views": 6162987,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Bin Tere",
-    "film": "I Hate Luv Storys",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "pGuc4hPhiKw",
+    "views": 9209447,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Y1l9oWW9X7I",
+    "title": "Mere Bina - Crook | 4K Music Video | Emraan Hashmi, Neha S | Nikhil D'Souza | Pritam | Mukesh Bhatt",
     "channel": "Sony Music India",
-    "videoTitle": "Bin Tere - Lyrical Song | I Hate Luv Storys | Sonam Kapoor, Imran Khan | Vishal & Shekhar",
-    "viewsAtResolve": 94953505,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "xRZOoQ-n1b4",
-        "title": "Bin Tere (4K Full Video) 💔🌟:I Hate Luv Storys|Sonam Kapoor, Imran|Sunidhi|Shafqat|Vishal & Shekhar",
-        "channel": "Sony Music India",
-        "views": 462273,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Parda",
-    "film": "Once Upon a Time in Mumbaai",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "N_T7_MAs2jI",
+    "views": 563782,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "jNApc96BLkQ",
+    "title": "Mere Bina - Vocals Only | Nikhil D'Souza | Emraan Hashmi, Neha Sharma | Pritam | Crook",
+    "channel": "Sony Music India",
+    "views": 43954,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tujhe Bhula Diya",
+  "film": "Anjaana Anjaani",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2010,
+  "videoId": "-Hb2DeHvvEg",
+  "channel": "T-Series",
+  "videoTitle": "''Tujhe Bhula Diya\" (Full Song) Anjaana Anjaani | Ranbir Kapoor, Priyanka Chopra",
+  "viewsAtResolve": 189323251,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "dyi-Qh_HeTI",
+    "title": "Tujhe Bhula Diya HD - Full Song (Anjaana Anjaani).mp4",
+    "channel": "Akhil Dogra",
+    "views": 22038792,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Gh5wHtqW9Ek",
+    "title": "Lyrical: Tujhe Bhula Diya | Anjaana Anjaani | Ranbir Kapoor, Priyanka Chopra | Vishal - Shekhar",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Parda Song | Once Upon A Time In Mumbai | Ajay Devgn, Kangana Ranaut, Pritam",
-    "viewsAtResolve": 92712478,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "AAPKA KYA HOGA",
-    "film": "Housefull",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "F9Aha2-uTso",
+    "views": 14292461,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "GiITe-843xE",
+    "title": "Tujhe Bhula Diya Lyrics Full Song Lyrics Movie - Anjaana Anjaani  (2010)",
+    "channel": "Chatadda Root",
+    "views": 1951694,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "nRBWpbpBTcU",
+    "title": "Tujhe Bhula Diya (Film Version) Video Song | Anjaana Anjaani | Ranbir Kapoor, Priyanka Chopra",
     "channel": "T-Series",
-    "videoTitle": "Lyrical : AAPKA KYA HOGA (DHANNO) | Housefull | Akshay Kumar | Mika Singh, Sunidhi Chauhan",
-    "viewsAtResolve": 84565349,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Noor-e-Khuda",
-    "film": "My Name Is Khan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "filmAliases": [
-      "MNIK"
-    ],
-    "year": 2010,
-    "videoId": "JJ5r5Z6G2Zo",
+    "views": 903538,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Fjm2b6hnhCs",
+    "title": "Tujhe Bhula Diya - Lyrics Edit | Mohit Chauhan, Shekhar Ravjiani, Shruti Pathak | Anjaana Anjaani |",
+    "channel": "Dev Sharma",
+    "views": 823091,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "1uxNOf-ACTE",
+    "title": "Anjaana Anjaani Tujhe Bhula Diya Ranbir Kapoor Priyanka Chopra HD مترجمة للعربية",
+    "channel": "BollywoodMusicHD",
+    "views": 505921,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Dum Dum",
+  "film": "Band Baaja Baaraat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "w3MMMgxjLFk",
+  "channel": "YRF",
+  "videoTitle": "Dum Dum | Full Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma, Benny Dayal, Himani Kapoor",
+  "viewsAtResolve": 173411251,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "zeTRIs82iDg",
+    "title": "Dum Dum Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Benny Dayal | Himani Kapoor",
+    "channel": "YRF",
+    "views": 1890465,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Tere Mast Mast Do Nain",
+  "film": "Dabangg",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2010,
+  "videoId": "oyLVu753XJw",
+  "channel": "T-Series",
+  "videoTitle": "\"Tere Mast Mast Do Nain\" ( With Lyrics) Full Song Dabangg | Salman Khan",
+  "viewsAtResolve": 141721460,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "qTxpIeyo-_g",
+    "title": "Dabangg: Tere Mast Mast Do Nain 8K Song | Salman Khan | Sonakshi | Rahat Fateh Ali Khan, Shreya",
+    "channel": "T-Series",
+    "views": 19568951,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "qTxpIeyo-_g",
+    "title": "Dabangg: Tere Mast Mast Do Nain 8K Song | Salman Khan | Sonakshi | Rahat Fateh Ali Khan, Shreya",
+    "channel": "T-Series",
+    "views": 19568951,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "zPVEdWXH5dU",
+    "title": "\"Tere Mast Mast Do Nain\" ( With Lyrics) Full Song Dabangg | Salman Khan",
+    "channel": "Old Melody",
+    "views": 17531706,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "4EHNgvt8Nuc",
+    "title": "Tere Mast Mast Do Nain - Dabangg (1080p Song)",
+    "channel": "PremGatha 1080p Songs",
+    "views": 5920358,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "67trpG8M-Hs",
+    "title": "Tere mast mast do nain or dagabaazre songs from #dabangg#rahatfatehalikhan#sajidwajid#javedali#viral",
+    "channel": "I'm an Artist Artist",
+    "views": 3960895,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Cjecd85oMqw",
+    "title": "Tere Mast Mast Do Nain FULLHD | Takte Rehte Tujhko Saanjh Savere | Dabangg Song",
+    "channel": "Raaj73music",
+    "views": 3058624,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Ainvayi Ainvayi",
+  "film": "Band Baaja Baaraat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "pElk1ShPrcE",
+  "channel": "YRF",
+  "videoTitle": "Ainvayi Ainvayi Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma |  Sunidhi Chauhan, Salim",
+  "viewsAtResolve": 116446720,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "uvf0bsywl4A",
+    "title": "Ainvayi Ainvayi | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Salim | Sunidhi",
+    "channel": "YRF",
+    "views": 15147563,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "-Rnfls0OqtE",
+    "title": "Ainvayi Ainvayi Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Salim | Sunidhi Chauhan",
+    "channel": "YRF",
+    "views": 6162987,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Bin Tere",
+  "film": "I Hate Luv Storys",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "pGuc4hPhiKw",
+  "channel": "Sony Music India",
+  "videoTitle": "Bin Tere - Lyrical Song | I Hate Luv Storys | Sonam Kapoor, Imran Khan | Vishal & Shekhar",
+  "viewsAtResolve": 94953505,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "xRZOoQ-n1b4",
+    "title": "Bin Tere (4K Full Video) 💔🌟:I Hate Luv Storys|Sonam Kapoor, Imran|Sunidhi|Shafqat|Vishal & Shekhar",
+    "channel": "Sony Music India",
+    "views": 462273,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Parda",
+  "film": "Once Upon a Time in Mumbaai",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "N_T7_MAs2jI",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Parda Song | Once Upon A Time In Mumbai | Ajay Devgn, Kangana Ranaut, Pritam",
+  "viewsAtResolve": 92712478,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Aapka Kya Hoga",
+  "film": "Housefull",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "F9Aha2-uTso",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical : AAPKA KYA HOGA (DHANNO) | Housefull | Akshay Kumar | Mika Singh, Sunidhi Chauhan",
+  "viewsAtResolve": 84565349,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Noor-e-Khuda",
+  "film": "My Name Is Khan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "filmAliases": [
+   "MNIK"
+  ],
+  "year": 2010,
+  "videoId": "JJ5r5Z6G2Zo",
+  "channel": "SonyMusicIndiaVEVO",
+  "videoTitle": "Noor E Khuda Full Video - My Name is Khan | Shahrukh Khan | Kajol | Adnan Sami | Shreya Ghoshal",
+  "viewsAtResolve": 70737144,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "lFQiBOSBxzM",
+    "title": "Noor E Khuda -lyrics || Adnan Sami, Shankar Mahadevan, Shreya Ghoshal || My Name Is Khan || @LYRICS🖤",
+    "channel": "Cinephile's Corner",
+    "views": 4855519,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "W_mgEB4nLMo",
+    "title": "Noor E Khuda - 8K/4K Music Video | Shahrukh Khan | Kajol | My Name is Khan | Shankar Ehsaan Loy",
+    "channel": "Sony Music India",
+    "views": 4675712,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "W_mgEB4nLMo",
+    "title": "Noor E Khuda - 8K/4K Music Video | Shahrukh Khan | Kajol | My Name is Khan | Shankar Ehsaan Loy",
+    "channel": "Sony Music India",
+    "views": 4675712,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "sZpVSYFqrVk",
+    "title": "Noor E Khuda Best Song - My Name is Khan|Shah Rukh Khan|Kajol|Adnan Sami|Shreya Ghoshal",
     "channel": "SonyMusicIndiaVEVO",
-    "videoTitle": "Noor E Khuda Full Video - My Name is Khan | Shahrukh Khan | Kajol | Adnan Sami | Shreya Ghoshal",
-    "viewsAtResolve": 70737144,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "lFQiBOSBxzM",
-        "title": "Noor E Khuda -lyrics || Adnan Sami, Shankar Mahadevan, Shreya Ghoshal || My Name Is Khan || @LYRICS🖤",
-        "channel": "Cinephile's Corner",
-        "views": 4855519,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "W_mgEB4nLMo",
-        "title": "Noor E Khuda - 8K/4K Music Video | Shahrukh Khan | Kajol | My Name is Khan | Shankar Ehsaan Loy",
-        "channel": "Sony Music India",
-        "views": 4675712,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "W_mgEB4nLMo",
-        "title": "Noor E Khuda - 8K/4K Music Video | Shahrukh Khan | Kajol | My Name is Khan | Shankar Ehsaan Loy",
-        "channel": "Sony Music India",
-        "views": 4675712,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "sZpVSYFqrVk",
-        "title": "Noor E Khuda Best Song - My Name is Khan|Shah Rukh Khan|Kajol|Adnan Sami|Shreya Ghoshal",
-        "channel": "SonyMusicIndiaVEVO",
-        "views": 3238590,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "5uaDhNKlu0U",
-        "title": "Noor E Khuda - My Name is Khan|Official Bollywood Lyrics|Shankar|Adnan|Shreya",
-        "channel": "LyricGuruVEVO",
-        "views": 820914,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Pvvs_sKMzG4",
-        "title": "Noor e Khuda My name is khan",
-        "channel": "saheras",
-        "views": 253398,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false
-  },
-  {
-    "title": "Dil To Bachcha Hai Ji",
-    "film": "Ishqiya",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2010,
-    "videoId": "AtnB0DbuFFU",
-    "channel": "Lyrically",
-    "videoTitle": "LYRICALLY: Dil Toh Bachcha Hai Ji lyrics | Ishqiya | naseeruddin shah & Vidya Balan | Gulzar | Rahat",
-    "viewsAtResolve": 64905993,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "XBG_-MFRyB4",
-        "title": "Dil Toh Bachcha Hai Ji  4K AUDIO | Ishqiya | Naseeruddin Shah & Vidya Balan | Gulzar | Rahat",
-        "channel": "Bollywood Life",
-        "views": 7371974,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "hQ3dcgFKPIY",
-        "title": "Dil To Bachcha Hai Ji HD 5.1 Sound ll Ishqiya 2010 ll Rahat Fateh Ali Khan ll 4k & 1080p HD ll",
-        "channel": "Vinay Ki Nazar Se, HD SONGS 5.1 SOUND",
-        "views": 6438823,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "iJTgwrnU1kk",
-        "title": "Dil Toh Bachcha Hai Ji ❤️ | Ishqiya | Naseeruddin Shah & Vidya Balan | Gulzar | Rahat Fateh Ali Khan",
-        "channel": "BJ Music",
-        "views": 329257,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "YvInzWo7JBk",
-        "title": "LYRICALLY: Dil Toh Bachcha Hai Ji lyrics |Ishqiya | naseeruddin shah & Vidya Balan |Gulzar | Rahat",
-        "channel": "vijay vk",
-        "views": 245309,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "zjVjmZtXDL8",
-        "title": "Dil Toh Bachcha Hai Lyrics - Ishqiya | Vishal Bhardwaj, Rahat Fateh Ali Khan, Gulzar",
-        "channel": "Vibe Bird",
-        "views": 239518,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "ZlBPqeJjsyo",
-        "title": "Dil to baccha hai ji - Rahat Fateh Ali Khan || Ishqiya 2010 || ALTAMASH",
-        "channel": "A L T A M A S H",
-        "views": 116618,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Not a known official channel (Lyrically). Check it."
-  },
-  {
-    "title": "Ale",
-    "film": "Golmaal 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "uV33WWTDjqI",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical : Ale Video | Golmaal 3 | Ajay Devgn, Kareena Kapoor, Arshad Varsi",
-    "viewsAtResolve": 63112548,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "I Am In Love",
-    "film": "Once Upon a Time in Mumbaai",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "DMLrGfMxOQA",
-    "channel": "T-Series",
-    "videoTitle": "I Am In Love Lyrical Video | Once Upon A Time In Mumbai | Pritam | Emraan Hashmi, Prachi Desai",
-    "viewsAtResolve": 58285478,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Apna Har Din Aise Jiyo",
-    "film": "Golmaal 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "tKmDt5H5Z9w",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Apna Har Din Aise Jiyo |  Golmaal 3 | Ajay Devgan, Kareena Kapoor | Pritam",
-    "viewsAtResolve": 57422200,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sajda",
-    "film": "My Name Is Khan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "filmAliases": [
-      "MNIK"
-    ],
-    "year": 2010,
-    "videoId": "3rPEWcY6Oww",
+    "views": 3238590,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "5uaDhNKlu0U",
+    "title": "Noor E Khuda - My Name is Khan|Official Bollywood Lyrics|Shankar|Adnan|Shreya",
+    "channel": "LyricGuruVEVO",
+    "views": 820914,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Pvvs_sKMzG4",
+    "title": "Noor e Khuda My name is khan",
+    "channel": "saheras",
+    "views": 253398,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Dil To Bachcha Hai Ji",
+  "film": "Ishqiya",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "year": 2010,
+  "videoId": "AtnB0DbuFFU",
+  "channel": "Lyrically",
+  "videoTitle": "LYRICALLY: Dil Toh Bachcha Hai Ji lyrics | Ishqiya | naseeruddin shah & Vidya Balan | Gulzar | Rahat",
+  "viewsAtResolve": 64905993,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "XBG_-MFRyB4",
+    "title": "Dil Toh Bachcha Hai Ji  4K AUDIO | Ishqiya | Naseeruddin Shah & Vidya Balan | Gulzar | Rahat",
+    "channel": "Bollywood Life",
+    "views": 7371974,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "hQ3dcgFKPIY",
+    "title": "Dil To Bachcha Hai Ji HD 5.1 Sound ll Ishqiya 2010 ll Rahat Fateh Ali Khan ll 4k & 1080p HD ll",
+    "channel": "Vinay Ki Nazar Se, HD SONGS 5.1 SOUND",
+    "views": 6438823,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "iJTgwrnU1kk",
+    "title": "Dil Toh Bachcha Hai Ji ❤️ | Ishqiya | Naseeruddin Shah & Vidya Balan | Gulzar | Rahat Fateh Ali Khan",
+    "channel": "BJ Music",
+    "views": 329257,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "YvInzWo7JBk",
+    "title": "LYRICALLY: Dil Toh Bachcha Hai Ji lyrics |Ishqiya | naseeruddin shah & Vidya Balan |Gulzar | Rahat",
+    "channel": "vijay vk",
+    "views": 245309,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "zjVjmZtXDL8",
+    "title": "Dil Toh Bachcha Hai Lyrics - Ishqiya | Vishal Bhardwaj, Rahat Fateh Ali Khan, Gulzar",
+    "channel": "Vibe Bird",
+    "views": 239518,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "ZlBPqeJjsyo",
+    "title": "Dil to baccha hai ji - Rahat Fateh Ali Khan || Ishqiya 2010 || ALTAMASH",
+    "channel": "A L T A M A S H",
+    "views": 116618,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Ale",
+  "film": "Golmaal 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "uV33WWTDjqI",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical : Ale Video | Golmaal 3 | Ajay Devgn, Kareena Kapoor, Arshad Varsi",
+  "viewsAtResolve": 63112548,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "I Am In Love",
+  "film": "Once Upon a Time in Mumbaai",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "DMLrGfMxOQA",
+  "channel": "T-Series",
+  "videoTitle": "I Am In Love Lyrical Video | Once Upon A Time In Mumbai | Pritam | Emraan Hashmi, Prachi Desai",
+  "viewsAtResolve": 58285478,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Apna Har Din Aise Jiyo",
+  "film": "Golmaal 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "tKmDt5H5Z9w",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Apna Har Din Aise Jiyo |  Golmaal 3 | Ajay Devgan, Kareena Kapoor | Pritam",
+  "viewsAtResolve": 57422200,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Sajda",
+  "film": "My Name Is Khan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "alsoSearch": true,
+  "filmAliases": [
+   "MNIK"
+  ],
+  "year": 2010,
+  "videoId": "3rPEWcY6Oww",
+  "channel": "SonyMusicIndiaVEVO",
+  "videoTitle": "Sajdaa Full Video - My Name is Khan|Shahrukh Khan|Kajol|Rahat Fateh Ali|Richa Sharma",
+  "viewsAtResolve": 55277086,
+  "source": "search",
+  "alternatives": [
+   {
+    "videoId": "7LRMVzjylpA",
+    "title": "Sajdaa – Lyric Video - Shahrukh Khan, Kajol | My Name is Khan | SEL",
     "channel": "SonyMusicIndiaVEVO",
-    "videoTitle": "Sajdaa Full Video - My Name is Khan|Shahrukh Khan|Kajol|Rahat Fateh Ali|Richa Sharma",
-    "viewsAtResolve": 55277086,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "7LRMVzjylpA",
-        "title": "Sajdaa – Lyric Video - Shahrukh Khan, Kajol | My Name is Khan | SEL",
-        "channel": "SonyMusicIndiaVEVO",
-        "views": 32076543,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "XNgm_nIfcMk",
-        "title": "Sajdaa - My Name is Khan|Official Bollywood Lyrics|Shankar|Rahat|Richa",
-        "channel": "LyricGuruVEVO",
-        "views": 14843385,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Vl2zhN_CfW0",
-        "title": "Sajdaa - Audio Lyrical | Shahrukh Khan, Kajol | My Name is Khan | Rahat Fateh Ali Khan",
-        "channel": "Sony Music India",
-        "views": 13223291,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "Vl2zhN_CfW0",
-        "title": "Sajdaa - Audio Lyrical | Shahrukh Khan, Kajol | My Name is Khan | Rahat Fateh Ali Khan",
-        "channel": "Sony Music India",
-        "views": 13223291,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "QELLdNrdYnU",
-        "title": "Sajdaa - Audio | My Name is Khan | Shah Rukh Khan | Kajol | Rahat Fateh Ali | Shankar Mahadevan",
-        "channel": "SonyMusicIndiaVEVO",
-        "views": 6342107,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "WLkB43iwf14",
-        "title": "TERE NAINA x SAJDAA | Mehfil-e-Sama'a Live at SEED: APJ Abdul Kalam School, Kochi | My Name Is Khan",
-        "channel": "Irfan Erooth",
-        "views": 3813210,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false
-  },
-  {
-    "title": "Chaska",
-    "film": "Badmaash Company",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "2jyj1XQv5mQ",
+    "views": 32076543,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "XNgm_nIfcMk",
+    "title": "Sajdaa - My Name is Khan|Official Bollywood Lyrics|Shankar|Rahat|Richa",
+    "channel": "LyricGuruVEVO",
+    "views": 14843385,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Vl2zhN_CfW0",
+    "title": "Sajdaa - Audio Lyrical | Shahrukh Khan, Kajol | My Name is Khan | Rahat Fateh Ali Khan",
+    "channel": "Sony Music India",
+    "views": 13223291,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "Vl2zhN_CfW0",
+    "title": "Sajdaa - Audio Lyrical | Shahrukh Khan, Kajol | My Name is Khan | Rahat Fateh Ali Khan",
+    "channel": "Sony Music India",
+    "views": 13223291,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "QELLdNrdYnU",
+    "title": "Sajdaa - Audio | My Name is Khan | Shah Rukh Khan | Kajol | Rahat Fateh Ali | Shankar Mahadevan",
+    "channel": "SonyMusicIndiaVEVO",
+    "views": 6342107,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "WLkB43iwf14",
+    "title": "TERE NAINA x SAJDAA | Mehfil-e-Sama'a Live at SEED: APJ Abdul Kalam School, Kochi | My Name Is Khan",
+    "channel": "Irfan Erooth",
+    "views": 3813210,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Chaska",
+  "film": "Badmaash Company",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "2jyj1XQv5mQ",
+  "channel": "YRF",
+  "videoTitle": "Chaska - Full Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Krishna | Pritam",
+  "viewsAtResolve": 53375097,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "b8t9TinNumE",
+    "title": "Chaska Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Krishna | Url",
     "channel": "YRF",
-    "videoTitle": "Chaska - Full Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Krishna | Pritam",
-    "viewsAtResolve": 53375097,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "b8t9TinNumE",
-        "title": "Chaska Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Krishna | Url",
-        "channel": "YRF",
-        "views": 2042633,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Adhoore",
-    "film": "Break Ke Baad",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "_-t-FcK_9mo",
-    "channel": "T-Series",
-    "videoTitle": "LYRICAL: Adhoore Song | Break Ke Baad | Imraan Khan, Deepika Padukone",
-    "viewsAtResolve": 24951096,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aadha Ishq",
-    "film": "Band Baaja Baaraat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "AWjQgUDfZG0",
+    "views": 2042633,
+    "embeddable": true,
+    "fetchedAt": "2026-12-08"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Adhoore",
+  "film": "Break Ke Baad",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "_-t-FcK_9mo",
+  "channel": "T-Series",
+  "videoTitle": "LYRICAL: Adhoore Song | Break Ke Baad | Imraan Khan, Deepika Padukone",
+  "viewsAtResolve": 24951096,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Aadha Ishq",
+  "film": "Band Baaja Baaraat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "AWjQgUDfZG0",
+  "channel": "YRF",
+  "videoTitle": "Aadha Ishq | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Shreya Ghoshal",
+  "viewsAtResolve": 21578510,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "Gc0Ukkq1fS4",
+    "title": "Aadha Ishq | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Shreya Ghoshal",
     "channel": "YRF",
-    "videoTitle": "Aadha Ishq | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Shreya Ghoshal",
-    "viewsAtResolve": 21578510,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "Gc0Ukkq1fS4",
-        "title": "Aadha Ishq | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Shreya Ghoshal",
-        "channel": "YRF",
-        "views": 5389932,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "NeDw9ZVfyM8",
-        "title": "Aadha Ishq Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Shreya Ghoshal",
-        "channel": "YRF",
-        "views": 811927,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Baari Barsi",
-    "film": "Band Baaja Baaraat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "-h3enp1vbnI",
+    "views": 5389932,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "NeDw9ZVfyM8",
+    "title": "Aadha Ishq Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Shreya Ghoshal",
     "channel": "YRF",
-    "videoTitle": "Baari Barsi | Full Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma | Harshdeep Kaur, Salim",
-    "viewsAtResolve": 19172010,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "R8Zsm3Z7cGI",
-        "title": "Baari Barsi | Full Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma | Harshdeep Kaur, Salim",
-        "channel": "YRF",
-        "views": 4643027,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hairat",
-    "film": "Anjaana Anjaani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "aHEbLVElUwY",
-    "channel": "T-Series",
-    "videoTitle": "Hairat Lyrical | Anjaana Anjaani | Ranbir Kapoor, Priyanka Chopra | Lucky Ali |Vishal - Shekhar",
-    "viewsAtResolve": 16379306,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aas Paas Hai Khuda",
-    "film": "Anjaana Anjaani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "PSc0-z8StoU",
-    "channel": "T-Series",
-    "videoTitle": "Aas Paas Hai Khuda Lyrical | Anjaana Anjaani | Priyanka Chopra, Ranbir Kapoor | Rahat Fateh Ali Khan",
-    "viewsAtResolve": 15856012,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Babu Rao Mast Hai",
-    "film": "Once Upon a Time in Mumbaai",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "UwkOleuVykw",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Babu Rao Mast Hai | Once Upon A Time In Mumbai | Pritam | Emraan Hashmi, Amy Kingston",
-    "viewsAtResolve": 14738240,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tere Naina",
-    "film": "My Name Is Khan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "Km5AQkh58DU",
-    "channel": "Sony Music India",
-    "videoTitle": "Tere Naina -  8K/4K Music Video | Shahrukh Khan | Kajol | My Name is Khan | Shafqat Amanat Ali",
-    "viewsAtResolve": 14706662,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "l72pXXXppNw",
-        "title": "Tere Naina - Audio Lyrical | Shahrukh Khan | Kajol | Shafqat Amanat Ali | My Name is Khan",
-        "channel": "Sony Music India",
-        "views": 117666,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "O Bekhabar",
-    "film": "Action Replayy",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "yidaL9xDlk8",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: O Bekhabar | Action Replayy | Akshay Kumar,Aishwarya Ray Bachchan | Shreya Ghoshal | Pritam",
-    "viewsAtResolve": 14530407,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ayaashi",
-    "film": "Badmaash Company",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "txRqnFTlc9M",
+    "views": 811927,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Baari Barsi",
+  "film": "Band Baaja Baaraat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "-h3enp1vbnI",
+  "channel": "YRF",
+  "videoTitle": "Baari Barsi | Full Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma | Harshdeep Kaur, Salim",
+  "viewsAtResolve": 19172010,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "R8Zsm3Z7cGI",
+    "title": "Baari Barsi | Full Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma | Harshdeep Kaur, Salim",
     "channel": "YRF",
-    "videoTitle": "Ayaashi - Full Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | KK",
-    "viewsAtResolve": 10991870,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "Twsv2q_GWvU",
-        "title": "Ayaashi Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | KK",
-        "channel": "YRF",
-        "views": 250743,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Gal Mitthi Mitthi Bol",
-    "film": "Aisha",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "7oqyfTpHmZE",
+    "views": 4643027,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Hairat",
+  "film": "Anjaana Anjaani",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "aHEbLVElUwY",
+  "channel": "T-Series",
+  "videoTitle": "Hairat Lyrical | Anjaana Anjaani | Ranbir Kapoor, Priyanka Chopra | Lucky Ali |Vishal - Shekhar",
+  "viewsAtResolve": 16379306,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Aas Paas Hai Khuda",
+  "film": "Anjaana Anjaani",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "PSc0-z8StoU",
+  "channel": "T-Series",
+  "videoTitle": "Aas Paas Hai Khuda Lyrical | Anjaana Anjaani | Priyanka Chopra, Ranbir Kapoor | Rahat Fateh Ali Khan",
+  "viewsAtResolve": 15856012,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Babu Rao Mast Hai",
+  "film": "Once Upon a Time in Mumbaai",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "UwkOleuVykw",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Babu Rao Mast Hai | Once Upon A Time In Mumbai | Pritam | Emraan Hashmi, Amy Kingston",
+  "viewsAtResolve": 14738240,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Tere Naina",
+  "film": "My Name Is Khan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "Km5AQkh58DU",
+  "channel": "Sony Music India",
+  "videoTitle": "Tere Naina -  8K/4K Music Video | Shahrukh Khan | Kajol | My Name is Khan | Shafqat Amanat Ali",
+  "viewsAtResolve": 14706662,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "l72pXXXppNw",
+    "title": "Tere Naina - Audio Lyrical | Shahrukh Khan | Kajol | Shafqat Amanat Ali | My Name is Khan",
     "channel": "Sony Music India",
-    "videoTitle": "Gal Mitthi Mitthi Bol (Lyrical Video) Aisha | Sonam Kapoor | Abhay Deol | Amit Trivedi |Javed Akhtar",
-    "viewsAtResolve": 10064620,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tees Maar Khan",
-    "film": "Tees Maar Khan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "XnAIfkp6IFs",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Tees Maar Khan Title Track | Akshay Kumar, Katrina Kaif",
-    "viewsAtResolve": 9215470,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sadka",
-    "film": "I Hate Luv Storys",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "H-TRCAS3ODU",
-    "channel": "Sony Music India",
-    "videoTitle": "Sadka - Lyrical Song | Sonam Kapoor | Imran Khan I Hate Luv Storys | Vishal & Shekhar",
-    "viewsAtResolve": 8691633,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "TS3KaGdQiSM",
-        "title": "Sadka (4K Video) 😢🌈: I Hate Luv Storys | Sonam Kapoor|Suraj Jagan, Mahalaxmi Iyer | Vishal & Shekhar",
-        "channel": "Sony Music India",
-        "views": 195036,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Bahara",
-    "film": "I Hate Luv Storys",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "nWI00u-tivs",
-    "channel": "Sony Music India",
-    "videoTitle": "Bahara (4K Video) | I Hate Luv Storys | Sonam Kapoor, Imran Khan | Shreya Ghoshal | Vishal - Shekhar",
-    "viewsAtResolve": 7673240,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "l--WYcJ8Axo",
-        "title": "Bahara - Chill Version | Lyrical | Sonam Kapoor | Imran Khan | I Hate Luv Storys | Vishal & Shekhar",
-        "channel": "Sony Music India",
-        "views": 142723,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dil Kyun Yeh Mera Shor Kare",
-    "film": "Kites",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "P6X9x3jE_bM",
-    "channel": "T-Series",
-    "videoTitle": "Dil Kyun Yeh Mera Shor Kare WITH LYRICS | Kites | Hrithik Roshan, Bárbara Mori",
-    "viewsAtResolve": 7531803,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kya",
-    "film": "Crook",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "Nl8jRJJIySE",
-    "channel": "Sony Music India",
-    "videoTitle": "Kya - 8K/4K Music Video | Emraan Hashmi, Neha Sharma | Crook | Neeraj Shridhar | Pritam",
-    "viewsAtResolve": 7515071,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "_mVxFIp46Bc",
-        "title": "Kya - Audio Song | Emraan Hashmi | Neha Sharma | Crook | Neeraj Shridhar | Pritam",
-        "channel": "Sony Music India",
-        "views": 148265,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Zor Ka Jhatka",
-    "film": "Action Replayy",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "mXhYUmv1yZg",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Zor Ka Jhatka|Action Replayy|Akshay Kumar,Aishwarya Rai Bachchan| Pritam,Daler Mehndi,Richa",
-    "viewsAtResolve": 7309743,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "I Don't Know What To Do",
-    "film": "Housefull",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "wbGQRPpzo64",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: I Don't Know What To Do | Housefull | Akshay Kumar | Shabbir Kumar, Sunidhi Chauhan",
-    "viewsAtResolve": 7239537,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Shreya Ghoshal",
-    "film": "I Hate Luv Storys",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "IT49gtCgsNY",
-    "channel": "Sony Music India",
-    "videoTitle": "Shreya Ghoshal | Bahara (Audio Lyrical) Sonam Kapoor, Imran Khan | I Hate Luv Storys |Vishal-Shekhar",
-    "viewsAtResolve": 6143503,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Happy Ending",
-    "film": "Tees Maar Khan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "zEFLnqNapkk",
-    "channel": "T-Series",
-    "videoTitle": "Happy Ending | Tees Maar Khan | Feat. Akshay Kumar |  Katrina Kaif | T-Series",
-    "viewsAtResolve": 4440783,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Badey Dilwala",
-    "film": "Tees Maar Khan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "uNWvoE6LBkE",
-    "channel": "T-Series",
-    "videoTitle": "LYRICAL: Badey Dilwala Song |  Tees Maar Khan | Katrina Kaif, Akshay Kumar",
-    "viewsAtResolve": 4437049,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "\"Oh Girl You're Mine\"",
-    "film": "Housefull",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "wc8h0MfIX6w",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: \"Oh Girl You're Mine\"|  Housefull |  Akshay Kumar, Deepika Padukone |Shankar- Ehsaan-Loy",
-    "viewsAtResolve": 3930304,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Udi Teri Aankhon Se",
-    "film": "Guzaarish",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "FPVPXk_SBOw",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Udi Teri Aankhon Se | Guzaarish | Hrithik Roshan, Aishwarya Rai",
-    "viewsAtResolve": 3887333,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Vishal Dadlani",
-    "film": "I Hate Luv Storys",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "fzv1uqd_1v8",
-    "channel": "Sony Music India",
-    "videoTitle": "I Hate Luv Storys (Lyrical Audio) Imran Khan | Sonam Kapoor | Vishal Dadlani | Bollywood Hits",
-    "viewsAtResolve": 3264919,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "OG8zNASnjPw",
-        "title": "I Hate Luv Storys 4K Video | Sonam Kapoor, Imran Khan | Vishal Dadlani | Kumaar 😒❤️",
-        "channel": "Sony Music India",
-        "views": 319369,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "8K/",
-    "film": "I Hate Luv Storys",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "r2Gn4VjFyOA",
-    "channel": "Sony Music India",
-    "videoTitle": "I Hate Luv Storys - 8K/4K Music Video | Imran Khan | Sonam Kapoor | Vishal & Shekhar",
-    "viewsAtResolve": 3258315,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tera Zikr",
-    "film": "Guzaarish",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "iAL18PMrE2g",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Tera Zikr Song | Guzaarish | Hrithik Roshan, Aishwarya Rai Bachchan | T-Series",
-    "viewsAtResolve": 2902283,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Title",
-    "film": "Band Baaja Baaraat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "3kXukXBvDQQ",
+    "views": 117666,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "O Bekhabar",
+  "film": "Action Replayy",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "yidaL9xDlk8",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: O Bekhabar | Action Replayy | Akshay Kumar,Aishwarya Ray Bachchan | Shreya Ghoshal | Pritam",
+  "viewsAtResolve": 14530407,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Ayaashi",
+  "film": "Badmaash Company",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "txRqnFTlc9M",
+  "channel": "YRF",
+  "videoTitle": "Ayaashi - Full Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | KK",
+  "viewsAtResolve": 10991870,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "Twsv2q_GWvU",
+    "title": "Ayaashi Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | KK",
     "channel": "YRF",
-    "videoTitle": "Band Baaja Baaraat | Title Song | Ranveer Singh | Anushka Sharma | Salim, Sunidhi, Shraddha",
-    "viewsAtResolve": 2849565,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Fakeera",
-    "film": "Badmaash Company",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "R-KyNpuIBfA",
-    "channel": "YRF",
-    "videoTitle": "Fakeera | Full Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Rahat Fateh Ali Khan",
-    "viewsAtResolve": 2753102,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "aLhsqSGF5uo",
-        "title": "Fakeera Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Rahat Fateh Ali Khan",
-        "channel": "YRF",
-        "views": 279107,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Vishal Dadlani & Shilpa Rao",
-    "film": "Anjaana Anjaani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "aD0G39jvEu8",
-    "channel": "T-Series",
-    "videoTitle": "Anjaana Anjaani Title Song (Lyrical) | Ranbir Kapoor, Priyanka Chopra | Vishal Dadlani & Shilpa Rao",
-    "viewsAtResolve": 2529001,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mora Piya",
-    "film": "Raajneeti",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "BsD4UIpCRCE",
+    "views": 250743,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Gal Mitthi Mitthi Bol",
+  "film": "Aisha",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "7oqyfTpHmZE",
+  "channel": "Sony Music India",
+  "videoTitle": "Gal Mitthi Mitthi Bol (Lyrical Video) Aisha | Sonam Kapoor | Abhay Deol | Amit Trivedi |Javed Akhtar",
+  "viewsAtResolve": 10064620,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Tees Maar Khan",
+  "film": "Tees Maar Khan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "XnAIfkp6IFs",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Tees Maar Khan Title Track | Akshay Kumar, Katrina Kaif",
+  "viewsAtResolve": 9215470,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Sadka",
+  "film": "I Hate Luv Storys",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "H-TRCAS3ODU",
+  "channel": "Sony Music India",
+  "videoTitle": "Sadka - Lyrical Song | Sonam Kapoor | Imran Khan I Hate Luv Storys | Vishal & Shekhar",
+  "viewsAtResolve": 8691633,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "TS3KaGdQiSM",
+    "title": "Sadka (4K Video) 😢🌈: I Hate Luv Storys | Sonam Kapoor|Suraj Jagan, Mahalaxmi Iyer | Vishal & Shekhar",
     "channel": "Sony Music India",
-    "videoTitle": "Mora Piya - 8K/4K Music Video | Ranbir Kapoor | Katrina Kaif | Aadesh Srivastav | Raajneeti",
-    "viewsAtResolve": 2473922,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "I-eVQ2uvr9A",
-        "title": "Mora Piya - Audio Lyrical | Ranbir Kapoor | Katrina Kaif | Aadesh Srivastav | Raajneeti",
-        "channel": "Sony Music India",
-        "views": 2347650,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mitra",
-    "film": "Band Baaja Baaraat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "jpxxP0Juk3k",
-    "channel": "YRF",
-    "videoTitle": "Mitra Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma | Amitabh Bhattacharya, Salim",
-    "viewsAtResolve": 2338541,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "XQnUtw1C3A4",
-        "title": "Mitra | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma, Amitabh Bhattacharya, Salim",
-        "channel": "YRF",
-        "views": 162620,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aila Re Aila 8K",
-    "film": "Khatta Meetha",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "bGIlBqL_2yg",
-    "channel": "T-Series",
-    "videoTitle": "Aila Re Aila 8K Full Song | Akshay Kumar | Khatta Meetha | Trisha | Pritam | Daler Mehandi,Kalpana P",
-    "viewsAtResolve": 2313002,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Benny Dayal",
-    "film": "Badmaash Company",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "W0tUkNJ1Zy8",
-    "channel": "YRF",
-    "videoTitle": "Badmaash Company Title Song | Shahid Kapoor | Anushka Sharma | Benny Dayal",
-    "viewsAtResolve": 1971314,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tarkeebein",
-    "film": "Band Baaja Baaraat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "fXHD2SFm52c",
-    "channel": "YRF",
-    "videoTitle": "Tarkeebein Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Benny Dayal | Salim Merchant",
-    "viewsAtResolve": 1734604,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "pWWElJVwik8",
-        "title": "Tarkeebein | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Benny Dayal | Salim",
-        "channel": "YRF",
-        "views": 1054671,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "jgTfbe7qqGE",
-        "title": "Tarkeebein Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Benny Dayal | Salim Merchant",
-        "channel": "YRF",
-        "views": 813142,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "\"Zindagi Do Pal Ki\"",
-    "film": "Kites",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "uJVmvGC7BmU",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical Video: \"Zindagi Do Pal Ki\" | Kites | Hrithik Roshan, Bárbara Mori",
-    "viewsAtResolve": 1704167,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "7bgzp_ePEkw",
-        "title": "Kites: Zindagi Do Pal Ki❣️ | Hrithik Roshan | KK | #YTShortsIndia",
-        "channel": "T-Series",
-        "views": 83549,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Humka Peeni Hai 8K",
-    "film": "Dabangg",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "lpRqfctwfAE",
-    "channel": "T-Series",
-    "videoTitle": "Dabangg: Humka Peeni Hai 8K Full Video | Salman Khan | Sonakshi Singh | Master Saleem | Sajid-Wajid",
-    "viewsAtResolve": 1601269,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "I Feel Good",
-    "film": "Anjaana Anjaani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "7rhObVRGkgI",
-    "channel": "T-Series",
-    "videoTitle": "I Feel Good Lyrical | Anjaana Anjaani | Priyanka Chopra, Ranbir Kapoor | Vishal Dadlani, Shilpa Rao",
-    "viewsAtResolve": 1267431,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Title",
-    "film": "Badmaash Company",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "8R80bIuRpTE",
-    "channel": "YRF",
-    "videoTitle": "Badmaash Company - Full Title Song | Shahid Kapoor | Anushka Sharma | Benny Dayal",
-    "viewsAtResolve": 1186008,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sham bhi koi",
-    "film": "Aisha",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "vNSwdLu_ieI",
+    "views": 195036,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Bahara",
+  "film": "I Hate Luv Storys",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "nWI00u-tivs",
+  "channel": "Sony Music India",
+  "videoTitle": "Bahara (4K Video) | I Hate Luv Storys | Sonam Kapoor, Imran Khan | Shreya Ghoshal | Vishal - Shekhar",
+  "viewsAtResolve": 7673240,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "l--WYcJ8Axo",
+    "title": "Bahara - Chill Version | Lyrical | Sonam Kapoor | Imran Khan | I Hate Luv Storys | Vishal & Shekhar",
     "channel": "Sony Music India",
-    "videoTitle": "Sham bhi koi  - Audio Lyrical | Aisha | Sonam Kapoor | Abhay Deol | Javed Akhtar | Amit Trivedi",
-    "viewsAtResolve": 1144131,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "PAPA JAG JAYEGA",
-    "film": "Housefull",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "M05ozQabLtU",
-    "channel": "T-Series",
-    "videoTitle": "LYRICAL: PAPA JAG JAYEGA |Housefull |Akshay Kumar, Ritesh Deshmukh, Deepika Padukone, Lara Dutta",
-    "viewsAtResolve": 1063749,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Nakhre",
-    "film": "Action Replayy",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "jRCSIYQT-zU",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Nakhre | Action Replayy | Pritam, Francois Castellino | Akshay Kumar,Aishwarya Ray Bachchan",
-    "viewsAtResolve": 896602,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jingle Jingle",
-    "film": "Badmaash Company",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "Ms80QMHRqcA",
+    "views": 142723,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Dil Kyun Yeh Mera Shor Kare",
+  "film": "Kites",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "P6X9x3jE_bM",
+  "channel": "T-Series",
+  "videoTitle": "Dil Kyun Yeh Mera Shor Kare WITH LYRICS | Kites | Hrithik Roshan, Bárbara Mori",
+  "viewsAtResolve": 7531803,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Kya",
+  "film": "Crook",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "Nl8jRJJIySE",
+  "channel": "Sony Music India",
+  "videoTitle": "Kya - 8K/4K Music Video | Emraan Hashmi, Neha Sharma | Crook | Neeraj Shridhar | Pritam",
+  "viewsAtResolve": 7515071,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "_mVxFIp46Bc",
+    "title": "Kya - Audio Song | Emraan Hashmi | Neha Sharma | Crook | Neeraj Shridhar | Pritam",
+    "channel": "Sony Music India",
+    "views": 148265,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Zor Ka Jhatka",
+  "film": "Action Replayy",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "mXhYUmv1yZg",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Zor Ka Jhatka|Action Replayy|Akshay Kumar,Aishwarya Rai Bachchan| Pritam,Daler Mehndi,Richa",
+  "viewsAtResolve": 7309743,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "I Dont Know What To Do",
+  "film": "Housefull",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "wbGQRPpzo64",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: I Don't Know What To Do | Housefull | Akshay Kumar | Shabbir Kumar, Sunidhi Chauhan",
+  "viewsAtResolve": 7239537,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Shreya Ghoshal",
+  "film": "I Hate Luv Storys",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "IT49gtCgsNY",
+  "channel": "Sony Music India",
+  "videoTitle": "Shreya Ghoshal | Bahara (Audio Lyrical) Sonam Kapoor, Imran Khan | I Hate Luv Storys |Vishal-Shekhar",
+  "viewsAtResolve": 6143503,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Happy Ending",
+  "film": "Tees Maar Khan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "zEFLnqNapkk",
+  "channel": "T-Series",
+  "videoTitle": "Happy Ending | Tees Maar Khan | Feat. Akshay Kumar |  Katrina Kaif | T-Series",
+  "viewsAtResolve": 4440783,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Badey Dilwala",
+  "film": "Tees Maar Khan",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "uNWvoE6LBkE",
+  "channel": "T-Series",
+  "videoTitle": "LYRICAL: Badey Dilwala Song |  Tees Maar Khan | Katrina Kaif, Akshay Kumar",
+  "viewsAtResolve": 4437049,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Oh Girl Youre Mine",
+  "film": "Housefull",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "wc8h0MfIX6w",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: \"Oh Girl You're Mine\"|  Housefull |  Akshay Kumar, Deepika Padukone |Shankar- Ehsaan-Loy",
+  "viewsAtResolve": 3930304,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Udi Teri Aankhon Se",
+  "film": "Guzaarish",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "FPVPXk_SBOw",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Udi Teri Aankhon Se | Guzaarish | Hrithik Roshan, Aishwarya Rai",
+  "viewsAtResolve": 3887333,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Vishal Dadlani",
+  "film": "I Hate Luv Storys",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "fzv1uqd_1v8",
+  "channel": "Sony Music India",
+  "videoTitle": "I Hate Luv Storys (Lyrical Audio) Imran Khan | Sonam Kapoor | Vishal Dadlani | Bollywood Hits",
+  "viewsAtResolve": 3264919,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "OG8zNASnjPw",
+    "title": "I Hate Luv Storys 4K Video | Sonam Kapoor, Imran Khan | Vishal Dadlani | Kumaar 😒❤️",
+    "channel": "Sony Music India",
+    "views": 319369,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "",
+  "film": "I Hate Luv Storys",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "r2Gn4VjFyOA",
+  "channel": "Sony Music India",
+  "videoTitle": "I Hate Luv Storys - 8K/4K Music Video | Imran Khan | Sonam Kapoor | Vishal & Shekhar",
+  "viewsAtResolve": 3258315,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Tera Zikr",
+  "film": "Guzaarish",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "iAL18PMrE2g",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Tera Zikr Song | Guzaarish | Hrithik Roshan, Aishwarya Rai Bachchan | T-Series",
+  "viewsAtResolve": 2902283,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Wajah Tum Ho",
+  "film": "Band Baaja Baaraat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "3kXukXBvDQQ",
+  "channel": "YRF",
+  "videoTitle": "Band Baaja Baaraat | Title Song | Ranveer Singh | Anushka Sharma | Salim, Sunidhi, Shraddha",
+  "viewsAtResolve": 2849565,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Fakeera",
+  "film": "Badmaash Company",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "R-KyNpuIBfA",
+  "channel": "YRF",
+  "videoTitle": "Fakeera | Full Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Rahat Fateh Ali Khan",
+  "viewsAtResolve": 2753102,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "aLhsqSGF5uo",
+    "title": "Fakeera Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Rahat Fateh Ali Khan",
     "channel": "YRF",
-    "videoTitle": "Jingle Jingle Song | Badmaash Company | Shahid Kapoor | Anushka Sharma",
-    "viewsAtResolve": 775802,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Suno Aisha",
-    "film": "Aisha",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "isQImNFTL94",
+    "views": 279107,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Vishal Dadlani & Shilpa Rao",
+  "film": "Anjaana Anjaani",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "aD0G39jvEu8",
+  "channel": "T-Series",
+  "videoTitle": "Anjaana Anjaani Title Song (Lyrical) | Ranbir Kapoor, Priyanka Chopra | Vishal Dadlani & Shilpa Rao",
+  "viewsAtResolve": 2529001,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Mora Piya",
+  "film": "Raajneeti",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "BsD4UIpCRCE",
+  "channel": "Sony Music India",
+  "videoTitle": "Mora Piya - 8K/4K Music Video | Ranbir Kapoor | Katrina Kaif | Aadesh Srivastav | Raajneeti",
+  "viewsAtResolve": 2473922,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "I-eVQ2uvr9A",
+    "title": "Mora Piya - Audio Lyrical | Ranbir Kapoor | Katrina Kaif | Aadesh Srivastav | Raajneeti",
     "channel": "Sony Music India",
-    "videoTitle": "Suno Aisha Lyric Video - Aisha | Sonam Kapoor | Abhay Deol | Javed Akhtar | Amit Trivedi | Ash King",
-    "viewsAtResolve": 739660,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "V2ng3s7eTmI",
-        "title": "Suno Aisha Best Song - Aisha|Sonam Kapoor |Abhay Deol |Javed Akhtar | Amit Trivedi | Ash King | 4K",
-        "channel": "Sony Music India",
-        "views": 252949,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "g879uEYOrqU",
-        "title": "Suno Aisha - Lyrical Song | Aisha | Sonam Kapoor | Amit Trivedi, Nakash Aziz & Ash King",
-        "channel": "Sony Music India",
-        "views": 32391,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ajab Lehar Hai",
-    "film": "Break Ke Baad",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "IgKfPb-k3m8",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Ajab Lehar Hai | Break Ke Baad | Imran Khan, Deepika Padukone",
-    "viewsAtResolve": 650534,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Pritam",
-    "film": "Golmaal 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "QN6E1V6oL2g",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical : Golmaal 3 Title Song | Ajay Devgn, Kareena Kapoor | Pritam",
-    "viewsAtResolve": 647840,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dagabaaz Re 8K",
-    "film": "Dabangg",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "cwoqFkMCLs0",
-    "channel": "T-Series",
-    "videoTitle": "Dabangg: Dagabaaz Re 8K Video Song| Salman Khan| Sonakshi Sinha| Rahat Fateh Ali Khan,Shreya Ghoshal",
-    "viewsAtResolve": 639753,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Nikhil D'Souza",
-    "film": "Anjaana Anjaani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "Fi6tmvW7yvg",
-    "channel": "T-Series",
-    "videoTitle": "Anjaana Anjaani Ki Kahani(Lyrical) | Ranbir Kapoor, Priyanka Chopra | Nikhil D'Souza, Monali Thakur",
-    "viewsAtResolve": 592757,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "WHAT A WONDERFUL WORLD",
-    "film": "Guzaarish",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "2XcW-8IO-Fs",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical : WHAT A WONDERFUL WORLD | Guzaarish | Hrithik Roshan,Aishwarya Rai Bachchan",
-    "viewsAtResolve": 550564,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Vishal & Shekhar",
-    "film": "I Hate Luv Storys",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "qbR4zKPD_gk",
-    "channel": "Sony Music India",
-    "videoTitle": "I Hate Luv Storys - Video Lyrical | Imran Khan | Sonam Kapoor | Vishal & Shekhar",
-    "viewsAtResolve": 535976,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Band Baaja Baaraat",
-    "film": "Band Baaja Baaraat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "9vfrOnbrbQE",
+    "views": 2347650,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Mitra",
+  "film": "Band Baaja Baaraat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "jpxxP0Juk3k",
+  "channel": "YRF",
+  "videoTitle": "Mitra Song | Band Baaja Baaraat | Ranveer Singh, Anushka Sharma | Amitabh Bhattacharya, Salim",
+  "viewsAtResolve": 2338541,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "XQnUtw1C3A4",
+    "title": "Mitra | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma, Amitabh Bhattacharya, Salim",
     "channel": "YRF",
-    "videoTitle": "Relive the Magic of Band Baaja Baaraat | Ranveer Singh | Anushka Sharma",
-    "viewsAtResolve": 508177,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "HnsRqmiQgCM",
-        "title": "Interview with Ranveer Singh & Anushka Sharma | Band Baaja Baaraat",
-        "channel": "YRF",
-        "views": 139894,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Keh Na Sakoon",
-    "film": "Guzaarish",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "JKrl8Y585Qg",
-    "channel": "T-Series",
-    "videoTitle": "Keh Na Sakoon Lyrical Video | Guzaarish | Hrithik Roshan, Aishwarya Rai Bachchan",
-    "viewsAtResolve": 458921,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chala Aaya Pyar",
-    "film": "Aashayein",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "L2Coj87evRc",
-    "channel": "T-Series",
-    "videoTitle": "Chala Aaya Pyar With Lyrics | John Abraham, Anaitha Nair | Mohit Chauhan | Aashayein",
-    "viewsAtResolve": 440012,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mohit Chauhan",
-    "film": "Crook",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "7KhG5uAZKTw",
-    "channel": "Sony Music India",
-    "videoTitle": "Mohit Chauhan - Tujhko Jo Paaya | Video Lyrical | Emraan Hashmi | Neha Sharma | Pritam | Crook",
-    "viewsAtResolve": 424385,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Loser",
-    "film": "Housefull",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "W5HAtRwy94I",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Loser | Housefull | Akshay Kumar | Shankar-Ehsaan-Loy |Vivinenne Pocha,Amitabh Bhattacharya",
-    "viewsAtResolve": 405473,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jaane Kiske Khwaab",
-    "film": "Guzaarish",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "3CoCIOXHQwk",
-    "channel": "T-Series",
-    "videoTitle": "Jaane Kiske Khwaab Song With Lyrics | Guzaarish | Hrithik Roshan, Aishwarya Rai Bachchan",
-    "viewsAtResolve": 404916,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Desi Kali",
-    "film": "Golmaal 3",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "YvlldwICrms",
-    "channel": "T-Series",
-    "videoTitle": "Desi Kali Lyrical Video: GolMaal 3 | Kareena Kapoor,Ajay Devgan,Arshad Warsi,Tusshar Kapoor | Pritam",
-    "viewsAtResolve": 369939,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chori Kiya Re Jiya 8K",
-    "film": "Dabangg",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "AaNRohgFw0w",
-    "channel": "T-Series",
-    "videoTitle": "Chori Kiya Re Jiya 8K Full Song | Salman Khan, Sonakshi Sinha | Dabangg | Sonu Nigam, Shreya Ghoshal",
-    "viewsAtResolve": 323341,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ab Mujhko Jeena",
-    "film": "Aashayein",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "5hmT6a8VscQ",
-    "channel": "T-Series",
-    "videoTitle": "Ab Mujhko Jeena With Lyrics | Aashayein | John Abraham, Anaitha Nair, Shreyas Talpade | Zubeen Garg",
-    "viewsAtResolve": 322123,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chaand Ki Katori",
-    "film": "Guzaarish",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "mKSu2YTyVJc",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical Video: Chaand Ki Katori | Guzaarish | Hrithik Roshan | Harshdeep Kaur",
-    "viewsAtResolve": 321534,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Challa",
-    "film": "Crook",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "s4JsOMNFZiA",
-    "channel": "Sony Music India",
-    "videoTitle": "Challa - Lyrical Video | Emraan Hashmi | Neha Sharma | Babbu Mann, Suzanne D'Mello | Pritam | Crook",
-    "viewsAtResolve": 276537,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "fEHWzxCKaTY",
-        "title": "Challa 4K Full Video - Crook | Emraan Hashmi, Neha Sharma | Babbu Mann, Suzanne D'Mello | Pritam",
-        "channel": "Sony Music India",
-        "views": 219560,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dhundhli Dhundhli Shaam Hui",
-    "film": "Guzaarish",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "T0AC5_g33sg",
-    "channel": "T-Series",
-    "videoTitle": "Dhundhli Dhundhli Shaam Hui Lyrical | Guzaarish | Hrithik Roshan, Aishwarya Rai",
-    "viewsAtResolve": 258668,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Saiba",
-    "film": "Guzaarish",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "8mvirsE95rQ",
-    "channel": "T-Series",
-    "videoTitle": "Saiba Lyrical Video | Guzaarish | Hrithik Roshan  | Aishwarya Rai Bachchan",
-    "viewsAtResolve": 255342,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Promo",
-    "film": "Badmaash Company",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "ZsthHvYhA0Q",
+    "views": 162620,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Aila Re Aila",
+  "film": "Khatta Meetha",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "bGIlBqL_2yg",
+  "channel": "T-Series",
+  "videoTitle": "Aila Re Aila 8K Full Song | Akshay Kumar | Khatta Meetha | Trisha | Pritam | Daler Mehandi,Kalpana P",
+  "viewsAtResolve": 2313002,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Benny Dayal",
+  "film": "Badmaash Company",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "W0tUkNJ1Zy8",
+  "channel": "YRF",
+  "videoTitle": "Badmaash Company Title Song | Shahid Kapoor | Anushka Sharma | Benny Dayal",
+  "viewsAtResolve": 1971314,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Tarkeebein",
+  "film": "Band Baaja Baaraat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "fXHD2SFm52c",
+  "channel": "YRF",
+  "videoTitle": "Tarkeebein Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Benny Dayal | Salim Merchant",
+  "viewsAtResolve": 1734604,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "pWWElJVwik8",
+    "title": "Tarkeebein | Full Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Benny Dayal | Salim",
     "channel": "YRF",
-    "videoTitle": "Song Promo - Ayaashi | Badmaash Company | Shahid Kapoor | Anushka Sharma",
-    "viewsAtResolve": 237354,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "gt_99HfKFgw",
-        "title": "Promo - I Am The Best | Badmaash Company | Shahid Kapoor | Anushka Sharma",
-        "channel": "YRF",
-        "views": 142047,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "bzKGepFOJCs",
-        "title": "Promo 2 - Badmaash Company  Title Song | Shahid Kapoor | Anushka Sharma",
-        "channel": "YRF",
-        "views": 137032,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "klW6SXQJ2WA",
-        "title": "Promo - We Are The Badmaash Company | Shahid Kapoor | Anushka Sharma",
-        "channel": "YRF",
-        "views": 77011,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "i6lae4xI1ek",
-        "title": "Promo - Bade Se Bada Business | Badmaash Company | Shahid Kapoor | Anushka Sharma",
-        "channel": "YRF",
-        "views": 69216,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Shukriya Zindagi",
-    "film": "Aashayein",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "xOaKjx0ZIbs",
+    "views": 1054671,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "jgTfbe7qqGE",
+    "title": "Tarkeebein Song | Band Baaja Baaraat | Ranveer Singh | Anushka Sharma | Benny Dayal | Salim Merchant",
+    "channel": "YRF",
+    "views": 813142,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Zindagi Do Pal Ki",
+  "film": "Kites",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "uJVmvGC7BmU",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical Video: \"Zindagi Do Pal Ki\" | Kites | Hrithik Roshan, Bárbara Mori",
+  "viewsAtResolve": 1704167,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "7bgzp_ePEkw",
+    "title": "Kites: Zindagi Do Pal Ki❣️ | Hrithik Roshan | KK | #YTShortsIndia",
     "channel": "T-Series",
-    "videoTitle": "Shukriya Zindagi Lyrical | Aashayein | John Abraham | Shafqat Amanat Ali",
-    "viewsAtResolve": 182974,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Lehrein",
-    "film": "Aisha",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "3bOJXGpfHyE",
+    "views": 83549,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Humka Peeni Hai",
+  "film": "Dabangg",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "lpRqfctwfAE",
+  "channel": "T-Series",
+  "videoTitle": "Dabangg: Humka Peeni Hai 8K Full Video | Salman Khan | Sonakshi Singh | Master Saleem | Sajid-Wajid",
+  "viewsAtResolve": 1601269,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "I Feel Good",
+  "film": "Anjaana Anjaani",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "7rhObVRGkgI",
+  "channel": "T-Series",
+  "videoTitle": "I Feel Good Lyrical | Anjaana Anjaani | Priyanka Chopra, Ranbir Kapoor | Vishal Dadlani, Shilpa Rao",
+  "viewsAtResolve": 1267431,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Wajah Tum Ho",
+  "film": "Badmaash Company",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "8R80bIuRpTE",
+  "channel": "YRF",
+  "videoTitle": "Badmaash Company - Full Title Song | Shahid Kapoor | Anushka Sharma | Benny Dayal",
+  "viewsAtResolve": 1186008,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Sham bhi koi",
+  "film": "Aisha",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "vNSwdLu_ieI",
+  "channel": "Sony Music India",
+  "videoTitle": "Sham bhi koi  - Audio Lyrical | Aisha | Sonam Kapoor | Abhay Deol | Javed Akhtar | Amit Trivedi",
+  "viewsAtResolve": 1144131,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Papa Jag Jayega",
+  "film": "Housefull",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "M05ozQabLtU",
+  "channel": "T-Series",
+  "videoTitle": "LYRICAL: PAPA JAG JAYEGA |Housefull |Akshay Kumar, Ritesh Deshmukh, Deepika Padukone, Lara Dutta",
+  "viewsAtResolve": 1063749,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Nakhre",
+  "film": "Action Replayy",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "jRCSIYQT-zU",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Nakhre | Action Replayy | Pritam, Francois Castellino | Akshay Kumar,Aishwarya Ray Bachchan",
+  "viewsAtResolve": 896602,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Jingle Jingle",
+  "film": "Badmaash Company",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "Ms80QMHRqcA",
+  "channel": "YRF",
+  "videoTitle": "Jingle Jingle Song | Badmaash Company | Shahid Kapoor | Anushka Sharma",
+  "viewsAtResolve": 775802,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Suno Aisha",
+  "film": "Aisha",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "isQImNFTL94",
+  "channel": "Sony Music India",
+  "videoTitle": "Suno Aisha Lyric Video - Aisha | Sonam Kapoor | Abhay Deol | Javed Akhtar | Amit Trivedi | Ash King",
+  "viewsAtResolve": 739660,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "V2ng3s7eTmI",
+    "title": "Suno Aisha Best Song - Aisha|Sonam Kapoor |Abhay Deol |Javed Akhtar | Amit Trivedi | Ash King | 4K",
     "channel": "Sony Music India",
-    "videoTitle": "Lehrein - Lyrical Song | Aisha | Anusha Mani | Sonam Kapoor, Abhay Deol | Amit Trivedi",
-    "viewsAtResolve": 180366,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jab Mila Tu 8K/",
-    "film": "I Hate Luv Storys",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2010,
-    "videoId": "g_X_1IG-XuA",
+    "views": 252949,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "g879uEYOrqU",
+    "title": "Suno Aisha - Lyrical Song | Aisha | Sonam Kapoor | Amit Trivedi, Nakash Aziz & Ash King",
     "channel": "Sony Music India",
-    "videoTitle": "Jab Mila Tu 8K/4K Music Video | I Hate Luv Storys | Sonam Kapoor, Imran Khan | Vishal Dadlani",
-    "viewsAtResolve": 126055,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "7joGYOvlub4",
-        "title": "Jab Mila Tu - Audio Lyrical | Sonam Kapoor, Imran Khan | I Hate Luv Storys | Vishal Dadlani",
-        "channel": "Sony Music India",
-        "views": 32659,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  }
+    "views": 32391,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Ajab Lehar Hai",
+  "film": "Break Ke Baad",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "IgKfPb-k3m8",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Ajab Lehar Hai | Break Ke Baad | Imran Khan, Deepika Padukone",
+  "viewsAtResolve": 650534,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Mat Aazma Re",
+  "film": "Golmaal 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "QN6E1V6oL2g",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical : Golmaal 3 Title Song | Ajay Devgn, Kareena Kapoor | Pritam",
+  "viewsAtResolve": 647840,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Dagabaaz Re",
+  "film": "Dabangg",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "cwoqFkMCLs0",
+  "channel": "T-Series",
+  "videoTitle": "Dabangg: Dagabaaz Re 8K Video Song| Salman Khan| Sonakshi Sinha| Rahat Fateh Ali Khan,Shreya Ghoshal",
+  "viewsAtResolve": 639753,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Nikhil DSouza",
+  "film": "Anjaana Anjaani",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "Fi6tmvW7yvg",
+  "channel": "T-Series",
+  "videoTitle": "Anjaana Anjaani Ki Kahani(Lyrical) | Ranbir Kapoor, Priyanka Chopra | Nikhil D'Souza, Monali Thakur",
+  "viewsAtResolve": 592757,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "What A Wonderful World",
+  "film": "Guzaarish",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "2XcW-8IO-Fs",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical : WHAT A WONDERFUL WORLD | Guzaarish | Hrithik Roshan,Aishwarya Rai Bachchan",
+  "viewsAtResolve": 550564,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Vishal & Shekhar",
+  "film": "I Hate Luv Storys",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "qbR4zKPD_gk",
+  "channel": "Sony Music India",
+  "videoTitle": "I Hate Luv Storys - Video Lyrical | Imran Khan | Sonam Kapoor | Vishal & Shekhar",
+  "viewsAtResolve": 535976,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Band Baaja Baaraat",
+  "film": "Band Baaja Baaraat",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "9vfrOnbrbQE",
+  "channel": "YRF",
+  "videoTitle": "Relive the Magic of Band Baaja Baaraat | Ranveer Singh | Anushka Sharma",
+  "viewsAtResolve": 508177,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "HnsRqmiQgCM",
+    "title": "Interview with Ranveer Singh & Anushka Sharma | Band Baaja Baaraat",
+    "channel": "YRF",
+    "views": 139894,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Keh Na Sakoon",
+  "film": "Guzaarish",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "JKrl8Y585Qg",
+  "channel": "T-Series",
+  "videoTitle": "Keh Na Sakoon Lyrical Video | Guzaarish | Hrithik Roshan, Aishwarya Rai Bachchan",
+  "viewsAtResolve": 458921,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Chala Aaya Pyar",
+  "film": "Aashayein",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "L2Coj87evRc",
+  "channel": "T-Series",
+  "videoTitle": "Chala Aaya Pyar With Lyrics | John Abraham, Anaitha Nair | Mohit Chauhan | Aashayein",
+  "viewsAtResolve": 440012,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Mohit Chauhan",
+  "film": "Crook",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "7KhG5uAZKTw",
+  "channel": "Sony Music India",
+  "videoTitle": "Mohit Chauhan - Tujhko Jo Paaya | Video Lyrical | Emraan Hashmi | Neha Sharma | Pritam | Crook",
+  "viewsAtResolve": 424385,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Loser",
+  "film": "Housefull",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "W5HAtRwy94I",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical: Loser | Housefull | Akshay Kumar | Shankar-Ehsaan-Loy |Vivinenne Pocha,Amitabh Bhattacharya",
+  "viewsAtResolve": 405473,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Jaane Kiske Khwaab",
+  "film": "Guzaarish",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "3CoCIOXHQwk",
+  "channel": "T-Series",
+  "videoTitle": "Jaane Kiske Khwaab Song With Lyrics | Guzaarish | Hrithik Roshan, Aishwarya Rai Bachchan",
+  "viewsAtResolve": 404916,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Desi Kali",
+  "film": "Golmaal 3",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "YvlldwICrms",
+  "channel": "T-Series",
+  "videoTitle": "Desi Kali Lyrical Video: GolMaal 3 | Kareena Kapoor,Ajay Devgan,Arshad Warsi,Tusshar Kapoor | Pritam",
+  "viewsAtResolve": 369939,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Chori Kiya Re Jiya",
+  "film": "Dabangg",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "AaNRohgFw0w",
+  "channel": "T-Series",
+  "videoTitle": "Chori Kiya Re Jiya 8K Full Song | Salman Khan, Sonakshi Sinha | Dabangg | Sonu Nigam, Shreya Ghoshal",
+  "viewsAtResolve": 323341,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Ab Mujhko Jeena",
+  "film": "Aashayein",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "5hmT6a8VscQ",
+  "channel": "T-Series",
+  "videoTitle": "Ab Mujhko Jeena With Lyrics | Aashayein | John Abraham, Anaitha Nair, Shreyas Talpade | Zubeen Garg",
+  "viewsAtResolve": 322123,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Chaand Ki Katori",
+  "film": "Guzaarish",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "mKSu2YTyVJc",
+  "channel": "T-Series",
+  "videoTitle": "Lyrical Video: Chaand Ki Katori | Guzaarish | Hrithik Roshan | Harshdeep Kaur",
+  "viewsAtResolve": 321534,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Challa",
+  "film": "Crook",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "s4JsOMNFZiA",
+  "channel": "Sony Music India",
+  "videoTitle": "Challa - Lyrical Video | Emraan Hashmi | Neha Sharma | Babbu Mann, Suzanne D'Mello | Pritam | Crook",
+  "viewsAtResolve": 276537,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "fEHWzxCKaTY",
+    "title": "Challa 4K Full Video - Crook | Emraan Hashmi, Neha Sharma | Babbu Mann, Suzanne D'Mello | Pritam",
+    "channel": "Sony Music India",
+    "views": 219560,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ },
+ {
+  "title": "Dhundhli Dhundhli Shaam Hui",
+  "film": "Guzaarish",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "T0AC5_g33sg",
+  "channel": "T-Series",
+  "videoTitle": "Dhundhli Dhundhli Shaam Hui Lyrical | Guzaarish | Hrithik Roshan, Aishwarya Rai",
+  "viewsAtResolve": 258668,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Saiba",
+  "film": "Guzaarish",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "8mvirsE95rQ",
+  "channel": "T-Series",
+  "videoTitle": "Saiba Lyrical Video | Guzaarish | Hrithik Roshan  | Aishwarya Rai Bachchan",
+  "viewsAtResolve": 255342,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Promo",
+  "film": "Badmaash Company",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "ZsthHvYhA0Q",
+  "channel": "YRF",
+  "videoTitle": "Song Promo - Ayaashi | Badmaash Company | Shahid Kapoor | Anushka Sharma",
+  "viewsAtResolve": 237354,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "gt_99HfKFgw",
+    "title": "Promo - I Am The Best | Badmaash Company | Shahid Kapoor | Anushka Sharma",
+    "channel": "YRF",
+    "views": 142047,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "bzKGepFOJCs",
+    "title": "Promo 2 - Badmaash Company  Title Song | Shahid Kapoor | Anushka Sharma",
+    "channel": "YRF",
+    "views": 137032,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "klW6SXQJ2WA",
+    "title": "Promo - We Are The Badmaash Company | Shahid Kapoor | Anushka Sharma",
+    "channel": "YRF",
+    "views": 77011,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   },
+   {
+    "videoId": "i6lae4xI1ek",
+    "title": "Promo - Bade Se Bada Business | Badmaash Company | Shahid Kapoor | Anushka Sharma",
+    "channel": "YRF",
+    "views": 69216,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": false,
+  "note": "Not a song upload / unclear title."
+ },
+ {
+  "title": "Shukriya Zindagi",
+  "film": "Aashayein",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "xOaKjx0ZIbs",
+  "channel": "T-Series",
+  "videoTitle": "Shukriya Zindagi Lyrical | Aashayein | John Abraham | Shafqat Amanat Ali",
+  "viewsAtResolve": 182974,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Lehrein",
+  "film": "Aisha",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "3bOJXGpfHyE",
+  "channel": "Sony Music India",
+  "videoTitle": "Lehrein - Lyrical Song | Aisha | Anusha Mani | Sonam Kapoor, Abhay Deol | Amit Trivedi",
+  "viewsAtResolve": 180366,
+  "source": "index",
+  "alternatives": [],
+  "approved": true
+ },
+ {
+  "title": "Jab Mila Tu",
+  "film": "I Hate Luv Storys",
+  "isFilm": true,
+  "singers": [],
+  "composer": null,
+  "year": 2010,
+  "videoId": "g_X_1IG-XuA",
+  "channel": "Sony Music India",
+  "videoTitle": "Jab Mila Tu 8K/4K Music Video | I Hate Luv Storys | Sonam Kapoor, Imran Khan | Vishal Dadlani",
+  "viewsAtResolve": 126055,
+  "source": "index",
+  "alternatives": [
+   {
+    "videoId": "7joGYOvlub4",
+    "title": "Jab Mila Tu - Audio Lyrical | Sonam Kapoor, Imran Khan | I Hate Luv Storys | Vishal Dadlani",
+    "channel": "Sony Music India",
+    "views": 32659,
+    "embeddable": true,
+    "fetchedAt": "2026-12-10"
+   }
+  ],
+  "approved": true
+ }
 ]
