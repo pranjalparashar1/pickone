@@ -1,0 +1,282 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2013' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Dhoom 3",
+   "cast": [
+    "Aamir Khan",
+    "Abhishek Bachchan",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Chennai Express",
+   "cast": [
+    "Shah Rukh Khan",
+    "Deepika Padukone"
+   ]
+  },
+  {
+   "film": "Krrish 3",
+   "cast": [
+    "Hrithik Roshan",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Yeh Jawaani Hai Deewani",
+   "aliases": [
+    "YJHD"
+   ],
+   "cast": [
+    "Ranbir Kapoor",
+    "Deepika Padukone"
+   ]
+  },
+  {
+   "film": "Aashiqui 2",
+   "cast": [
+    "Aditya Roy Kapur",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Goliyon Ki Raasleela Ram-Leela",
+   "aliases": [
+    "Ram Leela",
+    "Ramleela"
+   ],
+   "cast": [
+    "Ranveer Singh",
+    "Deepika Padukone"
+   ]
+  },
+  {
+   "film": "Bhaag Milkha Bhaag",
+   "cast": [
+    "Farhan Akhtar",
+    "Sonam Kapoor"
+   ]
+  },
+  {
+   "film": "Race 2",
+   "cast": [
+    "Saif Ali Khan",
+    "Deepika Padukone",
+    "John Abraham"
+   ]
+  },
+  {
+   "film": "Grand Masti",
+   "cast": [
+    "Riteish Deshmukh",
+    "Vivek Oberoi"
+   ]
+  },
+  {
+   "film": "R... Rajkumar",
+   "aliases": [
+    "R Rajkumar",
+    "Rajkumar"
+   ],
+   "cast": [
+    "Shahid Kapoor",
+    "Sonakshi Sinha"
+   ]
+  },
+  {
+   "film": "ABCD: Any Body Can Dance",
+   "aliases": [
+    "ABCD"
+   ],
+   "cast": [
+    "Prabhu Deva",
+    "Ganesh Acharya"
+   ]
+  },
+  {
+   "film": "Ghanchakkar",
+   "cast": [
+    "Emraan Hashmi",
+    "Vidya Balan"
+   ]
+  },
+  {
+   "film": "Raanjhanaa",
+   "cast": [
+    "Dhanush",
+    "Sonam Kapoor"
+   ]
+  },
+  {
+   "film": "Gori Tere Pyaar Mein",
+   "cast": [
+    "Imran Khan",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Murder 3",
+   "cast": [
+    "Randeep Hooda",
+    "Aditi Rao Hydari"
+   ]
+  },
+  {
+   "film": "Phata Poster Nikhla Hero",
+   "cast": [
+    "Shahid Kapoor",
+    "Ileana"
+   ]
+  },
+  {
+   "film": "Once Upon ay Time in Mumbai Dobaara!",
+   "aliases": [
+    "Once Upon A Time In Mumbai Dobaara"
+   ],
+   "cast": [
+    "Akshay Kumar",
+    "Imran Khan",
+    "Sonakshi Sinha"
+   ]
+  },
+  {
+   "film": "Boss",
+   "cast": [
+    "Akshay Kumar",
+    "Shiv Panditt"
+   ]
+  },
+  {
+   "film": "Kai Po Che!",
+   "aliases": [
+    "Kai Po Che"
+   ],
+   "cast": [
+    "Sushant Singh Rajput",
+    "Rajkummar Rao"
+   ]
+  },
+  {
+   "film": "Special 26",
+   "cast": [
+    "Akshay Kumar",
+    "Kajal Aggarwal"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Tum Hi Ho",
+   "film": "Aashiqui 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Sunn Raha Hai",
+   "film": "Aashiqui 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Chahun Main Ya Naa",
+   "film": "Aashiqui 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Milne Hai Mujhse Aayi",
+   "film": "Aashiqui 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Badtameez Dil",
+   "film": "Yeh Jawaani Hai Deewani",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Balam Pichkari",
+   "film": "Yeh Jawaani Hai Deewani",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kabira",
+   "film": "Yeh Jawaani Hai Deewani",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Ilahi",
+   "film": "Yeh Jawaani Hai Deewani",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Lungi Dance",
+   "film": "Chennai Express",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Titli",
+   "film": "Chennai Express",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kashmir Main Tu Kanyakumari",
+   "film": "Chennai Express",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Malang",
+   "film": "Dhoom 3",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kamli",
+   "film": "Dhoom 3",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Raghupati Raghav",
+   "film": "Krrish 3",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

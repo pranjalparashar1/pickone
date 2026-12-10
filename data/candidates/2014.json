@@ -1,0 +1,316 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2014' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "PK",
+   "aliases": [
+    "P.K."
+   ],
+   "cast": [
+    "Aamir Khan",
+    "Anushka Sharma"
+   ]
+  },
+  {
+   "film": "Kick",
+   "cast": [
+    "Salman Khan",
+    "Jacqueline Fernandez"
+   ]
+  },
+  {
+   "film": "Happy New Year",
+   "cast": [
+    "Shah Rukh Khan",
+    "Deepika Padukone"
+   ]
+  },
+  {
+   "film": "Bang Bang!",
+   "aliases": [
+    "Bang Bang"
+   ],
+   "cast": [
+    "Hrithik Roshan",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Singham Returns",
+   "cast": [
+    "Ajay Devgn",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Jai Ho",
+   "cast": [
+    "Salman Khan",
+    "Daisy Shah"
+   ]
+  },
+  {
+   "film": "Holiday",
+   "cast": [
+    "Akshay Kumar",
+    "Sonakshi Sinha"
+   ]
+  },
+  {
+   "film": "2 States",
+   "cast": [
+    "Arjun Kapoor",
+    "Alia Bhatt"
+   ]
+  },
+  {
+   "film": "Ek Villain",
+   "cast": [
+    "Sidharth Malhotra",
+    "Shraddha Kapoor",
+    "Riteish Deshmukh"
+   ]
+  },
+  {
+   "film": "Gunday",
+   "cast": [
+    "Ranveer Singh",
+    "Arjun Kapoor",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Humpty Sharma Ki Dulhania",
+   "cast": [
+    "Varun Dhawan",
+    "Alia Bhatt"
+   ]
+  },
+  {
+   "film": "Main Tera Hero",
+   "cast": [
+    "Varun Dhawan",
+    "Ileana",
+    "Nargis Fakhri"
+   ]
+  },
+  {
+   "film": "Heropanti",
+   "cast": [
+    "Tiger Shroff",
+    "Kriti Sanon"
+   ]
+  },
+  {
+   "film": "Queen",
+   "cast": [
+    "Kangana Ranaut",
+    "Rajkummar Rao"
+   ]
+  },
+  {
+   "film": "Kill Dil",
+   "cast": [
+    "Ranveer Singh",
+    "Parineeti Chopra",
+    "Ali Zafar"
+   ]
+  },
+  {
+   "film": "Ragini MMS 2",
+   "cast": [
+    "Sunny Leone"
+   ]
+  },
+  {
+   "film": "Yaariyan",
+   "cast": [
+    "Himansh Kohli",
+    "Rakul Preet"
+   ]
+  },
+  {
+   "film": "Creature 3D",
+   "cast": [
+    "Bipasha Basu",
+    "Imran Abbas"
+   ]
+  },
+  {
+   "film": "Khoobsurat",
+   "cast": [
+    "Sonam Kapoor",
+    "Fawad Khan"
+   ]
+  },
+  {
+   "film": "Haider",
+   "cast": [
+    "Shahid Kapoor",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Hate Story 2",
+   "cast": [
+    "Jay Bhanushali",
+    "Surveen Chawla"
+   ]
+  },
+  {
+   "film": "Action Jackson",
+   "cast": [
+    "Ajay Devgn",
+    "Sonakshi Sinha"
+   ]
+  },
+  {
+   "film": "CityLights",
+   "aliases": [
+    "Citylights"
+   ],
+   "cast": [
+    "Rajkummar Rao",
+    "Patralekhaa"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Love Is A Waste Of Time",
+   "film": "PK",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Tharki Chokro",
+   "film": "PK",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Jumme Ki Raat",
+   "film": "Kick",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Hangover",
+   "film": "Kick",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Yaar Naa Miley",
+   "film": "Kick",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "India Waale",
+   "film": "Happy New Year",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Manwa Laage",
+   "film": "Happy New Year",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Galliyan",
+   "film": "Ek Villain",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Banjaara",
+   "film": "Ek Villain",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Awari",
+   "film": "Ek Villain",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Mast Magan",
+   "film": "2 States",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Sunny Sunny",
+   "film": "Yaariyan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Aaj Phir",
+   "film": "Hate Story 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Samjhawan",
+   "film": "Humpty Sharma Ki Dulhania",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Galat Baat Hai",
+   "film": "Main Tera Hero",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "videoId": "coQ95u7w_18"
+  },
+  {
+   "title": "Palat - Tera Hero Idhar Hai",
+   "film": "Main Tera Hero",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "videoId": "9vkcYxbGdTE"
+  },
+  {
+   "title": "Shanivaar Raati",
+   "film": "Main Tera Hero",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "videoId": "Ee_9J9lGgS0"
+  }
+ ]
+}

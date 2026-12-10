@@ -1,0 +1,233 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2018' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Sanju",
+   "cast": [
+    "Ranbir Kapoor",
+    "Vicky Kaushal"
+   ]
+  },
+  {
+   "film": "Padmaavat",
+   "aliases": [
+    "Padmavati"
+   ],
+   "cast": [
+    "Deepika Padukone",
+    "Ranveer Singh",
+    "Shahid Kapoor"
+   ]
+  },
+  {
+   "film": "Andhadhun",
+   "cast": [
+    "Ayushmann Khurrana",
+    "Tabu",
+    "Radhika Apte"
+   ]
+  },
+  {
+   "film": "Simmba",
+   "cast": [
+    "Ranveer Singh",
+    "Sara Ali Khan"
+   ]
+  },
+  {
+   "film": "Thugs of Hindostan",
+   "cast": [
+    "Aamir Khan",
+    "Amitabh Bachchan",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Race 3",
+   "cast": [
+    "Salman Khan",
+    "Jacqueline Fernandez",
+    "Bobby Deol"
+   ]
+  },
+  {
+   "film": "Baaghi 2",
+   "cast": [
+    "Tiger Shroff",
+    "Disha Patani"
+   ]
+  },
+  {
+   "film": "Hichki",
+   "cast": [
+    "Rani Mukerji"
+   ]
+  },
+  {
+   "film": "Badhaai Ho",
+   "cast": [
+    "Ayushmann Khurrana",
+    "Sanya Malhotra"
+   ]
+  },
+  {
+   "film": "Pad Man",
+   "aliases": [
+    "PadMan"
+   ],
+   "cast": [
+    "Akshay Kumar",
+    "Sonam Kapoor",
+    "Radhika Apte"
+   ]
+  },
+  {
+   "film": "Sonu Ke Titu Ki Sweety",
+   "cast": [
+    "Kartik Aaryan",
+    "Nushrat Bharucha",
+    "Sunny Singh"
+   ]
+  },
+  {
+   "film": "Raazi",
+   "cast": [
+    "Alia Bhatt",
+    "Vicky Kaushal"
+   ]
+  },
+  {
+   "film": "Stree",
+   "cast": [
+    "Rajkummar Rao",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Satyameva Jayate",
+   "cast": [
+    "John Abraham",
+    "Manoj Bajpayee",
+    "Nora Fatehi"
+   ]
+  },
+  {
+   "film": "Kedarnath",
+   "cast": [
+    "Sushant Singh Rajput",
+    "Sara Ali Khan"
+   ]
+  },
+  {
+   "film": "Zero",
+   "cast": [
+    "Shah Rukh Khan",
+    "Anushka Sharma",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Loveyatri",
+   "aliases": [
+    "Loveratri"
+   ],
+   "cast": [
+    "Aayush Sharma",
+    "Warina Hussain"
+   ]
+  },
+  {
+   "film": "Veere Di Wedding",
+   "cast": [
+    "Kareena Kapoor",
+    "Sonam Kapoor",
+    "Swara Bhasker"
+   ]
+  },
+  {
+   "film": "Dhadak",
+   "cast": [
+    "Ishaan Khatter",
+    "Janhvi Kapoor"
+   ]
+  },
+  {
+   "film": "Batti Gul Meter Chalu",
+   "cast": [
+    "Shahid Kapoor",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Namaste England",
+   "cast": [
+    "Arjun Kapoor",
+    "Parineeti Chopra"
+   ]
+  },
+  {
+   "film": "Gold",
+   "cast": [
+    "Akshay Kumar",
+    "Mouni Roy"
+   ]
+  },
+  {
+   "film": "Raid",
+   "cast": [
+    "Ajay Devgn",
+    "Ileana"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Dhadak",
+   "film": "Dhadak",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Zingaat",
+   "film": "Dhadak",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Dil Chori",
+   "film": "Sonu Ke Titu Ki Sweety",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Bom Diggy Diggy",
+   "film": "Sonu Ke Titu Ki Sweety",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Chhote Chhote Peg",
+   "film": "Sonu Ke Titu Ki Sweety",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Morni Banke",
+   "film": "Badhaai Ho",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}
