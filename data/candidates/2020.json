@@ -1,0 +1,163 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2020' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Tanhaji",
+   "aliases": [
+    "Tanhaji: The Unsung Warrior"
+   ],
+   "cast": [
+    "Ajay Devgn",
+    "Kajol",
+    "Saif Ali Khan"
+   ]
+  },
+  {
+   "film": "Baaghi 3",
+   "cast": [
+    "Tiger Shroff",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Street Dancer 3D",
+   "cast": [
+    "Varun Dhawan",
+    "Shraddha Kapoor",
+    "Nora Fatehi"
+   ]
+  },
+  {
+   "film": "Shubh Mangal Zyada Saavdhan",
+   "cast": [
+    "Ayushmann Khurrana",
+    "Jitendra Kumar"
+   ]
+  },
+  {
+   "film": "Malang",
+   "cast": [
+    "Aditya Roy Kapur",
+    "Disha Patani"
+   ]
+  },
+  {
+   "film": "Chhapaak",
+   "cast": [
+    "Deepika Padukone",
+    "Vikrant Massey"
+   ]
+  },
+  {
+   "film": "Love Aaj Kal",
+   "aliases": [
+    "Love Aaj Kal 2"
+   ],
+   "cast": [
+    "Kartik Aaryan",
+    "Sara Ali Khan"
+   ]
+  },
+  {
+   "film": "Jawaani Jaaneman",
+   "cast": [
+    "Saif Ali Khan",
+    "Alaya F"
+   ]
+  },
+  {
+   "film": "Thappad",
+   "cast": [
+    "Taapsee Pannu"
+   ]
+  },
+  {
+   "film": "Panga",
+   "cast": [
+    "Kangana Ranaut"
+   ]
+  },
+  {
+   "film": "Dil Bechara",
+   "cast": [
+    "Sushant Singh Rajput",
+    "Sanjana Sanghi"
+   ]
+  },
+  {
+   "film": "Laxmii",
+   "aliases": [
+    "Laxmmi Bomb"
+   ],
+   "cast": [
+    "Akshay Kumar",
+    "Kiara Advani"
+   ]
+  },
+  {
+   "film": "Coolie No. 1",
+   "aliases": [
+    "Coolie No 1"
+   ],
+   "cast": [
+    "Varun Dhawan",
+    "Sara Ali Khan"
+   ]
+  },
+  {
+   "film": "Ludo",
+   "cast": [
+    "Abhishek Bachchan",
+    "Rajkummar Rao"
+   ]
+  },
+  {
+   "film": "Gunjan Saxena",
+   "cast": [
+    "Janhvi Kapoor"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Garmi",
+   "film": "Street Dancer 3D",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Muqabla",
+   "film": "Street Dancer 3D",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Illegal Weapon 2.0",
+   "film": "Street Dancer 3D",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Do You Love Me",
+   "film": "Baaghi 3",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Dus Bahane 2.0",
+   "film": "Baaghi 3",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

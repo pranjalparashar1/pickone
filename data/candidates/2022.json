@@ -1,0 +1,160 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2022' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Brahmastra Part One: Shiva",
+   "aliases": [
+    "Brahmastra",
+    "Brahmāstra"
+   ],
+   "cast": [
+    "Ranbir Kapoor",
+    "Alia Bhatt"
+   ]
+  },
+  {
+   "film": "Drishyam 2",
+   "cast": [
+    "Ajay Devgn",
+    "Tabu",
+    "Akshaye Khanna"
+   ]
+  },
+  {
+   "film": "The Kashmir Files",
+   "cast": [
+    "Anupam Kher",
+    "Mithun Chakraborty"
+   ]
+  },
+  {
+   "film": "Bhool Bhulaiyaa 2",
+   "cast": [
+    "Kartik Aaryan",
+    "Kiara Advani",
+    "Tabu"
+   ]
+  },
+  {
+   "film": "Gangubai Kathiawadi",
+   "cast": [
+    "Alia Bhatt",
+    "Ajay Devgn"
+   ]
+  },
+  {
+   "film": "Jugjugg Jeeyo",
+   "aliases": [
+    "Jug Jugg Jeeyo"
+   ],
+   "cast": [
+    "Varun Dhawan",
+    "Kiara Advani",
+    "Anil Kapoor"
+   ]
+  },
+  {
+   "film": "Vikram Vedha",
+   "cast": [
+    "Hrithik Roshan",
+    "Saif Ali Khan"
+   ]
+  },
+  {
+   "film": "Laal Singh Chaddha",
+   "cast": [
+    "Aamir Khan",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Ram Setu",
+   "cast": [
+    "Akshay Kumar",
+    "Jacqueline Fernandez",
+    "Nushrratt Bharuccha"
+   ]
+  },
+  {
+   "film": "Bhediya",
+   "cast": [
+    "Varun Dhawan",
+    "Kriti Sanon"
+   ]
+  },
+  {
+   "film": "Cirkus",
+   "cast": [
+    "Ranveer Singh",
+    "Pooja Hegde",
+    "Jacqueline Fernandez"
+   ]
+  },
+  {
+   "film": "Ek Villain Returns",
+   "cast": [
+    "John Abraham",
+    "Arjun Kapoor",
+    "Disha Patani",
+    "Tara Sutaria"
+   ]
+  },
+  {
+   "film": "Heropanti 2",
+   "cast": [
+    "Tiger Shroff",
+    "Tara Sutaria"
+   ]
+  },
+  {
+   "film": "Thank God",
+   "cast": [
+    "Ajay Devgn",
+    "Sidharth Malhotra",
+    "Rakul Preet Singh"
+   ]
+  },
+  {
+   "film": "Shamshera",
+   "cast": [
+    "Ranbir Kapoor",
+    "Vaani Kapoor",
+    "Sanjay Dutt"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Nach Punjaban",
+   "film": "Jugjugg Jeeyo",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Rangisari",
+   "film": "Jugjugg Jeeyo",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Manike",
+   "film": "Thank God",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Galliyan Returns",
+   "film": "Ek Villain Returns",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

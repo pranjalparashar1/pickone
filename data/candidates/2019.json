@@ -1,0 +1,201 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2019' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "War",
+   "cast": [
+    "Hrithik Roshan",
+    "Tiger Shroff",
+    "Vaani Kapoor"
+   ]
+  },
+  {
+   "film": "Saaho",
+   "cast": [
+    "Prabhas",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Kabir Singh",
+   "cast": [
+    "Shahid Kapoor",
+    "Kiara Advani"
+   ]
+  },
+  {
+   "film": "Uri: The Surgical Strike",
+   "aliases": [
+    "Uri"
+   ],
+   "cast": [
+    "Vicky Kaushal",
+    "Yami Gautam"
+   ]
+  },
+  {
+   "film": "Bharat",
+   "cast": [
+    "Salman Khan",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Good Newwz",
+   "aliases": [
+    "Good News"
+   ],
+   "cast": [
+    "Akshay Kumar",
+    "Kareena Kapoor",
+    "Diljit Dosanjh",
+    "Kiara Advani"
+   ]
+  },
+  {
+   "film": "Housefull 4",
+   "cast": [
+    "Akshay Kumar",
+    "Riteish Deshmukh",
+    "Bobby Deol",
+    "Kriti Sanon"
+   ]
+  },
+  {
+   "film": "Mission Mangal",
+   "cast": [
+    "Akshay Kumar",
+    "Vidya Balan"
+   ]
+  },
+  {
+   "film": "Gully Boy",
+   "cast": [
+    "Ranveer Singh",
+    "Alia Bhatt"
+   ]
+  },
+  {
+   "film": "Dabangg 3",
+   "cast": [
+    "Salman Khan",
+    "Sonakshi Sinha",
+    "Saiee Manjrekar"
+   ]
+  },
+  {
+   "film": "Student of the Year 2",
+   "aliases": [
+    "SOTY 2"
+   ],
+   "cast": [
+    "Tiger Shroff",
+    "Ananya Panday",
+    "Tara Sutaria"
+   ]
+  },
+  {
+   "film": "Luka Chuppi",
+   "cast": [
+    "Kartik Aaryan",
+    "Kriti Sanon"
+   ]
+  },
+  {
+   "film": "Pati Patni Aur Woh",
+   "cast": [
+    "Kartik Aaryan",
+    "Bhumi Pednekar",
+    "Ananya Panday"
+   ]
+  },
+  {
+   "film": "Marjaavaan",
+   "cast": [
+    "Sidharth Malhotra",
+    "Tara Sutaria",
+    "Riteish Deshmukh"
+   ]
+  },
+  {
+   "film": "Kalank",
+   "cast": [
+    "Varun Dhawan",
+    "Alia Bhatt",
+    "Madhuri Dixit"
+   ]
+  },
+  {
+   "film": "Dream Girl",
+   "cast": [
+    "Ayushmann Khurrana",
+    "Nushrat Bharucha"
+   ]
+  },
+  {
+   "film": "Kesari",
+   "cast": [
+    "Akshay Kumar",
+    "Parineeti Chopra"
+   ]
+  },
+  {
+   "film": "Total Dhamaal",
+   "cast": [
+    "Ajay Devgn",
+    "Madhuri Dixit",
+    "Anil Kapoor"
+   ]
+  },
+  {
+   "film": "De De Pyaar De",
+   "cast": [
+    "Ajay Devgn",
+    "Rakul Preet Singh",
+    "Tabu"
+   ]
+  },
+  {
+   "film": "Pagalpanti",
+   "cast": [
+    "John Abraham",
+    "Anil Kapoor",
+    "Ileana"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Bekhayali",
+   "film": "Kabir Singh",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Dheeme Dheeme",
+   "film": "Pati Patni Aur Woh",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Tum Hi Aana",
+   "film": "Marjaavaan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Jai Jai Shivshankar",
+   "film": "War",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

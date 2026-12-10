@@ -1,0 +1,145 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2021' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Sooryavanshi",
+   "cast": [
+    "Akshay Kumar",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "83",
+   "aliases": [
+    "'83"
+   ],
+   "cast": [
+    "Ranveer Singh",
+    "Deepika Padukone"
+   ]
+  },
+  {
+   "film": "Antim: The Final Truth",
+   "aliases": [
+    "Antim"
+   ],
+   "cast": [
+    "Salman Khan",
+    "Aayush Sharma"
+   ]
+  },
+  {
+   "film": "Bell Bottom",
+   "cast": [
+    "Akshay Kumar",
+    "Vaani Kapoor"
+   ]
+  },
+  {
+   "film": "Chandigarh Kare Aashiqui",
+   "cast": [
+    "Ayushmann Khurrana",
+    "Vaani Kapoor"
+   ]
+  },
+  {
+   "film": "Tadap",
+   "cast": [
+    "Ahan Shetty",
+    "Tara Sutaria"
+   ]
+  },
+  {
+   "film": "Roohi",
+   "cast": [
+    "Rajkummar Rao",
+    "Janhvi Kapoor"
+   ]
+  },
+  {
+   "film": "Mumbai Saga",
+   "cast": [
+    "John Abraham",
+    "Emraan Hashmi"
+   ]
+  },
+  {
+   "film": "Bunty Aur Babli 2",
+   "cast": [
+    "Saif Ali Khan",
+    "Rani Mukerji",
+    "Siddhant Chaturvedi"
+   ]
+  },
+  {
+   "film": "Radhe",
+   "cast": [
+    "Salman Khan",
+    "Disha Patani"
+   ]
+  },
+  {
+   "film": "Shershaah",
+   "cast": [
+    "Sidharth Malhotra",
+    "Kiara Advani"
+   ]
+  },
+  {
+   "film": "Atrangi Re",
+   "cast": [
+    "Akshay Kumar",
+    "Sara Ali Khan",
+    "Dhanush"
+   ]
+  },
+  {
+   "film": "Satyameva Jayate 2",
+   "cast": [
+    "John Abraham",
+    "Divya Khosla"
+   ]
+  },
+  {
+   "film": "Mimi",
+   "cast": [
+    "Kriti Sanon",
+    "Pankaj Tripathi"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Raataan Lambiyan",
+   "film": "Shershaah",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Ranjha",
+   "film": "Shershaah",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Tip Tip Barsa Paani",
+   "film": "Sooryavanshi",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Kusu Kusu",
+   "film": "Satyameva Jayate 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "videoId": "RgzLnmTaCAU"
+  }
+ ]
+}
