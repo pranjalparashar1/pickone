@@ -1,0 +1,117 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2025' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Dhurandhar",
+   "cast": [
+    "Ranveer Singh",
+    "Akshaye Khanna",
+    "Sanjay Dutt"
+   ]
+  },
+  {
+   "film": "Chhaava",
+   "cast": [
+    "Vicky Kaushal",
+    "Rashmika Mandanna"
+   ]
+  },
+  {
+   "film": "Saiyaara",
+   "cast": [
+    "Ahaan Panday",
+    "Aneet Padda"
+   ]
+  },
+  {
+   "film": "War 2",
+   "cast": [
+    "Hrithik Roshan",
+    "NTR",
+    "Jr NTR",
+    "Kiara Advani"
+   ]
+  },
+  {
+   "film": "Sitaare Zameen Par",
+   "cast": [
+    "Aamir Khan",
+    "Genelia Deshmukh"
+   ]
+  },
+  {
+   "film": "Raid 2",
+   "cast": [
+    "Ajay Devgn",
+    "Riteish Deshmukh",
+    "Vaani Kapoor"
+   ]
+  },
+  {
+   "film": "Housefull 5",
+   "cast": [
+    "Akshay Kumar",
+    "Riteish Deshmukh",
+    "Abhishek Bachchan"
+   ]
+  },
+  {
+   "film": "Sikandar",
+   "cast": [
+    "Salman Khan",
+    "Rashmika Mandanna"
+   ]
+  },
+  {
+   "film": "Thamma",
+   "cast": [
+    "Ayushmann Khurrana",
+    "Rashmika Mandanna"
+   ]
+  },
+  {
+   "film": "Sky Force",
+   "cast": [
+    "Akshay Kumar",
+    "Veer Pahariya"
+   ]
+  },
+  {
+   "film": "Metro... In Dino",
+   "aliases": [
+    "Metro In Dino"
+   ],
+   "cast": [
+    "Aditya Roy Kapur",
+    "Sara Ali Khan",
+    "Anupam Kher"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Saiyaara",
+   "film": "Saiyaara",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Laal Pari",
+   "film": "Housefull 5",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Tum Mere Na Huye",
+   "film": "Thamma",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

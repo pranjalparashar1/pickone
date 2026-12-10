@@ -1,0 +1,170 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2023' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Jawan",
+   "cast": [
+    "Shah Rukh Khan",
+    "Nayanthara",
+    "Vijay Sethupathi"
+   ]
+  },
+  {
+   "film": "Pathaan",
+   "cast": [
+    "Shah Rukh Khan",
+    "Deepika Padukone",
+    "John Abraham"
+   ]
+  },
+  {
+   "film": "Animal",
+   "cast": [
+    "Ranbir Kapoor",
+    "Rashmika Mandanna",
+    "Bobby Deol"
+   ]
+  },
+  {
+   "film": "Gadar 2",
+   "cast": [
+    "Sunny Deol",
+    "Ameesha Patel",
+    "Utkarsh Sharma"
+   ]
+  },
+  {
+   "film": "Dunki",
+   "cast": [
+    "Shah Rukh Khan",
+    "Taapsee Pannu"
+   ]
+  },
+  {
+   "film": "Tiger 3",
+   "cast": [
+    "Salman Khan",
+    "Katrina Kaif",
+    "Emraan Hashmi"
+   ]
+  },
+  {
+   "film": "Rocky Aur Rani Kii Prem Kahaani",
+   "aliases": [
+    "Rocky Aur Rani Ki Prem Kahani",
+    "RRKPK"
+   ],
+   "cast": [
+    "Ranveer Singh",
+    "Alia Bhatt"
+   ]
+  },
+  {
+   "film": "Adipurush",
+   "cast": [
+    "Prabhas",
+    "Kriti Sanon"
+   ]
+  },
+  {
+   "film": "The Kerala Story",
+   "cast": [
+    "Adah Sharma"
+   ]
+  },
+  {
+   "film": "Tu Jhoothi Main Makkaar",
+   "aliases": [
+    "TJMM"
+   ],
+   "cast": [
+    "Ranbir Kapoor",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Zara Hatke Zara Bachke",
+   "cast": [
+    "Vicky Kaushal",
+    "Sara Ali Khan"
+   ]
+  },
+  {
+   "film": "Satyaprem Ki Katha",
+   "cast": [
+    "Kartik Aaryan",
+    "Kiara Advani"
+   ]
+  },
+  {
+   "film": "Kisi Ka Bhai Kisi Ki Jaan",
+   "cast": [
+    "Salman Khan",
+    "Pooja Hegde"
+   ]
+  },
+  {
+   "film": "OMG 2",
+   "cast": [
+    "Akshay Kumar",
+    "Pankaj Tripathi"
+   ]
+  },
+  {
+   "film": "12th Fail",
+   "cast": [
+    "Vikrant Massey",
+    "Medha Shankr"
+   ]
+  },
+  {
+   "film": "Dream Girl 2",
+   "cast": [
+    "Ayushmann Khurrana",
+    "Ananya Panday"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Jhoome Jo Pathaan",
+   "film": "Pathaan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Tere Pyaar Mein",
+   "film": "Tu Jhoothi Main Makkaar",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Show Me The Thumka",
+   "film": "Tu Jhoothi Main Makkaar",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "What Jhumka",
+   "film": "Rocky Aur Rani Kii Prem Kahaani",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Tum Kya Mile",
+   "film": "Rocky Aur Rani Kii Prem Kahaani",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

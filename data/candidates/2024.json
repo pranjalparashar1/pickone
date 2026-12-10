@@ -1,0 +1,143 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2024' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Stree 2",
+   "cast": [
+    "Rajkummar Rao",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Bhool Bhulaiyaa 3",
+   "cast": [
+    "Kartik Aaryan",
+    "Vidya Balan",
+    "Triptii Dimri"
+   ]
+  },
+  {
+   "film": "Singham Again",
+   "cast": [
+    "Ajay Devgn",
+    "Kareena Kapoor",
+    "Ranveer Singh",
+    "Deepika Padukone"
+   ]
+  },
+  {
+   "film": "Fighter",
+   "cast": [
+    "Hrithik Roshan",
+    "Deepika Padukone"
+   ]
+  },
+  {
+   "film": "Shaitaan",
+   "cast": [
+    "Ajay Devgn",
+    "R. Madhavan",
+    "Jyothika"
+   ]
+  },
+  {
+   "film": "Crew",
+   "cast": [
+    "Tabu",
+    "Kareena Kapoor",
+    "Kriti Sanon"
+   ]
+  },
+  {
+   "film": "Teri Baaton Mein Aisa Uljha Jiya",
+   "cast": [
+    "Shahid Kapoor",
+    "Kriti Sanon"
+   ]
+  },
+  {
+   "film": "Munjya",
+   "cast": [
+    "Sharvari",
+    "Abhay Verma"
+   ]
+  },
+  {
+   "film": "Bad Newz",
+   "cast": [
+    "Vicky Kaushal",
+    "Triptii Dimri",
+    "Ammy Virk"
+   ]
+  },
+  {
+   "film": "Article 370",
+   "cast": [
+    "Yami Gautam"
+   ]
+  },
+  {
+   "film": "Vicky Vidya Ka Woh Wala Video",
+   "cast": [
+    "Rajkummar Rao",
+    "Triptii Dimri"
+   ]
+  },
+  {
+   "film": "Mr. & Mrs. Mahi",
+   "aliases": [
+    "Mr and Mrs Mahi"
+   ],
+   "cast": [
+    "Rajkummar Rao",
+    "Janhvi Kapoor"
+   ]
+  },
+  {
+   "film": "Bade Miyan Chote Miyan",
+   "cast": [
+    "Akshay Kumar",
+    "Tiger Shroff"
+   ]
+  },
+  {
+   "film": "Chandu Champion",
+   "cast": [
+    "Kartik Aaryan"
+   ]
+  },
+  {
+   "film": "Yodha",
+   "cast": [
+    "Sidharth Malhotra",
+    "Disha Patani"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Bhool Bhulaiyaa 3 Title Track",
+   "film": "Bhool Bhulaiyaa 3",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Mere Mehboob Mere Sanam",
+   "film": "Vicky Vidya Ka Woh Wala Video",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Sher Khul Gaye",
+   "film": "Fighter",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}
