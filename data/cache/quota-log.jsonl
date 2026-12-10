@@ -20,3 +20,6 @@
 {"at":"2026-12-09T08:21:29.823Z","cmd":"resolve 2000 2001 2002 2003 2004 2005 2006","total":4244,"used":{"search":{"calls":42,"units":4200},"videos":{"calls":44,"units":44}}}
 {"at":"2026-12-09T08:25:31.727Z","cmd":"resolve 2007 2008 2009","total":4058,"used":{"videos":{"calls":58,"units":58},"search":{"calls":40,"units":4000}}}
 {"at":"2026-12-09T08:25:48.020Z","cmd":"snapshot","total":22,"used":{"videos":{"calls":22,"units":22}}}
+{"at":"2026-12-10T03:26:23.956Z","cmd":"index","total":12,"used":{"playlistItems":{"calls":12,"units":12}}}
+{"at":"2026-12-10T03:30:18.505Z","cmd":"resolve 2010 2011 2012 2013 2014 2015 2016","total":42,"used":{"videos":{"calls":42,"units":42}}}
+{"at":"2026-12-10T03:32:40.613Z","cmd":"resolve 2010 2011","total":1416,"used":{"videos":{"calls":16,"units":16},"search":{"calls":14,"units":1400}}}

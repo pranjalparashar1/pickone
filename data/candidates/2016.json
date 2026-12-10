@@ -1,0 +1,189 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2016' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Dangal",
+   "cast": [
+    "Aamir Khan",
+    "Fatima Sana Shaikh",
+    "Sanya Malhotra"
+   ]
+  },
+  {
+   "film": "Sultan",
+   "cast": [
+    "Salman Khan",
+    "Anushka Sharma"
+   ]
+  },
+  {
+   "film": "Ae Dil Hai Mushkil",
+   "aliases": [
+    "ADHM"
+   ],
+   "cast": [
+    "Ranbir Kapoor",
+    "Anushka Sharma",
+    "Aishwarya Rai"
+   ]
+  },
+  {
+   "film": "Rustom",
+   "cast": [
+    "Akshay Kumar",
+    "Ileana"
+   ]
+  },
+  {
+   "film": "M.S. Dhoni: The Untold Story",
+   "aliases": [
+    "MS Dhoni",
+    "M.S. Dhoni"
+   ],
+   "cast": [
+    "Sushant Singh Rajput",
+    "Disha Patani",
+    "Kiara Advani"
+   ]
+  },
+  {
+   "film": "Airlift",
+   "cast": [
+    "Akshay Kumar",
+    "Nimrat Kaur"
+   ]
+  },
+  {
+   "film": "Housefull 3",
+   "cast": [
+    "Akshay Kumar",
+    "Riteish Deshmukh",
+    "Abhishek Bachchan"
+   ]
+  },
+  {
+   "film": "Fan",
+   "cast": [
+    "Shah Rukh Khan"
+   ]
+  },
+  {
+   "film": "Kapoor & Sons",
+   "aliases": [
+    "Kapoor And Sons"
+   ],
+   "cast": [
+    "Sidharth Malhotra",
+    "Alia Bhatt",
+    "Fawad Khan"
+   ]
+  },
+  {
+   "film": "Shivaay",
+   "cast": [
+    "Ajay Devgn",
+    "Sayyeshaa"
+   ]
+  },
+  {
+   "film": "Baar Baar Dekho",
+   "cast": [
+    "Sidharth Malhotra",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Befikre",
+   "cast": [
+    "Ranveer Singh",
+    "Vaani Kapoor"
+   ]
+  },
+  {
+   "film": "Dishoom",
+   "cast": [
+    "Varun Dhawan",
+    "John Abraham",
+    "Jacqueline Fernandez"
+   ]
+  },
+  {
+   "film": "Sanam Re",
+   "cast": [
+    "Pulkit Samrat",
+    "Yami Gautam"
+   ]
+  },
+  {
+   "film": "Udta Punjab",
+   "cast": [
+    "Shahid Kapoor",
+    "Alia Bhatt",
+    "Diljit Dosanjh"
+   ]
+  },
+  {
+   "film": "Raaz Reboot",
+   "cast": [
+    "Emraan Hashmi",
+    "Kriti Kharbanda"
+   ]
+  },
+  {
+   "film": "Ki & Ka",
+   "aliases": [
+    "Ki and Ka"
+   ],
+   "cast": [
+    "Kareena Kapoor",
+    "Arjun Kapoor"
+   ]
+  },
+  {
+   "film": "Azhar",
+   "cast": [
+    "Emraan Hashmi",
+    "Nargis Fakhri"
+   ]
+  },
+  {
+   "film": "Dear Zindagi",
+   "cast": [
+    "Alia Bhatt",
+    "Shah Rukh Khan"
+   ]
+  },
+  {
+   "film": "Mohenjo Daro",
+   "cast": [
+    "Hrithik Roshan",
+    "Pooja Hegde"
+   ]
+  },
+  {
+   "film": "Wajah Tum Ho",
+   "cast": [
+    "Sharman Joshi",
+    "Sana Khan",
+    "Gurmeet Choudhary"
+   ]
+  },
+  {
+   "film": "Great Grand Masti",
+   "cast": [
+    "Riteish Deshmukh",
+    "Vivek Oberoi"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Bolna",
+   "film": "Kapoor & Sons",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

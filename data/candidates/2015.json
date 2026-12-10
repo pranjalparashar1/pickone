@@ -1,0 +1,221 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2015' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Bajrangi Bhaijaan",
+   "cast": [
+    "Salman Khan",
+    "Kareena Kapoor",
+    "Harshaali Malhotra"
+   ]
+  },
+  {
+   "film": "Prem Ratan Dhan Payo",
+   "aliases": [
+    "PRDP"
+   ],
+   "cast": [
+    "Salman Khan",
+    "Sonam Kapoor"
+   ]
+  },
+  {
+   "film": "Dilwale",
+   "cast": [
+    "Shah Rukh Khan",
+    "Kajol",
+    "Varun Dhawan",
+    "Kriti Sanon"
+   ]
+  },
+  {
+   "film": "Bajirao Mastani",
+   "cast": [
+    "Ranveer Singh",
+    "Deepika Padukone",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Tanu Weds Manu Returns",
+   "cast": [
+    "Kangana Ranaut",
+    "R. Madhavan",
+    "Madhavan"
+   ]
+  },
+  {
+   "film": "Welcome Back",
+   "cast": [
+    "Anil Kapoor",
+    "Nana Patekar",
+    "John Abraham"
+   ]
+  },
+  {
+   "film": "ABCD 2",
+   "cast": [
+    "Varun Dhawan",
+    "Shraddha Kapoor"
+   ]
+  },
+  {
+   "film": "Drishyam",
+   "cast": [
+    "Ajay Devgn",
+    "Tabu",
+    "Shriya Saran"
+   ]
+  },
+  {
+   "film": "Dil Dhadakne Do",
+   "cast": [
+    "Ranveer Singh",
+    "Priyanka Chopra",
+    "Anushka Sharma"
+   ]
+  },
+  {
+   "film": "Baby",
+   "cast": [
+    "Akshay Kumar",
+    "Taapsee Pannu"
+   ]
+  },
+  {
+   "film": "Hamari Adhuri Kahani",
+   "cast": [
+    "Emraan Hashmi",
+    "Vidya Balan"
+   ]
+  },
+  {
+   "film": "Roy",
+   "cast": [
+    "Ranbir Kapoor",
+    "Arjun Rampal",
+    "Jacqueline Fernandez"
+   ]
+  },
+  {
+   "film": "Badlapur",
+   "cast": [
+    "Varun Dhawan",
+    "Yami Gautam"
+   ]
+  },
+  {
+   "film": "Hero",
+   "cast": [
+    "Sooraj Pancholi",
+    "Athiya Shetty"
+   ]
+  },
+  {
+   "film": "Brothers",
+   "cast": [
+    "Akshay Kumar",
+    "Sidharth Malhotra"
+   ]
+  },
+  {
+   "film": "Singh Is Bliing",
+   "cast": [
+    "Akshay Kumar",
+    "Amy Jackson"
+   ]
+  },
+  {
+   "film": "Pyaar Ka Punchnama 2",
+   "cast": [
+    "Kartik Aaryan",
+    "Nushrat Bharucha"
+   ]
+  },
+  {
+   "film": "Khamoshiyan",
+   "cast": [
+    "Ali Fazal",
+    "Sapna Pabbi",
+    "Gurmeet Choudhary"
+   ]
+  },
+  {
+   "film": "Hate Story 3",
+   "cast": [
+    "Zarine Khan",
+    "Sharman Joshi"
+   ]
+  },
+  {
+   "film": "Tamasha",
+   "cast": [
+    "Ranbir Kapoor",
+    "Deepika Padukone"
+   ]
+  },
+  {
+   "film": "Ek Paheli Leela",
+   "cast": [
+    "Sunny Leone"
+   ]
+  },
+  {
+   "film": "Gabbar Is Back",
+   "cast": [
+    "Akshay Kumar",
+    "Shruti Haasan"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Tu Jo Mila",
+   "film": "Bajrangi Bhaijaan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Selfie Le Le Re",
+   "film": "Bajrangi Bhaijaan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Aaj Ki Party",
+   "film": "Bajrangi Bhaijaan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Tu Chahiye",
+   "film": "Bajrangi Bhaijaan",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Gallan Goodiyaan",
+   "film": "Dil Dhadakne Do",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Main Hoon Hero Tera",
+   "film": "Hero",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}

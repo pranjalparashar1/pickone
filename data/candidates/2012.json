@@ -1,0 +1,221 @@
+{
+ "_comment": "films: top 10 grossers from Wikipedia 'List of Hindi films of 2012' plus films with hit soundtracks. songs: big songs also searched on YouTube. Release year comes from the film.",
+ "films": [
+  {
+   "film": "Ek Tha Tiger",
+   "cast": [
+    "Salman Khan",
+    "Katrina Kaif"
+   ]
+  },
+  {
+   "film": "Dabangg 2",
+   "cast": [
+    "Salman Khan",
+    "Sonakshi Sinha"
+   ]
+  },
+  {
+   "film": "Jab Tak Hai Jaan",
+   "aliases": [
+    "JTHJ"
+   ],
+   "cast": [
+    "Shah Rukh Khan",
+    "Katrina Kaif",
+    "Anushka Sharma"
+   ]
+  },
+  {
+   "film": "Rowdy Rathore",
+   "cast": [
+    "Akshay Kumar",
+    "Sonakshi Sinha"
+   ]
+  },
+  {
+   "film": "Agneepath",
+   "cast": [
+    "Hrithik Roshan",
+    "Priyanka Chopra",
+    "Sanjay Dutt"
+   ]
+  },
+  {
+   "film": "Barfi!",
+   "aliases": [
+    "Barfi"
+   ],
+   "cast": [
+    "Ranbir Kapoor",
+    "Priyanka Chopra",
+    "Ileana"
+   ]
+  },
+  {
+   "film": "Talaash",
+   "cast": [
+    "Aamir Khan",
+    "Kareena Kapoor",
+    "Rani Mukerji"
+   ]
+  },
+  {
+   "film": "Housefull 2",
+   "cast": [
+    "Akshay Kumar",
+    "Asin",
+    "John Abraham"
+   ]
+  },
+  {
+   "film": "Bol Bachchan",
+   "cast": [
+    "Ajay Devgn",
+    "Abhishek Bachchan"
+   ]
+  },
+  {
+   "film": "Son of Sardaar",
+   "cast": [
+    "Ajay Devgn",
+    "Sonakshi Sinha"
+   ]
+  },
+  {
+   "film": "Cocktail",
+   "cast": [
+    "Saif Ali Khan",
+    "Deepika Padukone",
+    "Diana Penty"
+   ]
+  },
+  {
+   "film": "Student of the Year",
+   "aliases": [
+    "SOTY"
+   ],
+   "cast": [
+    "Sidharth Malhotra",
+    "Alia Bhatt",
+    "Varun Dhawan"
+   ]
+  },
+  {
+   "film": "Raaz 3",
+   "aliases": [
+    "Raaz 3D"
+   ],
+   "cast": [
+    "Emraan Hashmi",
+    "Bipasha Basu"
+   ]
+  },
+  {
+   "film": "Jannat 2",
+   "cast": [
+    "Emraan Hashmi",
+    "Esha Gupta"
+   ]
+  },
+  {
+   "film": "Ishaqzaade",
+   "cast": [
+    "Arjun Kapoor",
+    "Parineeti Chopra"
+   ]
+  },
+  {
+   "film": "Gangs of Wasseypur",
+   "cast": [
+    "Manoj Bajpayee",
+    "Nawazuddin Siddiqui"
+   ]
+  },
+  {
+   "film": "Ek Main Aur Ekk Tu",
+   "cast": [
+    "Imran Khan",
+    "Kareena Kapoor"
+   ]
+  },
+  {
+   "film": "Teri Meri Kahaani",
+   "cast": [
+    "Shahid Kapoor",
+    "Priyanka Chopra"
+   ]
+  },
+  {
+   "film": "Khiladi 786",
+   "cast": [
+    "Akshay Kumar",
+    "Asin"
+   ]
+  },
+  {
+   "film": "Heroine",
+   "cast": [
+    "Kareena Kapoor",
+    "Arjun Rampal"
+   ]
+  },
+  {
+   "film": "Players",
+   "cast": [
+    "Abhishek Bachchan",
+    "Sonam Kapoor"
+   ]
+  }
+ ],
+ "songs": [
+  {
+   "title": "Fevicol Se",
+   "film": "Dabangg 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Dagabaaz Re",
+   "film": "Dabangg 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Chikni Chameli",
+   "film": "Agneepath",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Anarkali Disco Chali",
+   "film": "Housefull 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Main Kya Karoon",
+   "film": "Barfi!",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  },
+  {
+   "title": "Pandeyji Seeti",
+   "film": "Dabangg 2",
+   "isFilm": true,
+   "singers": [],
+   "composer": null,
+   "alsoSearch": true
+  }
+ ]
+}
