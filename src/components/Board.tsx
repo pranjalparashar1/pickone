@@ -1,63 +1,114 @@
-import type { Song } from '../types'
+import { artFor, formatViews } from '../data'
+import type { RoundResult, Song } from '../types'
 import type { ClipState } from '../youtube'
 import { Icon } from './Icon'
 
 interface Props {
   year: number
   songs: Song[]
+  /** Song index shown in each slot, in slot order. */
   order: number[]
   revealed: number
   clip: ClipState
   unavailable: Set<string>
+  onToggle: (song: number) => void
+  /** Pick phase. */
   selected?: number | null
   onSelect?: (song: number) => void
-  onPlay: (song: number) => void
+  /** Answer phase: cards are ranked by views. */
+  result?: RoundResult
+  players?: string[]
   /** Flip the newest card in (reveal phase only). */
   animateLast?: boolean
 }
 
 export const songKey = (year: number, i: number) => `${year}:${i}`
 
-export function Board({ year, songs, order, revealed, clip, unavailable, selected, onSelect, onPlay, animateLast }: Props) {
+export function Board(p: Props) {
+  const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, animateLast } = p
+  const top = Math.max(1, ...songs.map((s) => s.views))
+  const mode = result ? 'answer' : onSelect ? 'pick' : 'reveal'
   return (
-    <ol className={'board' + (onSelect ? ' picking' : '')} aria-label={`Songs of ${year}`}>
+    <ol className={'board ' + mode} aria-label={`Songs of ${year}`}>
       {order.map((songIdx, slot) => {
         if (slot >= revealed) {
           return (
-            <li key={slot} className="slot empty" aria-label="Not revealed yet" />
+            <li key={slot} className="slot empty" aria-label="Not revealed yet">
+              <div className="art" />
+              <div className="plaster" />
+            </li>
           )
         }
         const s = songs[songIdx]
         const key = songKey(year, songIdx)
-        const playing = clip.key === key && (clip.status === 'playing' || clip.status === 'loading')
-        const isNew = animateLast && slot === revealed - 1
-        const noClip = unavailable.has(key) || (clip.key === key && clip.status === 'unavailable')
-        const face = (
-          <>
-            <span className="title">{s.title}</span>
-            {s.isFilm && <span className="film">{s.film}</span>}
-          </>
-        )
+        const live = clip.key === key ? clip.status : 'idle'
+        const on = live === 'playing' || live === 'loading'
+        const noClip = unavailable.has(key) || live === 'unavailable'
+        const art = artFor(s)
+        const win = result?.winners.includes(songIdx)
+        const pickers = result && players ? players.filter((_, i) => result.picks[i] === songIdx) : []
+        const label = noClip ? 'Clip unavailable' : on ? 'Pause' : live === 'paused' ? 'Resume' : 'Play clip'
+        const cls = ['slot', 'filled', 'live-' + live]
+        if (animateLast && slot === revealed - 1) cls.push('flip')
+        if (selected === songIdx) cls.push('selected')
+        if (win) cls.push('win')
+        if (noClip) cls.push('no-clip')
         return (
-          <li key={slot} className={'slot filled' + (isNew ? ' flip' : '') + (selected === songIdx ? ' selected' : '') + (playing ? ' playing' : '')}>
-            {onSelect ? (
-              <button className="face" aria-pressed={selected === songIdx} onClick={() => onSelect(songIdx)}>
-                {face}
-              </button>
-            ) : (
-              <div className="face">{face}</div>
-            )}
+          <li key={result ? songIdx : slot} className={cls.join(' ')} style={result ? { animationDelay: `${(order.length - slot) * 60}ms` } : undefined}>
             <button
-              className={'play' + (playing ? ' on' : '') + (noClip ? ' off' : '')}
-              aria-label={noClip ? 'Clip unavailable' : `Play clip of ${s.title}`}
-              title={noClip ? 'Clip unavailable' : 'Play clip'}
+              className="art"
+              data-art={key}
+              aria-label={`${label}: ${s.title}`}
+              title={label}
               onClick={(e) => {
                 e.stopPropagation()
-                onPlay(songIdx)
+                if (!noClip) onToggle(songIdx)
               }}
             >
-              {playing ? <Bars /> : <Icon name="play" size={18} />}
+              {art && <img src={art.src} alt="" className={art.poster ? 'poster' : 'thumb'} draggable={false} />}
+              <span className="art-btn" aria-hidden>
+                {on ? <Eq /> : <Icon name="play" size={22} />}
+              </span>
+              {result && <span className="rank">{slot + 1}</span>}
             </button>
+            <div className="plaster">
+              <div className="txt">
+                <span className="title" title={s.title}>
+                  {s.title}
+                </span>
+                {result ? (
+                  <span className="views">{formatViews(s.views)}</span>
+                ) : (
+                  s.isFilm && <span className="film">{s.film}</span>
+                )}
+              </div>
+              {(on || live === 'paused') && (
+                <button className="mini" aria-label={on ? 'Pause' : 'Resume'} onClick={(e) => (e.stopPropagation(), onToggle(songIdx))}>
+                  <Icon name={on ? 'pause' : 'play'} size={16} />
+                </button>
+              )}
+              {onSelect && (
+                <button className="pick" aria-pressed={selected === songIdx} onClick={(e) => (e.stopPropagation(), onSelect(songIdx))}>
+                  {selected === songIdx ? 'Picked' : 'Pick'}
+                </button>
+              )}
+              {result && (
+                <>
+                  <div className="bar">
+                    <i style={{ width: `${Math.max(2, (s.views / top) * 100)}%` }} />
+                  </div>
+                  {pickers.length > 0 && (
+                    <div className="pickers">
+                      {pickers.map((n, k) => (
+                        <span key={k} className="pick-chip">
+                          {n}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </>
+              )}
+            </div>
           </li>
         )
       })}
@@ -65,9 +116,9 @@ export function Board({ year, songs, order, revealed, clip, unavailable, selecte
   )
 }
 
-function Bars() {
+function Eq() {
   return (
-    <span className="eq" aria-hidden>
+    <span className="eq">
       <i />
       <i />
       <i />

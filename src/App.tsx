@@ -4,11 +4,11 @@ import { Board, songKey } from './components/Board'
 import { EndScreen } from './components/EndScreen'
 import { Header } from './components/Header'
 import { Setup } from './components/Setup'
-import { dataVersion, isSample, songsFor, years as allYears } from './data'
+import { dataVersion, isSample, preloadArt, songsFor, years as allYears } from './data'
 import { type Action, planYears, reduce, scores, shuffled } from './game'
 import { loadGame, saveGame, saveNames } from './storage'
 import type { GameState } from './types'
-import { CLIP_SECONDS, ClipPlayer, type ClipState } from './youtube'
+import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
 
 const IDLE: ClipState = { key: null, status: 'idle' }
 
@@ -21,11 +21,13 @@ export default function App() {
   const [unavailable, setUnavailable] = useState<Set<string>>(() => new Set())
 
   // --- clip player -------------------------------------------------------
-  const dockRef = useRef<HTMLDivElement>(null)
+  const layerRef = useRef<HTMLDivElement>(null)
   const playerRef = useRef<ClipPlayer | null>(null)
   const [clip, setClip] = useState<ClipState>(IDLE)
   useEffect(() => {
-    if (!playerRef.current && dockRef.current) playerRef.current = new ClipPlayer(dockRef.current)
+    if (!playerRef.current && layerRef.current) {
+      playerRef.current = new ClipPlayer(layerRef.current, (key) => document.querySelector<HTMLElement>(`[data-art="${key}"]`))
+    }
     return playerRef.current?.subscribe(setClip)
   }, [])
   useEffect(() => {
@@ -42,10 +44,59 @@ export default function App() {
     saveGame(next)
   }, [])
 
-  const playSong = useCallback((year: number, idx: number, onEnd?: () => void, seconds = CLIP_SECONDS) => {
+  const clipOf = (year: number, idx: number, seconds = CLIP_SECONDS): Clip => {
     const s = songsFor(year)[idx]
-    playerRef.current?.play(songKey(year, idx), s.videoId, s.clipStart, onEnd, seconds)
+    return { key: songKey(year, idx), videoId: s.videoId, start: s.clipStart, seconds }
+  }
+
+  const playSong = useCallback((year: number, idx: number, onEnd?: () => void, seconds = CLIP_SECONDS) => {
+    playerRef.current?.play(clipOf(year, idx, seconds), onEnd)
   }, [])
+
+  /** Tap on a card: pause or resume its clip if it is the one on, else play it. */
+  const toggle = (year: number, idx: number, onEnd?: () => void, seconds?: number) => {
+    const p = playerRef.current
+    if (!p) return
+    if (p.state.key === songKey(year, idx)) {
+      if (p.state.status === 'paused') return p.resume()
+      if (p.state.status === 'playing' || p.state.status === 'loading') return p.pause()
+    }
+    playSong(year, idx, onEnd, seconds)
+  }
+
+  // Order of the next year, drawn early so its first clip can be cued while
+  // the answer is on screen.
+  const nextOrderRef = useRef<{ round: number; order: number[] } | null>(null)
+  const nextOrder = (g: GameState) => {
+    const ny = g.years[g.round + 1]
+    if (ny == null) return []
+    if (nextOrderRef.current?.round !== g.round) nextOrderRef.current = { round: g.round, order: newOrder(ny) }
+    return nextOrderRef.current.order
+  }
+
+  // Pre-warm: cue whatever clip the game will auto-play next, and decode art.
+  useEffect(() => {
+    const p = playerRef.current
+    if (!p || !game) return
+    const y = game.years[game.round]
+    if (game.phase === 'reveal' && game.revealed < game.order.length) {
+      p.prepare(clipOf(y, game.order[game.revealed]))
+    } else if (game.phase === 'answer' && game.years[game.round + 1] != null) {
+      const ny = game.years[game.round + 1]
+      p.prepare(clipOf(ny, nextOrder(game)[0]))
+      preloadArt(songsFor(ny))
+    } else p.prepare(null)
+  }, [game])
+
+  useEffect(() => {
+    if (game) preloadArt(songsFor(game.years[game.round]))
+  }, [game?.years, game?.round])
+
+  // Keep the card that just flipped in on screen (phones scroll the board).
+  useEffect(() => {
+    if (game?.phase !== 'reveal' || !game.revealed) return
+    document.querySelector('.slot.flip')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' })
+  }, [game?.phase, game?.revealed])
 
   /** Flip the next card and play its clip; when the clip ends, flip the next one. */
   const revealNext = useCallback(() => {
@@ -60,7 +111,9 @@ export default function App() {
 
   const halt = () => playerRef.current?.halt()
 
-  const newOrder = (year: number) => shuffled(songsFor(year).length)
+  function newOrder(year: number) {
+    return shuffled(songsFor(year).length)
+  }
 
   const start = (players: string[], startYear: number, count: number | null) => {
     saveNames(players)
@@ -107,14 +160,7 @@ export default function App() {
     case 'reveal': {
       const done = game.revealed >= game.order.length
       body = (
-        <main
-          className="round-main"
-          onClick={() => {
-            if (done || needsTap) return
-            halt()
-            revealNext()
-          }}
-        >
+        <main className="round-main">
           <Board
             year={year}
             songs={songs}
@@ -123,7 +169,7 @@ export default function App() {
             clip={clip}
             unavailable={unavailable}
             animateLast
-            onPlay={(i) => playSong(year, i, () => ref.current?.phase === 'reveal' && revealNext())}
+            onToggle={(i) => toggle(year, i, () => ref.current?.phase === 'reveal' && revealNext())}
           />
           <footer className="actions">
             {needsTap ? (
@@ -188,7 +234,7 @@ export default function App() {
             unavailable={unavailable}
             selected={selected}
             onSelect={setSelected}
-            onPlay={(i) => playSong(year, i)}
+            onToggle={(i) => toggle(year, i)}
           />
           <footer className="actions">
             <button
@@ -214,12 +260,12 @@ export default function App() {
           game={game}
           songs={songs}
           clip={clip}
-          onPlay={(i) => playSong(year, i, undefined, 10)}
+          unavailable={unavailable}
+          onToggle={(i) => toggle(year, i, undefined, 10)}
           onNext={() => {
             halt()
             const g = ref.current!
-            const ny = g.years[g.round + 1]
-            act({ type: 'nextYear', order: ny ? newOrder(ny) : [] })
+            act({ type: 'nextYear', order: nextOrder(g) })
             revealNext()
           }}
         />
@@ -255,13 +301,8 @@ export default function App() {
       <div className={'app phase-' + (g?.phase ?? 'setup')}>
         {isSample && <div className="sample-banner">Sample data</div>}
         <div className="screen">{content}</div>
-        <Dock dockRef={dockRef} clip={clip} />
+        <div ref={layerRef} className="player-layer" />
       </div>
     )
   }
-}
-
-function Dock({ dockRef, clip }: { dockRef: React.RefObject<HTMLDivElement | null>; clip: ClipState }) {
-  const visible = clip.status === 'loading' || clip.status === 'playing'
-  return <div ref={dockRef} className={'dock' + (visible ? ' show' : '')} aria-hidden={!visible} />
 }
