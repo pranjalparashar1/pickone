@@ -1,0 +1,120 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1989' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Maine Pyar Kiya",
+      "cast": [
+        "Salman Khan",
+        "Bhagyashree"
+      ]
+    },
+    {
+      "film": "Ram Lakhan",
+      "cast": [
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Madhuri Dixit",
+        "Dimple Kapadia"
+      ]
+    },
+    {
+      "film": "Tridev",
+      "cast": [
+        "Sunny Deol",
+        "Jackie Shroff",
+        "Naseeruddin Shah",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Mujrim",
+      "cast": [
+        "Mithun Chakraborty",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Prem Pratigyaa",
+      "cast": [
+        "Mithun Chakraborty",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Parinda",
+      "cast": [
+        "Anil Kapoor",
+        "Jackie Shroff",
+        "Madhuri Dixit",
+        "Nana Patekar"
+      ]
+    },
+    {
+      "film": "Chandni",
+      "cast": [
+        "Sridevi",
+        "Rishi Kapoor",
+        "Vinod Khanna"
+      ]
+    },
+    {
+      "film": "ChaalBaaz",
+      "aliases": [
+        "Chaalbaaz"
+      ],
+      "cast": [
+        "Sridevi",
+        "Sunny Deol",
+        "Rajinikanth"
+      ]
+    },
+    {
+      "film": "Batwara",
+      "cast": [
+        "Dharmendra",
+        "Vinod Khanna",
+        "Dimple Kapadia"
+      ]
+    },
+    {
+      "film": "Ilaaka",
+      "cast": [
+        "Dharmendra",
+        "Mithun Chakraborty",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Daddy",
+      "cast": [
+        "Anupam Kher",
+        "Pooja Bhatt"
+      ]
+    },
+    {
+      "film": "Lal Dupatta Malmal Ka",
+      "cast": [
+        "Sahil Chadha",
+        "Sabeeha"
+      ]
+    },
+    {
+      "film": "Suryaa",
+      "aliases": [
+        "Suryaa: An Awakening"
+      ],
+      "cast": [
+        "Raaj Kumar",
+        "Vinod Khanna"
+      ]
+    },
+    {
+      "film": "Bade Ghar Ki Beti",
+      "cast": [
+        "Rishi Kapoor",
+        "Meenakshi Sheshadri"
+      ]
+    }
+  ],
+  "songs": []
+}

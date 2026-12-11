@@ -1,0 +1,117 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1987' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Hukumat",
+      "cast": [
+        "Dharmendra",
+        "Rati Agnihotri"
+      ]
+    },
+    {
+      "film": "Mr. India",
+      "aliases": [
+        "Mr India",
+        "Mister India"
+      ],
+      "cast": [
+        "Anil Kapoor",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Khudgarz",
+      "cast": [
+        "Jeetendra",
+        "Shatrughan Sinha",
+        "Govinda"
+      ]
+    },
+    {
+      "film": "Aag Hi Aag",
+      "cast": [
+        "Dharmendra",
+        "Chunky Pandey",
+        "Neelam"
+      ]
+    },
+    {
+      "film": "Watan Ke Rakhwale",
+      "cast": [
+        "Dharmendra",
+        "Mithun Chakraborty",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Insaaf",
+      "cast": [
+        "Vinod Khanna",
+        "Dimple Kapadia"
+      ]
+    },
+    {
+      "film": "Dance Dance",
+      "cast": [
+        "Mithun Chakraborty",
+        "Smita Patil",
+        "Mandakini"
+      ]
+    },
+    {
+      "film": "Sindoor",
+      "cast": [
+        "Shashi Kapoor",
+        "Jaya Prada",
+        "Govinda",
+        "Neelam"
+      ]
+    },
+    {
+      "film": "Ijaazat",
+      "cast": [
+        "Rekha",
+        "Naseeruddin Shah",
+        "Anuradha Patel"
+      ]
+    },
+    {
+      "film": "Jalwa",
+      "cast": [
+        "Naseeruddin Shah",
+        "Archana Puran Singh"
+      ]
+    },
+    {
+      "film": "Loha",
+      "cast": [
+        "Dharmendra",
+        "Shatrughan Sinha",
+        "Mandakini"
+      ]
+    },
+    {
+      "film": "Dacait",
+      "cast": [
+        "Sunny Deol",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Pyaar Karke Dekho",
+      "cast": [
+        "Govinda",
+        "Mandakini"
+      ]
+    },
+    {
+      "film": "Uttar Dakshin",
+      "cast": [
+        "Rajinikanth",
+        "Jackie Shroff",
+        "Madhuri Dixit"
+      ]
+    }
+  ],
+  "songs": []
+}

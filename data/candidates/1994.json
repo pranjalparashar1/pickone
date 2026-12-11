@@ -1,0 +1,193 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1994' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Hum Aapke Hain Koun..!",
+      "aliases": [
+        "Hum Aapke Hain Koun",
+        "Hum Aapke Hain Kaun",
+        "HAHK"
+      ],
+      "cast": [
+        "Salman Khan",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Mohra",
+      "cast": [
+        "Akshay Kumar",
+        "Raveena Tandon",
+        "Sunil Shetty",
+        "Suniel Shetty"
+      ]
+    },
+    {
+      "film": "Krantiveer",
+      "cast": [
+        "Nana Patekar",
+        "Dimple Kapadia",
+        "Atul Agnihotri",
+        "Mamta Kulkarni"
+      ]
+    },
+    {
+      "film": "Vijaypath",
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Tabu"
+      ]
+    },
+    {
+      "film": "Raja Babu",
+      "cast": [
+        "Govinda",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Laadla",
+      "cast": [
+        "Anil Kapoor",
+        "Sridevi",
+        "Raveena Tandon"
+      ]
+    },
+    {
+      "film": "Main Khiladi Tu Anari",
+      "cast": [
+        "Akshay Kumar",
+        "Saif Ali Khan",
+        "Shilpa Shetty"
+      ]
+    },
+    {
+      "film": "Dilwale",
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Sunil Shetty",
+        "Suniel Shetty",
+        "Raveena Tandon"
+      ]
+    },
+    {
+      "film": "Aatish",
+      "aliases": [
+        "Aatish: Feel the Fire"
+      ],
+      "cast": [
+        "Sanjay Dutt",
+        "Raveena Tandon",
+        "Karisma Kapoor",
+        "Aditya Pancholi"
+      ]
+    },
+    {
+      "film": "Suhaag",
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Akshay Kumar",
+        "Karisma Kapoor",
+        "Nagma"
+      ]
+    },
+    {
+      "film": "1942: A Love Story",
+      "aliases": [
+        "1942 A Love Story"
+      ],
+      "cast": [
+        "Anil Kapoor",
+        "Manisha Koirala"
+      ]
+    },
+    {
+      "film": "Yeh Dillagi",
+      "cast": [
+        "Akshay Kumar",
+        "Saif Ali Khan",
+        "Kajol"
+      ]
+    },
+    {
+      "film": "Kabhi Haan Kabhi Naa",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Suchitra Krishnamoorthi"
+      ]
+    },
+    {
+      "film": "Andaz Apna Apna",
+      "cast": [
+        "Aamir Khan",
+        "Salman Khan",
+        "Raveena Tandon",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Anjaam",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Imtihaan",
+      "cast": [
+        "Saif Ali Khan",
+        "Raveena Tandon",
+        "Sunny Deol"
+      ]
+    },
+    {
+      "film": "Saajan Ka Ghar",
+      "cast": [
+        "Juhi Chawla",
+        "Rishi Kapoor"
+      ]
+    },
+    {
+      "film": "Eena Meena Deeka",
+      "cast": [
+        "Rishi Kapoor",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Aao Pyaar Karen",
+      "cast": [
+        "Saif Ali Khan",
+        "Shilpa Shetty"
+      ]
+    },
+    {
+      "film": "Gopi Kishan",
+      "cast": [
+        "Sunil Shetty",
+        "Suniel Shetty",
+        "Shilpa Shirodkar",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Dilbar",
+      "cast": [
+        "Saif Ali Khan"
+      ]
+    },
+    {
+      "film": "Pehla Pehla Pyar",
+      "cast": [
+        "Rishi Kapoor",
+        "Tabu"
+      ]
+    }
+  ],
+  "songs": []
+}

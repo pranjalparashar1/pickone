@@ -1,0 +1,102 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1988' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Tezaab",
+      "cast": [
+        "Anil Kapoor",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Shahenshah",
+      "cast": [
+        "Amitabh Bachchan",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Qayamat Se Qayamat Tak",
+      "aliases": [
+        "QSQT"
+      ],
+      "cast": [
+        "Aamir Khan",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Khoon Bhari Maang",
+      "cast": [
+        "Rekha",
+        "Kabir Bedi"
+      ]
+    },
+    {
+      "film": "Waqt Ki Awaz",
+      "cast": [
+        "Mithun Chakraborty",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Pyaar Ka Mandir",
+      "cast": [
+        "Mithun Chakraborty",
+        "Madhavi"
+      ]
+    },
+    {
+      "film": "Dayavan",
+      "cast": [
+        "Vinod Khanna",
+        "Feroz Khan",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Khatron Ke Khiladi",
+      "cast": [
+        "Dharmendra",
+        "Sanjay Dutt",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Kab Tak Chup Rahungi",
+      "cast": [
+        "Aditya Pancholi",
+        "Amala"
+      ]
+    },
+    {
+      "film": "Hero Hiralal",
+      "cast": [
+        "Naseeruddin Shah",
+        "Sanjana Kapoor"
+      ]
+    },
+    {
+      "film": "Ganga Jamuna Saraswati",
+      "cast": [
+        "Amitabh Bachchan",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Mar Mitenge",
+      "cast": [
+        "Jeetendra",
+        "Mithun Chakraborty"
+      ]
+    },
+    {
+      "film": "Zakhmi Aurat",
+      "cast": [
+        "Dimple Kapadia",
+        "Raj Babbar"
+      ]
+    }
+  ],
+  "songs": []
+}

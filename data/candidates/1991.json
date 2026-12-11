@@ -1,0 +1,155 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1991' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Saajan",
+      "cast": [
+        "Salman Khan",
+        "Madhuri Dixit",
+        "Sanjay Dutt"
+      ]
+    },
+    {
+      "film": "Hum",
+      "cast": [
+        "Amitabh Bachchan",
+        "Rajinikanth",
+        "Govinda",
+        "Kimi Katkar"
+      ]
+    },
+    {
+      "film": "Saudagar",
+      "cast": [
+        "Dilip Kumar",
+        "Raaj Kumar",
+        "Vivek Mushran",
+        "Manisha Koirala"
+      ]
+    },
+    {
+      "film": "Sadak",
+      "cast": [
+        "Sanjay Dutt",
+        "Pooja Bhatt"
+      ]
+    },
+    {
+      "film": "Phool Aur Kaante",
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Madhoo"
+      ]
+    },
+    {
+      "film": "Dil Hai Ke Manta Nahin",
+      "aliases": [
+        "Dil Hai Ki Manta Nahin",
+        "Dil Hai Ke Maanta Nahin"
+      ],
+      "cast": [
+        "Aamir Khan",
+        "Pooja Bhatt"
+      ]
+    },
+    {
+      "film": "Yodha",
+      "cast": [
+        "Sunny Deol",
+        "Sanjay Dutt"
+      ]
+    },
+    {
+      "film": "Henna",
+      "cast": [
+        "Rishi Kapoor",
+        "Zeba Bakhtiar",
+        "Ashwini Bhave"
+      ]
+    },
+    {
+      "film": "Sanam Bewafa",
+      "cast": [
+        "Salman Khan",
+        "Chandni"
+      ]
+    },
+    {
+      "film": "Narsimha",
+      "cast": [
+        "Sunny Deol",
+        "Dimple Kapadia",
+        "Urmila Matondkar"
+      ]
+    },
+    {
+      "film": "Saathi",
+      "cast": [
+        "Aditya Pancholi",
+        "Mohsin Khan",
+        "Varsha Usgaonkar"
+      ]
+    },
+    {
+      "film": "100 Days",
+      "cast": [
+        "Jackie Shroff",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Prem Qaidi",
+      "cast": [
+        "Harish",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Patthar Ke Phool",
+      "cast": [
+        "Salman Khan",
+        "Raveena Tandon"
+      ]
+    },
+    {
+      "film": "Lamhe",
+      "cast": [
+        "Anil Kapoor",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Pyar Hua Chori Chori",
+      "cast": [
+        "Mithun Chakraborty",
+        "Gautami"
+      ]
+    },
+    {
+      "film": "Lekin...",
+      "aliases": [
+        "Lekin"
+      ],
+      "cast": [
+        "Dimple Kapadia",
+        "Vinod Khanna"
+      ]
+    },
+    {
+      "film": "Benaam Badshah",
+      "cast": [
+        "Anil Kapoor",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Pyaar Ka Saaya",
+      "cast": [
+        "Rahul Roy",
+        "Sheeba"
+      ]
+    }
+  ],
+  "songs": []
+}

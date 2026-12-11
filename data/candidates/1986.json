@@ -1,0 +1,119 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1986' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Muddat",
+      "cast": [
+        "Mithun Chakraborty",
+        "Jaya Prada"
+      ]
+    },
+    {
+      "film": "Karma",
+      "cast": [
+        "Dilip Kumar",
+        "Jackie Shroff",
+        "Anil Kapoor",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Nagina",
+      "cast": [
+        "Sridevi",
+        "Rishi Kapoor"
+      ]
+    },
+    {
+      "film": "Aakhree Raasta",
+      "cast": [
+        "Amitabh Bachchan",
+        "Jaya Prada",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Swarag Se Sunder",
+      "aliases": [
+        "Swarg Se Sundar"
+      ],
+      "cast": [
+        "Jeetendra",
+        "Jaya Prada",
+        "Mithun Chakraborty"
+      ]
+    },
+    {
+      "film": "Naam",
+      "cast": [
+        "Sanjay Dutt",
+        "Kumar Gaurav",
+        "Nutan",
+        "Poonam Dhillon"
+      ]
+    },
+    {
+      "film": "Ilzaam",
+      "cast": [
+        "Govinda",
+        "Neelam",
+        "Shatrughan Sinha"
+      ]
+    },
+    {
+      "film": "Janbaaz",
+      "cast": [
+        "Anil Kapoor",
+        "Dimple Kapadia",
+        "Feroz Khan",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Jaal",
+      "cast": [
+        "Mithun Chakraborty",
+        "Rekha",
+        "Mandakini"
+      ]
+    },
+    {
+      "film": "Love 86",
+      "cast": [
+        "Govinda",
+        "Neelam",
+        "Rohan Kapoor"
+      ]
+    },
+    {
+      "film": "Asli Naqli",
+      "cast": [
+        "Rajinikanth",
+        "Shatrughan Sinha"
+      ]
+    },
+    {
+      "film": "Kala Dhanda Goray Log",
+      "cast": [
+        "Sunil Dutt",
+        "Sanjay Dutt"
+      ]
+    },
+    {
+      "film": "Sultanat",
+      "cast": [
+        "Dharmendra",
+        "Sunny Deol",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Ek Chadar Maili Si",
+      "cast": [
+        "Hema Malini",
+        "Rishi Kapoor"
+      ]
+    }
+  ],
+  "songs": []
+}
