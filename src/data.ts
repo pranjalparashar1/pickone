@@ -38,3 +38,26 @@ export function formatViews(n: number): string {
   if (n >= 1e3) return Math.round(n / 1e3) + 'K'
   return String(n)
 }
+
+// Poster per film from Wikipedia (scripts/posters.mjs); otherwise the YouTube
+// thumbnail of the clip's own video.
+const posters = Object.values(import.meta.glob<Record<string, string>>('../data/posters.json', { eager: true, import: 'default' }))[0] ?? {}
+
+export function artFor(s: Song): { src: string; poster: boolean } | null {
+  if (s.isFilm && s.film) {
+    const p = posters[`${s.film}|${s.year}`]
+    if (p) return { src: p, poster: true }
+  }
+  return s.videoId ? { src: `https://i.ytimg.com/vi/${s.videoId}/hqdefault.jpg`, poster: false } : null
+}
+
+/** Preload artwork so cards flip in with their picture already decoded. */
+export function preloadArt(list: Song[]) {
+  for (const s of list) {
+    const art = artFor(s)
+    if (!art) continue
+    const img = new Image()
+    img.decoding = 'async'
+    img.src = art.src
+  }
+}
