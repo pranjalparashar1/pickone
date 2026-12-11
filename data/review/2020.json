@@ -232,7 +232,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 12
  },
  {
   "title": "Malang",
@@ -304,7 +305,8 @@
     "fetchedAt": "2026-12-08"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 44
  },
  {
   "title": "Tujhko Mirchi Lagi Toh Main Kya Karoon",
@@ -360,7 +362,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 101
  },
  {
   "title": "Dus Bahane 2.0",
@@ -425,7 +428,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 110
  },
  {
   "title": "Dil Bechara",
@@ -457,7 +461,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 114
  },
  {
   "title": "Gallan Kardi",

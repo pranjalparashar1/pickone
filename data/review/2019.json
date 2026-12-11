@@ -62,7 +62,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 122
  },
  {
   "title": "Shaitan Ka Saala",
@@ -126,7 +127,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 23
  },
  {
   "title": "Bekhayali",
@@ -191,7 +193,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 269
  },
  {
   "title": "Jai Jai Shivshankar",
@@ -256,7 +259,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 71
  },
  {
   "title": "Hook Up",
@@ -296,7 +300,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 48
  },
  {
   "title": "Sauda Khara Khara",
@@ -335,7 +340,8 @@
   "viewsAtResolve": 517499463,
   "source": "index",
   "alternatives": [],
-  "approved": true
+  "approved": true,
+  "clipStart": 56
  },
  {
   "title": "Duniyaa",
@@ -383,7 +389,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 178
  },
  {
   "title": "Teri Mitti",
@@ -447,7 +454,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 43
  },
  {
   "title": "Chale Aana",

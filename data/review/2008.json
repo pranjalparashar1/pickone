@@ -62,7 +62,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 39
   },
   {
     "title": "Khuda Jaane",
@@ -128,7 +129,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 143
   },
   {
     "title": "Haule Haule",
@@ -218,7 +220,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 19
   },
   {
     "title": "Dance Pe Chance",
@@ -251,7 +254,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 20
   },
   {
     "title": "Teri Ore",
@@ -319,7 +323,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 208
   },
   {
     "title": "Desi Girl",
@@ -384,7 +389,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 48
   },
   {
     "title": "Kaise Mujhe",
@@ -449,7 +455,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 214
   },
   {
     "title": "Zara Sa",
@@ -514,7 +521,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 135
   },
   {
     "title": "Judai",

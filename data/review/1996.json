@@ -45,7 +45,8 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 280
   },
   {
     "title": "Kitna Pyara Tujhe Rab Ne Banaya",
@@ -63,7 +64,8 @@
     "viewsAtResolve": 235889263,
     "source": "index",
     "alternatives": [],
-    "approved": true
+    "approved": true,
+    "clipStart": 176
   },
   {
     "title": "Jhanjhariya Uski Chhanak Gayi",
@@ -172,7 +174,8 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 366
   },
   {
     "title": "Ghar Se Nikalte Hi",
@@ -254,7 +257,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 171
   },
   {
     "title": "Dil Ka Kya Kare Saheb",
@@ -311,7 +315,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 144
   },
   {
     "title": "Aaye Ho Meri Zindagi Mein",
@@ -378,7 +383,8 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 148
   },
   {
     "title": "Tu Dharti Pe Chahe Jahan Bhi Rahegi",
@@ -419,7 +425,8 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 132
   },
   {
     "title": "Ho Nahin Sakta",
@@ -484,7 +491,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
+    "clipStart": 209
   },
   {
     "title": "Kunwara Nahin Marna",

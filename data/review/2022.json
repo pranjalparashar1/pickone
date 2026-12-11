@@ -53,7 +53,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 42
  },
  {
   "title": "Kesariya",
@@ -125,7 +126,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 79
  },
  {
   "title": "Manike",
@@ -190,7 +192,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 76
  },
  {
   "title": "Thumkeshwari",
@@ -214,7 +217,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 149
  },
  {
   "title": "Dholida",
@@ -270,7 +274,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 28
  },
  {
   "title": "Fitoor",
@@ -285,7 +290,8 @@
   "viewsAtResolve": 134577766,
   "source": "index",
   "alternatives": [],
-  "approved": true
+  "approved": true,
+  "clipStart": 142
  },
  {
   "title": "Meri Jaan",
@@ -333,7 +339,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 55
  },
  {
   "title": "Rangisari",
@@ -401,7 +408,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 76
  },
  {
   "title": "Deva Deva",
@@ -433,7 +441,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 111
  },
  {
   "title": "Dance Ka Bhoot",

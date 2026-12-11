@@ -12,7 +12,8 @@
   "viewsAtResolve": 1223998525,
   "source": "index",
   "alternatives": [],
-  "approved": true
+  "approved": true,
+  "clipStart": 38
  },
  {
   "title": "Sanam Re",
@@ -44,7 +45,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 91
  },
  {
   "title": "Kaun Tujhe",
@@ -92,7 +94,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 19
  },
  {
   "title": "Hua Hain Aaj Pehli Baar",
@@ -140,7 +143,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 108
  },
  {
   "title": "Nashe Si Chadh Gayi",
@@ -172,7 +176,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 17
  },
  {
   "title": "Kar Gayi Chull",
@@ -212,7 +217,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 15
  },
  {
   "title": "Jag Ghoomeya",
@@ -323,7 +329,8 @@
   "viewsAtResolve": 478710759,
   "source": "index",
   "alternatives": [],
-  "approved": true
+  "approved": true,
+  "clipStart": 14
  },
  {
   "title": "Soch Na Sake",
@@ -387,7 +394,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 117
  },
  {
   "title": "Nachde Ne Saare",

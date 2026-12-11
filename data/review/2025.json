@@ -128,7 +128,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 14
  },
  {
   "title": "Gehra Hua",
@@ -192,7 +193,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 117
  },
  {
   "title": "Dhurandhar",
@@ -240,7 +242,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 39
  },
  {
   "title": "Saiyaara",
@@ -255,7 +258,8 @@
   "viewsAtResolve": 195906110,
   "source": "index",
   "alternatives": [],
-  "approved": true
+  "approved": true,
+  "clipStart": 236
  },
  {
   "title": "Shararat",
@@ -303,7 +307,8 @@
     "fetchedAt": "2026-12-09"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 54
  },
  {
   "title": "Aavan Jaavan",
@@ -327,7 +332,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 67
  },
  {
   "title": "Lutt Le Gaya",
@@ -383,7 +389,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 61
  },
  {
   "title": "Tum Ho Toh",
@@ -398,7 +405,8 @@
   "viewsAtResolve": 168239250,
   "source": "index",
   "alternatives": [],
-  "approved": true
+  "approved": true,
+  "clipStart": 149
  },
  {
   "title": "Ishq Jalakar",
@@ -454,7 +462,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 66
  },
  {
   "title": "Naal Nachna",
@@ -502,7 +511,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 36
  },
  {
   "title": "Janaab-e-Aali",

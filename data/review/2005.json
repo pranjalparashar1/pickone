@@ -37,7 +37,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 364
   },
   {
     "title": "Aashiq Banaya Aapne",
@@ -105,7 +106,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 27
   },
   {
     "title": "Ek Dilruba Hai",
@@ -130,7 +132,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 252
   },
   {
     "title": "Teri Yaad Yaad Yaad",
@@ -171,7 +174,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 331
   },
   {
     "title": "Aadat",
@@ -237,7 +241,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it."
+    "note": "Not a known official channel (Vishesh Films). Check it.",
+    "clipStart": 223
   },
   {
     "title": "Woh Lamhe",
@@ -371,7 +376,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 124
   },
   {
     "title": "Ishq Di Galli",
@@ -435,7 +441,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 167
   },
   {
     "title": "Jiya Dhadak Dhadak",
@@ -501,7 +508,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it."
+    "note": "Not a known official channel (Vishesh Films). Check it.",
+    "clipStart": 33
   },
   {
     "title": "Dus Bahane",
@@ -566,7 +574,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 72
   },
   {
     "title": "Ishq Chupta Nahin Chupane Se",

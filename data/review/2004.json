@@ -64,7 +64,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 121
   },
   {
     "title": "Lal Dupatta",
@@ -129,7 +130,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 35
   },
   {
     "title": "Dhoom Machale",
@@ -193,7 +195,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 120
   },
   {
     "title": "Do Pal",
@@ -260,7 +263,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 99
   },
   {
     "title": "Main Hoon Na",
@@ -351,7 +355,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 334
   },
   {
     "title": "Woh Tassavur Ka Aalam",
@@ -441,7 +446,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 126
   },
   {
     "title": "Kaho Na Kaho",
@@ -507,7 +513,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it."
+    "note": "Not a known official channel (Vishesh Films). Check it.",
+    "clipStart": 143
   },
   {
     "title": "Tere Liye",
@@ -574,7 +581,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 246
   },
   {
     "title": "Dil Mere Naa Aur Intezaar",
@@ -930,7 +938,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (AKS Music Studios). Check it."
+    "note": "Not a known official channel (AKS Music Studios). Check it.",
+    "clipStart": 34
   },
   {
     "title": "Aao Naa",

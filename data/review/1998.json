@@ -38,7 +38,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 33
   },
   {
     "title": "O O Jaane Jaana",
@@ -110,7 +111,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 46
   },
   {
     "title": "Kuch Kuch Hota Hai",
@@ -200,7 +202,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 137
   },
   {
     "title": "Koi Mil Gaya",
@@ -241,7 +244,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 96
   },
   {
     "title": "Ladki Badi Anjani Hai",
@@ -299,7 +303,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 92
   },
   {
     "title": "Deta Jai Jo Re",
@@ -340,7 +345,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 175
   },
   {
     "title": "Soldier Soldier",
@@ -365,7 +371,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 232
   },
   {
     "title": "Gali Mein Chand",

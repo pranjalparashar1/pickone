@@ -177,7 +177,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 130
   },
   {
     "title": "Tere Bina",
@@ -226,7 +227,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 195
   },
   {
     "title": "Hey Shona",
@@ -251,7 +253,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 136
   },
   {
     "title": "Barso Re",
@@ -276,7 +279,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 22
   },
   {
     "title": "Dard-E-Disco",
@@ -341,7 +345,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 183
   },
   {
     "title": "Mauja Hi Mauja",
@@ -406,7 +411,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 104
   },
   {
     "title": "Aaoge Jab Tum",
@@ -431,7 +437,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 145
   },
   {
     "title": "Ajab Si",

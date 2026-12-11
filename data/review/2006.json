@@ -127,7 +127,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 141
   },
   {
     "title": "Chanda Chamke",
@@ -200,7 +201,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 209
   },
   {
     "title": "Hamari Shaadi Mein",
@@ -233,7 +235,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 254
   },
   {
     "title": "Tere Dware Pe Aayi Baraat",
@@ -266,7 +269,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 24
   },
   {
     "title": "Do Anjaane Ajnabi",
@@ -307,7 +311,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 128
   },
   {
     "title": "Dil Na Diya",
@@ -373,7 +378,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
+    "clipStart": 84
   },
   {
     "title": "Kya Mujhe Pyar Hai",
@@ -442,7 +448,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
+    "clipStart": 186
   },
   {
     "title": "Mere Haath Mein",
@@ -475,7 +482,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 121
   },
   {
     "title": "Des Rangila",
