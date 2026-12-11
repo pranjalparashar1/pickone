@@ -48,6 +48,7 @@ export const CLIP_SECONDS = 7
 const LOAD_TIMEOUT_MS = 30000
 const UNAVAILABLE_PAUSE_MS = 1200
 const MIN_SIZE = 200
+const CUE_GRACE_MS = 900
 
 export type ClipStatus = 'idle' | 'loading' | 'playing' | 'paused' | 'unavailable'
 export interface ClipState {
@@ -68,6 +69,8 @@ interface Current {
   key: string
   slot: Slot
   started: boolean
+  /** YouTube reported BUFFERING or PLAYING (an ad counts), so the start request took. */
+  moving?: boolean
   /** ms of the clip still to play; the timer only runs while YouTube says PLAYING. */
   remaining: number
   since: number
@@ -227,8 +230,12 @@ export class ClipPlayer {
     const clip = this.pending
     if (!clip?.videoId) return
     if (this.cur?.key === clip.key) return
+    // Already cued somewhere: don't cue it a second time into the player that
+    // just stopped (v1.2 bug: that player's own PAUSED event then cancelled the
+    // next clip's timers and the reveal stalled).
+    if (this.slots.some((s) => s.cued === clip.key)) return
     const spare = this.slots.find((s) => s !== this.cur?.slot && s.ready)
-    if (!spare || spare.cued === clip.key) return
+    if (!spare) return
     spare.cued = clip.key
     try {
       spare.player!.cueVideoById({ videoId: clip.videoId, startSeconds: clip.start })
@@ -246,7 +253,7 @@ export class ClipPlayer {
    */
   play(clip: Clip, onEnd?: () => void) {
     const prev = this.cur?.slot
-    this.halt()
+    this.halt(false)
     const token = ++this.token
     const ms = (clip.seconds ?? CLIP_SECONDS) * 1000
     // Prefer the player that already has this clip cued, else the one not just used.
@@ -263,8 +270,17 @@ export class ClipPlayer {
     const go = () => {
       if (this.cur?.token !== token) return
       if (!slot.player || !slot.ready) return this.fail()
-      if (slot.cued === clip.key) slot.player.playVideo()
-      else slot.player.loadVideoById({ videoId: clip.videoId!, startSeconds: clip.start, endSeconds: clip.start + ms / 1000 + 1 })
+      const load = () => slot.player!.loadVideoById({ videoId: clip.videoId!, startSeconds: clip.start, endSeconds: clip.start + ms / 1000 + 1 })
+      if (slot.cued === clip.key) {
+        // Fast path: the clip is already cued. Browsers may refuse playVideo()
+        // on a cued player without a tap inside it (v1.2 bug: the card showed
+        // YouTube's big play button and the reveal stalled). If it hasn't
+        // started moving soon, fall back to a plain load, which autoplays.
+        slot.player.playVideo()
+        this.later(CUE_GRACE_MS, () => {
+          if (this.cur?.token === token && !this.cur.moving) load()
+        })
+      } else load()
       slot.cued = null
       this.later(LOAD_TIMEOUT_MS, () => {
         if (this.cur?.token === token && !this.cur.started) this.fail()
@@ -285,6 +301,8 @@ export class ClipPlayer {
   pause() {
     const cur = this.cur
     if (!cur || this.state.status === 'paused') return
+    // Nothing to hold yet (still loading or in an ad): just stop.
+    if (!cur.started) return this.halt()
     try {
       cur.slot.player?.pauseVideo()
     } catch {
@@ -300,6 +318,9 @@ export class ClipPlayer {
   }
 
   private onPaused(cur: Current) {
+    // A PAUSED before the clip has started is the tail of the previous clip on
+    // this player, not the user: keep the load timers.
+    if (!cur.started) return
     if (cur.since) cur.remaining -= performance.now() - cur.since
     cur.since = 0
     this.clearTimers()
@@ -313,6 +334,7 @@ export class ClipPlayer {
       if (s === YT_STATE.PLAYING || s === YT_STATE.BUFFERING) slot.player?.pauseVideo()
       return
     }
+    if (s === YT_STATE.BUFFERING || s === YT_STATE.PLAYING) cur.moving = true
     if (s === YT_STATE.PLAYING) {
       cur.started = true
       this.clearTimers()
@@ -359,12 +381,13 @@ export class ClipPlayer {
 
   private finish() {
     const cur = this.cur
-    this.halt()
+    // onEnd usually starts the next clip, which takes care of cueing.
+    this.halt(!cur?.onEnd)
     cur?.onEnd?.()
   }
 
   /** Stop without firing onEnd. */
-  halt() {
+  halt(cueNext = true) {
     this.clearTimers()
     this.token++
     cancelAnimationFrame(this.raf)
@@ -379,6 +402,6 @@ export class ClipPlayer {
       this.park(cur.slot)
     }
     if (this.state.status !== 'idle') this.set({ key: null, status: 'idle' })
-    this.flushPrepare()
+    if (cueNext) this.flushPrepare()
   }
 }
