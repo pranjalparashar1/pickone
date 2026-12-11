@@ -37,7 +37,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 15
  },
  {
   "title": "Bom Diggy Diggy",
@@ -102,7 +103,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 46
  },
  {
   "title": "Aankh Marey",
@@ -150,7 +152,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 18
  },
  {
   "title": "Namo Namo",
@@ -303,7 +306,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 103
  },
  {
   "title": "Dil Chori",
@@ -368,7 +372,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 42
  },
  {
   "title": "O Saathi",
@@ -408,7 +413,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 32
  },
  {
   "title": "Naino Ne Baandhi",
@@ -496,7 +502,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 22
  },
  {
   "title": "Kamariya",

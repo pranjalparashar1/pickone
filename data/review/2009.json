@@ -194,7 +194,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 46
   },
   {
     "title": "Maahi",
@@ -262,7 +263,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 147
   },
   {
     "title": "Dil Ibaadat",
@@ -328,7 +330,8 @@
       }
     ],
     "approved": true,
-    "note": "Renamed from 'Tum Mile'."
+    "note": "Renamed from 'Tum Mile'.",
+    "clipStart": 153
   },
   {
     "title": "Love Mera Hit Hit",
@@ -344,7 +347,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Renamed from 'Love Mera'."
+    "note": "Renamed from 'Love Mera'.",
+    "clipStart": 205
   },
   {
     "title": "Gale Lag Ja",
@@ -393,7 +397,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 69
   },
   {
     "title": "Le Le Mazaa Le",
@@ -418,7 +423,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 162
   },
   {
     "title": "Paisa Paisa",
@@ -483,7 +489,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 49
   },
   {
     "title": "Khudaya Khair",
@@ -499,7 +506,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 42
   },
   {
     "title": "Behti Hawa Sa Tha Woh",

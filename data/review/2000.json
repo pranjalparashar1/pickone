@@ -30,7 +30,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 407
   },
   {
     "title": "Chalte Chalte",
@@ -111,7 +112,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 149
   },
   {
     "title": "Dil Ne Yeh Kaha Hai Dil Se",
@@ -175,7 +177,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 246
   },
   {
     "title": "Pairon Mein Bandhan Hai",
@@ -208,7 +211,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 305
   },
   {
     "title": "Soni Soni",
@@ -241,7 +245,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 401
   },
   {
     "title": "Aksar Is Duniya Mein",
@@ -282,7 +287,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 155
   },
   {
     "title": "Haare Haare",
@@ -315,7 +321,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 134
   },
   {
     "title": "Tum Dil Ki Dhadkan Mein",
@@ -379,7 +386,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 204
   },
   {
     "title": "Mujhse Shaadi Karogi",
@@ -420,7 +428,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 143
   },
   {
     "title": "Na Na Karte Pyar",

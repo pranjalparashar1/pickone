@@ -128,7 +128,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 235
   },
   {
     "title": "Kasam Khake Kaho",
@@ -153,7 +154,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 128
   },
   {
     "title": "Saathiya",
@@ -234,7 +236,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 130
   },
   {
     "title": "Andekhi Anjaani",
@@ -250,7 +253,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 272
   },
   {
     "title": "Kyaa Dil Ne Kahaa",
@@ -266,7 +270,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 87
   },
   {
     "title": "Jo Bhi Kasmein",
@@ -330,7 +335,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 120
   },
   {
     "title": "Yeh Dil Aashiqanaa",
@@ -363,7 +369,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 133
   },
   {
     "title": "Oh My Darling",
@@ -388,7 +395,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 28
   },
   {
     "title": "Tune Zindagi Mein",
@@ -421,7 +429,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 108
   },
   {
     "title": "Jaane Dil Mein",

@@ -31,7 +31,7 @@ declare global {
   }
 }
 
-export const CLIP_SECONDS = 3
+export const CLIP_SECONDS = 7
 // Long enough to sit through a YouTube pre-roll ad, which plays in the visible
 // dock before the clip. A shorter wait marked ad-led clips as unavailable.
 const LOAD_TIMEOUT_MS = 30000

@@ -21,7 +21,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 147
  },
  {
   "title": "Ishq Sufiyana",
@@ -45,7 +46,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 55
  },
  {
   "title": "Kun Faya Kun",
@@ -110,7 +112,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 194
  },
  {
   "title": "Teri Meri",
@@ -175,7 +178,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 123
  },
  {
   "title": "Saathiya",
@@ -190,7 +194,8 @@
   "viewsAtResolve": 284465811,
   "source": "index",
   "alternatives": [],
-  "approved": true
+  "approved": true,
+  "clipStart": 56
  },
  {
   "title": "Character Dheela",
@@ -255,7 +260,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 151
  },
  {
   "title": "Isq Risk",
@@ -279,7 +285,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 113
  },
  {
   "title": "Dhinka Chika",
@@ -400,7 +407,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 145
  },
  {
   "title": "Ooh La La",

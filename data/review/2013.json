@@ -62,7 +62,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 180
  },
  {
   "title": "Kabira",
@@ -195,7 +196,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 69
  },
  {
   "title": "Badtameez Dil",
@@ -263,7 +265,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 48
  },
  {
   "title": "Balam Pichkari",
@@ -331,7 +334,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 72
  },
  {
   "title": "Tum Hi Ho",
@@ -396,7 +400,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 170
  },
  {
   "title": "Malang",
@@ -461,7 +466,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 187
  },
  {
   "title": "Lat Lag Gayee",
@@ -501,7 +507,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 49
  },
  {
   "title": "Milne Hai Mujhse Aayi",
@@ -566,7 +573,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 86
  },
  {
   "title": "Kashmir Main Tu Kanyakumari",
@@ -697,7 +705,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 58
  },
  {
   "title": "Nagada Sang Dhol",

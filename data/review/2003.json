@@ -87,7 +87,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 135
   },
   {
     "title": "Kal Ho Naa Ho",
@@ -154,7 +155,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 92
   },
   {
     "title": "Holi Khele Raghuveera",
@@ -219,7 +221,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 130
   },
   {
     "title": "Kyon Kisi Ko",
@@ -251,7 +254,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 154
   },
   {
     "title": "Daiya Daiya Daiya Re",
@@ -292,7 +296,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 136
   },
   {
     "title": "Hai Dil",
@@ -317,7 +322,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 106
   },
   {
     "title": "O Jaana",
@@ -382,7 +388,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "clipStart": 145
   },
   {
     "title": "Dil Ka Rishta",
@@ -407,7 +414,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 155
   },
   {
     "title": "Saajan Saajan O Mere Sajan",
@@ -448,7 +456,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 251
   },
   {
     "title": "Aishwariya Rai",

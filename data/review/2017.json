@@ -45,7 +45,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 22
  },
  {
   "title": "Badri Ki Dulhania",
@@ -110,7 +111,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 13
  },
  {
   "title": "Swag Se Swagat",
@@ -142,7 +144,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 27
  },
  {
   "title": "Dil Diyan Gallan",
@@ -166,7 +169,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 22
  },
  {
   "title": "Humsafar",
@@ -262,7 +266,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 52
  },
  {
   "title": "Mere Rashke Qamar",
@@ -318,7 +323,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 26
  },
  {
   "title": "Nazm Nazm",
@@ -438,7 +444,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 104
  },
  {
   "title": "Tu Hi Hai",
@@ -486,7 +493,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 185
  },
  {
   "title": "Hawa Hawa",

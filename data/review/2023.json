@@ -62,7 +62,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 73
  },
  {
   "title": "Besharam Rang",
@@ -77,7 +78,8 @@
   "viewsAtResolve": 864622939,
   "source": "index",
   "alternatives": [],
-  "approved": true
+  "approved": true,
+  "clipStart": 29
  },
  {
   "title": "Chaleya",
@@ -117,7 +119,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 48
  },
  {
   "title": "Ram Siya Ram",
@@ -157,7 +160,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 35
  },
  {
   "title": "Pehle Bhi Main",
@@ -205,7 +209,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 54
  },
  {
   "title": "Tere Vaaste",
@@ -237,7 +242,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 14
  },
  {
   "title": "Main Nikla Gaddi Leke",
@@ -269,7 +275,8 @@
     "fetchedAt": "2026-12-09"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 44
  },
  {
   "title": "Satranga",
@@ -378,7 +385,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 47
  },
  {
   "title": "Arjan Vailly",
@@ -418,7 +426,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 16
  },
  {
   "title": "O Maahi",
@@ -450,7 +459,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 152
  },
  {
   "title": "Naiyo Lagda",

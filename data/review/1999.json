@@ -66,7 +66,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
+    "clipStart": 200
   },
   {
     "title": "Baadshah O Baadshah",
@@ -123,7 +124,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 202
   },
   {
     "title": "Maiyya Yashoda",
@@ -197,7 +199,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 93
   },
   {
     "title": "Chand Chhupa Badal Mein",
@@ -267,7 +270,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
+    "clipStart": 134
   },
   {
     "title": "Teri Chunariya Dil Le Gayi",
@@ -308,7 +312,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 141
   },
   {
     "title": "Chunnari Chunnari",
@@ -349,7 +354,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 28
   },
   {
     "title": "Ab Mujhe Raat Din",
@@ -433,7 +439,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 43
   },
   {
     "title": "Mera Mann",
@@ -458,7 +465,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Found from the film. Check the song title and add singers.",
+    "clipStart": 123
   },
   {
     "title": "Ramta Jogi",
