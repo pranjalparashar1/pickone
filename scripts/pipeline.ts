@@ -297,10 +297,10 @@ interface CandidateFile {
 
 const MAX_PER_FILM = 8
 /** Singer and composer names that upload titles put where a song name would be. */
-const ARTISTS = ['Sonu Nigam', 'Udit Narayan', 'Alka Yagnik', 'Kumar Sanu', 'Nadeem Shravan', 'Anu Malik', 'Lata Mangeshkar', 'Asha Bhosle', 'Kavita Krishnamurthy', 'Abhijeet', 'Jatin Lalit', 'Anand Milind', 'Sadhana Sargam', 'Vinod Rathod', 'Poornima', 'Hariharan', 'A R Rahman', 'AR Rahman', 'Kishore Kumar', 'Mohammed Rafi', 'Rajesh Roshan', 'Viju Shah', 'Himesh Reshammiya', 'Shaan', 'KK', 'Sukhwinder Singh', 'Sudesh Bhosle', 'Jaspinder Narula', 'Kamaal Khan', 'Sapna Awasthi', 'Lata', 'Alka', 'Udit', 'Ila Arun', 'Anuradha Paudwal', 'Kavita Paudwal', 'Babul Supriyo', '90s', '90 s']
+const ARTISTS = ['Sonu Nigam', 'Udit Narayan', 'Alka Yagnik', 'Kumar Sanu', 'Nadeem Shravan', 'Anu Malik', 'Lata Mangeshkar', 'Asha Bhosle', 'Kavita Krishnamurthy', 'Abhijeet', 'Jatin Lalit', 'Anand Milind', 'Sadhana Sargam', 'Vinod Rathod', 'Poornima', 'Hariharan', 'A R Rahman', 'AR Rahman', 'Kishore Kumar', 'Mohammed Rafi', 'Rajesh Roshan', 'Viju Shah', 'Himesh Reshammiya', 'Shaan', 'KK', 'Sukhwinder Singh', 'Sudesh Bhosle', 'Jaspinder Narula', 'Kamaal Khan', 'Sapna Awasthi', 'Lata', 'Alka', 'Udit', 'Ila Arun', 'Anuradha Paudwal', 'Kavita Paudwal', 'Babul Supriyo', 'Mohammed Aziz', 'Shabbir Kumar', 'Amit Kumar', 'Suresh Wadkar', 'Shailendra Singh', 'Laxmikant Pyarelal', 'Laxmikant-Pyarelal', 'R D Burman', 'RD Burman', 'Bappi Lahiri', 'Kalyanji Anandji', 'Anand Bakshi', 'Kishore', 'Rafi', '80s', '80 s', '90s', '90 s']
 const MIN_FILM_VIEWS = 100_000
 const SEP = /\s*(?:\||｜|–|—|\s-\s|:|\(|\)|\[|\]|,|\bfrom\b|\bft\.?|\bfeat\.?)\s*/i
-const FILLER = /\b(full|video|song|songs|lyrical|lyric|lyrics|audio|official|hd|4k|1080p|720p|movie|film|with lyrics|evergreen|hindi|bollywood|romantic|superhit|hit|hits|90s|90 s|old|classic|music)\b/gi
+const FILLER = /\b(full|video|song|songs|lyrical|lyric|lyrics|audio|official|hd|4k|1080p|720p|movie|film|with lyrics|evergreen|hindi|bollywood|romantic|superhit|hit|hits|80s|80 s|90s|90 s|old|classic|music)\b/gi
 const clean = (seg: string) => seg.replace(FILLER, ' ').replace(/\b(19|20)\d\d\b/g, ' ').replace(/\s+/g, ' ').trim().replace(/[\s\-–—.:|!]+$/, '')
 const segments = (title: string) => title.split(SEP).map((x) => x.trim()).filter(Boolean)
 

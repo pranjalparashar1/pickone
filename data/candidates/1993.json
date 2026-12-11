@@ -1,0 +1,187 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1993' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Aankhen",
+      "cast": [
+        "Govinda",
+        "Chunky Pandey",
+        "Ritu Shivpuri",
+        "Shilpa Shirodkar"
+      ]
+    },
+    {
+      "film": "Khal Nayak",
+      "aliases": [
+        "Khalnayak"
+      ],
+      "cast": [
+        "Sanjay Dutt",
+        "Madhuri Dixit",
+        "Jackie Shroff"
+      ]
+    },
+    {
+      "film": "Darr",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Juhi Chawla",
+        "Sunny Deol"
+      ]
+    },
+    {
+      "film": "Baazigar",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Kajol",
+        "Shilpa Shetty"
+      ]
+    },
+    {
+      "film": "Damini",
+      "cast": [
+        "Meenakshi Sheshadri",
+        "Rishi Kapoor",
+        "Sunny Deol"
+      ]
+    },
+    {
+      "film": "Gumrah",
+      "cast": [
+        "Sridevi",
+        "Sanjay Dutt"
+      ]
+    },
+    {
+      "film": "Hum Hain Rahi Pyar Ke",
+      "cast": [
+        "Aamir Khan",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Dalaal",
+      "cast": [
+        "Mithun Chakraborty",
+        "Ayesha Jhulka"
+      ]
+    },
+    {
+      "film": "Tirangaa",
+      "cast": [
+        "Raaj Kumar",
+        "Nana Patekar"
+      ]
+    },
+    {
+      "film": "Anari",
+      "cast": [
+        "Venkatesh",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Waqt Hamara Hai",
+      "cast": [
+        "Akshay Kumar",
+        "Sunil Shetty",
+        "Ayesha Jhulka",
+        "Mamta Kulkarni"
+      ]
+    },
+    {
+      "film": "Phool Aur Angaar",
+      "cast": [
+        "Mithun Chakraborty",
+        "Shantipriya"
+      ]
+    },
+    {
+      "film": "Rang",
+      "cast": [
+        "Divya Bharti",
+        "Kamal Sadanah",
+        "Jeetendra"
+      ]
+    },
+    {
+      "film": "Dil Tera Aashiq",
+      "cast": [
+        "Salman Khan",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Aaina",
+      "cast": [
+        "Juhi Chawla",
+        "Jackie Shroff",
+        "Amrita Singh"
+      ]
+    },
+    {
+      "film": "Sainik",
+      "cast": [
+        "Akshay Kumar",
+        "Ashwini Bhave"
+      ]
+    },
+    {
+      "film": "Kshatriya",
+      "cast": [
+        "Sunil Dutt",
+        "Dharmendra",
+        "Sanjay Dutt",
+        "Sunny Deol"
+      ]
+    },
+    {
+      "film": "Shatranj",
+      "cast": [
+        "Mithun Chakraborty",
+        "Juhi Chawla",
+        "Jackie Shroff"
+      ]
+    },
+    {
+      "film": "Dil Ki Baazi",
+      "cast": [
+        "Akshay Kumar",
+        "Ayesha Jhulka"
+      ]
+    },
+    {
+      "film": "Parampara",
+      "cast": [
+        "Saif Ali Khan",
+        "Aamir Khan",
+        "Sunil Dutt"
+      ]
+    },
+    {
+      "film": "Hum Se Hai Muqabala",
+      "aliases": [
+        "Humse Hai Muqabala"
+      ],
+      "cast": [
+        "Prabhu Deva",
+        "Nagma"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Ghoonghat Ki Aad Se",
+      "film": "Hum Hain Rahi Pyar Ke",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Alka Yagnik"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1987' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Hukumat",
+      "cast": [
+        "Dharmendra",
+        "Rati Agnihotri"
+      ]
+    },
+    {
+      "film": "Mr. India",
+      "aliases": [
+        "Mr India",
+        "Mister India"
+      ],
+      "cast": [
+        "Anil Kapoor",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Khudgarz",
+      "cast": [
+        "Jeetendra",
+        "Shatrughan Sinha",
+        "Govinda"
+      ]
+    },
+    {
+      "film": "Aag Hi Aag",
+      "cast": [
+        "Dharmendra",
+        "Chunky Pandey",
+        "Neelam"
+      ]
+    },
+    {
+      "film": "Watan Ke Rakhwale",
+      "cast": [
+        "Dharmendra",
+        "Mithun Chakraborty",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Insaaf",
+      "cast": [
+        "Vinod Khanna",
+        "Dimple Kapadia"
+      ]
+    },
+    {
+      "film": "Dance Dance",
+      "cast": [
+        "Mithun Chakraborty",
+        "Smita Patil",
+        "Mandakini"
+      ]
+    },
+    {
+      "film": "Sindoor",
+      "cast": [
+        "Shashi Kapoor",
+        "Jaya Prada",
+        "Govinda",
+        "Neelam"
+      ]
+    },
+    {
+      "film": "Ijaazat",
+      "cast": [
+        "Rekha",
+        "Naseeruddin Shah",
+        "Anuradha Patel"
+      ]
+    },
+    {
+      "film": "Jalwa",
+      "cast": [
+        "Naseeruddin Shah",
+        "Archana Puran Singh"
+      ]
+    },
+    {
+      "film": "Loha",
+      "cast": [
+        "Dharmendra",
+        "Shatrughan Sinha",
+        "Mandakini"
+      ]
+    },
+    {
+      "film": "Dacait",
+      "cast": [
+        "Sunny Deol",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Pyaar Karke Dekho",
+      "cast": [
+        "Govinda",
+        "Mandakini"
+      ]
+    },
+    {
+      "film": "Uttar Dakshin",
+      "cast": [
+        "Rajinikanth",
+        "Jackie Shroff",
+        "Madhuri Dixit"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Hawa Hawai",
+      "film": "Mr. India",
+      "isFilm": true,
+      "singers": [
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Kaate Nahin Katte",
+      "film": "Mr. India",
+      "isFilm": true,
+      "singers": [
+        "Kishore Kumar",
+        "Alisha Chinai"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Zindagi Ki Yahi Reet Hai",
+      "film": "Mr. India",
+      "isFilm": true,
+      "singers": [
+        "Kishore Kumar"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Karte Hain Hum Pyar Mr. India Se",
+      "film": "Mr. India",
+      "isFilm": true,
+      "singers": [
+        "Kishore Kumar",
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Mera Kuchh Saamaan",
+      "film": "Ijaazat",
+      "isFilm": true,
+      "singers": [
+        "Asha Bhosle"
+      ],
+      "composer": "R. D. Burman",
+      "alsoSearch": true
+    },
+    {
+      "title": "Patjhad Saawan Basant Bahar",
+      "film": "Sindoor",
+      "isFilm": true,
+      "singers": [
+        "Lata Mangeshkar",
+        "Suresh Wadkar"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Aapke Aa Jaane Se",
+      "film": "Khudgarz",
+      "isFilm": true,
+      "singers": [
+        "Mohammed Aziz",
+        "Sadhana Sargam"
+      ],
+      "composer": "Rajesh Roshan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Zindagi Meri Dance Dance",
+      "film": "Dance Dance",
+      "isFilm": true,
+      "singers": [
+        "Vijay Benedict",
+        "Alisha Chinai"
+      ],
+      "composer": "Bappi Lahiri",
+      "alsoSearch": true
+    }
+  ]
+}

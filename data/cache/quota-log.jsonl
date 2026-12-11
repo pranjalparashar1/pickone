@@ -31,3 +31,8 @@
 {"at":"2026-12-10T09:32:26.417Z","cmd":"resolve 2019 2020 2021 2022 2023 2024 2025","total":32,"used":{"videos":{"calls":32,"units":32}}}
 {"at":"2026-12-10T09:37:17.379Z","cmd":"resolve 2019 2020 2021 2022 2023 2024 2025","total":2735,"used":{"videos":{"calls":35,"units":35},"search":{"calls":27,"units":2700}}}
 {"at":"2026-12-10T09:37:42.497Z","cmd":"snapshot","total":49,"used":{"videos":{"calls":49,"units":49}}}
+{"at":"2026-12-11T09:43:53.779Z","cmd":"index","total":12,"used":{"playlistItems":{"calls":12,"units":12}}}
+{"at":"2026-12-11T09:48:05.332Z","cmd":"resolve 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994","total":27,"used":{"videos":{"calls":27,"units":27}}}
+{"at":"2026-12-11T09:54:38.555Z","cmd":"resolve 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994","total":4854,"used":{"videos":{"calls":54,"units":54},"search":{"calls":48,"units":4800}}}
+{"at":"2026-12-11T09:56:14.604Z","cmd":"resolve 1987 1988","total":304,"used":{"videos":{"calls":4,"units":4},"search":{"calls":3,"units":300}}}
+{"at":"2026-12-11T09:57:33.376Z","cmd":"snapshot","total":57,"used":{"videos":{"calls":57,"units":57}}}

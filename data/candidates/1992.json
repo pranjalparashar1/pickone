@@ -1,0 +1,194 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1992' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Beta",
+      "cast": [
+        "Anil Kapoor",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Deewana",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Rishi Kapoor",
+        "Divya Bharti"
+      ]
+    },
+    {
+      "film": "Jo Jeeta Wohi Sikandar",
+      "cast": [
+        "Aamir Khan",
+        "Ayesha Jhulka",
+        "Pooja Bedi"
+      ]
+    },
+    {
+      "film": "Khiladi",
+      "cast": [
+        "Akshay Kumar",
+        "Ayesha Jhulka",
+        "Deepak Tijori"
+      ]
+    },
+    {
+      "film": "Bol Radha Bol",
+      "cast": [
+        "Rishi Kapoor",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Raju Ban Gaya Gentleman",
+      "cast": [
+        "Shah Rukh Khan",
+        "Shahrukh Khan",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Vishwatma",
+      "cast": [
+        "Sunny Deol",
+        "Divya Bharti",
+        "Naseeruddin Shah",
+        "Chunky Pandey"
+      ]
+    },
+    {
+      "film": "Jigar",
+      "cast": [
+        "Ajay Devgn",
+        "Ajay Devgan",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Shola Aur Shabnam",
+      "cast": [
+        "Govinda",
+        "Divya Bharti"
+      ]
+    },
+    {
+      "film": "Khuda Gawah",
+      "cast": [
+        "Amitabh Bachchan",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Jaan Tere Naam",
+      "cast": [
+        "Ronit Roy",
+        "Farheen"
+      ]
+    },
+    {
+      "film": "Dil Ka Kya Kasoor",
+      "cast": [
+        "Prithvi",
+        "Divya Bharti"
+      ]
+    },
+    {
+      "film": "Junoon",
+      "cast": [
+        "Rahul Roy",
+        "Pooja Bhatt",
+        "Avinash Wadhawan"
+      ]
+    },
+    {
+      "film": "Bekhudi",
+      "cast": [
+        "Kajol",
+        "Kamal Sadanah"
+      ]
+    },
+    {
+      "film": "Tahalka",
+      "cast": [
+        "Dharmendra",
+        "Naseeruddin Shah",
+        "Aditya Pancholi"
+      ]
+    },
+    {
+      "film": "Mashooq",
+      "cast": [
+        "Ayub Khan",
+        "Ayesha Jhulka"
+      ]
+    },
+    {
+      "film": "Jaanam",
+      "cast": [
+        "Rahul Roy",
+        "Pooja Bhatt"
+      ]
+    },
+    {
+      "film": "Sapne Saajan Ke",
+      "cast": [
+        "Rahul Roy",
+        "Karisma Kapoor"
+      ]
+    },
+    {
+      "film": "Yalgaar",
+      "cast": [
+        "Feroz Khan",
+        "Sanjay Dutt",
+        "Manisha Koirala"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Dhak Dhak Karne Laga",
+      "film": "Beta",
+      "isFilm": true,
+      "singers": [
+        "Anuradha Paudwal",
+        "Udit Narayan"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Koyal Si Teri Boli",
+      "film": "Beta",
+      "isFilm": true,
+      "singers": [
+        "Anuradha Paudwal",
+        "Udit Narayan"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Kya Ada Kya Jalwe Tere Paaro",
+      "film": "Khiladi",
+      "isFilm": true,
+      "singers": [
+        "Abhijeet"
+      ],
+      "composer": "Jatin–Lalit",
+      "alsoSearch": true
+    },
+    {
+      "title": "Pehla Nasha",
+      "film": "Jo Jeeta Wohi Sikandar",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Sadhana Sargam"
+      ],
+      "composer": "Jatin–Lalit",
+      "alsoSearch": true
+    }
+  ]
+}

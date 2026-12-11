@@ -1,0 +1,209 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1990' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Dil",
+      "cast": [
+        "Aamir Khan",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Ghayal",
+      "cast": [
+        "Sunny Deol",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Aaj Ka Arjun",
+      "cast": [
+        "Amitabh Bachchan",
+        "Jaya Prada"
+      ]
+    },
+    {
+      "film": "Kishen Kanhaiya",
+      "cast": [
+        "Anil Kapoor",
+        "Madhuri Dixit",
+        "Shilpa Shirodkar"
+      ]
+    },
+    {
+      "film": "Thanedaar",
+      "cast": [
+        "Sanjay Dutt",
+        "Madhuri Dixit",
+        "Jeetendra"
+      ]
+    },
+    {
+      "film": "Hum Se Na Takrana",
+      "cast": [
+        "Dharmendra",
+        "Mithun Chakraborty"
+      ]
+    },
+    {
+      "film": "Baaghi",
+      "aliases": [
+        "Baaghi: A Rebel for Love"
+      ],
+      "cast": [
+        "Salman Khan",
+        "Nagma"
+      ]
+    },
+    {
+      "film": "Agneepath",
+      "cast": [
+        "Amitabh Bachchan",
+        "Mithun Chakraborty",
+        "Madhavi"
+      ]
+    },
+    {
+      "film": "Swarg",
+      "cast": [
+        "Rajesh Khanna",
+        "Govinda",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Aashiqui",
+      "cast": [
+        "Rahul Roy",
+        "Anu Aggarwal"
+      ]
+    },
+    {
+      "film": "Jurm",
+      "cast": [
+        "Vinod Khanna",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Ghar Ho To Aisa",
+      "cast": [
+        "Anil Kapoor",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Sailaab",
+      "cast": [
+        "Madhuri Dixit",
+        "Aditya Pancholi"
+      ]
+    },
+    {
+      "film": "Awaargi",
+      "cast": [
+        "Anil Kapoor",
+        "Meenakshi Sheshadri",
+        "Govinda"
+      ]
+    },
+    {
+      "film": "Jamai Raja",
+      "cast": [
+        "Anil Kapoor",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Pyar Ka Devta",
+      "cast": [
+        "Mithun Chakraborty",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Kroadh",
+      "cast": [
+        "Sunny Deol",
+        "Amrita Singh"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Dheere Dheere Se Meri Zindagi Mein Aana",
+      "film": "Aashiqui",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Nazar Ke Saamne Jigar Ke Paas",
+      "film": "Aashiqui",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Ab Tere Bin Jee Lenge Hum",
+      "film": "Aashiqui",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Bas Ek Sanam Chahiye Aashiqui Ke Liye",
+      "film": "Aashiqui",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Mujhe Neend Na Aaye",
+      "film": "Dil",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Humne Ghar Chhoda Hai",
+      "film": "Dil",
+      "isFilm": true,
+      "singers": [
+        "Suresh Wadkar",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Tamma Tamma Loge",
+      "film": "Thanedaar",
+      "isFilm": true,
+      "singers": [
+        "Bappi Lahiri",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Bappi Lahiri",
+      "alsoSearch": true
+    }
+  ]
+}

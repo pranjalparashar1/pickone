@@ -1,0 +1,201 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1988' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Tezaab",
+      "cast": [
+        "Anil Kapoor",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Shahenshah",
+      "cast": [
+        "Amitabh Bachchan",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Qayamat Se Qayamat Tak",
+      "aliases": [
+        "QSQT"
+      ],
+      "cast": [
+        "Aamir Khan",
+        "Juhi Chawla"
+      ]
+    },
+    {
+      "film": "Khoon Bhari Maang",
+      "cast": [
+        "Rekha",
+        "Kabir Bedi"
+      ]
+    },
+    {
+      "film": "Waqt Ki Awaz",
+      "cast": [
+        "Mithun Chakraborty",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Pyaar Ka Mandir",
+      "cast": [
+        "Mithun Chakraborty",
+        "Madhavi"
+      ]
+    },
+    {
+      "film": "Dayavan",
+      "cast": [
+        "Vinod Khanna",
+        "Feroz Khan",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Khatron Ke Khiladi",
+      "cast": [
+        "Dharmendra",
+        "Sanjay Dutt",
+        "Madhuri Dixit"
+      ]
+    },
+    {
+      "film": "Kab Tak Chup Rahungi",
+      "cast": [
+        "Aditya Pancholi",
+        "Amala"
+      ]
+    },
+    {
+      "film": "Hero Hiralal",
+      "cast": [
+        "Naseeruddin Shah",
+        "Sanjana Kapoor"
+      ]
+    },
+    {
+      "film": "Ganga Jamuna Saraswati",
+      "cast": [
+        "Amitabh Bachchan",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Mar Mitenge",
+      "cast": [
+        "Jeetendra",
+        "Mithun Chakraborty"
+      ]
+    },
+    {
+      "film": "Zakhmi Aurat",
+      "cast": [
+        "Dimple Kapadia",
+        "Raj Babbar"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Ek Do Teen",
+      "film": "Tezaab",
+      "isFilm": true,
+      "singers": [
+        "Alka Yagnik"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "So Gaya Yeh Jahan",
+      "film": "Tezaab",
+      "isFilm": true,
+      "singers": [
+        "Nitin Mukesh",
+        "Alka Yagnik",
+        "Shabbir Kumar"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Kehdo Ke Tum Meri Ho Warna",
+      "film": "Tezaab",
+      "isFilm": true,
+      "singers": [
+        "Amit Kumar",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Papa Kehte Hain",
+      "film": "Qayamat Se Qayamat Tak",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Ae Mere Humsafar",
+      "film": "Qayamat Se Qayamat Tak",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Gazab Ka Hai Din",
+      "film": "Qayamat Se Qayamat Tak",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Akele Hain To Kya Gham Hai",
+      "film": "Qayamat Se Qayamat Tak",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Aaj Phir Tum Pe Pyaar Aaya Hai",
+      "film": "Dayavan",
+      "isFilm": true,
+      "singers": [
+        "Pankaj Udhas",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Chahe Meri Jaan Tu Le Le",
+      "film": "Dayavan",
+      "isFilm": true,
+      "singers": [
+        "Mohammed Aziz",
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    }
+  ]
+}
