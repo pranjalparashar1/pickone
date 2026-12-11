@@ -1,0 +1,163 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1983' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Andha Kanoon",
+      "cast": [
+        "Amitabh Bachchan",
+        "Rajinikanth",
+        "Hema Malini",
+        "Reena Roy"
+      ]
+    },
+    {
+      "film": "Coolie",
+      "cast": [
+        "Amitabh Bachchan",
+        "Rati Agnihotri"
+      ]
+    },
+    {
+      "film": "Avtaar",
+      "cast": [
+        "Rajesh Khanna",
+        "Shabana Azmi"
+      ]
+    },
+    {
+      "film": "Betaab",
+      "cast": [
+        "Sunny Deol",
+        "Amrita Singh"
+      ]
+    },
+    {
+      "film": "Hero",
+      "cast": [
+        "Jackie Shroff",
+        "Meenakshi Sheshadri"
+      ]
+    },
+    {
+      "film": "Himmatwala",
+      "cast": [
+        "Jeetendra",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Justice Chaudhury",
+      "cast": [
+        "Jeetendra",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Souten",
+      "cast": [
+        "Rajesh Khanna",
+        "Tina Munim",
+        "Padmini Kolhapure"
+      ]
+    },
+    {
+      "film": "Mawaali",
+      "cast": [
+        "Jeetendra",
+        "Sridevi",
+        "Jaya Prada"
+      ]
+    },
+    {
+      "film": "Naukar Biwi Ka",
+      "cast": [
+        "Dharmendra",
+        "Anita Raaj",
+        "Reena Roy"
+      ]
+    },
+    {
+      "film": "Masoom",
+      "cast": [
+        "Naseeruddin Shah",
+        "Shabana Azmi"
+      ]
+    },
+    {
+      "film": "Arth",
+      "cast": [
+        "Shabana Azmi",
+        "Kulbhushan Kharbanda",
+        "Smita Patil"
+      ]
+    },
+    {
+      "film": "Painter Babu",
+      "cast": [
+        "Rajeev Goswami",
+        "Meenakshi Sheshadri"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Naino Mein Sapna",
+      "film": "Himmatwala",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Taki O Taki",
+      "film": "Himmatwala",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Lambi Judaai",
+      "film": "Hero",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Jab Hum Jawan Honge",
+      "film": "Betaab",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Mujhe Peene Ka Shauk Nahi",
+      "film": "Coolie",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Tujhse Naraz Nahi Zindagi",
+      "film": "Masoom",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Lakdi Ki Kathi",
+      "film": "Masoom",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Tum Itna Jo Muskura Rahe Ho",
+      "film": "Arth",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    }
+  ]
+}

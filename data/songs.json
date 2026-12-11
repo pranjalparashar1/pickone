@@ -1,5 +1,525 @@
 [
   {
+    "year": 1981,
+    "title": "Dekha Ek Khwab",
+    "film": "Silsila",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "7dO_MS9tZ5E",
+    "channel": "YRF",
+    "views": 405246407,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 139
+  },
+  {
+    "year": 1981,
+    "title": "Solah Baras Ki Baali Umar",
+    "film": "Ek Duuje Ke Liye",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "322FOeeonf4",
+    "channel": "Rajshri",
+    "views": 279349344,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 282
+  },
+  {
+    "year": 1981,
+    "title": "Rang Barse",
+    "film": "Silsila",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "Jf92MOkrbEw",
+    "channel": "YRF",
+    "views": 181727911,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 60
+  },
+  {
+    "year": 1981,
+    "title": "Tere Mere Beech Mein",
+    "film": "Ek Duuje Ke Liye",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "oGKDBhdxn6c",
+    "channel": "Rajshri",
+    "views": 176563827,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 60
+  },
+  {
+    "year": 1981,
+    "title": "Zindagi Ki Na Toote Ladi",
+    "film": "Kranti",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "5AfhgY_yj3o",
+    "channel": "Saregama Music",
+    "views": 116648269,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 131
+  },
+  {
+    "year": 1981,
+    "title": "Kab ke Bichhde Hue",
+    "film": "Laawaris",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "PNzjSabXhd8",
+    "channel": "Saregama Music",
+    "views": 90741236,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 60
+  },
+  {
+    "year": 1981,
+    "title": "Dekho Maine Dekha Hai",
+    "film": "Love Story",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "q7iZe8GY8jw",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "views": 71891349,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 45
+  },
+  {
+    "year": 1981,
+    "title": "Yeh Kahaan Aa Gaye Hum",
+    "film": "Silsila",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "43wT0xhvfsA",
+    "channel": "YRF",
+    "views": 71045668,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 203
+  },
+  {
+    "year": 1981,
+    "title": "Chhookar Mere Mann Ko",
+    "film": "Yaarana",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "BOLYNw3x1lE",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "views": 51233731,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 76
+  },
+  {
+    "year": 1981,
+    "title": "In Ankhon Ki Masti",
+    "film": "Umrao Jaan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "yjYE41bYnUM",
+    "channel": "Saregama Music",
+    "views": 42259114,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 116
+  },
+  {
+    "year": 1982,
+    "title": "I Am a Disco Dancer",
+    "film": "Disco Dancer",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "7JdEZoffm-Q",
+    "channel": "Shemaroo",
+    "views": 81112248,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 279
+  },
+  {
+    "year": 1982,
+    "title": "Dil Ke Armaan",
+    "film": "Nikaah",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "mc2pmPxlIRM",
+    "channel": "NH Hindi Songs",
+    "views": 64353171,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 391
+  },
+  {
+    "year": 1982,
+    "title": "Yaad Aa Raha Hai",
+    "film": "Disco Dancer",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "eN6eDuKKDTQ",
+    "channel": "Saregama Music",
+    "views": 52425896,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 126
+  },
+  {
+    "year": 1982,
+    "title": "Meri Kismat Mein Tu Nahin Shayad",
+    "film": "Prem Rog",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "uKQ99gs6B4w",
+    "channel": "Saregama Music",
+    "views": 48752604,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 167
+  },
+  {
+    "year": 1982,
+    "title": "Jimmy Jimmy Aaja Aaja",
+    "film": "Disco Dancer",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "fRSLPx0HSvw",
+    "channel": "Saregama Music",
+    "views": 41596774,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 32
+  },
+  {
+    "year": 1982,
+    "title": "Bhanwre Ne Khilaya Phool",
+    "film": "Prem Rog",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "7bnzdQ6Oj2w",
+    "channel": "Saregama Music",
+    "views": 33494914,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 177
+  },
+  {
+    "year": 1982,
+    "title": "Mohabbat Hai Kya Chiz",
+    "film": "Prem Rog",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "dCd1dudY6Yw",
+    "channel": "Saregama Music",
+    "views": 26065283,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 146
+  },
+  {
+    "year": 1982,
+    "title": "Faza Bhi Hai Jawan",
+    "film": "Nikaah",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "zr7TrDf7AxM",
+    "channel": "Saregama Music",
+    "views": 10390940,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 116
+  },
+  {
+    "year": 1982,
+    "title": "Yeh Galiyan Yeh Chaubara",
+    "film": "Prem Rog",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "NYRQvppvWO0",
+    "channel": "Saregama Music",
+    "views": 9907378,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 250
+  },
+  {
+    "year": 1982,
+    "title": "Jawani Janeman",
+    "film": "Namak Halaal",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "K67_4DQr94g",
+    "channel": "Saregama Music",
+    "views": 8865088,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 56
+  },
+  {
+    "year": 1983,
+    "title": "Lakdi Ki Kathi",
+    "film": "Masoom",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "wSs2n5abdmg",
+    "channel": "Shemaroo Filmi Gaane",
+    "views": 407027474,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 60
+  },
+  {
+    "year": 1983,
+    "title": "Lambi Judaai",
+    "film": "Hero",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "8BvM1BEzDS8",
+    "channel": "Tips Official",
+    "views": 74792380,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 148
+  },
+  {
+    "year": 1983,
+    "title": "Mujhe Peene Ka Shauk Nahi",
+    "film": "Coolie",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "7DgiWQSN-jQ",
+    "channel": "media",
+    "views": 28914712,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 130
+  },
+  {
+    "year": 1983,
+    "title": "Pyar Karne Wale",
+    "film": "Hero",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "Tlbvj25zRYo",
+    "channel": "Saregama Music",
+    "views": 18016116,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 60
+  },
+  {
+    "year": 1983,
+    "title": "Jab Hum Jawan Honge",
+    "film": "Betaab",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "iihDX0bN0qY",
+    "channel": "Saregama Music",
+    "views": 13154699,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 138
+  },
+  {
+    "year": 1983,
+    "title": "Tujhse Naraz Nahi Zindagi",
+    "film": "Masoom",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "dQ23dcceAeQ",
+    "channel": "Saregama Music",
+    "views": 13122996,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 118
+  },
+  {
+    "year": 1983,
+    "title": "Tum Itna Jo Muskura Rahe Ho",
+    "film": "Arth",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "In3yneec2hk",
+    "channel": "Saregama Ghazal",
+    "views": 10932140,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 60
+  },
+  {
+    "year": 1983,
+    "title": "Apne Dil Se Badi Dushmani Ki",
+    "film": "Betaab",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "tHcG8FC4nCg",
+    "channel": "Saregama Music",
+    "views": 2676105,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 129
+  },
+  {
+    "year": 1983,
+    "title": "Tu Mera Hero Hai",
+    "film": "Hero",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "OyShFIsVwwc",
+    "channel": "Saregama Music",
+    "views": 2527921,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 382
+  },
+  {
+    "year": 1983,
+    "title": "Badal Yun Garajta Hai",
+    "film": "Betaab",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "eWwMZvbE8WA",
+    "channel": "Saregama Music",
+    "views": 2006906,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 60
+  },
+  {
+    "year": 1984,
+    "title": "Mujhe Naulakha Manga De",
+    "film": "Sharaabi",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "Ex2Bxf8FwJk",
+    "channel": "MusicBird Studio",
+    "views": 29986430,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 262
+  },
+  {
+    "year": 1984,
+    "title": "De De Pyar De",
+    "film": "Sharaabi",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "YJGadV1H0i8",
+    "channel": "Saregama Music",
+    "views": 25775287,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 198
+  },
+  {
+    "year": 1984,
+    "title": "Pyar Ka Tohfa Tera",
+    "film": "Tohfa",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "sXfwG0tkr8c",
+    "channel": "Bollywood Classics",
+    "views": 24009200,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 112
+  },
+  {
+    "year": 1984,
+    "title": "Holi Aayi Re",
+    "film": "Mashaal",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "6MNxrueCOCg",
+    "channel": "YRF",
+    "views": 15117434,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 187
+  },
+  {
+    "year": 1984,
+    "title": "Manzilen Apni Jagah Hain",
+    "film": "Sharaabi",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "0-CZJ-aZGcY",
+    "channel": "Saregama Music",
+    "views": 14751541,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 60
+  },
+  {
+    "year": 1984,
+    "title": "Inteha Ho Gayi",
+    "film": "Sharaabi",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "Awvq_0H-vdo",
+    "channel": "Saregama Music",
+    "views": 6750050,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 172
+  },
+  {
+    "year": 1984,
+    "title": "Zindagi Aa Raha Hoon Main",
+    "film": "Mashaal",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "VuV6T1YAsV0",
+    "channel": "YRF",
+    "views": 4325469,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 84
+  },
+  {
+    "year": 1984,
+    "title": "Mann Kyoon Behka Re Behka",
+    "film": "Utsav",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "-suIWDUFp14",
+    "channel": "Sony Music India",
+    "views": 2739281,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 120
+  },
+  {
+    "year": 1984,
+    "title": "Bichchoo Lad Gaya",
+    "film": "Inquilaab",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "-hWsuLulMhk",
+    "channel": "Sony Music India",
+    "views": 2581468,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 80
+  },
+  {
+    "year": 1984,
+    "title": "Gori Tere Ang Ang Mein",
+    "film": "Tohfa",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "WAxUvZlt7Ys",
+    "channel": "Universal Music India",
+    "views": 671755,
+    "viewsAsOf": "2026-12-11",
+    "clipStart": 159
+  },
+  {
     "year": 1985,
     "title": "Tumse Milkar Na Jaane Kyon",
     "film": "Pyar Jhukta Nahin",
@@ -11,7 +531,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "w1Y0qWKV8kU",
     "channel": "T-Series Bollywood Classics",
-    "views": 471792354,
+    "views": 471795950,
     "viewsAsOf": "2026-12-11",
     "clipStart": 169
   },
@@ -26,7 +546,7 @@
     "composer": "R. D. Burman",
     "videoId": "3SuWLqcZ-Oc",
     "channel": "Universal Music India",
-    "views": 29106414,
+    "views": 29107344,
     "viewsAsOf": "2026-12-11",
     "clipStart": 86
   },
@@ -42,7 +562,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "3DdAOVyym0o",
     "channel": "Saregama Music",
-    "views": 18719800,
+    "views": 18719859,
     "viewsAsOf": "2026-12-11",
     "clipStart": 176
   },
@@ -55,7 +575,7 @@
     "composer": null,
     "videoId": "tGg0W27GTWY",
     "channel": "Universal Music India",
-    "views": 17411142,
+    "views": 17412834,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -68,7 +588,7 @@
     "composer": null,
     "videoId": "qLRX9qwK5Zk",
     "channel": "Saregama Music",
-    "views": 15004679,
+    "views": 15004747,
     "viewsAsOf": "2026-12-11",
     "clipStart": 29
   },
@@ -84,7 +604,7 @@
     "composer": "R. D. Burman",
     "videoId": "Ly49vgfhf_Y",
     "channel": "NH Hindi Songs",
-    "views": 12911060,
+    "views": 12911146,
     "viewsAsOf": "2026-12-11",
     "clipStart": 108
   },
@@ -97,7 +617,7 @@
     "composer": null,
     "videoId": "e843HhTTfJA",
     "channel": "Saregama Music",
-    "views": 8323098,
+    "views": 8323227,
     "viewsAsOf": "2026-12-11",
     "clipStart": 140
   },
@@ -110,7 +630,7 @@
     "composer": null,
     "videoId": "zRW7b115T8c",
     "channel": "Saregama Music",
-    "views": 8317028,
+    "views": 8317179,
     "viewsAsOf": "2026-12-11",
     "clipStart": 117
   },
@@ -123,7 +643,7 @@
     "composer": null,
     "videoId": "52xDwH2K4Ro",
     "channel": "Saregama Music",
-    "views": 6069418,
+    "views": 6069436,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -151,7 +671,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "v0_IRIFYC0k",
     "channel": "Goldmines Gaane Sune Ansune",
-    "views": 361425283,
+    "views": 361425639,
     "viewsAsOf": "2026-12-11",
     "clipStart": 162
   },
@@ -166,7 +686,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "xE7DSwF8niw",
     "channel": "T-Series Bollywood Classics",
-    "views": 205230212,
+    "views": 205230839,
     "viewsAsOf": "2026-12-11",
     "clipStart": 93
   },
@@ -179,7 +699,7 @@
     "composer": null,
     "videoId": "rja5OuQGpAg",
     "channel": "Tips Official",
-    "views": 81418208,
+    "views": 81418288,
     "viewsAsOf": "2026-12-11",
     "clipStart": 139
   },
@@ -194,7 +714,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "MVMbYaGuNLM",
     "channel": "T-Series Bollywood Classics",
-    "views": 52511872,
+    "views": 52512204,
     "viewsAsOf": "2026-12-11",
     "clipStart": 119
   },
@@ -207,7 +727,7 @@
     "composer": null,
     "videoId": "DaKfOeQuF18",
     "channel": "Tips Official",
-    "views": 52190886,
+    "views": 52190970,
     "viewsAsOf": "2026-12-11",
     "clipStart": 162
   },
@@ -220,7 +740,7 @@
     "composer": null,
     "videoId": "eDTsXvpcOPY",
     "channel": "Saregama Music",
-    "views": 45886384,
+    "views": 45886436,
     "viewsAsOf": "2026-12-11",
     "clipStart": 144
   },
@@ -233,7 +753,7 @@
     "composer": null,
     "videoId": "PEqAg8wbP4A",
     "channel": "Tips Official",
-    "views": 33134116,
+    "views": 33134274,
     "viewsAsOf": "2026-12-11",
     "clipStart": 81
   },
@@ -246,7 +766,7 @@
     "composer": null,
     "videoId": "nytTgFIwz7k",
     "channel": "Tips Official",
-    "views": 32578002,
+    "views": 32578211,
     "viewsAsOf": "2026-12-11",
     "clipStart": 180
   },
@@ -259,7 +779,7 @@
     "composer": null,
     "videoId": "wNCwkNSyF_0",
     "channel": "Tips Official",
-    "views": 25738282,
+    "views": 25738340,
     "viewsAsOf": "2026-12-11",
     "clipStart": 205
   },
@@ -275,7 +795,7 @@
     "composer": "Kalyanji–Anandji",
     "videoId": "daGYnTH4lYw",
     "channel": "Roy's Studio",
-    "views": 12664158,
+    "views": 12664254,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -290,7 +810,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "4Tpm7D4-6DU",
     "channel": "T-Series Bollywood Classics",
-    "views": 101415276,
+    "views": 101415725,
     "viewsAsOf": "2026-12-11",
     "clipStart": 143
   },
@@ -305,7 +825,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "IgKdXLfxgQQ",
     "channel": "T-Series Bollywood Classics",
-    "views": 67522948,
+    "views": 67523124,
     "viewsAsOf": "2026-12-11",
     "clipStart": 71
   },
@@ -321,7 +841,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "Oqg5u-JI3vI",
     "channel": "T-Series Bollywood Classics",
-    "views": 54981007,
+    "views": 54981419,
     "viewsAsOf": "2026-12-11",
     "clipStart": 154
   },
@@ -337,7 +857,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "9FjuBvzF1E4",
     "channel": "T-Series Bollywood Classics",
-    "views": 23634618,
+    "views": 23634651,
     "viewsAsOf": "2026-12-11",
     "clipStart": 31
   },
@@ -352,7 +872,7 @@
     "composer": "R. D. Burman",
     "videoId": "OlvXDGJAMT0",
     "channel": "Goldmines Gaane Sune Ansune",
-    "views": 21563127,
+    "views": 21563145,
     "viewsAsOf": "2026-12-11",
     "clipStart": 233
   },
@@ -368,7 +888,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "xrAhrTIupi0",
     "channel": "T-Series Bollywood Classics",
-    "views": 19134168,
+    "views": 19134214,
     "viewsAsOf": "2026-12-11",
     "clipStart": 138
   },
@@ -381,7 +901,7 @@
     "composer": null,
     "videoId": "3wmmqnoW_us",
     "channel": "Saregama Music",
-    "views": 10354014,
+    "views": 10354054,
     "viewsAsOf": "2026-12-11",
     "clipStart": 66
   },
@@ -394,7 +914,7 @@
     "composer": null,
     "videoId": "fMzeH7sReTE",
     "channel": "Ishtar Music",
-    "views": 693013,
+    "views": 693052,
     "viewsAsOf": "2026-12-11",
     "clipStart": 175
   },
@@ -420,7 +940,7 @@
     "composer": null,
     "videoId": "6paPQ1ErMK0",
     "channel": "Ishtar Music",
-    "views": 430240,
+    "views": 430268,
     "viewsAsOf": "2026-12-11",
     "clipStart": 57
   },
@@ -435,7 +955,7 @@
     "composer": "Anand–Milind",
     "videoId": "FEvBiayarlc",
     "channel": "T-Series Bollywood Classics",
-    "views": 102476844,
+    "views": 102477100,
     "viewsAsOf": "2026-12-11",
     "clipStart": 95
   },
@@ -448,7 +968,7 @@
     "composer": null,
     "videoId": "vVRHYFoQPNA",
     "channel": "Ishtar Music",
-    "views": 79992594,
+    "views": 79993404,
     "viewsAsOf": "2026-12-11",
     "clipStart": 121
   },
@@ -464,7 +984,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "-b3Q0J_aj4o",
     "channel": "T-Series Bollywood Classics",
-    "views": 49989709,
+    "views": 49990067,
     "viewsAsOf": "2026-12-11",
     "clipStart": 189
   },
@@ -480,7 +1000,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "rv49l1eCEUc",
     "channel": "T-Series Bollywood Classics",
-    "views": 33843255,
+    "views": 33843324,
     "viewsAsOf": "2026-12-11",
     "clipStart": 169
   },
@@ -497,7 +1017,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "_D7lzzD8l6M",
     "channel": "watchandrewatch",
-    "views": 32434374,
+    "views": 32434652,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -513,7 +1033,7 @@
     "composer": "Anand–Milind",
     "videoId": "HgYiNVNsHwE",
     "channel": "T-Series Bollywood Classics",
-    "views": 29605903,
+    "views": 29606001,
     "viewsAsOf": "2026-12-11",
     "clipStart": 98
   },
@@ -528,7 +1048,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "dx57HiK1wUg",
     "channel": "T-Series Bollywood Classics",
-    "views": 28645040,
+    "views": 28645062,
     "viewsAsOf": "2026-12-11",
     "clipStart": 58
   },
@@ -541,7 +1061,7 @@
     "composer": null,
     "videoId": "155jVlOjwOE",
     "channel": "Ishtar Music",
-    "views": 27877708,
+    "views": 27877926,
     "viewsAsOf": "2026-12-11",
     "clipStart": 135
   },
@@ -557,7 +1077,7 @@
     "composer": "Anand–Milind",
     "videoId": "As9DnNT3XZA",
     "channel": "T-Series Bollywood Classics",
-    "views": 23802087,
+    "views": 23802188,
     "viewsAsOf": "2026-12-11",
     "clipStart": 134
   },
@@ -573,7 +1093,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "ROhNNu8MT9Y",
     "channel": "Hemantkumar Mahale",
-    "views": 8989871,
+    "views": 8989890,
     "viewsAsOf": "2026-12-11",
     "clipStart": 238
   },
@@ -586,7 +1106,7 @@
     "composer": null,
     "videoId": "5txaRiJfQXM",
     "channel": "YRF",
-    "views": 284451470,
+    "views": 284453980,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -599,7 +1119,7 @@
     "composer": null,
     "videoId": "9USMYp-Dn5k",
     "channel": "YRF",
-    "views": 154581063,
+    "views": 154581540,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -612,7 +1132,7 @@
     "composer": null,
     "videoId": "WWGibhzNyR8",
     "channel": "Tips Official",
-    "views": 142509801,
+    "views": 142511650,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -625,7 +1145,7 @@
     "composer": null,
     "videoId": "Oo-WHs3bw34",
     "channel": "YRF",
-    "views": 114490775,
+    "views": 114491143,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -638,7 +1158,7 @@
     "composer": null,
     "videoId": "0b29VucBWJ8",
     "channel": "Saregama Music",
-    "views": 83102733,
+    "views": 83102871,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -651,7 +1171,7 @@
     "composer": null,
     "videoId": "32tNhs2Vk8U",
     "channel": "Rajshri",
-    "views": 77328314,
+    "views": 77328454,
     "viewsAsOf": "2026-12-11",
     "clipStart": 120
   },
@@ -664,7 +1184,7 @@
     "composer": null,
     "videoId": "dRvvrAmcCJw",
     "channel": "YRF",
-    "views": 67677501,
+    "views": 67677751,
     "viewsAsOf": "2026-12-11",
     "clipStart": 21
   },
@@ -677,7 +1197,7 @@
     "composer": null,
     "videoId": "a1tVvBxs4rk",
     "channel": "Rajshri",
-    "views": 67542694,
+    "views": 67542849,
     "viewsAsOf": "2026-12-11",
     "clipStart": 304
   },
@@ -690,7 +1210,7 @@
     "composer": null,
     "videoId": "1ko0HW4VLvk",
     "channel": "Rajshri",
-    "views": 63664584,
+    "views": 63664618,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -703,7 +1223,7 @@
     "composer": null,
     "videoId": "bhJeXnzssS4",
     "channel": "Saregama Music",
-    "views": 56149376,
+    "views": 56149491,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -719,7 +1239,7 @@
     "composer": "Anand–Milind",
     "videoId": "rrZcR4GzWq8",
     "channel": "T-Series Bollywood Classics",
-    "views": 254286099,
+    "views": 254287354,
     "viewsAsOf": "2026-12-11",
     "clipStart": 167
   },
@@ -734,7 +1254,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "fBylcT-TWZw",
     "channel": "T-Series Bollywood Classics",
-    "views": 196623176,
+    "views": 196624140,
     "viewsAsOf": "2026-12-11",
     "clipStart": 152
   },
@@ -749,7 +1269,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "rXHY4Cv9cA8",
     "channel": "T-Series Bollywood Classics",
-    "views": 128331362,
+    "views": 128331953,
     "viewsAsOf": "2026-12-11",
     "clipStart": 125
   },
@@ -765,7 +1285,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "pKsD2GiQhOo",
     "channel": "T-Series Bollywood Classics",
-    "views": 111185650,
+    "views": 111185704,
     "viewsAsOf": "2026-12-11",
     "clipStart": 98
   },
@@ -781,7 +1301,7 @@
     "composer": "Bappi Lahiri",
     "videoId": "KxBA-yWCZmw",
     "channel": "T-Series Bollywood Classics",
-    "views": 44107918,
+    "views": 44108062,
     "viewsAsOf": "2026-12-11",
     "clipStart": 67
   },
@@ -797,7 +1317,7 @@
     "composer": "Anand–Milind",
     "videoId": "6dGdvJG5Iww",
     "channel": "T-Series Bollywood Classics",
-    "views": 20701020,
+    "views": 20701261,
     "viewsAsOf": "2026-12-11",
     "clipStart": 131
   },
@@ -813,7 +1333,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "uNt18l9UfjE",
     "channel": "T-Series",
-    "views": 20648486,
+    "views": 20648557,
     "viewsAsOf": "2026-12-11",
     "clipStart": 101
   },
@@ -826,7 +1346,7 @@
     "composer": null,
     "videoId": "EhOQvAe6bfM",
     "channel": "Ishtar Music",
-    "views": 15250112,
+    "views": 15250153,
     "viewsAsOf": "2026-12-11",
     "clipStart": 293
   },
@@ -839,7 +1359,7 @@
     "composer": null,
     "videoId": "Kzwc9_hyWhA",
     "channel": "Saregama Music",
-    "views": 11811048,
+    "views": 11811085,
     "viewsAsOf": "2026-12-11",
     "clipStart": 55
   },
@@ -852,7 +1372,7 @@
     "composer": null,
     "videoId": "3WLRBQft8wg",
     "channel": "Ishtar Music",
-    "views": 10734399,
+    "views": 10734517,
     "viewsAsOf": "2026-12-11",
     "clipStart": 247
   },
@@ -868,7 +1388,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "C9efe0rjDlE",
     "channel": "T-Series Bollywood Classics",
-    "views": 287411468,
+    "views": 287412678,
     "viewsAsOf": "2026-12-11",
     "clipStart": 129
   },
@@ -881,7 +1401,7 @@
     "composer": null,
     "videoId": "thjRNwjmAdQ",
     "channel": "Ishtar Music",
-    "views": 198350605,
+    "views": 198353439,
     "viewsAsOf": "2026-12-11",
     "clipStart": 111
   },
@@ -896,7 +1416,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "OxamnTFg3gw",
     "channel": "T-Series",
-    "views": 134948018,
+    "views": 134949355,
     "viewsAsOf": "2026-12-11",
     "clipStart": 215
   },
@@ -909,7 +1429,7 @@
     "composer": null,
     "videoId": "XOxz0Hr3Hzo",
     "channel": "Ishtar Music",
-    "views": 117619889,
+    "views": 117620882,
     "viewsAsOf": "2026-12-11",
     "clipStart": 101
   },
@@ -922,7 +1442,7 @@
     "composer": null,
     "videoId": "RVQsBlI35vw",
     "channel": "Ishtar Music",
-    "views": 100042553,
+    "views": 100043567,
     "viewsAsOf": "2026-12-11",
     "clipStart": 137
   },
@@ -939,7 +1459,7 @@
     "composer": "Laxmikant–Pyarelal",
     "videoId": "dl__vgkLxZQ",
     "channel": "Tips Official",
-    "views": 81757490,
+    "views": 81757781,
     "viewsAsOf": "2026-12-11",
     "clipStart": 490
   },
@@ -952,7 +1472,7 @@
     "composer": null,
     "videoId": "BSlm5KYDhjU",
     "channel": "Tips Official",
-    "views": 66519255,
+    "views": 66519393,
     "viewsAsOf": "2026-12-11",
     "clipStart": 93
   },
@@ -968,7 +1488,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "-aMgmlXHoT4",
     "channel": "T-Series",
-    "views": 60565384,
+    "views": 60565527,
     "viewsAsOf": "2026-12-11",
     "clipStart": 121
   },
@@ -981,7 +1501,7 @@
     "composer": null,
     "videoId": "4NYY1bRLTCc",
     "channel": "Tips Official",
-    "views": 52640742,
+    "views": 52640802,
     "viewsAsOf": "2026-12-11",
     "clipStart": 161
   },
@@ -994,7 +1514,7 @@
     "composer": null,
     "videoId": "zgC3-E36bwg",
     "channel": "Saregama Music",
-    "views": 51970037,
+    "views": 51970051,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1007,7 +1527,7 @@
     "composer": null,
     "videoId": "lFdSi01tpYM",
     "channel": "Ishtar Music",
-    "views": 268727998,
+    "views": 268731150,
     "viewsAsOf": "2026-12-11",
     "clipStart": 137
   },
@@ -1020,7 +1540,7 @@
     "composer": null,
     "videoId": "xvevXfFGPFY",
     "channel": "Ishtar Music",
-    "views": 182142191,
+    "views": 182143126,
     "viewsAsOf": "2026-12-11",
     "clipStart": 155
   },
@@ -1033,7 +1553,7 @@
     "composer": null,
     "videoId": "_YjSmLlmqLM",
     "channel": "Ishtar Music",
-    "views": 145331721,
+    "views": 145332641,
     "viewsAsOf": "2026-12-11",
     "clipStart": 169
   },
@@ -1049,7 +1569,7 @@
     "composer": "Jatin–Lalit",
     "videoId": "SBfPs-PMGTA",
     "channel": "Rakib Sultan Music",
-    "views": 130683026,
+    "views": 130683269,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1065,7 +1585,7 @@
     "composer": "Anand–Milind",
     "videoId": "hNGQag8NS-0",
     "channel": "T-Series Bollywood Classics",
-    "views": 41737555,
+    "views": 41738167,
     "viewsAsOf": "2026-12-11",
     "clipStart": 123
   },
@@ -1081,7 +1601,7 @@
     "composer": "Anand–Milind",
     "videoId": "VZON1Tvrqko",
     "channel": "T-Series Bollywood Classics",
-    "views": 37731896,
+    "views": 37732343,
     "viewsAsOf": "2026-12-11",
     "clipStart": 169
   },
@@ -1094,7 +1614,7 @@
     "composer": null,
     "videoId": "gzUPV_NaXS4",
     "channel": "Tips Official",
-    "views": 36158782,
+    "views": 36158842,
     "viewsAsOf": "2026-12-11",
     "clipStart": 198
   },
@@ -1107,7 +1627,7 @@
     "composer": null,
     "videoId": "Q7rEqETf5qs",
     "channel": "Tips Official",
-    "views": 25612985,
+    "views": 25613149,
     "viewsAsOf": "2026-12-11",
     "clipStart": 88
   },
@@ -1120,7 +1640,7 @@
     "composer": null,
     "videoId": "8-5yyLZHSEc",
     "channel": "Tips Official",
-    "views": 24290955,
+    "views": 24291234,
     "viewsAsOf": "2026-12-11",
     "clipStart": 310
   },
@@ -1133,7 +1653,7 @@
     "composer": null,
     "videoId": "mP2yl7-TCMU",
     "channel": "Ishtar Music",
-    "views": 23973651,
+    "views": 23973767,
     "viewsAsOf": "2026-12-11",
     "clipStart": 160
   },
@@ -1146,7 +1666,7 @@
     "composer": null,
     "videoId": "PUO7_Gi6ipg",
     "channel": "Ishtar Music",
-    "views": 345920077,
+    "views": 345922973,
     "viewsAsOf": "2026-12-11",
     "clipStart": 344
   },
@@ -1159,7 +1679,7 @@
     "composer": null,
     "videoId": "thVAFjU_JTY",
     "channel": "Tips Official",
-    "views": 254226325,
+    "views": 254226341,
     "viewsAsOf": "2026-12-11",
     "clipStart": 188
   },
@@ -1172,7 +1692,7 @@
     "composer": null,
     "videoId": "7-ORLGKcnLQ",
     "channel": "Tips Official",
-    "views": 239584697,
+    "views": 239586188,
     "viewsAsOf": "2026-12-11",
     "clipStart": 158
   },
@@ -1185,7 +1705,7 @@
     "composer": null,
     "videoId": "mmgdG4UvF3Y",
     "channel": "Tips Official",
-    "views": 232709587,
+    "views": 232709921,
     "viewsAsOf": "2026-12-11",
     "clipStart": 188
   },
@@ -1198,7 +1718,7 @@
     "composer": null,
     "videoId": "n_oP9Onj0r0",
     "channel": "YRF",
-    "views": 183327365,
+    "views": 183328405,
     "viewsAsOf": "2026-12-11",
     "clipStart": 88
   },
@@ -1211,7 +1731,7 @@
     "composer": null,
     "videoId": "JnVVlfVD9uY",
     "channel": "Tips Official",
-    "views": 167535240,
+    "views": 167536271,
     "viewsAsOf": "2026-12-11",
     "clipStart": 119
   },
@@ -1224,7 +1744,7 @@
     "composer": null,
     "videoId": "6B3I3qBs9P0",
     "channel": "Tips Official",
-    "views": 159746844,
+    "views": 159746976,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1237,7 +1757,7 @@
     "composer": null,
     "videoId": "bue7fClXlkI",
     "channel": "YRF",
-    "views": 133863296,
+    "views": 133863315,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1250,7 +1770,7 @@
     "composer": null,
     "videoId": "UCsW7nea7sI",
     "channel": "Ishtar Music",
-    "views": 129729795,
+    "views": 129730590,
     "viewsAsOf": "2026-12-11",
     "clipStart": 149
   },
@@ -1263,7 +1783,7 @@
     "composer": null,
     "videoId": "708MrJ6ZJsI",
     "channel": "Ishtar Music",
-    "views": 125391369,
+    "views": 125391513,
     "viewsAsOf": "2026-12-11",
     "clipStart": 168
   },
@@ -1276,7 +1796,7 @@
     "composer": null,
     "videoId": "4C1jh8ND3DA",
     "channel": "Tips Official",
-    "views": 338763381,
+    "views": 338766262,
     "viewsAsOf": "2026-12-11",
     "clipStart": 149
   },
@@ -1289,7 +1809,7 @@
     "composer": null,
     "videoId": "C_wxaIOPMZk",
     "channel": "Ishtar Music",
-    "views": 237056948,
+    "views": 237058822,
     "viewsAsOf": "2026-12-11",
     "clipStart": 175
   },
@@ -1302,7 +1822,7 @@
     "composer": null,
     "videoId": "Yqj1_V90KJo",
     "channel": "Ishtar Music",
-    "views": 231859504,
+    "views": 231861015,
     "viewsAsOf": "2026-12-11",
     "clipStart": 163
   },
@@ -1315,7 +1835,7 @@
     "composer": null,
     "videoId": "Lc1qlELQ7B0",
     "channel": "Ishtar Music",
-    "views": 221606777,
+    "views": 221607922,
     "viewsAsOf": "2026-12-11",
     "clipStart": 134
   },
@@ -1331,7 +1851,7 @@
     "composer": "Viju Shah",
     "videoId": "bH_8yww6BAI",
     "channel": "Ishtar Music",
-    "views": 219788096,
+    "views": 219789503,
     "viewsAsOf": "2026-12-11",
     "clipStart": 168
   },
@@ -1344,7 +1864,7 @@
     "composer": null,
     "videoId": "2V56f0xZNqw",
     "channel": "Rajshri",
-    "views": 156255318,
+    "views": 156255385,
     "viewsAsOf": "2026-12-11",
     "clipStart": 298
   },
@@ -1357,7 +1877,7 @@
     "composer": null,
     "videoId": "hcCvSmjHwGY",
     "channel": "YRF",
-    "views": 145117205,
+    "views": 145117422,
     "viewsAsOf": "2026-12-11",
     "clipStart": 48
   },
@@ -1370,7 +1890,7 @@
     "composer": null,
     "videoId": "dDR4oiyjUBA",
     "channel": "Tips Official",
-    "views": 142444493,
+    "views": 142445871,
     "viewsAsOf": "2026-12-11",
     "clipStart": 128
   },
@@ -1383,7 +1903,7 @@
     "composer": null,
     "videoId": "qGOTe3KmCdY",
     "channel": "Ishtar Music",
-    "views": 142301128,
+    "views": 142302364,
     "viewsAsOf": "2026-12-11",
     "clipStart": 164
   },
@@ -1399,7 +1919,7 @@
     "composer": "Viju Shah",
     "videoId": "BtlnpBb4O8E",
     "channel": "Ishtar Music",
-    "views": 141871574,
+    "views": 141871880,
     "viewsAsOf": "2026-12-11",
     "clipStart": 245
   },
@@ -1415,7 +1935,7 @@
     "composer": "Jatin–Lalit",
     "videoId": "hw_HpTI_Wkw",
     "channel": "YRF",
-    "views": 513489007,
+    "views": 513490540,
     "viewsAsOf": "2026-12-11",
     "clipStart": 101
   },
@@ -1431,7 +1951,7 @@
     "composer": "Jatin–Lalit",
     "videoId": "-bNwqXvMuB8",
     "channel": "YRF",
-    "views": 492910356,
+    "views": 492912556,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1447,7 +1967,7 @@
     "composer": "Jatin–Lalit",
     "videoId": "kjUTs76Gnks",
     "channel": "YRF",
-    "views": 334287694,
+    "views": 334289403,
     "viewsAsOf": "2026-12-11",
     "clipStart": 194
   },
@@ -1463,7 +1983,7 @@
     "composer": "Jatin–Lalit",
     "videoId": "cNV5hLSa9H8",
     "channel": "YRF",
-    "views": 319884583,
+    "views": 319885746,
     "viewsAsOf": "2026-12-11",
     "clipStart": 169
   },
@@ -1478,7 +1998,7 @@
     "composer": "Jatin–Lalit",
     "videoId": "Zxgvob1Ew0c",
     "channel": "YRF",
-    "views": 304259451,
+    "views": 304260059,
     "viewsAsOf": "2026-12-11",
     "clipStart": 28
   },
@@ -1494,7 +2014,7 @@
     "composer": "Rajesh Roshan",
     "videoId": "l7iTcZ__Ejg",
     "channel": "Tips Official",
-    "views": 202026831,
+    "views": 202027291,
     "viewsAsOf": "2026-12-11",
     "clipStart": 150
   },
@@ -1511,7 +2031,7 @@
     "composer": "Rajesh Roshan",
     "videoId": "9JYT_dyGW7k",
     "channel": "Tips Official",
-    "views": 191983181,
+    "views": 191983494,
     "viewsAsOf": "2026-12-11",
     "clipStart": 147
   },
@@ -1526,7 +2046,7 @@
     "composer": "Biddu",
     "videoId": "IvloHsmi_vg",
     "channel": "Sony Music India",
-    "views": 177296829,
+    "views": 177297277,
     "viewsAsOf": "2026-12-11",
     "clipStart": 64
   },
@@ -1541,7 +2061,7 @@
     "composer": "Jatin–Lalit",
     "videoId": "jBpRItrod-Q",
     "channel": "YRF",
-    "views": 142177415,
+    "views": 142178044,
     "viewsAsOf": "2026-12-11",
     "clipStart": 104
   },
@@ -1557,7 +2077,7 @@
     "composer": "Anand–Milind",
     "videoId": "bZnyTYzYGMM",
     "channel": "Tips Official",
-    "views": 87999729,
+    "views": 87999818,
     "viewsAsOf": "2026-12-11",
     "clipStart": 84
   },
@@ -1570,7 +2090,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "Y6eCpN3jZ_0",
     "channel": "Tips Official",
-    "views": 274473927,
+    "views": 274474043,
     "viewsAsOf": "2026-12-11",
     "clipStart": 280
   },
@@ -1586,7 +2106,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "KuysuMXViuE",
     "channel": "Tips Official",
-    "views": 235943464,
+    "views": 235943737,
     "viewsAsOf": "2026-12-11",
     "clipStart": 176
   },
@@ -1599,7 +2119,7 @@
     "composer": null,
     "videoId": "6C34aCdjJtM",
     "channel": "Tips Official",
-    "views": 209867874,
+    "views": 209869598,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1616,7 +2136,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "QKfGl39ZJWI",
     "channel": "Tips Official",
-    "views": 204967864,
+    "views": 204967970,
     "viewsAsOf": "2026-12-11",
     "clipStart": 366
   },
@@ -1631,7 +2151,7 @@
     "composer": "Rajesh Roshan",
     "videoId": "_IcVb6hFhPs",
     "channel": "T-Series",
-    "views": 130784726,
+    "views": 130785309,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1644,7 +2164,7 @@
     "composer": null,
     "videoId": "yoeyw3rw8pA",
     "channel": "Tips Official",
-    "views": 113786972,
+    "views": 113787482,
     "viewsAsOf": "2026-12-11",
     "clipStart": 171
   },
@@ -1657,7 +2177,7 @@
     "composer": null,
     "videoId": "LhKgv5UWXBQ",
     "channel": "Tips Official",
-    "views": 94691688,
+    "views": 94691764,
     "viewsAsOf": "2026-12-11",
     "clipStart": 144
   },
@@ -1673,7 +2193,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "r7cUMWxS6Xo",
     "channel": "Tips Official",
-    "views": 84793770,
+    "views": 84793784,
     "viewsAsOf": "2026-12-11",
     "clipStart": 148
   },
@@ -1686,7 +2206,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "RQqYw5nJK7A",
     "channel": "Tips Official",
-    "views": 73502314,
+    "views": 73502843,
     "viewsAsOf": "2026-12-11",
     "clipStart": 132
   },
@@ -1699,7 +2219,7 @@
     "composer": "Anu Malik",
     "videoId": "0vXTVXM6HEE",
     "channel": "T-Series Bollywood Classics",
-    "views": 72122421,
+    "views": 72122466,
     "viewsAsOf": "2026-12-11",
     "clipStart": 209
   },
@@ -1712,7 +2232,7 @@
     "composer": null,
     "videoId": "lZ2PhyBF3GQ",
     "channel": "YRF",
-    "views": 623370588,
+    "views": 623377225,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1725,7 +2245,7 @@
     "composer": null,
     "videoId": "PlN6oP-Nlno",
     "channel": "Tips Official",
-    "views": 308913091,
+    "views": 308913910,
     "viewsAsOf": "2026-12-11",
     "clipStart": 234
   },
@@ -1738,7 +2258,7 @@
     "composer": null,
     "videoId": "u6bk53x2Kno",
     "channel": "YRF",
-    "views": 264511693,
+    "views": 264512848,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1751,7 +2271,7 @@
     "composer": null,
     "videoId": "bWNkpJdkOj4",
     "channel": "YRF",
-    "views": 240578557,
+    "views": 240579781,
     "viewsAsOf": "2026-12-11",
     "clipStart": 34
   },
@@ -1764,7 +2284,7 @@
     "composer": null,
     "videoId": "dGZb1kv5zW0",
     "channel": "YRF",
-    "views": 239701804,
+    "views": 239702492,
     "viewsAsOf": "2026-12-11",
     "clipStart": 344
   },
@@ -1780,7 +2300,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "_4Ft9UIKzwk",
     "channel": "Golden Hits",
-    "views": 193114257,
+    "views": 193117273,
     "viewsAsOf": "2026-12-11",
     "clipStart": 177
   },
@@ -1793,7 +2313,7 @@
     "composer": null,
     "videoId": "vzlXfZlH5dk",
     "channel": "Ishtar Music",
-    "views": 177707051,
+    "views": 177707896,
     "viewsAsOf": "2026-12-11",
     "clipStart": 255
   },
@@ -1806,7 +2326,7 @@
     "composer": null,
     "videoId": "OEpFiDKqH7E",
     "channel": "YRF",
-    "views": 176408057,
+    "views": 176408713,
     "viewsAsOf": "2026-12-11",
     "clipStart": 132
   },
@@ -1819,7 +2339,7 @@
     "composer": null,
     "videoId": "IsPOtygII-Q",
     "channel": "YRF",
-    "views": 171408679,
+    "views": 171409407,
     "viewsAsOf": "2026-12-11",
     "clipStart": 103
   },
@@ -1832,7 +2352,7 @@
     "composer": null,
     "videoId": "WkfcHsPKwds",
     "channel": "Tips Official",
-    "views": 151346789,
+    "views": 151348955,
     "viewsAsOf": "2026-12-11",
     "clipStart": 227
   },
@@ -1845,7 +2365,7 @@
     "composer": null,
     "videoId": "8XtXLVylOoU",
     "channel": "Sony Music India",
-    "views": 634073516,
+    "views": 634075940,
     "viewsAsOf": "2026-12-11",
     "clipStart": 33
   },
@@ -1860,7 +2380,7 @@
     "composer": "Himesh Reshammiya",
     "videoId": "x_elT6zkqN0",
     "channel": "T-Series",
-    "views": 328056435,
+    "views": 328058007,
     "viewsAsOf": "2026-12-11",
     "clipStart": 46
   },
@@ -1873,7 +2393,7 @@
     "composer": null,
     "videoId": "bKZTnnFU9HA",
     "channel": "Sony Music India",
-    "views": 316198361,
+    "views": 316202526,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1886,7 +2406,7 @@
     "composer": null,
     "videoId": "J7xP4m5mpN4",
     "channel": "Tips Official",
-    "views": 187230325,
+    "views": 187230435,
     "viewsAsOf": "2026-12-11",
     "clipStart": 137
   },
@@ -1899,7 +2419,7 @@
     "composer": null,
     "videoId": "Jzd4bma3QNo",
     "channel": "Sony Music India",
-    "views": 148641401,
+    "views": 148641820,
     "viewsAsOf": "2026-12-11",
     "clipStart": 96
   },
@@ -1912,7 +2432,7 @@
     "composer": null,
     "videoId": "oJcE_QPFAng",
     "channel": "Sony Music India",
-    "views": 125518051,
+    "views": 125519762,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1925,7 +2445,7 @@
     "composer": null,
     "videoId": "b7QS4Amwj7g",
     "channel": "Tips Official",
-    "views": 100074345,
+    "views": 100074445,
     "viewsAsOf": "2026-12-11",
     "clipStart": 92
   },
@@ -1938,7 +2458,7 @@
     "composer": null,
     "videoId": "m6H2QuYjpPs",
     "channel": "Tips Official",
-    "views": 93316183,
+    "views": 93316506,
     "viewsAsOf": "2026-12-11",
     "clipStart": 175
   },
@@ -1951,7 +2471,7 @@
     "composer": null,
     "videoId": "qwJxDcuW538",
     "channel": "Tips Official",
-    "views": 91004023,
+    "views": 91004311,
     "viewsAsOf": "2026-12-11",
     "clipStart": 232
   },
@@ -1964,7 +2484,7 @@
     "composer": null,
     "videoId": "FBdqEtxQpaY",
     "channel": "Saregama Music",
-    "views": 75188888,
+    "views": 75188910,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -1980,7 +2500,7 @@
     "composer": "Nadeem–Shravan",
     "videoId": "cBGDDBHN22U",
     "channel": "T-Series Bollywood Classics",
-    "views": 473941126,
+    "views": 473943214,
     "viewsAsOf": "2026-12-11",
     "clipStart": 200
   },
@@ -1993,7 +2513,7 @@
     "composer": null,
     "videoId": "1XwYoWDvDLA",
     "channel": "Ishtar Music",
-    "views": 238666962,
+    "views": 238668086,
     "viewsAsOf": "2026-12-11",
     "clipStart": 202
   },
@@ -2006,7 +2526,7 @@
     "composer": null,
     "videoId": "K38OA13ZBiY",
     "channel": "Rajshri",
-    "views": 185664234,
+    "views": 185664529,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2019,7 +2539,7 @@
     "composer": null,
     "videoId": "sQ0zy8h12fs",
     "channel": "Rajshri",
-    "views": 159618553,
+    "views": 159618616,
     "viewsAsOf": "2026-12-11",
     "clipStart": 93
   },
@@ -2035,7 +2555,7 @@
     "composer": "Ismail Darbar",
     "videoId": "9a6UaCBEV6o",
     "channel": "T-Series Bollywood Classics",
-    "views": 159592541,
+    "views": 159593394,
     "viewsAsOf": "2026-12-11",
     "clipStart": 134
   },
@@ -2048,7 +2568,7 @@
     "composer": null,
     "videoId": "XaPnZTljQbI",
     "channel": "Tips Official",
-    "views": 159156620,
+    "views": 159156760,
     "viewsAsOf": "2026-12-11",
     "clipStart": 141
   },
@@ -2061,7 +2581,7 @@
     "composer": null,
     "videoId": "dRLwMAGMJnQ",
     "channel": "Tips Official",
-    "views": 158393637,
+    "views": 158393980,
     "viewsAsOf": "2026-12-11",
     "clipStart": 28
   },
@@ -2074,7 +2594,7 @@
     "composer": null,
     "videoId": "i978MtcO33A",
     "channel": "Tips Official",
-    "views": 149446553,
+    "views": 149447533,
     "viewsAsOf": "2026-12-11",
     "clipStart": 43
   },
@@ -2087,7 +2607,7 @@
     "composer": null,
     "videoId": "sg69y8jetTk",
     "channel": "Tips Official",
-    "views": 140572455,
+    "views": 140575101,
     "viewsAsOf": "2026-12-11",
     "clipStart": 123
   },
@@ -2100,7 +2620,7 @@
     "composer": null,
     "videoId": "_yuhV3udQ3o",
     "channel": "Tips Official",
-    "views": 126022009,
+    "views": 126023229,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2113,7 +2633,7 @@
     "composer": null,
     "videoId": "eM8Mjuq4MwQ",
     "channel": "YRF",
-    "views": 691561151,
+    "views": 691562975,
     "viewsAsOf": "2026-12-11",
     "clipStart": 407
   },
@@ -2126,7 +2646,7 @@
     "composer": null,
     "videoId": "kzTWRX9Dhrg",
     "channel": "YRF",
-    "views": 496591961,
+    "views": 496596002,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2139,7 +2659,7 @@
     "composer": null,
     "videoId": "zWPsjhBaRb0",
     "channel": "YRF",
-    "views": 487286444,
+    "views": 487288361,
     "viewsAsOf": "2026-12-11",
     "clipStart": 149
   },
@@ -2152,7 +2672,7 @@
     "composer": null,
     "videoId": "MFommhp4XVk",
     "channel": "Ishtar Music",
-    "views": 372509312,
+    "views": 372509602,
     "viewsAsOf": "2026-12-11",
     "clipStart": 246
   },
@@ -2165,7 +2685,7 @@
     "composer": null,
     "videoId": "bC7RmYYMqTw",
     "channel": "YRF",
-    "views": 318057864,
+    "views": 318060058,
     "viewsAsOf": "2026-12-11",
     "clipStart": 305
   },
@@ -2178,7 +2698,7 @@
     "composer": null,
     "videoId": "OpLD97fG9Hw",
     "channel": "YRF",
-    "views": 305560856,
+    "views": 305561456,
     "viewsAsOf": "2026-12-11",
     "clipStart": 401
   },
@@ -2191,7 +2711,7 @@
     "composer": null,
     "videoId": "-u1YYyRmmsc",
     "channel": "Ishtar Music",
-    "views": 257889545,
+    "views": 257889838,
     "viewsAsOf": "2026-12-11",
     "clipStart": 155
   },
@@ -2204,7 +2724,7 @@
     "composer": null,
     "videoId": "wuqfOlHmBdQ",
     "channel": "Ishtar Music",
-    "views": 236695286,
+    "views": 236696281,
     "viewsAsOf": "2026-12-11",
     "clipStart": 134
   },
@@ -2217,7 +2737,7 @@
     "composer": null,
     "videoId": "3Z_x7vBqr6E",
     "channel": "Ishtar Music",
-    "views": 218733701,
+    "views": 218735234,
     "viewsAsOf": "2026-12-11",
     "clipStart": 204
   },
@@ -2230,7 +2750,7 @@
     "composer": null,
     "videoId": "ta2EmAGi08s",
     "channel": "Tips Official",
-    "views": 138350627,
+    "views": 138351172,
     "viewsAsOf": "2026-12-11",
     "clipStart": 143
   },
@@ -2243,7 +2763,7 @@
     "composer": null,
     "videoId": "IBvg3WeqP1U",
     "channel": "Sony Music India",
-    "views": 1094267220,
+    "views": 1094271594,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2256,7 +2776,7 @@
     "composer": null,
     "videoId": "BE8_rNJOQ-0",
     "channel": "Sony Music India",
-    "views": 576020875,
+    "views": 576022355,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2269,7 +2789,7 @@
     "composer": null,
     "videoId": "2nK6WBcGPOw",
     "channel": "Zee Music Company",
-    "views": 390456093,
+    "views": 390457013,
     "viewsAsOf": "2026-12-11",
     "clipStart": 44
   },
@@ -2282,7 +2802,7 @@
     "composer": null,
     "videoId": "YJ70xDuUlt8",
     "channel": "Zee Music Company",
-    "views": 345724783,
+    "views": 345725086,
     "viewsAsOf": "2026-12-11",
     "clipStart": 105
   },
@@ -2295,7 +2815,7 @@
     "composer": null,
     "videoId": "WRSeV_27z6k",
     "channel": "Sony Music India",
-    "views": 241168324,
+    "views": 241168652,
     "viewsAsOf": "2026-12-11",
     "clipStart": 191
   },
@@ -2308,7 +2828,7 @@
     "composer": null,
     "videoId": "L0zKs8i7Nc8",
     "channel": "Sony Music India",
-    "views": 222845648,
+    "views": 222846309,
     "viewsAsOf": "2026-12-11",
     "clipStart": 128
   },
@@ -2321,7 +2841,7 @@
     "composer": null,
     "videoId": "qNnvL0ztJhA",
     "channel": "Sony Music India",
-    "views": 209253240,
+    "views": 209253444,
     "viewsAsOf": "2026-12-11",
     "clipStart": 36
   },
@@ -2334,7 +2854,7 @@
     "composer": null,
     "videoId": "8MN2bxMiB9A",
     "channel": "T-Series Bollywood Classics",
-    "views": 199067992,
+    "views": 199069274,
     "viewsAsOf": "2026-12-11",
     "clipStart": 345
   },
@@ -2347,7 +2867,7 @@
     "composer": null,
     "videoId": "kbMinfmC3E0",
     "channel": "Sony Music India",
-    "views": 179410661,
+    "views": 179411250,
     "viewsAsOf": "2026-12-11",
     "clipStart": 185
   },
@@ -2360,7 +2880,7 @@
     "composer": null,
     "videoId": "I2nQfiux2sk",
     "channel": "Zee Music Company",
-    "views": 172768730,
+    "views": 172769099,
     "viewsAsOf": "2026-12-11",
     "clipStart": 196
   },
@@ -2373,7 +2893,7 @@
     "composer": null,
     "videoId": "6qBdQzPnw4E",
     "channel": "Tips Official",
-    "views": 1331385819,
+    "views": 1331390094,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2386,7 +2906,7 @@
     "composer": null,
     "videoId": "B2aHXbnu9dI",
     "channel": "Tips Official",
-    "views": 640651947,
+    "views": 640656234,
     "viewsAsOf": "2026-12-11",
     "clipStart": 235
   },
@@ -2399,7 +2919,7 @@
     "composer": null,
     "videoId": "ZfZPVSiNasI",
     "channel": "Tips Official",
-    "views": 601695361,
+    "views": 601698330,
     "viewsAsOf": "2026-12-11",
     "clipStart": 128
   },
@@ -2412,7 +2932,7 @@
     "composer": null,
     "videoId": "sWSs7w7MXYc",
     "channel": "Tips Official",
-    "views": 365123115,
+    "views": 365124373,
     "viewsAsOf": "2026-12-11",
     "clipStart": 130
   },
@@ -2425,7 +2945,7 @@
     "composer": null,
     "videoId": "bBvlfHU4nDI",
     "channel": "YRF",
-    "views": 327530814,
+    "views": 327531874,
     "viewsAsOf": "2026-12-11",
     "clipStart": 272
   },
@@ -2438,7 +2958,7 @@
     "composer": null,
     "videoId": "ZG6zDWbp_6U",
     "channel": "Sony Music India",
-    "views": 323212579,
+    "views": 323219911,
     "viewsAsOf": "2026-12-11",
     "clipStart": 87
   },
@@ -2451,7 +2971,7 @@
     "composer": null,
     "videoId": "ZVG5u3_o93U",
     "channel": "Tips Official",
-    "views": 237077655,
+    "views": 237077988,
     "viewsAsOf": "2026-12-11",
     "clipStart": 120
   },
@@ -2464,7 +2984,7 @@
     "composer": null,
     "videoId": "ox2Mtg7QzSw",
     "channel": "Tips Official",
-    "views": 231107823,
+    "views": 231112506,
     "viewsAsOf": "2026-12-11",
     "clipStart": 133
   },
@@ -2477,7 +2997,7 @@
     "composer": null,
     "videoId": "usLLKvmCLXg",
     "channel": "YRF",
-    "views": 207840134,
+    "views": 207840911,
     "viewsAsOf": "2026-12-11",
     "clipStart": 28
   },
@@ -2490,7 +3010,7 @@
     "composer": null,
     "videoId": "a2SByvJ9HwY",
     "channel": "Ishtar Music",
-    "views": 195054177,
+    "views": 195056605,
     "viewsAsOf": "2026-12-11",
     "clipStart": 108
   },
@@ -2503,7 +3023,7 @@
     "composer": null,
     "videoId": "-lDmXk8pBNI",
     "channel": "Shemaroo Filmi Gaane",
-    "views": 487939150,
+    "views": 487939795,
     "viewsAsOf": "2026-12-11",
     "clipStart": 135
   },
@@ -2516,7 +3036,7 @@
     "composer": null,
     "videoId": "g0eO74UmRBs",
     "channel": "Sony Music India",
-    "views": 402931041,
+    "views": 402932369,
     "viewsAsOf": "2026-12-11",
     "clipStart": 92
   },
@@ -2529,7 +3049,7 @@
     "composer": null,
     "videoId": "87FYp3YLEBM",
     "channel": "T-Series",
-    "views": 341511012,
+    "views": 341511139,
     "viewsAsOf": "2026-12-11",
     "clipStart": 130
   },
@@ -2542,7 +3062,7 @@
     "composer": null,
     "videoId": "iCZfjggJg3M",
     "channel": "T-Series",
-    "views": 277617708,
+    "views": 277619324,
     "viewsAsOf": "2026-12-11",
     "clipStart": 154
   },
@@ -2555,7 +3075,7 @@
     "composer": null,
     "videoId": "C5yA0REgx1Q",
     "channel": "Tips Official",
-    "views": 255841546,
+    "views": 255841889,
     "viewsAsOf": "2026-12-11",
     "clipStart": 136
   },
@@ -2568,7 +3088,7 @@
     "composer": null,
     "videoId": "BOEOSdwC7RA",
     "channel": "Tips Official",
-    "views": 237236205,
+    "views": 237236358,
     "viewsAsOf": "2026-12-11",
     "clipStart": 106
   },
@@ -2581,7 +3101,7 @@
     "composer": null,
     "videoId": "0pehqPZuB8A",
     "channel": "T-Series",
-    "views": 212156964,
+    "views": 212157560,
     "viewsAsOf": "2026-12-11",
     "clipStart": 145
   },
@@ -2594,7 +3114,7 @@
     "composer": null,
     "videoId": "WAxsu_6lnkY",
     "channel": "Tips Official",
-    "views": 209179654,
+    "views": 209180275,
     "viewsAsOf": "2026-12-11",
     "clipStart": 155
   },
@@ -2607,7 +3127,7 @@
     "composer": null,
     "videoId": "s7qOjXlW7d4",
     "channel": "Tips Official",
-    "views": 189761196,
+    "views": 189761565,
     "viewsAsOf": "2026-12-11",
     "clipStart": 251
   },
@@ -2620,7 +3140,7 @@
     "composer": null,
     "videoId": "9hrV2IFsx5s",
     "channel": "T-Series",
-    "views": 111858117,
+    "views": 111858769,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2633,7 +3153,7 @@
     "composer": null,
     "videoId": "m6Y8xEfyXTs",
     "channel": "YRF",
-    "views": 672386457,
+    "views": 672391565,
     "viewsAsOf": "2026-12-11",
     "clipStart": 121
   },
@@ -2646,7 +3166,7 @@
     "composer": null,
     "videoId": "1jjDs69WWUQ",
     "channel": "T-Series",
-    "views": 630910566,
+    "views": 630911365,
     "viewsAsOf": "2026-12-11",
     "clipStart": 35
   },
@@ -2659,7 +3179,7 @@
     "composer": null,
     "videoId": "2uUmHTgT65I",
     "channel": "YRF",
-    "views": 448087698,
+    "views": 448089794,
     "viewsAsOf": "2026-12-11",
     "clipStart": 120
   },
@@ -2672,7 +3192,7 @@
     "composer": null,
     "videoId": "HPsxxBhv9kc",
     "channel": "YRF",
-    "views": 344689693,
+    "views": 344690904,
     "viewsAsOf": "2026-12-11",
     "clipStart": 99
   },
@@ -2685,7 +3205,7 @@
     "composer": null,
     "videoId": "mXkbWKr5ovU",
     "channel": "T-Series",
-    "views": 299293165,
+    "views": 299294501,
     "viewsAsOf": "2026-12-11",
     "clipStart": 34
   },
@@ -2698,7 +3218,7 @@
     "composer": null,
     "videoId": "wDheWYmNEhQ",
     "channel": "YRF",
-    "views": 284404010,
+    "views": 284404522,
     "viewsAsOf": "2026-12-11",
     "clipStart": 334
   },
@@ -2711,7 +3231,7 @@
     "composer": null,
     "videoId": "Uxo1FWm4zK4",
     "channel": "Tips Official",
-    "views": 215033845,
+    "views": 215034646,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2724,7 +3244,7 @@
     "composer": null,
     "videoId": "2zVujkj8pBg",
     "channel": "Saregama Music",
-    "views": 190693389,
+    "views": 190693710,
     "viewsAsOf": "2026-12-11",
     "clipStart": 126
   },
@@ -2737,7 +3257,7 @@
     "composer": null,
     "videoId": "S-z6vyR89Ig",
     "channel": "Vishesh Films",
-    "views": 158003887,
+    "views": 158005323,
     "viewsAsOf": "2026-12-11",
     "clipStart": 143
   },
@@ -2750,7 +3270,7 @@
     "composer": null,
     "videoId": "jo6iAkSoraY",
     "channel": "YRF",
-    "views": 156985765,
+    "views": 156986420,
     "viewsAsOf": "2026-12-11",
     "clipStart": 246
   },
@@ -2763,7 +3283,7 @@
     "composer": null,
     "videoId": "4dsFQFCvVGU",
     "channel": "YRF",
-    "views": 692873237,
+    "views": 692875964,
     "viewsAsOf": "2026-12-11",
     "clipStart": 364
   },
@@ -2776,7 +3296,7 @@
     "composer": null,
     "videoId": "0bAVd9jJE2Q",
     "channel": "T-Series",
-    "views": 692474193,
+    "views": 692476515,
     "viewsAsOf": "2026-12-11",
     "clipStart": 27
   },
@@ -2789,7 +3309,7 @@
     "composer": null,
     "videoId": "-UgrS_B53Yc",
     "channel": "Tips Official",
-    "views": 397681977,
+    "views": 397683882,
     "viewsAsOf": "2026-12-11",
     "clipStart": 252
   },
@@ -2802,7 +3322,7 @@
     "composer": null,
     "videoId": "EwAxJbaUZtc",
     "channel": "Tips Official",
-    "views": 367553071,
+    "views": 367553668,
     "viewsAsOf": "2026-12-11",
     "clipStart": 331
   },
@@ -2815,7 +3335,7 @@
     "composer": null,
     "videoId": "e5LShHAE03A",
     "channel": "Vishesh Films",
-    "views": 224401245,
+    "views": 224403742,
     "viewsAsOf": "2026-12-11",
     "clipStart": 223
   },
@@ -2828,7 +3348,7 @@
     "composer": null,
     "videoId": "FLKxnL7KwHw",
     "channel": "Vishesh Films",
-    "views": 136497938,
+    "views": 136499247,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2841,7 +3361,7 @@
     "composer": null,
     "videoId": "w5iA5LIwF2A",
     "channel": "T-Series",
-    "views": 124440398,
+    "views": 124441191,
     "viewsAsOf": "2026-12-11",
     "clipStart": 124
   },
@@ -2854,7 +3374,7 @@
     "composer": null,
     "videoId": "ypSSrlyi5RQ",
     "channel": "Tips Official",
-    "views": 107684862,
+    "views": 107685052,
     "viewsAsOf": "2026-12-11",
     "clipStart": 167
   },
@@ -2867,7 +3387,7 @@
     "composer": null,
     "videoId": "iasxMdSu7Jo",
     "channel": "Vishesh Films",
-    "views": 95290077,
+    "views": 95291990,
     "viewsAsOf": "2026-12-11",
     "clipStart": 33
   },
@@ -2880,7 +3400,7 @@
     "composer": null,
     "videoId": "qE3DfF66DNA",
     "channel": "T-Series",
-    "views": 94907920,
+    "views": 94908082,
     "viewsAsOf": "2026-12-11",
     "clipStart": 72
   },
@@ -2893,7 +3413,7 @@
     "composer": null,
     "videoId": "zWEOx7TSM6I",
     "channel": "YRF",
-    "views": 812843832,
+    "views": 812851756,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2908,7 +3428,7 @@
     "composer": null,
     "videoId": "zZasH6qkn8M",
     "channel": "Sony Music India",
-    "views": 414995304,
+    "views": 414998308,
     "viewsAsOf": "2026-12-11",
     "clipStart": 141
   },
@@ -2921,7 +3441,7 @@
     "composer": null,
     "videoId": "1JCszwP5tl8",
     "channel": "YRF",
-    "views": 372467872,
+    "views": 372471000,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -2934,7 +3454,7 @@
     "composer": null,
     "videoId": "J2Bh68GTUOU",
     "channel": "YRF",
-    "views": 323736425,
+    "views": 323738476,
     "viewsAsOf": "2026-12-11",
     "clipStart": 209
   },
@@ -2947,7 +3467,7 @@
     "composer": null,
     "videoId": "rY4y5FyNj4U",
     "channel": "Rajshri",
-    "views": 316364271,
+    "views": 316364450,
     "viewsAsOf": "2026-12-11",
     "clipStart": 254
   },
@@ -2960,7 +3480,7 @@
     "composer": null,
     "videoId": "36oG0GKlVBs",
     "channel": "Rajshri",
-    "views": 292405063,
+    "views": 292405156,
     "viewsAsOf": "2026-12-11",
     "clipStart": 24
   },
@@ -2973,7 +3493,7 @@
     "composer": null,
     "videoId": "tJuivqCGCpI",
     "channel": "Rajshri",
-    "views": 276855522,
+    "views": 276856651,
     "viewsAsOf": "2026-12-11",
     "clipStart": 128
   },
@@ -2986,7 +3506,7 @@
     "composer": null,
     "videoId": "NXDcea-5IfA",
     "channel": "T-Series Bollywood Classics",
-    "views": 233931942,
+    "views": 233934201,
     "viewsAsOf": "2026-12-11",
     "clipStart": 84
   },
@@ -2999,7 +3519,7 @@
     "composer": null,
     "videoId": "Gg6NMU4ivXM",
     "channel": "T-Series Bollywood Classics",
-    "views": 205292754,
+    "views": 205294513,
     "viewsAsOf": "2026-12-11",
     "clipStart": 186
   },
@@ -3012,7 +3532,7 @@
     "composer": null,
     "videoId": "qtz5mpvgAM0",
     "channel": "YRF",
-    "views": 198722139,
+    "views": 198723610,
     "viewsAsOf": "2026-12-11",
     "clipStart": 121
   },
@@ -3025,7 +3545,7 @@
     "composer": null,
     "videoId": "DAYszemgPxc",
     "channel": "T-Series",
-    "views": 517160890,
+    "views": 517164470,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3038,7 +3558,7 @@
     "composer": null,
     "videoId": "Cb6wuzOurPc",
     "channel": "T-Series",
-    "views": 410133646,
+    "views": 410140997,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3051,7 +3571,7 @@
     "composer": null,
     "videoId": "b_sCZbYyuO4",
     "channel": "T-Series",
-    "views": 280814786,
+    "views": 280816646,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3064,7 +3584,7 @@
     "composer": null,
     "videoId": "-FP2Cmc7zj4",
     "channel": "T-Series",
-    "views": 270796458,
+    "views": 270800168,
     "viewsAsOf": "2026-12-11",
     "clipStart": 130
   },
@@ -3077,7 +3597,7 @@
     "composer": null,
     "videoId": "9JDSGhhiOwI",
     "channel": "Sony Music India",
-    "views": 256312284,
+    "views": 256314656,
     "viewsAsOf": "2026-12-11",
     "clipStart": 195
   },
@@ -3090,7 +3610,7 @@
     "composer": null,
     "videoId": "vxVsDSB5UWw",
     "channel": "YRF",
-    "views": 205538680,
+    "views": 205540354,
     "viewsAsOf": "2026-12-11",
     "clipStart": 136
   },
@@ -3103,7 +3623,7 @@
     "composer": null,
     "videoId": "asw-wTDzGUQ",
     "channel": "Sony Music India",
-    "views": 203677414,
+    "views": 203678003,
     "viewsAsOf": "2026-12-11",
     "clipStart": 22
   },
@@ -3116,7 +3636,7 @@
     "composer": null,
     "videoId": "cKs83ZQxYKA",
     "channel": "T-Series",
-    "views": 180173517,
+    "views": 180174347,
     "viewsAsOf": "2026-12-11",
     "clipStart": 183
   },
@@ -3129,7 +3649,7 @@
     "composer": null,
     "videoId": "PaDaoNnOQaM",
     "channel": "T-Series",
-    "views": 178329067,
+    "views": 178329731,
     "viewsAsOf": "2026-12-11",
     "clipStart": 104
   },
@@ -3142,7 +3662,7 @@
     "composer": null,
     "videoId": "CNZMIhckaA0",
     "channel": "T-Series",
-    "views": 164043091,
+    "views": 164044395,
     "viewsAsOf": "2026-12-11",
     "clipStart": 145
   },
@@ -3155,7 +3675,7 @@
     "composer": null,
     "videoId": "qoq8B8ThgEM",
     "channel": "YRF",
-    "views": 1573086240,
+    "views": 1573094314,
     "viewsAsOf": "2026-12-11",
     "clipStart": 39
   },
@@ -3168,7 +3688,7 @@
     "composer": null,
     "videoId": "cmMiyZaSELo",
     "channel": "YRF",
-    "views": 311238614,
+    "views": 311240895,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3181,7 +3701,7 @@
     "composer": null,
     "videoId": "V1fbOsHBlZE",
     "channel": "Sony Music India",
-    "views": 293303770,
+    "views": 293304783,
     "viewsAsOf": "2026-12-11",
     "clipStart": 143
   },
@@ -3194,7 +3714,7 @@
     "composer": null,
     "videoId": "XgdY_s1LsZc",
     "channel": "YRF",
-    "views": 258400184,
+    "views": 258402389,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3207,7 +3727,7 @@
     "composer": null,
     "videoId": "BadBAMnPX0I",
     "channel": "Tips Official",
-    "views": 232347889,
+    "views": 232348824,
     "viewsAsOf": "2026-12-11",
     "clipStart": 19
   },
@@ -3220,7 +3740,7 @@
     "composer": null,
     "videoId": "rap8SoUIPaw",
     "channel": "YRF",
-    "views": 228218902,
+    "views": 228220113,
     "viewsAsOf": "2026-12-11",
     "clipStart": 20
   },
@@ -3233,7 +3753,7 @@
     "composer": null,
     "videoId": "CWfCp96-yck",
     "channel": "Times Music",
-    "views": 217387359,
+    "views": 217387940,
     "viewsAsOf": "2026-12-11",
     "clipStart": 208
   },
@@ -3246,7 +3766,7 @@
     "composer": null,
     "videoId": "wDIrpvH8MzE",
     "channel": "Sony Music India",
-    "views": 195487551,
+    "views": 195488406,
     "viewsAsOf": "2026-12-11",
     "clipStart": 48
   },
@@ -3259,7 +3779,7 @@
     "composer": null,
     "videoId": "-8C_2BBVWk8",
     "channel": "Sony Music India",
-    "views": 185522156,
+    "views": 185526289,
     "viewsAsOf": "2026-12-11",
     "clipStart": 135
   },
@@ -3272,7 +3792,7 @@
     "composer": null,
     "videoId": "uC1iJcYOyeY",
     "channel": "T-Series",
-    "views": 185163796,
+    "views": 185164317,
     "viewsAsOf": "2026-12-11",
     "clipStart": 214
   },
@@ -3285,7 +3805,7 @@
     "composer": null,
     "videoId": "rTuxUAuJRyY",
     "channel": "Tips Official",
-    "views": 587034025,
+    "views": 587035843,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3298,7 +3818,7 @@
     "composer": null,
     "videoId": "P8PWN1OmZOA",
     "channel": "Tips Official",
-    "views": 379912080,
+    "views": 379913767,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3313,7 +3833,7 @@
     "composer": null,
     "videoId": "TuUVVKVdZm4",
     "channel": "Sony Music India",
-    "views": 362656382,
+    "views": 362659085,
     "viewsAsOf": "2026-12-11",
     "clipStart": 46
   },
@@ -3326,7 +3846,7 @@
     "composer": null,
     "videoId": "e1edxTqJnKk",
     "channel": "Sony Music India",
-    "views": 309870924,
+    "views": 309875316,
     "viewsAsOf": "2026-12-11",
     "clipStart": 147
   },
@@ -3339,7 +3859,7 @@
     "composer": null,
     "videoId": "U2QNhsAgIIE",
     "channel": "Sony Music India",
-    "views": 276436875,
+    "views": 276443030,
     "viewsAsOf": "2026-12-11",
     "clipStart": 153
   },
@@ -3352,7 +3872,7 @@
     "composer": null,
     "videoId": "QwnJJXyrZhw",
     "channel": "T-Series",
-    "views": 204889650,
+    "views": 204890470,
     "viewsAsOf": "2026-12-11",
     "clipStart": 205
   },
@@ -3365,7 +3885,7 @@
     "composer": null,
     "videoId": "prrmQ4RtMpA",
     "channel": "Ishtar Music",
-    "views": 178328034,
+    "views": 178332325,
     "viewsAsOf": "2026-12-11",
     "clipStart": 69
   },
@@ -3378,7 +3898,7 @@
     "composer": null,
     "videoId": "ojmvUqgCwGw",
     "channel": "T-Series",
-    "views": 173456058,
+    "views": 173456274,
     "viewsAsOf": "2026-12-11",
     "clipStart": 162
   },
@@ -3391,7 +3911,7 @@
     "composer": null,
     "videoId": "r03GO2AlNUo",
     "channel": "Ishtar Music",
-    "views": 156324698,
+    "views": 156327095,
     "viewsAsOf": "2026-12-11",
     "clipStart": 49
   },
@@ -3404,7 +3924,7 @@
     "composer": null,
     "videoId": "jq69R33z4hU",
     "channel": "T-Series",
-    "views": 146605625,
+    "views": 146608547,
     "viewsAsOf": "2026-12-11",
     "clipStart": 42
   },
@@ -3417,7 +3937,7 @@
     "composer": null,
     "videoId": "kTXilT_KbUM",
     "channel": "T-Series",
-    "views": 733997391,
+    "views": 734007167,
     "viewsAsOf": "2026-12-11",
     "clipStart": 183
   },
@@ -3430,7 +3950,7 @@
     "composer": null,
     "videoId": "ZTmF2v59CtI",
     "channel": "T-Series",
-    "views": 478524263,
+    "views": 478526604,
     "viewsAsOf": "2026-12-11",
     "clipStart": 172
   },
@@ -3443,7 +3963,7 @@
     "composer": null,
     "videoId": "WCTro3qabjE",
     "channel": "T-Series",
-    "views": 350981142,
+    "views": 350984368,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3456,7 +3976,7 @@
     "composer": null,
     "videoId": "Jn5hsfbhWx4",
     "channel": "T-Series",
-    "views": 269928660,
+    "views": 269929753,
     "viewsAsOf": "2026-12-11",
     "clipStart": 202
   },
@@ -3469,7 +3989,7 @@
     "composer": null,
     "videoId": "XvUSsh3gdO4",
     "channel": "Sony Music India",
-    "views": 228120326,
+    "views": 228122034,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3482,7 +4002,7 @@
     "composer": null,
     "videoId": "-Hb2DeHvvEg",
     "channel": "T-Series",
-    "views": 189407057,
+    "views": 189407448,
     "viewsAsOf": "2026-12-11",
     "clipStart": 85
   },
@@ -3495,7 +4015,7 @@
     "composer": null,
     "videoId": "w3MMMgxjLFk",
     "channel": "YRF",
-    "views": 173484136,
+    "views": 173484724,
     "viewsAsOf": "2026-12-11",
     "clipStart": 70
   },
@@ -3508,7 +4028,7 @@
     "composer": null,
     "videoId": "oyLVu753XJw",
     "channel": "T-Series",
-    "views": 141771577,
+    "views": 141771816,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3521,7 +4041,7 @@
     "composer": null,
     "videoId": "pElk1ShPrcE",
     "channel": "YRF",
-    "views": 116511465,
+    "views": 116512238,
     "viewsAsOf": "2026-12-11",
     "clipStart": 90
   },
@@ -3534,7 +4054,7 @@
     "composer": null,
     "videoId": "pGuc4hPhiKw",
     "channel": "Sony Music India",
-    "views": 95199387,
+    "views": 95202315,
     "viewsAsOf": "2026-12-11",
     "clipStart": 145
   },
@@ -3547,7 +4067,7 @@
     "composer": null,
     "videoId": "oAVhUAaVCVQ",
     "channel": "T-Series",
-    "views": 779616871,
+    "views": 779623643,
     "viewsAsOf": "2026-12-11",
     "clipStart": 147
   },
@@ -3560,7 +4080,7 @@
     "composer": null,
     "videoId": "5RT6QMKJTjQ",
     "channel": "T-Series",
-    "views": 712532754,
+    "views": 712543937,
     "viewsAsOf": "2026-12-11",
     "clipStart": 55
   },
@@ -3573,7 +4093,7 @@
     "composer": null,
     "videoId": "T94PHkuydcw",
     "channel": "T-Series",
-    "views": 545555882,
+    "views": 545558233,
     "viewsAsOf": "2026-12-11",
     "clipStart": 194
   },
@@ -3586,7 +4106,7 @@
     "composer": null,
     "videoId": "tyxswccv-VU",
     "channel": "T-Series",
-    "views": 436479195,
+    "views": 436482146,
     "viewsAsOf": "2026-12-11",
     "clipStart": 123
   },
@@ -3599,7 +4119,7 @@
     "composer": null,
     "videoId": "2ibPLYwVM38",
     "channel": "T-Series",
-    "views": 284946504,
+    "views": 284949903,
     "viewsAsOf": "2026-12-11",
     "clipStart": 56
   },
@@ -3612,7 +4132,7 @@
     "composer": null,
     "videoId": "ruEQPQX90fI",
     "channel": "T-Series",
-    "views": 275797828,
+    "views": 275801902,
     "viewsAsOf": "2026-12-11",
     "clipStart": 151
   },
@@ -3625,7 +4145,7 @@
     "composer": null,
     "videoId": "pHu4PLhuKgQ",
     "channel": "YRF",
-    "views": 273845464,
+    "views": 273848585,
     "viewsAsOf": "2026-12-11",
     "clipStart": 113
   },
@@ -3638,7 +4158,7 @@
     "composer": null,
     "videoId": "p6D8u6lEDjQ",
     "channel": "T-Series",
-    "views": 240622863,
+    "views": 240623773,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3651,7 +4171,7 @@
     "composer": null,
     "videoId": "gkCKTuR-ECI",
     "channel": "T-Series",
-    "views": 201363577,
+    "views": 201365315,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3664,7 +4184,7 @@
     "composer": null,
     "videoId": "m66aEQ3Ssdw",
     "channel": "YRF",
-    "views": 201144514,
+    "views": 201147372,
     "viewsAsOf": "2026-12-11",
     "clipStart": 145
   },
@@ -3677,7 +4197,7 @@
     "composer": null,
     "videoId": "A5pSnIwbpaM",
     "channel": "YRF",
-    "views": 988077056,
+    "views": 988087396,
     "viewsAsOf": "2026-12-11",
     "clipStart": 54
   },
@@ -3690,7 +4210,7 @@
     "composer": null,
     "videoId": "kZqH9Kfv6BI",
     "channel": "Sony Music India",
-    "views": 624470981,
+    "views": 624471256,
     "viewsAsOf": "2026-12-11",
     "clipStart": 52
   },
@@ -3703,7 +4223,7 @@
     "composer": null,
     "videoId": "zE7Pwgl6sLA",
     "channel": "T-Series",
-    "views": 557038328,
+    "views": 557041127,
     "viewsAsOf": "2026-12-11",
     "clipStart": 33
   },
@@ -3716,7 +4236,7 @@
     "composer": null,
     "videoId": "QcQpqWhTBCE",
     "channel": "Sony Music India",
-    "views": 554349096,
+    "views": 554353772,
     "viewsAsOf": "2026-12-11",
     "clipStart": 29
   },
@@ -3729,7 +4249,7 @@
     "composer": null,
     "videoId": "vXh0QDAti0A",
     "channel": "Ishtar Music",
-    "views": 364880586,
+    "views": 364883956,
     "viewsAsOf": "2026-12-11",
     "clipStart": 113
   },
@@ -3742,7 +4262,7 @@
     "composer": null,
     "videoId": "o1RducJbUdc",
     "channel": "Sony Music India",
-    "views": 331789632,
+    "views": 331791267,
     "viewsAsOf": "2026-12-11",
     "clipStart": 56
   },
@@ -3755,7 +4275,7 @@
     "composer": null,
     "videoId": "9_BUZaTcozs",
     "channel": "YRF",
-    "views": 319374226,
+    "views": 319375431,
     "viewsAsOf": "2026-12-11",
     "clipStart": 89
   },
@@ -3768,7 +4288,7 @@
     "composer": null,
     "videoId": "mcL6ZErM49Q",
     "channel": "Sony Music India",
-    "views": 287868986,
+    "views": 287869825,
     "viewsAsOf": "2026-12-11",
     "clipStart": 286
   },
@@ -3781,7 +4301,7 @@
     "composer": null,
     "videoId": "RYqJ5w-GrfM",
     "channel": "Sony Music India",
-    "views": 274282706,
+    "views": 274283149,
     "viewsAsOf": "2026-12-11",
     "clipStart": 278
   },
@@ -3794,7 +4314,7 @@
     "composer": null,
     "videoId": "EY8oryof0bU",
     "channel": "Sony Music India",
-    "views": 271000381,
+    "views": 271002973,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3807,7 +4327,7 @@
     "composer": null,
     "videoId": "C8kSrkz8Hz8",
     "channel": "YRF",
-    "views": 689818639,
+    "views": 689821327,
     "viewsAsOf": "2026-12-11",
     "clipStart": 180
   },
@@ -3820,7 +4340,7 @@
     "composer": null,
     "videoId": "jHNNMj5bNQw",
     "channel": "T-Series",
-    "views": 642293076,
+    "views": 642295297,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3833,7 +4353,7 @@
     "composer": null,
     "videoId": "VdyBtGaspss",
     "channel": "T-Series",
-    "views": 607092899,
+    "views": 607098637,
     "viewsAsOf": "2026-12-11",
     "clipStart": 69
   },
@@ -3846,7 +4366,7 @@
     "composer": null,
     "videoId": "II2EO3Nw4m0",
     "channel": "T-Series",
-    "views": 573069615,
+    "views": 573072375,
     "viewsAsOf": "2026-12-11",
     "clipStart": 48
   },
@@ -3859,7 +4379,7 @@
     "composer": null,
     "videoId": "0WtRNGubWGA",
     "channel": "T-Series",
-    "views": 515833153,
+    "views": 515834124,
     "viewsAsOf": "2026-12-11",
     "clipStart": 72
   },
@@ -3872,7 +4392,7 @@
     "composer": null,
     "videoId": "Umqb9KENgmk",
     "channel": "T-Series",
-    "views": 515451275,
+    "views": 515452023,
     "viewsAsOf": "2026-12-11",
     "clipStart": 170
   },
@@ -3885,7 +4405,7 @@
     "composer": null,
     "videoId": "SxoTAvwCr4A",
     "channel": "YRF",
-    "views": 506721395,
+    "views": 506728967,
     "viewsAsOf": "2026-12-11",
     "clipStart": 187
   },
@@ -3898,7 +4418,7 @@
     "composer": null,
     "videoId": "KxCjVIFxZNo",
     "channel": "Tips Official",
-    "views": 420841799,
+    "views": 420844148,
     "viewsAsOf": "2026-12-11",
     "clipStart": 49
   },
@@ -3911,7 +4431,7 @@
     "composer": null,
     "videoId": "GtPvCa3vvxA",
     "channel": "T-Series",
-    "views": 307185817,
+    "views": 307186636,
     "viewsAsOf": "2026-12-11",
     "clipStart": 86
   },
@@ -3924,7 +4444,7 @@
     "composer": null,
     "videoId": "z3UHfi9vpbc",
     "channel": "T-Series",
-    "views": 287108820,
+    "views": 287109338,
     "viewsAsOf": "2026-12-11",
     "clipStart": 58
   },
@@ -3937,7 +4457,7 @@
     "composer": null,
     "videoId": "0NFxcNheoLc",
     "channel": "T-Series",
-    "views": 697943410,
+    "views": 697951002,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -3950,7 +4470,7 @@
     "composer": null,
     "videoId": "coQ95u7w_18",
     "channel": "T-Series",
-    "views": 646217756,
+    "views": 646224798,
     "viewsAsOf": "2026-12-11",
     "clipStart": 93
   },
@@ -3963,7 +4483,7 @@
     "composer": null,
     "videoId": "FxAG_11PzCk",
     "channel": "T-Series",
-    "views": 601373758,
+    "views": 601377483,
     "viewsAsOf": "2026-12-11",
     "clipStart": 135
   },
@@ -3976,7 +4496,7 @@
     "composer": null,
     "videoId": "MXJCnccDLA0",
     "channel": "T-Series",
-    "views": 576905277,
+    "views": 576906550,
     "viewsAsOf": "2026-12-11",
     "clipStart": 17
   },
@@ -3989,7 +4509,7 @@
     "composer": null,
     "videoId": "H2f7MZaw3Yo",
     "channel": "Sony Music India",
-    "views": 497786574,
+    "views": 497792154,
     "viewsAsOf": "2026-12-11",
     "clipStart": 135
   },
@@ -4002,7 +4522,7 @@
     "composer": null,
     "videoId": "9vkcYxbGdTE",
     "channel": "T-Series",
-    "views": 342347845,
+    "views": 342348655,
     "viewsAsOf": "2026-12-11",
     "clipStart": 53
   },
@@ -4015,7 +4535,7 @@
     "composer": null,
     "videoId": "2I3NgxDAiqE",
     "channel": "YRF",
-    "views": 320557330,
+    "views": 320558256,
     "viewsAsOf": "2026-12-11",
     "clipStart": 119
   },
@@ -4028,7 +4548,7 @@
     "composer": null,
     "videoId": "jZyAB2KFDls",
     "channel": "Zee Music Company",
-    "views": 295431666,
+    "views": 295432743,
     "viewsAsOf": "2026-12-11",
     "clipStart": 83
   },
@@ -4041,7 +4561,7 @@
     "composer": null,
     "videoId": "Ee_9J9lGgS0",
     "channel": "T-Series",
-    "views": 284919073,
+    "views": 284919567,
     "viewsAsOf": "2026-12-11",
     "clipStart": 25
   },
@@ -4054,7 +4574,7 @@
     "composer": null,
     "videoId": "LWna8JKjfiQ",
     "channel": "T-Series",
-    "views": 276649934,
+    "views": 276650726,
     "viewsAsOf": "2026-12-11",
     "clipStart": 122
   },
@@ -4067,7 +4587,7 @@
     "composer": null,
     "videoId": "bPk9bSvQQoc",
     "channel": "T-Series",
-    "views": 1077566853,
+    "views": 1077569451,
     "viewsAsOf": "2026-12-11",
     "clipStart": 118
   },
@@ -4080,7 +4600,7 @@
     "composer": null,
     "videoId": "jCEdTq3j-0U",
     "channel": "T-Series",
-    "views": 724171679,
+    "views": 724174479,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4093,7 +4613,7 @@
     "composer": null,
     "videoId": "AEIVhBS6baE",
     "channel": "Sony Music India",
-    "views": 703169093,
+    "views": 703172106,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4106,7 +4626,7 @@
     "composer": null,
     "videoId": "h6lHUn20J5g",
     "channel": "Sony Music India",
-    "views": 599388414,
+    "views": 599392094,
     "viewsAsOf": "2026-12-11",
     "clipStart": 265
   },
@@ -4119,7 +4639,7 @@
     "composer": null,
     "videoId": "TGpG56pg3UU",
     "channel": "Zee Music Company",
-    "views": 497484356,
+    "views": 497484681,
     "viewsAsOf": "2026-12-11",
     "clipStart": 19
   },
@@ -4132,7 +4652,7 @@
     "composer": null,
     "videoId": "sK7riqg2mr4",
     "channel": "T-Series",
-    "views": 464764258,
+    "views": 464764911,
     "viewsAsOf": "2026-12-11",
     "clipStart": 126
   },
@@ -4145,7 +4665,7 @@
     "composer": null,
     "videoId": "tzRFLMn4kpM",
     "channel": "Sony Music India",
-    "views": 424662228,
+    "views": 424662955,
     "viewsAsOf": "2026-12-11",
     "clipStart": 47
   },
@@ -4158,7 +4678,7 @@
     "composer": null,
     "videoId": "8wFdbwtr61I",
     "channel": "T-Series",
-    "views": 327173181,
+    "views": 327174035,
     "viewsAsOf": "2026-12-11",
     "clipStart": 55
   },
@@ -4171,7 +4691,7 @@
     "composer": null,
     "videoId": "l_MyUGq7pgs",
     "channel": "Sony Music India",
-    "views": 293533966,
+    "views": 293534317,
     "viewsAsOf": "2026-12-11",
     "clipStart": 17
   },
@@ -4184,7 +4704,7 @@
     "composer": null,
     "videoId": "pIBoAh4OXhQ",
     "channel": "Sony Music India",
-    "views": 285210861,
+    "views": 285212386,
     "viewsAsOf": "2026-12-11",
     "clipStart": 141
   },
@@ -4197,7 +4717,7 @@
     "composer": null,
     "videoId": "k4yXQkG2s1E",
     "channel": "Zee Music Company",
-    "views": 1224393467,
+    "views": 1224397057,
     "viewsAsOf": "2026-12-11",
     "clipStart": 38
   },
@@ -4210,7 +4730,7 @@
     "composer": null,
     "videoId": "DS-raAyMxl4",
     "channel": "T-Series",
-    "views": 1012445391,
+    "views": 1012451432,
     "viewsAsOf": "2026-12-11",
     "clipStart": 91
   },
@@ -4223,7 +4743,7 @@
     "composer": null,
     "videoId": "Ov0YGGSY6gY",
     "channel": "T-Series",
-    "views": 854592637,
+    "views": 854597916,
     "viewsAsOf": "2026-12-11",
     "clipStart": 19
   },
@@ -4236,7 +4756,7 @@
     "composer": null,
     "videoId": "DGVJtAHzzDQ",
     "channel": "T-Series",
-    "views": 745699335,
+    "views": 745701682,
     "viewsAsOf": "2026-12-11",
     "clipStart": 108
   },
@@ -4249,7 +4769,7 @@
     "composer": null,
     "videoId": "Wd2B8OAotU8",
     "channel": "YRF",
-    "views": 745628312,
+    "views": 745630919,
     "viewsAsOf": "2026-12-11",
     "clipStart": 17
   },
@@ -4262,7 +4782,7 @@
     "composer": null,
     "videoId": "NTHz9ephYTw",
     "channel": "Sony Music India",
-    "views": 603535922,
+    "views": 603538688,
     "viewsAsOf": "2026-12-11",
     "clipStart": 15
   },
@@ -4275,7 +4795,7 @@
     "composer": null,
     "videoId": "t10sQb0Zmjs",
     "channel": "YRF",
-    "views": 581625269,
+    "views": 581627869,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4288,7 +4808,7 @@
     "composer": null,
     "videoId": "5gwy0gcjIkI",
     "channel": "Zee Music Company",
-    "views": 489462428,
+    "views": 489477214,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4301,7 +4821,7 @@
     "composer": null,
     "videoId": "a9Hxkc9YxGE",
     "channel": "YRF",
-    "views": 479809721,
+    "views": 479821042,
     "viewsAsOf": "2026-12-11",
     "clipStart": 14
   },
@@ -4314,7 +4834,7 @@
     "composer": null,
     "videoId": "MRtRcTfszjY",
     "channel": "T-Series",
-    "views": 430603883,
+    "views": 430606020,
     "viewsAsOf": "2026-12-11",
     "clipStart": 117
   },
@@ -4327,7 +4847,7 @@
     "composer": null,
     "videoId": "95I5VaR7GeU",
     "channel": "Zee Music Company",
-    "views": 1055683595,
+    "views": 1055686345,
     "viewsAsOf": "2026-12-11",
     "clipStart": 22
   },
@@ -4340,7 +4860,7 @@
     "composer": null,
     "videoId": "1YBl3Zbt80A",
     "channel": "T-Series",
-    "views": 1032967229,
+    "views": 1032968444,
     "viewsAsOf": "2026-12-11",
     "clipStart": 13
   },
@@ -4353,7 +4873,7 @@
     "composer": null,
     "videoId": "xmU0s2QtaEY",
     "channel": "YRF",
-    "views": 1000272136,
+    "views": 1000272398,
     "viewsAsOf": "2026-12-11",
     "clipStart": 27
   },
@@ -4366,7 +4886,7 @@
     "composer": null,
     "videoId": "SAcpESN_Fk4",
     "channel": "YRF",
-    "views": 860260525,
+    "views": 860261858,
     "viewsAsOf": "2026-12-11",
     "clipStart": 22
   },
@@ -4379,7 +4899,7 @@
     "composer": null,
     "videoId": "8v-TWxPWIWc",
     "channel": "T-Series",
-    "views": 705789788,
+    "views": 705795741,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4392,7 +4912,7 @@
     "composer": null,
     "videoId": "cYOB941gyXI",
     "channel": "Sony Music India",
-    "views": 613176127,
+    "views": 613177604,
     "viewsAsOf": "2026-12-11",
     "clipStart": 52
   },
@@ -4405,7 +4925,7 @@
     "composer": null,
     "videoId": "q8gilwzNQEA",
     "channel": "T-Series",
-    "views": 578971881,
+    "views": 578976541,
     "viewsAsOf": "2026-12-11",
     "clipStart": 26
   },
@@ -4418,7 +4938,7 @@
     "composer": null,
     "videoId": "DK_UsATwoxI",
     "channel": "Zee Music Company",
-    "views": 529524844,
+    "views": 529527777,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4431,7 +4951,7 @@
     "composer": null,
     "videoId": "lpdRqn6xwiM",
     "channel": "Zee Music Company",
-    "views": 512261855,
+    "views": 512263374,
     "viewsAsOf": "2026-12-11",
     "clipStart": 104
   },
@@ -4444,7 +4964,7 @@
     "composer": null,
     "videoId": "KyMNLIYRsR4",
     "channel": "Zee Music Company",
-    "views": 479402650,
+    "views": 479404940,
     "viewsAsOf": "2026-12-11",
     "clipStart": 185
   },
@@ -4457,7 +4977,7 @@
     "composer": null,
     "videoId": "JFcgOboQZ08",
     "channel": "T-Series",
-    "views": 1624507095,
+    "views": 1624510697,
     "viewsAsOf": "2026-12-11",
     "clipStart": 15
   },
@@ -4470,7 +4990,7 @@
     "composer": null,
     "videoId": "yIIGQB6EMAM",
     "channel": "T-Series",
-    "views": 1473839244,
+    "views": 1473843071,
     "viewsAsOf": "2026-12-11",
     "clipStart": 46
   },
@@ -4483,7 +5003,7 @@
     "composer": null,
     "videoId": "vu5-aKf_QqA",
     "channel": "T-Series",
-    "views": 1294652833,
+    "views": 1294653383,
     "viewsAsOf": "2026-12-11",
     "clipStart": 18
   },
@@ -4496,7 +5016,7 @@
     "composer": null,
     "videoId": "dx4Teh-nv3A",
     "channel": "Zee Music Company",
-    "views": 1087472117,
+    "views": 1087474803,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4509,7 +5029,7 @@
     "composer": null,
     "videoId": "hejXc_FSYb8",
     "channel": "T-Series",
-    "views": 737990570,
+    "views": 738003952,
     "viewsAsOf": "2026-12-11",
     "clipStart": 103
   },
@@ -4522,7 +5042,7 @@
     "composer": null,
     "videoId": "xWi8nDUjHGA",
     "channel": "T-Series",
-    "views": 697420832,
+    "views": 697422653,
     "viewsAsOf": "2026-12-11",
     "clipStart": 42
   },
@@ -4535,7 +5055,7 @@
     "composer": null,
     "videoId": "YuXLN23ZGQo",
     "channel": "T-Series",
-    "views": 621326927,
+    "views": 621328811,
     "viewsAsOf": "2026-12-11",
     "clipStart": 32
   },
@@ -4548,7 +5068,7 @@
     "composer": null,
     "videoId": "Y9ozt29tzgs",
     "channel": "Zee Music Company",
-    "views": 612833201,
+    "views": 612840468,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4561,7 +5081,7 @@
     "composer": null,
     "videoId": "v7K4vGYL9zI",
     "channel": "T-Series",
-    "views": 495676573,
+    "views": 495677762,
     "viewsAsOf": "2026-12-11",
     "clipStart": 22
   },
@@ -4574,7 +5094,7 @@
     "composer": null,
     "videoId": "9LtJYw1eY30",
     "channel": "T-Series",
-    "views": 493748435,
+    "views": 493751236,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4587,7 +5107,7 @@
     "composer": null,
     "videoId": "tLqtnGLfm4Q",
     "channel": "T-Series",
-    "views": 1426871269,
+    "views": 1426880254,
     "viewsAsOf": "2026-12-11",
     "clipStart": 122
   },
@@ -4600,7 +5120,7 @@
     "composer": null,
     "videoId": "oCBDl58lBoU",
     "channel": "T-Series",
-    "views": 914523594,
+    "views": 914527529,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4613,7 +5133,7 @@
     "composer": null,
     "videoId": "j6muwUGdvXw",
     "channel": "Zee Music Company",
-    "views": 703540982,
+    "views": 703541974,
     "viewsAsOf": "2026-12-11",
     "clipStart": 23
   },
@@ -4626,7 +5146,7 @@
     "composer": null,
     "videoId": "VOLKJJvfAbg",
     "channel": "T-Series",
-    "views": 651404725,
+    "views": 651406450,
     "viewsAsOf": "2026-12-11",
     "clipStart": 269
   },
@@ -4639,7 +5159,7 @@
     "composer": null,
     "videoId": "oGneAab3e88",
     "channel": "YRF",
-    "views": 589090746,
+    "views": 589091833,
     "viewsAsOf": "2026-12-11",
     "clipStart": 71
   },
@@ -4652,7 +5172,7 @@
     "composer": null,
     "videoId": "zuaLWHiRXkg",
     "channel": "Zee Music Company",
-    "views": 583302895,
+    "views": 583303916,
     "viewsAsOf": "2026-12-11",
     "clipStart": 48
   },
@@ -4665,7 +5185,7 @@
     "composer": null,
     "videoId": "LYEqeUr-158",
     "channel": "Zee Music Company",
-    "views": 523809193,
+    "views": 523809811,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4678,7 +5198,7 @@
     "composer": null,
     "videoId": "qFkNATtc3mc",
     "channel": "YRF",
-    "views": 517690776,
+    "views": 517693454,
     "viewsAsOf": "2026-12-11",
     "clipStart": 56
   },
@@ -4691,7 +5211,7 @@
     "composer": null,
     "videoId": "hVCYwwFwGEE",
     "channel": "T-Series",
-    "views": 484135446,
+    "views": 484137344,
     "viewsAsOf": "2026-12-11",
     "clipStart": 178
   },
@@ -4704,7 +5224,7 @@
     "composer": null,
     "videoId": "wF_B_aagLfI",
     "channel": "Zee Music Company",
-    "views": 468744545,
+    "views": 468744660,
     "viewsAsOf": "2026-12-11",
     "clipStart": 43
   },
@@ -4717,7 +5237,7 @@
     "composer": null,
     "videoId": "l75z7FrYRXI",
     "channel": "T-Series",
-    "views": 809260436,
+    "views": 809261755,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4730,7 +5250,7 @@
     "composer": null,
     "videoId": "GOkJguI8kYc",
     "channel": "T-Series",
-    "views": 731553172,
+    "views": 731555085,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4743,7 +5263,7 @@
     "composer": null,
     "videoId": "F0SflZWxv8k",
     "channel": "Zee Music Company",
-    "views": 592852239,
+    "views": 592853268,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4756,7 +5276,7 @@
     "composer": null,
     "videoId": "q_0uF80IZXM",
     "channel": "T-Series",
-    "views": 469119812,
+    "views": 469119991,
     "viewsAsOf": "2026-12-11",
     "clipStart": 12
   },
@@ -4769,7 +5289,7 @@
     "composer": null,
     "videoId": "KBIq11mNB0I",
     "channel": "T-Series",
-    "views": 366299692,
+    "views": 366311456,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4782,7 +5302,7 @@
     "composer": null,
     "videoId": "YETdM2gmQQQ",
     "channel": "T-Series",
-    "views": 184091345,
+    "views": 184091640,
     "viewsAsOf": "2026-12-11",
     "clipStart": 44
   },
@@ -4795,7 +5315,7 @@
     "composer": null,
     "videoId": "EQlYzDdOLxI",
     "channel": "Tips Official",
-    "views": 150934830,
+    "views": 150934874,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4808,7 +5328,7 @@
     "composer": null,
     "videoId": "oq6av2OmQ1w",
     "channel": "Zee Music Company",
-    "views": 142582589,
+    "views": 142582627,
     "viewsAsOf": "2026-12-11",
     "clipStart": 101
   },
@@ -4821,7 +5341,7 @@
     "composer": null,
     "videoId": "vjOKuvBjkS8",
     "channel": "T-Series",
-    "views": 136930604,
+    "views": 136930670,
     "viewsAsOf": "2026-12-11",
     "clipStart": 110
   },
@@ -4834,7 +5354,7 @@
     "composer": null,
     "videoId": "PMCu0JtizCk",
     "channel": "Sony Music India",
-    "views": 122063422,
+    "views": 122063476,
     "viewsAsOf": "2026-12-11",
     "clipStart": 114
   },
@@ -4847,7 +5367,7 @@
     "composer": null,
     "videoId": "gvyUuxdRdR4",
     "channel": "Sony Music India",
-    "views": 981291441,
+    "views": 981293425,
     "viewsAsOf": "2026-12-11",
     "clipStart": 12
   },
@@ -4860,7 +5380,7 @@
     "composer": null,
     "videoId": "RgzLnmTaCAU",
     "channel": "T-Series",
-    "views": 787872985,
+    "views": 787874061,
     "viewsAsOf": "2026-12-11",
     "clipStart": 24
   },
@@ -4873,7 +5393,7 @@
     "composer": null,
     "videoId": "w4ClQO0FFQg",
     "channel": "Sony Music India",
-    "views": 595775758,
+    "views": 595777216,
     "viewsAsOf": "2026-12-11",
     "clipStart": 52
   },
@@ -4886,7 +5406,7 @@
     "composer": null,
     "videoId": "V7LwfY5U5WI",
     "channel": "Sony Music India",
-    "views": 461545769,
+    "views": 461547569,
     "viewsAsOf": "2026-12-11",
     "clipStart": 67
   },
@@ -4899,7 +5419,7 @@
     "composer": null,
     "videoId": "bi5PhlIQpwU",
     "channel": "Sony Music India",
-    "views": 300065291,
+    "views": 300065506,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -4912,7 +5432,7 @@
     "composer": null,
     "videoId": "cX6g4cbVBwI",
     "channel": "T-Series",
-    "views": 269690104,
+    "views": 269690485,
     "viewsAsOf": "2026-12-11",
     "clipStart": 54
   },
@@ -4925,7 +5445,7 @@
     "composer": null,
     "videoId": "Kz5uJlucE5Q",
     "channel": "T-Series",
-    "views": 231840975,
+    "views": 231841611,
     "viewsAsOf": "2026-12-11",
     "clipStart": 22
   },
@@ -4938,7 +5458,7 @@
     "composer": null,
     "videoId": "mvgRsyQYWMo",
     "channel": "Zee Music Company",
-    "views": 220114264,
+    "views": 220114340,
     "viewsAsOf": "2026-12-11",
     "clipStart": 135
   },
@@ -4951,7 +5471,7 @@
     "composer": null,
     "videoId": "aOliIfyH6vI",
     "channel": "T-Series",
-    "views": 206350322,
+    "views": 206350786,
     "viewsAsOf": "2026-12-11",
     "clipStart": 201
   },
@@ -4964,7 +5484,7 @@
     "composer": null,
     "videoId": "jA3XkD8k8-A",
     "channel": "Zee Music Company",
-    "views": 196221358,
+    "views": 196221889,
     "viewsAsOf": "2026-12-11",
     "clipStart": 84
   },
@@ -4977,7 +5497,7 @@
     "composer": null,
     "videoId": "ElZfdU54Cp8",
     "channel": "Zee Music Company",
-    "views": 646623019,
+    "views": 646626928,
     "viewsAsOf": "2026-12-11",
     "clipStart": 42
   },
@@ -4990,7 +5510,7 @@
     "composer": null,
     "videoId": "BddP6PYo2gs",
     "channel": "Sony Music India",
-    "views": 626691537,
+    "views": 626692574,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -5003,7 +5523,7 @@
     "composer": null,
     "videoId": "J1rOfVst-EQ",
     "channel": "T-Series",
-    "views": 360688205,
+    "views": 360688689,
     "viewsAsOf": "2026-12-11",
     "clipStart": 79
   },
@@ -5016,7 +5536,7 @@
     "composer": null,
     "videoId": "_B6T8O15Ohk",
     "channel": "T-Series",
-    "views": 311427061,
+    "views": 311428219,
     "viewsAsOf": "2026-12-11",
     "clipStart": 76
   },
@@ -5029,7 +5549,7 @@
     "composer": null,
     "videoId": "UKA31XLzsNA",
     "channel": "Zee Music Company",
-    "views": 177457952,
+    "views": 177458142,
     "viewsAsOf": "2026-12-11",
     "clipStart": 149
   },
@@ -5042,7 +5562,7 @@
     "composer": null,
     "videoId": "Jh_VKJAEnUY",
     "channel": "Saregama Music",
-    "views": 170435363,
+    "views": 170435559,
     "viewsAsOf": "2026-12-11",
     "clipStart": 28
   },
@@ -5055,7 +5575,7 @@
     "composer": null,
     "videoId": "hdNg1TAtAHg",
     "channel": "YRF",
-    "views": 134596463,
+    "views": 134596704,
     "viewsAsOf": "2026-12-11",
     "clipStart": 142
   },
@@ -5068,7 +5588,7 @@
     "composer": null,
     "videoId": "RPFkaHG2ONA",
     "channel": "Saregama Music",
-    "views": 131065893,
+    "views": 131066105,
     "viewsAsOf": "2026-12-11",
     "clipStart": 55
   },
@@ -5081,7 +5601,7 @@
     "composer": null,
     "videoId": "bSAlE_WgHxY",
     "channel": "T-Series",
-    "views": 130611968,
+    "views": 130612106,
     "viewsAsOf": "2026-12-11",
     "clipStart": 76
   },
@@ -5094,7 +5614,7 @@
     "composer": null,
     "videoId": "WjAPDofGg28",
     "channel": "Sony Music India",
-    "views": 114582797,
+    "views": 114582850,
     "viewsAsOf": "2026-12-11",
     "clipStart": 111
   },
@@ -5107,7 +5627,7 @@
     "composer": null,
     "videoId": "YxWlaYCA8MU",
     "channel": "YRF",
-    "views": 1300653877,
+    "views": 1300657821,
     "viewsAsOf": "2026-12-11",
     "clipStart": 73
   },
@@ -5120,7 +5640,7 @@
     "composer": null,
     "videoId": "huxhqphtDrM",
     "channel": "YRF",
-    "views": 864922766,
+    "views": 864925916,
     "viewsAsOf": "2026-12-11",
     "clipStart": 29
   },
@@ -5133,7 +5653,7 @@
     "composer": null,
     "videoId": "VAdGW7QDJiU",
     "channel": "T-Series",
-    "views": 690166944,
+    "views": 690171633,
     "viewsAsOf": "2026-12-11",
     "clipStart": 48
   },
@@ -5146,7 +5666,7 @@
     "composer": null,
     "videoId": "Tl4bQBfOtbg",
     "channel": "T-Series",
-    "views": 603246859,
+    "views": 603249281,
     "viewsAsOf": "2026-12-11",
     "clipStart": 35
   },
@@ -5159,7 +5679,7 @@
     "composer": null,
     "videoId": "iAIBF2ngbWY",
     "channel": "T-Series",
-    "views": 473086456,
+    "views": 473090162,
     "viewsAsOf": "2026-12-11",
     "clipStart": 54
   },
@@ -5172,7 +5692,7 @@
     "composer": null,
     "videoId": "X7WXHhokylc",
     "channel": "Saregama Music",
-    "views": 437438716,
+    "views": 437439437,
     "viewsAsOf": "2026-12-11",
     "clipStart": 14
   },
@@ -5185,7 +5705,7 @@
     "composer": null,
     "videoId": "HrnrqYxYrbk",
     "channel": "T-Series",
-    "views": 366334693,
+    "views": 366335664,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -5198,7 +5718,7 @@
     "composer": null,
     "videoId": "87JIOAX3njM",
     "channel": "Saregama Music",
-    "views": 345651408,
+    "views": 345652057,
     "viewsAsOf": "2026-12-11",
     "clipStart": 47
   },
@@ -5211,7 +5731,7 @@
     "composer": null,
     "videoId": "zqGW6x_5N0k",
     "channel": "T-Series",
-    "views": 340754757,
+    "views": 340756822,
     "viewsAsOf": "2026-12-11",
     "clipStart": 16
   },
@@ -5224,7 +5744,7 @@
     "composer": null,
     "videoId": "Etkd-07gnxM",
     "channel": "T-Series",
-    "views": 323941698,
+    "views": 323945078,
     "viewsAsOf": "2026-12-11",
     "clipStart": 152
   },
@@ -5237,7 +5757,7 @@
     "composer": null,
     "videoId": "hxMNYkLN7tI",
     "channel": "Saregama Music",
-    "views": 1082724899,
+    "views": 1082728351,
     "viewsAsOf": "2026-12-11",
     "clipStart": 77
   },
@@ -5250,7 +5770,7 @@
     "composer": null,
     "videoId": "nFgsBxw-zWQ",
     "channel": "Saregama Music",
-    "views": 919593648,
+    "views": 919598033,
     "viewsAsOf": "2026-12-11",
     "clipStart": 17
   },
@@ -5263,7 +5783,7 @@
     "composer": null,
     "videoId": "XLqmL9cPN1E",
     "channel": "T-Series",
-    "views": 641467532,
+    "views": 641469611,
     "viewsAsOf": "2026-12-11",
     "clipStart": 34
   },
@@ -5276,7 +5796,7 @@
     "composer": null,
     "videoId": "LK7-_dgAVQE",
     "channel": "Saregama Music",
-    "views": 617701874,
+    "views": 617704535,
     "viewsAsOf": "2026-12-11",
     "clipStart": 113
   },
@@ -5289,7 +5809,7 @@
     "composer": null,
     "videoId": "UdsO4SM4wKI",
     "channel": "T-Series",
-    "views": 366293878,
+    "views": 366296912,
     "viewsAsOf": "2026-12-11",
     "clipStart": 18
   },
@@ -5302,7 +5822,7 @@
     "composer": null,
     "videoId": "GvXDq-P1NB8",
     "channel": "T-Series",
-    "views": 351432670,
+    "views": 351435306,
     "viewsAsOf": "2026-12-11",
     "clipStart": 58
   },
@@ -5315,7 +5835,7 @@
     "composer": null,
     "videoId": "kfXy4W0aD40",
     "channel": "Zee Music Company",
-    "views": 286218727,
+    "views": 286221631,
     "viewsAsOf": "2026-12-11",
     "clipStart": 13
   },
@@ -5328,7 +5848,7 @@
     "composer": null,
     "videoId": "TVbI55pDdaI",
     "channel": "Sony Music India",
-    "views": 229410738,
+    "views": 229414964,
     "viewsAsOf": "2026-12-11",
     "clipStart": 30
   },
@@ -5341,7 +5861,7 @@
     "composer": null,
     "videoId": "6d5SS0gS5bU",
     "channel": "Zee Music Company",
-    "views": 214194552,
+    "views": 214196746,
     "viewsAsOf": "2026-12-11",
     "clipStart": 60
   },
@@ -5354,7 +5874,7 @@
     "composer": null,
     "videoId": "3u6lLWGjFLY",
     "channel": "Tips Official",
-    "views": 205362985,
+    "views": 205363862,
     "viewsAsOf": "2026-12-11",
     "clipStart": 27
   },
@@ -5367,7 +5887,7 @@
     "composer": null,
     "videoId": "KGn-erOG-Bs",
     "channel": "T-Series",
-    "views": 689123055,
+    "views": 689130541,
     "viewsAsOf": "2026-12-11",
     "clipStart": 14
   },
@@ -5380,7 +5900,7 @@
     "composer": null,
     "videoId": "GX9x62kFsVU",
     "channel": "Saregama Music",
-    "views": 410137193,
+    "views": 410148594,
     "viewsAsOf": "2026-12-11",
     "clipStart": 117
   },
@@ -5393,7 +5913,7 @@
     "composer": null,
     "videoId": "1a5nyrMtRsk",
     "channel": "Saregama Music",
-    "views": 198672989,
+    "views": 198674474,
     "viewsAsOf": "2026-12-11",
     "clipStart": 39
   },
@@ -5406,7 +5926,7 @@
     "composer": null,
     "videoId": "MQoColHyGzQ",
     "channel": "YRF",
-    "views": 196022670,
+    "views": 196024139,
     "viewsAsOf": "2026-12-11",
     "clipStart": 236
   },
@@ -5419,7 +5939,7 @@
     "composer": null,
     "videoId": "v5jVX0QYwQo",
     "channel": "Saregama Music",
-    "views": 186504893,
+    "views": 186513575,
     "viewsAsOf": "2026-12-11",
     "clipStart": 54
   },
@@ -5432,7 +5952,7 @@
     "composer": null,
     "videoId": "enjkcCdAlXc",
     "channel": "YRF",
-    "views": 175111748,
+    "views": 175113917,
     "viewsAsOf": "2026-12-11",
     "clipStart": 67
   },
@@ -5445,7 +5965,7 @@
     "composer": null,
     "videoId": "VWCBZpvjZfc",
     "channel": "Saregama Music",
-    "views": 174982379,
+    "views": 174988662,
     "viewsAsOf": "2026-12-11",
     "clipStart": 61
   },
@@ -5458,7 +5978,7 @@
     "composer": null,
     "videoId": "rOUuGvJkBrQ",
     "channel": "YRF",
-    "views": 168516030,
+    "views": 168518489,
     "viewsAsOf": "2026-12-11",
     "clipStart": 149
   },
@@ -5471,7 +5991,7 @@
     "composer": null,
     "videoId": "8qCVXCFREkQ",
     "channel": "Saregama Music",
-    "views": 159887058,
+    "views": 159888975,
     "viewsAsOf": "2026-12-11",
     "clipStart": 66
   },
@@ -5484,7 +6004,7 @@
     "composer": null,
     "videoId": "TFTnJzWRTJ8",
     "channel": "Saregama Music",
-    "views": 114753009,
+    "views": 114755862,
     "viewsAsOf": "2026-12-11",
     "clipStart": 36
   }
