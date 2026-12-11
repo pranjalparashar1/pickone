@@ -120,5 +120,70 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Saagar Kinare",
+      "film": "Saagar",
+      "isFilm": true,
+      "singers": [
+        "Kishore Kumar",
+        "Lata Mangeshkar"
+      ],
+      "composer": "R. D. Burman",
+      "alsoSearch": true
+    },
+    {
+      "title": "Chehra Hai Ya Chand Khila Hai",
+      "film": "Saagar",
+      "isFilm": true,
+      "singers": [
+        "Kishore Kumar"
+      ],
+      "composer": "R. D. Burman",
+      "alsoSearch": true
+    },
+    {
+      "title": "Yuhin Gaate Raho",
+      "film": "Saagar",
+      "isFilm": true,
+      "singers": [
+        "Kishore Kumar",
+        "S. P. Balasubrahmanyam"
+      ],
+      "composer": "R. D. Burman",
+      "alsoSearch": true
+    },
+    {
+      "title": "Main Mard Tangewala",
+      "film": "Mard",
+      "isFilm": true,
+      "singers": [
+        "Shabbir Kumar"
+      ],
+      "composer": "Anu Malik",
+      "alsoSearch": true
+    },
+    {
+      "title": "Zindagi Har Kadam Ek Nayi Jung Hai",
+      "film": "Meri Jung",
+      "isFilm": true,
+      "singers": [
+        "Lata Mangeshkar",
+        "Nitin Mukesh"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Tumse Milkar Na Jaane Kyon",
+      "film": "Pyar Jhukta Nahin",
+      "isFilm": true,
+      "singers": [
+        "Lata Mangeshkar",
+        "Shabbir Kumar"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    }
+  ]
 }

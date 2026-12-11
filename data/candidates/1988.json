@@ -98,5 +98,104 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Ek Do Teen",
+      "film": "Tezaab",
+      "isFilm": true,
+      "singers": [
+        "Alka Yagnik"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "So Gaya Yeh Jahan",
+      "film": "Tezaab",
+      "isFilm": true,
+      "singers": [
+        "Nitin Mukesh",
+        "Alka Yagnik",
+        "Shabbir Kumar"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Kehdo Ke Tum Meri Ho Warna",
+      "film": "Tezaab",
+      "isFilm": true,
+      "singers": [
+        "Amit Kumar",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Papa Kehte Hain",
+      "film": "Qayamat Se Qayamat Tak",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Ae Mere Humsafar",
+      "film": "Qayamat Se Qayamat Tak",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Gazab Ka Hai Din",
+      "film": "Qayamat Se Qayamat Tak",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Akele Hain To Kya Gham Hai",
+      "film": "Qayamat Se Qayamat Tak",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Alka Yagnik"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Aaj Phir Tum Pe Pyaar Aaya Hai",
+      "film": "Dayavan",
+      "isFilm": true,
+      "singers": [
+        "Pankaj Udhas",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Chahe Meri Jaan Tu Le Le",
+      "film": "Dayavan",
+      "isFilm": true,
+      "singers": [
+        "Mohammed Aziz",
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    }
+  ]
 }

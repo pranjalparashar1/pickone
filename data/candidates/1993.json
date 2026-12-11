@@ -171,5 +171,17 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Ghoonghat Ki Aad Se",
+      "film": "Hum Hain Rahi Pyar Ke",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Alka Yagnik"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    }
+  ]
 }

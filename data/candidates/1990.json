@@ -129,5 +129,81 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Dheere Dheere Se Meri Zindagi Mein Aana",
+      "film": "Aashiqui",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Nazar Ke Saamne Jigar Ke Paas",
+      "film": "Aashiqui",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Ab Tere Bin Jee Lenge Hum",
+      "film": "Aashiqui",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Bas Ek Sanam Chahiye Aashiqui Ke Liye",
+      "film": "Aashiqui",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Mujhe Neend Na Aaye",
+      "film": "Dil",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Humne Ghar Chhoda Hai",
+      "film": "Dil",
+      "isFilm": true,
+      "singers": [
+        "Suresh Wadkar",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Tamma Tamma Loge",
+      "film": "Thanedaar",
+      "isFilm": true,
+      "singers": [
+        "Bappi Lahiri",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Bappi Lahiri",
+      "alsoSearch": true
+    }
+  ]
 }

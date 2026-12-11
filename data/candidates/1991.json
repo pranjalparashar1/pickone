@@ -151,5 +151,61 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Dil Hai Ki Manta Nahin",
+      "film": "Dil Hai Ke Manta Nahin",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Tumhe Apna Banane Ki Kasam",
+      "film": "Sadak",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Hum Tere Bin Kahin Reh Nahin Paate",
+      "film": "Sadak",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Bahut Pyar Karte Hain",
+      "film": "Saajan",
+      "isFilm": true,
+      "singers": [
+        "S. P. Balasubrahmanyam",
+        "Anuradha Paudwal"
+      ],
+      "composer": "Nadeem–Shravan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Ilu Ilu",
+      "film": "Saudagar",
+      "isFilm": true,
+      "singers": [
+        "Kavita Krishnamurthy",
+        "Manhar Udhas",
+        "Sukhwinder Singh"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    }
+  ]
 }

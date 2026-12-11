@@ -146,5 +146,49 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Dhak Dhak Karne Laga",
+      "film": "Beta",
+      "isFilm": true,
+      "singers": [
+        "Anuradha Paudwal",
+        "Udit Narayan"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Koyal Si Teri Boli",
+      "film": "Beta",
+      "isFilm": true,
+      "singers": [
+        "Anuradha Paudwal",
+        "Udit Narayan"
+      ],
+      "composer": "Anand–Milind",
+      "alsoSearch": true
+    },
+    {
+      "title": "Kya Ada Kya Jalwe Tere Paaro",
+      "film": "Khiladi",
+      "isFilm": true,
+      "singers": [
+        "Abhijeet"
+      ],
+      "composer": "Jatin–Lalit",
+      "alsoSearch": true
+    },
+    {
+      "title": "Pehla Nasha",
+      "film": "Jo Jeeta Wohi Sikandar",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Sadhana Sargam"
+      ],
+      "composer": "Jatin–Lalit",
+      "alsoSearch": true
+    }
+  ]
 }

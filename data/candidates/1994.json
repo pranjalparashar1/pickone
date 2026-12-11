@@ -189,5 +189,48 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Tu Cheez Badi Hai Mast Mast",
+      "film": "Mohra",
+      "isFilm": true,
+      "singers": [
+        "Udit Narayan",
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Viju Shah",
+      "alsoSearch": true
+    },
+    {
+      "title": "Tip Tip Barsa Paani",
+      "film": "Mohra",
+      "isFilm": true,
+      "singers": [
+        "Alka Yagnik",
+        "Udit Narayan"
+      ],
+      "composer": "Viju Shah",
+      "alsoSearch": true
+    },
+    {
+      "title": "Ek Ladki Ko Dekha",
+      "film": "1942: A Love Story",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu"
+      ],
+      "composer": "R. D. Burman",
+      "alsoSearch": true
+    },
+    {
+      "title": "Kuch Na Kaho",
+      "film": "1942: A Love Story",
+      "isFilm": true,
+      "singers": [
+        "Kumar Sanu"
+      ],
+      "composer": "R. D. Burman",
+      "alsoSearch": true
+    }
+  ]
 }

@@ -116,5 +116,50 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Oye Oye",
+      "film": "Tridev",
+      "isFilm": true,
+      "singers": [
+        "Amit Kumar",
+        "Sapna Mukherjee"
+      ],
+      "composer": "Viju Shah",
+      "alsoSearch": true
+    },
+    {
+      "title": "Tirchi Topiwale",
+      "film": "Tridev",
+      "isFilm": true,
+      "singers": [
+        "Amit Kumar",
+        "Sapna Mukherjee"
+      ],
+      "composer": "Viju Shah",
+      "alsoSearch": true
+    },
+    {
+      "title": "Gali Gali Mein Phirta Hai",
+      "film": "Tridev",
+      "isFilm": true,
+      "singers": [
+        "Mohammed Aziz",
+        "Alka Yagnik"
+      ],
+      "composer": "Viju Shah",
+      "alsoSearch": true
+    },
+    {
+      "title": "Na Jaane Kahan Se Aayi Hai",
+      "film": "ChaalBaaz",
+      "isFilm": true,
+      "singers": [
+        "Amit Kumar",
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    }
+  ]
 }

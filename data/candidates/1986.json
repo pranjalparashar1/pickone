@@ -115,5 +115,47 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Main Teri Dushman",
+      "film": "Nagina",
+      "isFilm": true,
+      "singers": [
+        "Lata Mangeshkar"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Balma Tum Balma Ho Mere Khali",
+      "film": "Nagina",
+      "isFilm": true,
+      "singers": [
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Chitthi Aayi Hai",
+      "film": "Naam",
+      "isFilm": true,
+      "singers": [
+        "Pankaj Udhas"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Har Kisi Ko Nahin Milta",
+      "film": "Janbaaz",
+      "isFilm": true,
+      "singers": [
+        "Sadhana Sargam",
+        "Manhar Udhas"
+      ],
+      "composer": "Kalyanji–Anandji",
+      "alsoSearch": true
+    }
+  ]
 }

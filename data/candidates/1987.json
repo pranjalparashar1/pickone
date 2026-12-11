@@ -113,5 +113,91 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "title": "Hawa Hawai",
+      "film": "Mr. India",
+      "isFilm": true,
+      "singers": [
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Kaate Nahin Katte",
+      "film": "Mr. India",
+      "isFilm": true,
+      "singers": [
+        "Kishore Kumar",
+        "Alisha Chinai"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Zindagi Ki Yahi Reet Hai",
+      "film": "Mr. India",
+      "isFilm": true,
+      "singers": [
+        "Kishore Kumar"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Karte Hain Hum Pyar Mr. India Se",
+      "film": "Mr. India",
+      "isFilm": true,
+      "singers": [
+        "Kishore Kumar",
+        "Kavita Krishnamurthy"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Mera Kuchh Saamaan",
+      "film": "Ijaazat",
+      "isFilm": true,
+      "singers": [
+        "Asha Bhosle"
+      ],
+      "composer": "R. D. Burman",
+      "alsoSearch": true
+    },
+    {
+      "title": "Patjhad Saawan Basant Bahar",
+      "film": "Sindoor",
+      "isFilm": true,
+      "singers": [
+        "Lata Mangeshkar",
+        "Suresh Wadkar"
+      ],
+      "composer": "Laxmikant–Pyarelal",
+      "alsoSearch": true
+    },
+    {
+      "title": "Aapke Aa Jaane Se",
+      "film": "Khudgarz",
+      "isFilm": true,
+      "singers": [
+        "Mohammed Aziz",
+        "Sadhana Sargam"
+      ],
+      "composer": "Rajesh Roshan",
+      "alsoSearch": true
+    },
+    {
+      "title": "Zindagi Meri Dance Dance",
+      "film": "Dance Dance",
+      "isFilm": true,
+      "singers": [
+        "Vijay Benedict",
+        "Alisha Chinai"
+      ],
+      "composer": "Bappi Lahiri",
+      "alsoSearch": true
+    }
+  ]
 }
