@@ -20,9 +20,10 @@ const STUB_YT = () => {
       const fire = (d, ms) => setTimeout(() => opts.events.onStateChange?.({ data: d }), ms)
       setTimeout(() => opts.events.onReady?.(), 30)
       return {
-        loadVideoById: () => fire(1, 400),
+        loadVideoById: () => (fire(3, 100), fire(1, 400)),
         cueVideoById: () => fire(5, 100),
-        playVideo: () => fire(1, 50),
+        // Like a browser refusing playVideo() on a cued player without a tap in it.
+        playVideo: () => {},
         pauseVideo: () => fire(2, 10),
         stopVideo: () => {},
       }
@@ -43,7 +44,9 @@ async function run(name, viewport) {
   }
   await page.goto(url)
   await page.click('button[type=submit]')
-  await page.waitForTimeout(1500)
+  await page.waitForTimeout(1200)
+  await page.screenshot({ path: `${out}/${name}-0-countdown.png` })
+  await page.waitForTimeout(2800)
   for (let i = 0; i < 5; i++) {
     await page.getByRole('button', { name: 'Next', exact: true }).click()
     await page.waitForTimeout(i === 4 ? 2500 : 700)

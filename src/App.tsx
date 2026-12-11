@@ -17,6 +17,9 @@ export default function App() {
   const [game, setGame] = useState<GameState | null>(null)
   const ref = useRef<GameState | null>(null)
   const [needsTap, setNeedsTap] = useState(false)
+  // 3-2-1 veneer before each year; 0 = fading out. The board, art and first
+  // clip warm up underneath it.
+  const [count, setCount] = useState<number | null>(null)
   const [selected, setSelected] = useState<number | null>(null)
   const [unavailable, setUnavailable] = useState<Set<string>>(() => new Set())
 
@@ -109,6 +112,21 @@ export default function App() {
     playSong(g.years[g.round], idx, revealNext)
   }, [act, playSong])
 
+  useEffect(() => {
+    if (count == null) return
+    const t = window.setTimeout(
+      () => {
+        if (count > 1) return setCount(count - 1)
+        if (count === 1) {
+          setCount(0)
+          revealNext()
+        } else setCount(null)
+      },
+      count ? 1000 : 350,
+    )
+    return () => window.clearTimeout(t)
+  }, [count, revealNext])
+
   const halt = () => playerRef.current?.halt()
 
   function newOrder(year: number) {
@@ -121,7 +139,7 @@ export default function App() {
     act({ type: 'start', players, years: ys, order: newOrder(ys[0]), dataVersion })
     setSaved(null)
     setUnavailable(new Set())
-    revealNext() // inside the tap, so it unlocks audio
+    setCount(3)
   }
 
   const resume = () => {
@@ -266,7 +284,7 @@ export default function App() {
             halt()
             const g = ref.current!
             act({ type: 'nextYear', order: nextOrder(g) })
-            revealNext()
+            if (ref.current?.phase === 'reveal') setCount(3)
           }}
         />
       )
@@ -301,6 +319,16 @@ export default function App() {
       <div className={'app phase-' + (g?.phase ?? 'setup')}>
         {isSample && <div className="sample-banner">Sample data</div>}
         <div className="screen">{content}</div>
+        {g && count != null && (
+          <div className={'countdown' + (count === 0 ? ' out' : '')} aria-live="polite">
+            <span className="cd-year">{g.years[g.round]}</span>
+            {count > 0 && (
+              <span key={count} className="cd-num">
+                {count}
+              </span>
+            )}
+          </div>
+        )}
         <div ref={layerRef} className="player-layer" />
       </div>
     )
