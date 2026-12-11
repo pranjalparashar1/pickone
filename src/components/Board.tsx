@@ -65,7 +65,22 @@ export function Board(p: Props) {
                 if (!noClip) onToggle(songIdx)
               }}
             >
-              {art && <img src={art.src} alt="" className={art.poster ? 'poster' : 'thumb'} draggable={false} />}
+              {art && (
+                <img
+                  src={art.src}
+                  alt=""
+                  className={art.poster ? 'poster' : 'thumb'}
+                  draggable={false}
+                  onError={(e) => {
+                    // A poster that fails to load falls back to the clip's YouTube thumbnail.
+                    const img = e.currentTarget
+                    if (img.className === 'poster' && s.videoId) {
+                      img.className = 'thumb'
+                      img.src = `https://i.ytimg.com/vi/${s.videoId}/hqdefault.jpg`
+                    }
+                  }}
+                />
+              )}
               <span className="art-btn" aria-hidden>
                 {on ? <Eq /> : <Icon name="play" size={22} />}
               </span>
