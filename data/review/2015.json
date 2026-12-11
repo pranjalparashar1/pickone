@@ -29,7 +29,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 118
  },
  {
   "title": "Gallan Goodiyaan",
@@ -134,7 +135,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 60
  },
  {
   "title": "Main Hoon Hero Tera",
@@ -247,7 +249,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 265
  },
  {
   "title": "Sun Saathiya",
@@ -287,7 +290,8 @@
     "fetchedAt": "2026-12-09"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 19
  },
  {
   "title": "Agar Tum Saath Ho",
@@ -343,7 +347,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 126
  },
  {
   "title": "Pinga",
@@ -383,7 +388,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 47
  },
  {
   "title": "Jalte Diye",
@@ -447,7 +453,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 55
  },
  {
   "title": "Malhari",
@@ -503,7 +510,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 17
  },
  {
   "title": "Janam Janam",
@@ -559,7 +567,8 @@
     "fetchedAt": "2026-12-10"
    }
   ],
-  "approved": true
+  "approved": true,
+  "clipStart": 141
  },
  {
   "title": "Teri Meri Kahaani Hai Baarishon Ka Paani",
