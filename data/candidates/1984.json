@@ -1,0 +1,143 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1984' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Tohfa",
+      "cast": [
+        "Jeetendra",
+        "Sridevi",
+        "Jaya Prada"
+      ]
+    },
+    {
+      "film": "Maqsad",
+      "cast": [
+        "Rajesh Khanna",
+        "Jeetendra",
+        "Sridevi",
+        "Jaya Prada"
+      ]
+    },
+    {
+      "film": "Sharaabi",
+      "aliases": [
+        "Sharabi"
+      ],
+      "cast": [
+        "Amitabh Bachchan",
+        "Jaya Prada"
+      ]
+    },
+    {
+      "film": "Raaj Tilak",
+      "cast": [
+        "Raaj Kumar",
+        "Sunil Dutt",
+        "Kamal Haasan",
+        "Hema Malini"
+      ]
+    },
+    {
+      "film": "Kasam Paida Karne Wale Ki",
+      "aliases": [
+        "Kasam Paida Karnewale Ki"
+      ],
+      "cast": [
+        "Mithun Chakraborty",
+        "Smita Patil",
+        "Salma Agha"
+      ]
+    },
+    {
+      "film": "Ghar Ek Mandir",
+      "cast": [
+        "Shashi Kapoor",
+        "Mithun Chakraborty"
+      ]
+    },
+    {
+      "film": "Qaidi",
+      "cast": [
+        "Jeetendra",
+        "Madhavi"
+      ]
+    },
+    {
+      "film": "Mashaal",
+      "cast": [
+        "Dilip Kumar",
+        "Anil Kapoor",
+        "Waheeda Rehman",
+        "Rati Agnihotri"
+      ]
+    },
+    {
+      "film": "Inquilaab",
+      "cast": [
+        "Amitabh Bachchan",
+        "Sridevi"
+      ]
+    },
+    {
+      "film": "Saaransh",
+      "cast": [
+        "Anupam Kher",
+        "Rohini Hattangadi"
+      ]
+    },
+    {
+      "film": "Utsav",
+      "cast": [
+        "Rekha",
+        "Shekhar Suman"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Tohfa Tohfa",
+      "film": "Tohfa",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Inteha Ho Gayi",
+      "film": "Sharaabi",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Mujhe Naulakha Manga De",
+      "film": "Sharaabi",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "De De Pyar De",
+      "film": "Sharaabi",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Manzilen Apni Jagah Hain",
+      "film": "Sharaabi",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Zindagi Aa Raha Hoon Main",
+      "film": "Mashaal",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    }
+  ]
+}

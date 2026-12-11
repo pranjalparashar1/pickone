@@ -36,3 +36,6 @@
 {"at":"2026-12-11T09:54:38.555Z","cmd":"resolve 1985 1986 1987 1988 1989 1990 1991 1992 1993 1994","total":4854,"used":{"videos":{"calls":54,"units":54},"search":{"calls":48,"units":4800}}}
 {"at":"2026-12-11T09:56:14.604Z","cmd":"resolve 1987 1988","total":304,"used":{"videos":{"calls":4,"units":4},"search":{"calls":3,"units":300}}}
 {"at":"2026-12-11T09:57:33.376Z","cmd":"snapshot","total":57,"used":{"videos":{"calls":57,"units":57}}}
+{"at":"2026-12-11T10:08:21.624Z","cmd":"resolve 1981 1982 1983 1984","total":11,"used":{"videos":{"calls":11,"units":11}}}
+{"at":"2026-12-11T10:10:50.781Z","cmd":"resolve 1981 1982 1983 1984","total":1819,"used":{"videos":{"calls":19,"units":19},"search":{"calls":18,"units":1800}}}
+{"at":"2026-12-11T10:11:50.944Z","cmd":"snapshot","total":60,"used":{"videos":{"calls":60,"units":60}}}

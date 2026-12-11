@@ -1,0 +1,190 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1982' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Disco Dancer",
+      "cast": [
+        "Mithun Chakraborty",
+        "Kim"
+      ]
+    },
+    {
+      "film": "Nikaah",
+      "aliases": [
+        "Nikah"
+      ],
+      "cast": [
+        "Raj Babbar",
+        "Salma Agha",
+        "Deepak Parashar"
+      ]
+    },
+    {
+      "film": "Vidhaata",
+      "cast": [
+        "Dilip Kumar",
+        "Sanjay Dutt",
+        "Shammi Kapoor"
+      ]
+    },
+    {
+      "film": "Prem Rog",
+      "cast": [
+        "Rishi Kapoor",
+        "Padmini Kolhapure"
+      ]
+    },
+    {
+      "film": "Desh Premee",
+      "cast": [
+        "Amitabh Bachchan",
+        "Hema Malini"
+      ]
+    },
+    {
+      "film": "Dharam Kanta",
+      "cast": [
+        "Raaj Kumar",
+        "Jeetendra",
+        "Rajesh Khanna"
+      ]
+    },
+    {
+      "film": "Khud-Daar",
+      "aliases": [
+        "Khuddar",
+        "Khud Daar"
+      ],
+      "cast": [
+        "Amitabh Bachchan",
+        "Parveen Babi"
+      ]
+    },
+    {
+      "film": "Namak Halaal",
+      "aliases": [
+        "Namak Halal"
+      ],
+      "cast": [
+        "Amitabh Bachchan",
+        "Smita Patil",
+        "Parveen Babi"
+      ]
+    },
+    {
+      "film": "Badle Ki Aag",
+      "cast": [
+        "Dharmendra",
+        "Jeetendra",
+        "Sunil Dutt"
+      ]
+    },
+    {
+      "film": "Farz Aur Kanoon",
+      "cast": [
+        "Jeetendra",
+        "Rati Agnihotri"
+      ]
+    },
+    {
+      "film": "Satte Pe Satta",
+      "cast": [
+        "Amitabh Bachchan",
+        "Hema Malini"
+      ]
+    },
+    {
+      "film": "Shakti",
+      "cast": [
+        "Dilip Kumar",
+        "Amitabh Bachchan",
+        "Raakhee"
+      ]
+    },
+    {
+      "film": "Bazaar",
+      "cast": [
+        "Smita Patil",
+        "Farooq Shaikh",
+        "Naseeruddin Shah"
+      ]
+    },
+    {
+      "film": "Sanam Teri Kasam",
+      "cast": [
+        "Kamal Haasan",
+        "Reena Roy"
+      ]
+    },
+    {
+      "film": "Angoor",
+      "cast": [
+        "Sanjeev Kumar",
+        "Deven Verma"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "I Am a Disco Dancer",
+      "film": "Disco Dancer",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Jimmy Jimmy Aaja Aaja",
+      "film": "Disco Dancer",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Yaad Aa Raha Hai",
+      "film": "Disco Dancer",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Dil Ke Armaan",
+      "film": "Nikaah",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Bhanwre Ne Khilaya Phool",
+      "film": "Prem Rog",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Pag Ghungroo Baandh",
+      "film": "Namak Halaal",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Pyar Hamein Kis Mod Pe Le Aaya",
+      "film": "Satte Pe Satta",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Phir Chhidi Raat Baat Phoolon Ki",
+      "film": "Bazaar",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    }
+  ]
+}

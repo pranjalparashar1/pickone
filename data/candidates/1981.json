@@ -1,0 +1,203 @@
+{
+  "_comment": "films: top of Wikipedia's 'List of Hindi films of 1981' highest-grossing table, plus films with hit soundtracks. Release year comes from the film.",
+  "films": [
+    {
+      "film": "Kranti",
+      "cast": [
+        "Manoj Kumar",
+        "Dilip Kumar",
+        "Hema Malini",
+        "Shashi Kapoor"
+      ]
+    },
+    {
+      "film": "Ek Duuje Ke Liye",
+      "aliases": [
+        "Ek Duje Ke Liye"
+      ],
+      "cast": [
+        "Kamal Haasan",
+        "Rati Agnihotri"
+      ]
+    },
+    {
+      "film": "Naseeb",
+      "cast": [
+        "Amitabh Bachchan",
+        "Hema Malini",
+        "Rishi Kapoor"
+      ]
+    },
+    {
+      "film": "Laawaris",
+      "aliases": [
+        "Lawaris"
+      ],
+      "cast": [
+        "Amitabh Bachchan",
+        "Zeenat Aman"
+      ]
+    },
+    {
+      "film": "Meri Aawaz Suno",
+      "cast": [
+        "Jeetendra",
+        "Hema Malini"
+      ]
+    },
+    {
+      "film": "Love Story",
+      "cast": [
+        "Kumar Gaurav",
+        "Vijeta Pandit",
+        "Vijayta Pandit"
+      ]
+    },
+    {
+      "film": "Krodhi",
+      "cast": [
+        "Dharmendra",
+        "Zeenat Aman",
+        "Shashi Kapoor"
+      ]
+    },
+    {
+      "film": "Katilon Ke Kaatil",
+      "cast": [
+        "Dharmendra",
+        "Rishi Kapoor",
+        "Zeenat Aman"
+      ]
+    },
+    {
+      "film": "Kaalia",
+      "cast": [
+        "Amitabh Bachchan",
+        "Parveen Babi"
+      ]
+    },
+    {
+      "film": "Silsila",
+      "cast": [
+        "Amitabh Bachchan",
+        "Rekha",
+        "Jaya Bachchan"
+      ]
+    },
+    {
+      "film": "Umrao Jaan",
+      "cast": [
+        "Rekha",
+        "Farooq Shaikh"
+      ]
+    },
+    {
+      "film": "Yaarana",
+      "cast": [
+        "Amitabh Bachchan",
+        "Neetu Singh"
+      ]
+    },
+    {
+      "film": "Rocky",
+      "cast": [
+        "Sanjay Dutt",
+        "Tina Munim"
+      ]
+    },
+    {
+      "film": "Kudrat",
+      "cast": [
+        "Rajesh Khanna",
+        "Hema Malini",
+        "Raaj Kumar"
+      ]
+    },
+    {
+      "film": "Chashme Buddoor",
+      "cast": [
+        "Farooq Shaikh",
+        "Deepti Naval"
+      ]
+    }
+  ],
+  "songs": [
+    {
+      "title": "Rang Barse",
+      "film": "Silsila",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Dekha Ek Khwab",
+      "film": "Silsila",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Dil Cheez Kya Hai",
+      "film": "Umrao Jaan",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Tere Mere Beech Mein",
+      "film": "Ek Duuje Ke Liye",
+      "isFilm": true,
+      "singers": [],
+      "composer": null
+    },
+    {
+      "title": "Mere Angne Mein",
+      "film": "Laawaris",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Chhookar Mere Mann Ko",
+      "film": "Yaarana",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Hume Tumse Pyar Kitna",
+      "film": "Kudrat",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Kya Yahi Pyar Hai",
+      "film": "Rocky",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "Dekho Maine Dekha Hai",
+      "film": "Love Story",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    },
+    {
+      "title": "John Jani Janardhan",
+      "film": "Naseeb",
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true
+    }
+  ]
+}
