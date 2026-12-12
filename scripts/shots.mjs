@@ -79,7 +79,8 @@ async function run(name, viewport) {
     await page.waitForTimeout(300)
   }
   await page.locator('.slot .art, .rank-row .play').first().click()
-  await page.waitForTimeout(1600)
+  await page.waitForTimeout(2400)
+  await page.mouse.move(0, 0)
   await page.screenshot({ path: `${out}/${name}-3-answer.png` })
   await ctx.close()
 }
