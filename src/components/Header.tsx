@@ -59,7 +59,6 @@ export function Header({ year, round, totalRounds, players, scores, played, volu
             step={5}
             value={volume}
             aria-label="Volume"
-            style={{ ['--v' as string]: `${volume}%` }}
             onChange={(e) => onVolume(Number(e.target.value))}
           />
         </div>

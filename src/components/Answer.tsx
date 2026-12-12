@@ -1,3 +1,4 @@
+import { useEffect, useState } from 'react'
 import type { GameState, Song } from '../types'
 import type { ClipState } from '../youtube'
 import { Board } from './Board'
@@ -15,6 +16,11 @@ export function Answer({ game, songs, clip, unavailable, onToggle, onNext }: Pro
   const result = game.results[game.results.length - 1]
   const ranked = songs.map((_, i) => i).sort((a, b) => songs[b].views - songs[a].views)
   const last = game.round + 1 >= game.years.length
+  const [settled, setSettled] = useState(false)
+  useEffect(() => {
+    const t = window.setTimeout(() => setSettled(true), 1500)
+    return () => window.clearTimeout(t)
+  }, [])
 
   return (
     <main className="round-main">
@@ -28,6 +34,7 @@ export function Answer({ game, songs, clip, unavailable, onToggle, onNext }: Pro
         onToggle={onToggle}
         result={result}
         players={game.players.length === 1 ? ['Picked'] : game.players}
+        settled={settled}
       />
       <footer className="actions">
         <button className="btn primary big" onClick={onNext}>

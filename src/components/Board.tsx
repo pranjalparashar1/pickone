@@ -18,6 +18,8 @@ interface Props {
   /** Answer phase: cards are ranked by views. */
   result?: RoundResult
   players?: string[]
+  /** Answer phase: the ranking has landed, so losing cards step back. */
+  settled?: boolean
   /** Flip the newest card in (reveal phase only). */
   animateLast?: boolean
 }
@@ -25,11 +27,11 @@ interface Props {
 export const songKey = (year: number, i: number) => `${year}:${i}`
 
 export function Board(p: Props) {
-  const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, animateLast } = p
+  const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, animateLast, settled } = p
   const total = songs.reduce((a, s) => a + s.views, 0) || 1
   const mode = result ? 'answer' : onSelect ? 'pick' : 'reveal'
   return (
-    <ol className={'board ' + mode} aria-label={`Songs of ${year}`}>
+    <ol className={'board ' + mode + (settled ? ' settled' : '')} aria-label={`Songs of ${year}`}>
       {order.map((songIdx, slot) => {
         if (slot >= revealed) {
           return (
@@ -93,8 +95,9 @@ export function Board(p: Props) {
                   {s.title}
                 </span>
                 {result ? (
-                  <span className="views" title={`${formatViews(s.views)} views`}>
-                    {share(s.views / total)}
+                  <span className="views">
+                    <b>{share(s.views / total)}</b>
+                    <span className="raw">{formatViews(s.views)} views</span>
                   </span>
                 ) : (
                   s.isFilm && <span className="film">{s.film}</span>
@@ -112,9 +115,6 @@ export function Board(p: Props) {
               )}
               {result && (
                 <>
-                  <div className="bar">
-                    <i style={{ width: `${Math.max(1, (s.views / total) * 100)}%` }} />
-                  </div>
                   {pickers.length > 0 && (
                     <div className="pickers">
                       {pickers.map((n, k) => (
