@@ -40,3 +40,18 @@ export function saveNames(names: string[]) {
     /* ignore */
   }
 }
+
+const VOLUME = 'pickone:volume:v1'
+
+export function loadVolume(): number {
+  const v = Number(localStorage.getItem(VOLUME) ?? 80)
+  return Number.isFinite(v) ? Math.max(0, Math.min(100, v)) : 80
+}
+
+export function saveVolume(v: number) {
+  try {
+    localStorage.setItem(VOLUME, String(v))
+  } catch {
+    /* ignore */
+  }
+}

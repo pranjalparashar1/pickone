@@ -16,6 +16,8 @@ interface YTPlayer {
   loadVideoById(opts: { videoId: string; startSeconds?: number; endSeconds?: number }): void
   cueVideoById(opts: { videoId: string; startSeconds?: number; endSeconds?: number }): void
   playVideo(): void
+  seekTo(seconds: number, allowSeekAhead: boolean): void
+  setVolume(volume: number): void
   pauseVideo(): void
   stopVideo(): void
   getIframe(): HTMLIFrameElement
@@ -49,6 +51,9 @@ const LOAD_TIMEOUT_MS = 30000
 const UNAVAILABLE_PAUSE_MS = 1200
 const MIN_SIZE = 200
 const CUE_GRACE_MS = 900
+// Players kept alive: one on screen, one cueing the next clip, the rest holding
+// recently played clips paused so a replay is a seek, not a fresh load.
+const MAX_SLOTS = 5
 
 export type ClipStatus = 'idle' | 'loading' | 'playing' | 'paused' | 'unavailable'
 export interface ClipState {
@@ -83,6 +88,9 @@ interface Slot {
   wrap: HTMLDivElement
   /** key of the clip cued in this player and not yet played. */
   cued: string | null
+  /** key of a clip that already played here and sits paused, buffered, ready to replay. */
+  held: string | null
+  used: number
 }
 
 const YT_STATE = { ENDED: 0, PLAYING: 1, PAUSED: 2, BUFFERING: 3, CUED: 5 }
@@ -128,34 +136,56 @@ export class ClipPlayer {
     this.layer = layer
     this.anchorFor = anchorFor
     this.api = loadApi()
-    for (let i = 0; i < 2; i++) {
-      const wrap = document.createElement('div')
-      wrap.className = 'yt-slot'
-      const el = document.createElement('div')
-      wrap.appendChild(el)
-      layer.appendChild(wrap)
-      const slot: Slot = { player: null, ready: false, wrap, cued: null }
-      this.slots.push(slot)
-      void this.api.then((ok) => {
-        if (!ok) return
-        slot.player = new window.YT!.Player(el, {
-          width: '100%',
-          height: '100%',
-          playerVars: { controls: 0, disablekb: 1, playsinline: 1, rel: 0, modestbranding: 1, fs: 0, iv_load_policy: 3 },
-          events: {
-            onReady: () => {
-              slot.ready = true
-              this.flushPrepare()
-            },
-            onStateChange: (e) => this.onStateChange(slot, e.data),
-            onError: () => {
-              if (this.cur?.slot === slot) this.fail()
-              else slot.cued = null
-            },
+    this.addSlot()
+    this.addSlot()
+  }
+
+  private volume = 100
+
+  setVolume(v: number) {
+    this.volume = v
+    for (const s of this.slots) if (s.ready) s.player!.setVolume(v)
+  }
+
+  private addSlot(): Slot {
+    const wrap = document.createElement('div')
+    wrap.className = 'yt-slot'
+    const el = document.createElement('div')
+    wrap.appendChild(el)
+    this.layer.appendChild(wrap)
+    const slot: Slot = { player: null, ready: false, wrap, cued: null, held: null, used: 0 }
+    this.slots.push(slot)
+    void this.api.then((ok) => {
+      if (!ok) return
+      slot.player = new window.YT!.Player(el, {
+        width: '100%',
+        height: '100%',
+        playerVars: { controls: 0, disablekb: 1, playsinline: 1, rel: 0, modestbranding: 1, fs: 0, iv_load_policy: 3 },
+        events: {
+          onReady: () => {
+            slot.ready = true
+            slot.player!.setVolume(this.volume)
+            this.flushPrepare()
           },
-        })
+          onStateChange: (e) => this.onStateChange(slot, e.data),
+          onError: () => {
+            if (this.cur?.slot === slot) this.fail()
+            else slot.cued = slot.held = null
+          },
+        },
       })
-    }
+    })
+    return slot
+  }
+
+  /** A player for new work: an empty one, else a new one, else the least recently used. */
+  private pickSlot(exclude?: Slot): Slot {
+    const others = this.slots.filter((s) => s !== exclude && s !== this.cur?.slot)
+    const empty = others.find((s) => s.ready && !s.cued && !s.held)
+    if (empty) return empty
+    if (this.slots.length < MAX_SLOTS) return this.addSlot()
+    const pool = others.filter((s) => !s.cued).length ? others.filter((s) => !s.cued) : others
+    return pool.reduce((a, b) => (b.used < a.used ? b : a))
   }
 
   subscribe(fn: (s: ClipState) => void) {
@@ -233,10 +263,11 @@ export class ClipPlayer {
     // Already cued somewhere: don't cue it a second time into the player that
     // just stopped (v1.2 bug: that player's own PAUSED event then cancelled the
     // next clip's timers and the reveal stalled).
-    if (this.slots.some((s) => s.cued === clip.key)) return
-    const spare = this.slots.find((s) => s !== this.cur?.slot && s.ready)
-    if (!spare) return
+    if (this.slots.some((s) => s.cued === clip.key || s.held === clip.key)) return
+    const spare = this.pickSlot()
+    if (!spare.ready) return // flushes again once it is ready
     spare.cued = clip.key
+    spare.held = null
     try {
       spare.player!.cueVideoById({ videoId: clip.videoId, startSeconds: clip.start })
     } catch {
@@ -256,12 +287,12 @@ export class ClipPlayer {
     this.halt(false)
     const token = ++this.token
     const ms = (clip.seconds ?? CLIP_SECONDS) * 1000
-    // Prefer the player that already has this clip cued, else the one not just used.
+    // Prefer a player that holds this clip (replay) or has it cued, else a free one.
     const slot =
+      this.slots.find((s) => s.ready && s.held === clip.key) ??
       this.slots.find((s) => s.ready && s.cued === clip.key) ??
-      this.slots.find((s) => s !== prev && s.ready) ??
-      this.slots.find((s) => s.ready) ??
-      this.slots[0]
+      this.pickSlot(prev)
+    slot.used = performance.now()
     this.cur = { token, key: clip.key, slot, started: false, remaining: ms, since: 0, onEnd }
     if (!clip.videoId) return this.fail()
     this.set({ key: clip.key, status: 'loading' })
@@ -270,8 +301,11 @@ export class ClipPlayer {
     const go = () => {
       if (this.cur?.token !== token) return
       if (!slot.player || !slot.ready) return this.fail()
-      const load = () => slot.player!.loadVideoById({ videoId: clip.videoId!, startSeconds: clip.start, endSeconds: clip.start + ms / 1000 + 1 })
-      if (slot.cued === clip.key) {
+      // No endSeconds: the timer stops the clip, and a held video must stay replayable past it.
+      const load = () => slot.player!.loadVideoById({ videoId: clip.videoId!, startSeconds: clip.start })
+      const warm = slot.held === clip.key || slot.cued === clip.key
+      if (slot.held === clip.key) slot.player.seekTo(clip.start, true)
+      if (warm) {
         // Fast path: the clip is already cued. Browsers may refuse playVideo()
         // on a cued player without a tap inside it (v1.2 bug: the card showed
         // YouTube's big play button and the reveal stalled). If it hasn't
@@ -281,7 +315,7 @@ export class ClipPlayer {
           if (this.cur?.token === token && !this.cur.moving) load()
         })
       } else load()
-      slot.cued = null
+      slot.cued = slot.held = null
       this.later(LOAD_TIMEOUT_MS, () => {
         if (this.cur?.token === token && !this.cur.started) this.fail()
       })
@@ -368,6 +402,7 @@ export class ClipPlayer {
     }
     cancelAnimationFrame(this.raf)
     this.park(cur.slot)
+    cur.slot.held = null
     this.set({ key: cur.key, status: 'unavailable' })
     const token = cur.token
     this.later(UNAVAILABLE_PAUSE_MS, () => {
@@ -400,6 +435,9 @@ export class ClipPlayer {
         /* ignore */
       }
       this.park(cur.slot)
+      // Keep the video paused in this player so a replay only needs a seek.
+      if (cur.started) cur.slot.held = cur.key
+      cur.slot.used = performance.now()
     }
     if (this.state.status !== 'idle') this.set({ key: null, status: 'idle' })
     if (cueNext) this.flushPrepare()

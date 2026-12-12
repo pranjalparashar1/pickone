@@ -27,7 +27,7 @@ export function Answer({ game, songs, clip, unavailable, onToggle, onNext }: Pro
         unavailable={unavailable}
         onToggle={onToggle}
         result={result}
-        players={game.players}
+        players={game.players.length === 1 ? ['Picked'] : game.players}
       />
       <footer className="actions">
         <button className="btn primary big" onClick={onNext}>

@@ -6,7 +6,7 @@ import { Header } from './components/Header'
 import { Setup } from './components/Setup'
 import { dataVersion, isSample, preloadArt, songsFor, years as allYears } from './data'
 import { type Action, planYears, reduce, scores, shuffled } from './game'
-import { loadGame, saveGame, saveNames } from './storage'
+import { loadGame, loadVolume, saveGame, saveNames, saveVolume } from './storage'
 import type { GameState } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
 
@@ -20,6 +20,12 @@ export default function App() {
   // 3-2-1 veneer before each year; 0 = fading out. The board, art and first
   // clip warm up underneath it.
   const [count, setCount] = useState<number | null>(null)
+  const [volume, setVolumeState] = useState(loadVolume)
+  const setVolume = (v: number) => {
+    setVolumeState(v)
+    saveVolume(v)
+    playerRef.current?.setVolume(v)
+  }
   const [selected, setSelected] = useState<number | null>(null)
   const [unavailable, setUnavailable] = useState<Set<string>>(() => new Set())
 
@@ -30,6 +36,7 @@ export default function App() {
   useEffect(() => {
     if (!playerRef.current && layerRef.current) {
       playerRef.current = new ClipPlayer(layerRef.current, (key) => document.querySelector<HTMLElement>(`[data-art="${key}"]`))
+      playerRef.current.setVolume(loadVolume())
     }
     return playerRef.current?.subscribe(setClip)
   }, [])
@@ -201,6 +208,11 @@ export default function App() {
                   e.stopPropagation()
                   halt()
                   act({ type: 'startPredictions' })
+                  // One device, one group deciding together: no hand-off screen.
+                  if (game.players.length === 1) {
+                    setSelected(null)
+                    act({ type: 'showPicker' })
+                  }
                 }}
               >
                 Start picking
@@ -240,9 +252,11 @@ export default function App() {
       const name = game.players[game.picker]
       body = (
         <main className="round-main">
-          <p className="pick-prompt">
-            <b>{name}</b>, pick one
-          </p>
+          {game.players.length > 1 && (
+            <p className="pick-prompt">
+              <b>{name}</b>, pick one
+            </p>
+          )}
           <Board
             year={year}
             songs={songs}
@@ -307,7 +321,17 @@ export default function App() {
     game,
     <>
       {game.phase !== 'end' && game.phase !== 'handoff' && (
-        <Header year={year} round={game.round} totalRounds={game.years.length} players={game.players} scores={sc} onEnd={endGame} />
+        <Header
+          year={year}
+          round={game.round}
+          totalRounds={game.years.length}
+          players={game.players}
+          scores={sc}
+          played={game.results.length}
+          volume={volume}
+          onVolume={setVolume}
+          onEnd={endGame}
+        />
       )}
       {body}
     </>,

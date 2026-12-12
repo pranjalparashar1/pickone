@@ -83,6 +83,7 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
           </div>
         </div>
 
+        {names.length > 1 && (
         <div className="names">
           {names.map((n, i) => (
             <input
@@ -95,6 +96,7 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
             />
           ))}
         </div>
+        )}
 
         <label className="field">
           <span className="label">Start year</span>
