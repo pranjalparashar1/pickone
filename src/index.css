@@ -189,7 +189,7 @@ select { width: auto; min-width: 120px; font-family: var(--display); font-size: 
 @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
 
 /* answer: ranked */
-.board.answer .slot { animation: rise 0.45s both; }
+.board.answer .slot { animation: rise 0.45s var(--d, 0s) both; }
 .slot.win .art { box-shadow: 0 0 0 5px var(--gold), 0 8px 0 var(--pink), 0 0 50px rgba(246, 196, 69, 0.5); }
 .slot.win .plaster { background: var(--gold); border-color: var(--gold); }
 .slot.win .plaster .title, .slot.win .plaster .views { color: var(--card-ink); }
@@ -278,3 +278,36 @@ select { width: auto; min-width: 120px; font-family: var(--display); font-size: 
 }
 @keyframes tick { from { transform: scale(1.6); opacity: 0; } 30% { transform: none; opacity: 1; } to { transform: none; opacity: 1; } }
 @media (prefers-reduced-motion: reduce) { .countdown .cd-num { animation: none; } }
+
+/* ---------- v1.2.2: barely-there borders ---------- */
+.slot .art { box-shadow: 0 0 0 1px rgba(255, 243, 220, 0.09), 0 12px 26px rgba(0, 0, 0, 0.38); }
+.slot.live-loading .art, .slot.live-playing .art, .slot.live-paused .art { box-shadow: 0 0 0 1px rgba(246, 196, 69, 0.35), 0 0 36px rgba(246, 196, 69, 0.22); }
+.slot.selected .art { box-shadow: 0 0 0 2px rgba(246, 196, 69, 0.75), 0 0 30px rgba(246, 196, 69, 0.25); transform: translateY(-3px); }
+.slot.win .art { box-shadow: 0 0 0 1px rgba(246, 196, 69, 0.45), 0 0 46px rgba(246, 196, 69, 0.35); }
+.plaster { border-color: rgba(255, 243, 220, 0.07); }
+.slot.selected .plaster { border-color: rgba(246, 196, 69, 0.4); }
+.yt-slot.on { box-shadow: 0 0 0 1px rgba(246, 196, 69, 0.35), 0 0 36px rgba(246, 196, 69, 0.22); }
+.slot.empty .art { border: 1px dashed rgba(255, 243, 220, 0.1); }
+.slot.empty .plaster { border-color: rgba(255, 243, 220, 0.06); }
+
+/* answer: once the ranking lands, the losing cards step back */
+.board.answer .slot:not(.win) { animation: rise 0.45s var(--d, 0s) both, step-back 0.6s calc(var(--d, 0s) + 1.4s) ease-out forwards; }
+@keyframes step-back { to { opacity: 0.28; filter: grayscale(0.7); } }
+@keyframes step-back-picked { to { opacity: 0.55; filter: grayscale(0.4); } }
+.board.answer .slot.picked:not(.win) { animation-name: rise, step-back-picked; }
+.board.answer .slot:not(.win):hover, .board.answer .slot:not(.win).live-playing, .board.answer .slot:not(.win).live-loading { animation: none; opacity: 1; filter: none; }
+
+/* header: volume */
+.game-head { grid-template-columns: auto 1fr; }
+.head-right { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex-wrap: wrap; min-width: 0; }
+.vol { display: flex; align-items: center; gap: 4px; }
+.vol-btn { width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--ink); display: grid; place-items: center; cursor: pointer; opacity: 0.85; }
+.vol input[type='range'] {
+  -webkit-appearance: none; appearance: none; width: 84px; height: 4px; min-height: 0; padding: 0; border: 0; border-radius: 4px;
+  background: linear-gradient(90deg, var(--gold) var(--v), rgba(255, 243, 220, 0.18) var(--v)); cursor: pointer;
+}
+.vol input[type='range']::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%; background: var(--gold); border: 0; }
+.vol input[type='range']::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--gold); border: 0; }
+@media (max-width: 520px) { .vol input[type='range'] { width: 60px; } }
+
+.solo-score { font-size: clamp(5rem, 26vw, 10rem); }

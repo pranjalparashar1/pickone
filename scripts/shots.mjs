@@ -19,12 +19,15 @@ const STUB_YT = () => {
       el.replaceWith(box)
       const fire = (d, ms) => setTimeout(() => opts.events.onStateChange?.({ data: d }), ms)
       setTimeout(() => opts.events.onReady?.(), 30)
+      let played = false
       return {
-        loadVideoById: () => (fire(3, 100), fire(1, 400)),
+        loadVideoById: () => ((played = true), fire(3, 100), fire(1, 400)),
         cueVideoById: () => fire(5, 100),
-        // Like a browser refusing playVideo() on a cued player without a tap in it.
-        playVideo: () => {},
+        // Like a browser refusing playVideo() on a cued player that never played.
+        playVideo: () => played && fire(1, 50),
         pauseVideo: () => fire(2, 10),
+        seekTo: () => {},
+        setVolume: () => {},
         stopVideo: () => {},
       }
     },
@@ -43,6 +46,7 @@ async function run(name, viewport) {
     })
   }
   await page.goto(url)
+  if (process.env.SOLO) await page.getByRole('button', { name: 'Fewer players' }).click()
   await page.click('button[type=submit]')
   await page.waitForTimeout(1200)
   await page.screenshot({ path: `${out}/${name}-0-countdown.png` })

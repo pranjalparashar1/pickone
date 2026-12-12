@@ -26,7 +26,7 @@ export const songKey = (year: number, i: number) => `${year}:${i}`
 
 export function Board(p: Props) {
   const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, animateLast } = p
-  const top = Math.max(1, ...songs.map((s) => s.views))
+  const total = songs.reduce((a, s) => a + s.views, 0) || 1
   const mode = result ? 'answer' : onSelect ? 'pick' : 'reveal'
   return (
     <ol className={'board ' + mode} aria-label={`Songs of ${year}`}>
@@ -52,9 +52,10 @@ export function Board(p: Props) {
         if (animateLast && slot === revealed - 1) cls.push('flip')
         if (selected === songIdx) cls.push('selected')
         if (win) cls.push('win')
+        if (pickers.length) cls.push('picked')
         if (noClip) cls.push('no-clip')
         return (
-          <li key={result ? songIdx : slot} className={cls.join(' ')} style={result ? { animationDelay: `${(order.length - slot) * 60}ms` } : undefined}>
+          <li key={result ? songIdx : slot} className={cls.join(' ')} style={result ? ({ '--d': `${(order.length - slot) * 60}ms` } as React.CSSProperties) : undefined}>
             <button
               className="art"
               data-art={key}
@@ -92,7 +93,9 @@ export function Board(p: Props) {
                   {s.title}
                 </span>
                 {result ? (
-                  <span className="views">{formatViews(s.views)}</span>
+                  <span className="views" title={`${formatViews(s.views)} views`}>
+                    {share(s.views / total)}
+                  </span>
                 ) : (
                   s.isFilm && <span className="film">{s.film}</span>
                 )}
@@ -110,7 +113,7 @@ export function Board(p: Props) {
               {result && (
                 <>
                   <div className="bar">
-                    <i style={{ width: `${Math.max(2, (s.views / top) * 100)}%` }} />
+                    <i style={{ width: `${Math.max(1, (s.views / total) * 100)}%` }} />
                   </div>
                   {pickers.length > 0 && (
                     <div className="pickers">
@@ -129,6 +132,12 @@ export function Board(p: Props) {
       })}
     </ol>
   )
+}
+
+/** Share of the year's total views: 34%, 4.2%, 0.8%. */
+function share(f: number) {
+  const p = f * 100
+  return (p >= 10 ? Math.round(p) : p.toFixed(1).replace(/\.0$/, '')) + '%'
 }
 
 function Eq() {
