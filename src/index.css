@@ -122,6 +122,9 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .slot .art:hover .art-btn { transform: scale(1.06); background: rgba(17, 19, 20, 0.9); }
 .slot .art:active { transform: scale(0.98); }
 .live-loading .art-btn, .live-playing .art-btn { background: var(--accent); color: var(--accent-ink); }
+/* while the player sits on a card, the art under it goes black, so no poster edge peeks out around the player */
+.slot.live-loading .art, .slot.live-playing .art, .slot.live-paused .art { background: #000; }
+.slot.live-loading .art img, .slot.live-playing .art img, .slot.live-paused .art img { visibility: hidden; }
 .no-clip .art { cursor: default; }
 .no-clip .art-btn { opacity: 0.35; }
 .rank {
@@ -151,8 +154,9 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .plaster .pick:active { transform: scale(0.96); }
 .slot.selected .pick { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .slot.selected .art { transform: translateY(-2px); }
-.slot.empty .art { box-shadow: none; border: 1px dashed var(--line2); background: transparent; cursor: default; }
-.slot.empty .plaster { border: 1px dashed var(--line); background: none; }
+/* not revealed yet: a faint flat fill, no outline */
+.slot.empty .art { box-shadow: none; background: var(--surface); cursor: default; }
+.slot.empty .plaster { background: var(--surface); opacity: 0.6; }
 
 .slot.flip .art { animation: flip 0.5s cubic-bezier(0.2, 0.8, 0.3, 1) both; }
 .slot.flip .plaster { animation: rise 0.4s 0.12s both; }
