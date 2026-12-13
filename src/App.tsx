@@ -218,7 +218,7 @@ export default function App() {
                 Start picking
               </button>
             ) : (
-              <button className="btn ghost" onClick={(e) => (e.stopPropagation(), halt(), revealNext())}>
+              <button className="btn skip" onClick={(e) => (e.stopPropagation(), halt(), revealNext())}>
                 Next
               </button>
             )}
