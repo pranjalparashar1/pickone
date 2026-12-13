@@ -32,6 +32,8 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
   const [cats, setCats] = useState<number[]>(() => fillCats(names.length, init.avatars))
   const [choosing, setChoosing] = useState<number | null>(null)
   const [startYear, setStartYear] = useState(years[0] ?? 1980)
+  // The year grid only opens when asked for; otherwise the start screen stays as compact as before.
+  const [yearsOpen, setYearsOpen] = useState(false)
   const solo = names.length === 1
 
   const setCount = (c: number) => {
@@ -156,28 +158,44 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
           </ul>
         )}
 
-        <div className="field years-field">
+        <div className="field">
           <span className="label">Start year</span>
-          <div className="year-grid" role="radiogroup" aria-label="Start year">
-            {years.map((y, i) => (
-              <button
-                type="button"
-                key={y}
-                role="radio"
-                aria-checked={y === startYear}
-                className={'year-chip' + (y === startYear ? ' on' : '')}
-                // first year sits in its own column so every row starts on a round year
-                style={i === 0 ? ({ '--c5': (y % 5) + 1, '--c10': (y % 10) + 1 } as React.CSSProperties) : undefined}
-                onClick={() => setStartYear(y)}
-              >
-                {y}
-              </button>
-            ))}
-          </div>
+          <button
+            type="button"
+            className={'year-pick' + (yearsOpen ? ' open' : '')}
+            aria-expanded={yearsOpen}
+            aria-controls="year-grid"
+            aria-label={`Start year ${startYear}`}
+            onClick={() => setYearsOpen(!yearsOpen)}
+          >
+            {startYear}
+            <Icon name="chevron" size={18} />
+          </button>
+          {yearsOpen && (
+            <div id="year-grid" className="year-grid" role="radiogroup" aria-label="Start year">
+              {years.map((y, i) => (
+                <button
+                  type="button"
+                  key={y}
+                  role="radio"
+                  aria-checked={y === startYear}
+                  className={'year-chip' + (y === startYear ? ' on' : '')}
+                  // first year sits in its own column so every row starts on a round year
+                  style={i === 0 ? ({ '--c5': (y % 5) + 1 } as React.CSSProperties) : undefined}
+                  onClick={() => {
+                    setStartYear(y)
+                    setYearsOpen(false)
+                  }}
+                >
+                  {y}
+                </button>
+              ))}
+            </div>
+          )}
         </div>
 
         <button type="submit" className="btn primary big">
-          Start {startYear}
+          Start
         </button>
       </form>
     </main>
