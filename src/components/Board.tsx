@@ -52,8 +52,8 @@ export function Board(p: Props) {
         const art = artFor(s)
         const win = result?.winners.includes(songIdx)
         const pickers = result && players ? players.flatMap((_, i) => (result.picks[i] === songIdx ? [i] : [])) : []
-        // A losing pick keeps its fade but gets a ring in each picker's cat colour, so it is easy to find.
-        const rings = !win && pickers.length ? pickers.map((i, k) => `0 0 0 ${3 + k * 4}px ${avatars ? catColor(avatars[i]) : 'var(--sienna)'}`) : null
+        // A losing pick keeps its fade but gets a ring (1.5px, +2px per extra picker) in each picker's cat colour.
+        const rings = !win && pickers.length ? pickers.map((i, k) => `0 0 0 ${1.5 + k * 2}px ${avatars ? catColor(avatars[i]) : 'var(--sienna)'}`) : null
         const style: Record<string, string> = {}
         if (result) style['--d'] = `${(order.length - slot) * 60}ms`
         if (rings) style['--ring'] = rings.join(', ')
