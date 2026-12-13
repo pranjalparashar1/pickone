@@ -14,6 +14,7 @@ import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
 const IDLE: ClipState = { key: null, status: 'idle' }
 /** The winning song plays by itself for this long when the answer comes up. */
 const WINNER_SECONDS = 15
+const topSong = (songs: { views: number }[]) => songs.reduce((best, s, i) => (s.views > songs[best].views ? i : best), 0)
 
 export default function App() {
   const [saved, setSaved] = useState(() => loadGame(dataVersion))
@@ -95,6 +96,9 @@ export default function App() {
     const y = game.years[game.round]
     if (game.phase === 'reveal' && game.revealed < game.order.length) {
       p.prepare(clipOf(y, game.order[game.revealed]))
+    } else if (game.phase === 'pick') {
+      // The answer opens on the winner: cue it now, like the reveal's next clip (cue only, nothing plays).
+      p.prepare(clipOf(y, topSong(songsFor(y))))
     } else if (game.phase === 'answer' && game.years[game.round + 1] != null) {
       const ny = game.years[game.round + 1]
       p.prepare(clipOf(ny, nextOrder(game)[0]))
@@ -269,8 +273,7 @@ export default function App() {
                 // Last pick: the answer comes up and its winner plays by itself (inside this tap, so autoplay is allowed).
                 const g = ref.current
                 if (g?.phase === 'answer') {
-                  const top = songs.reduce((best, s, i) => (s.views > songs[best].views ? i : best), 0)
-                  playSong(year, top, undefined, WINNER_SECONDS, true)
+                  playSong(year, topSong(songs), undefined, WINNER_SECONDS, true)
                 }
               }}
             >
