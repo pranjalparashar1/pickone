@@ -34,6 +34,7 @@ export function Answer({ game, songs, clip, unavailable, onToggle, onNext }: Pro
         onToggle={onToggle}
         result={result}
         players={game.players.length === 1 ? ['Picked'] : game.players}
+        avatars={game.players.length > 1 ? (game.avatars ?? game.players.map((_, i) => i)) : undefined}
         settled={settled}
       />
       <footer className="actions">

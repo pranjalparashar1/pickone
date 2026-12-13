@@ -45,6 +45,8 @@ declare global {
 }
 
 export const CLIP_SECONDS = 7
+/** Clips that play by themselves (reveal chain, the answer's winner) fade out over their last half second. */
+export const FADE_MS = 500
 // Long enough to sit through a YouTube pre-roll ad, which plays on the card
 // before the clip. A shorter wait marked ad-led clips as unavailable.
 const LOAD_TIMEOUT_MS = 30000
@@ -59,6 +61,8 @@ export type ClipStatus = 'idle' | 'loading' | 'playing' | 'paused' | 'unavailabl
 export interface ClipState {
   key: string | null
   status: ClipStatus
+  /** In its closing fade: the player and its sound are going away. */
+  fading?: boolean
 }
 
 /** One clip request: which card it belongs to and what to play. */
@@ -67,6 +71,8 @@ export interface Clip {
   videoId: string | null
   start: number
   seconds?: number
+  /** Fade sound and picture out over the last FADE_MS (no fade-in). */
+  fade?: boolean
 }
 
 interface Current {
@@ -79,6 +85,8 @@ interface Current {
   /** ms of the clip still to play; the timer only runs while YouTube says PLAYING. */
   remaining: number
   since: number
+  fade: boolean
+  fading?: boolean
   onEnd?: () => void
 }
 
@@ -144,7 +152,8 @@ export class ClipPlayer {
 
   setVolume(v: number) {
     this.volume = v
-    for (const s of this.slots) if (s.ready) s.player!.setVolume(v)
+    // A clip in its closing fade keeps ramping down from where it is.
+    for (const s of this.slots) if (s.ready && !(this.cur?.fading && this.cur.slot === s)) s.player!.setVolume(v)
   }
 
   private addSlot(): Slot {
@@ -239,7 +248,8 @@ export class ClipPlayer {
   }
 
   private park(slot: Slot) {
-    slot.wrap.classList.remove('on')
+    slot.wrap.classList.remove('on', 'fading')
+    slot.wrap.style.transitionDuration = ''
     slot.wrap.style.transform = ''
   }
 
@@ -293,7 +303,7 @@ export class ClipPlayer {
       this.slots.find((s) => s.ready && s.cued === clip.key) ??
       this.pickSlot(prev)
     slot.used = performance.now()
-    this.cur = { token, key: clip.key, slot, started: false, remaining: ms, since: 0, onEnd }
+    this.cur = { token, key: clip.key, slot, started: false, remaining: ms, since: 0, fade: !!clip.fade, onEnd }
     if (!clip.videoId) return this.fail()
     this.set({ key: clip.key, status: 'loading' })
     cancelAnimationFrame(this.raf)
@@ -351,6 +361,43 @@ export class ClipPlayer {
     cur.slot.player?.playVideo()
   }
 
+  /**
+   * Closing fade: picture and sound go from full to nothing over what is left
+   * of the clip (FADE_MS, or less after a late resume). Nothing fades in.
+   */
+  private startFade(cur: Current) {
+    const ms = Math.max(50, Math.min(FADE_MS, cur.remaining - (performance.now() - cur.since)))
+    const t0 = performance.now()
+    cur.fading = true
+    cur.slot.wrap.style.transitionDuration = ms + 'ms'
+    cur.slot.wrap.classList.add('fading')
+    this.set({ key: cur.key, status: 'playing', fading: true })
+    const step = () => {
+      if (this.cur !== cur || !cur.fading) return
+      const f = Math.max(0, 1 - (performance.now() - t0) / ms)
+      try {
+        cur.slot.player?.setVolume(Math.round(this.volume * f))
+      } catch {
+        /* ignore */
+      }
+      if (f > 0) this.later(40, step)
+    }
+    step()
+  }
+
+  /** Undo a closing fade (pause, stop or end): full picture, normal volume for the next use. */
+  private unfade(cur: Current) {
+    if (!cur.fading) return
+    cur.fading = false
+    cur.slot.wrap.classList.remove('fading')
+    cur.slot.wrap.style.transitionDuration = ''
+    try {
+      cur.slot.player?.setVolume(this.volume)
+    } catch {
+      /* ignore */
+    }
+  }
+
   private onPaused(cur: Current) {
     // A PAUSED before the clip has started is the tail of the previous clip on
     // this player, not the user: keep the load timers.
@@ -358,6 +405,7 @@ export class ClipPlayer {
     if (cur.since) cur.remaining -= performance.now() - cur.since
     cur.since = 0
     this.clearTimers()
+    this.unfade(cur)
     if (cur.started) this.set({ key: cur.key, status: 'paused' })
   }
 
@@ -379,12 +427,19 @@ export class ClipPlayer {
       this.later(Math.max(0, cur.remaining), () => {
         if (this.cur?.token === token) this.finish()
       })
+      if (cur.fade) {
+        this.later(Math.max(0, cur.remaining - FADE_MS), () => {
+          if (this.cur?.token === token) this.startFade(cur)
+        })
+      }
     } else if (s === YT_STATE.PAUSED || (s === YT_STATE.BUFFERING && cur.started)) {
       if (s === YT_STATE.PAUSED) this.onPaused(cur)
       else if (cur.since) {
         cur.remaining -= performance.now() - cur.since
         cur.since = 0
         this.clearTimers()
+        this.unfade(cur)
+        this.set({ key: cur.key, status: 'playing' })
       }
     } else if (s === YT_STATE.ENDED && cur.started) {
       this.finish()
@@ -395,6 +450,7 @@ export class ClipPlayer {
     const cur = this.cur
     if (!cur) return
     this.clearTimers()
+    this.unfade(cur)
     try {
       cur.slot.player?.stopVideo()
     } catch {
@@ -434,6 +490,7 @@ export class ClipPlayer {
       } catch {
         /* ignore */
       }
+      this.unfade(cur)
       this.park(cur.slot)
       // Keep the video paused in this player so a replay only needs a seek.
       if (cur.started) cur.slot.held = cur.key

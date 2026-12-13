@@ -1,16 +1,19 @@
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { Answer } from './components/Answer'
 import { Board, songKey } from './components/Board'
+import { Cat, catColor } from './components/Cat'
 import { EndScreen } from './components/EndScreen'
 import { Header } from './components/Header'
 import { Setup } from './components/Setup'
 import { dataVersion, isSample, preloadArt, songsFor, years as allYears } from './data'
 import { type Action, planYears, reduce, scores, shuffled } from './game'
-import { loadGame, loadVolume, saveGame, saveNames, saveVolume } from './storage'
+import { loadGame, loadVolume, saveGame, saveVolume } from './storage'
 import type { GameState } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
 
 const IDLE: ClipState = { key: null, status: 'idle' }
+/** The winning song plays by itself for this long when the answer comes up. */
+const WINNER_SECONDS = 15
 
 export default function App() {
   const [saved, setSaved] = useState(() => loadGame(dataVersion))
@@ -54,13 +57,14 @@ export default function App() {
     saveGame(next)
   }, [])
 
-  const clipOf = (year: number, idx: number, seconds = CLIP_SECONDS): Clip => {
+  const clipOf = (year: number, idx: number, seconds = CLIP_SECONDS, fade = false): Clip => {
     const s = songsFor(year)[idx]
-    return { key: songKey(year, idx), videoId: s.videoId, start: s.clipStart, seconds }
+    return { key: songKey(year, idx), videoId: s.videoId, start: s.clipStart, seconds, fade }
   }
 
-  const playSong = useCallback((year: number, idx: number, onEnd?: () => void, seconds = CLIP_SECONDS) => {
-    playerRef.current?.play(clipOf(year, idx, seconds), onEnd)
+  // Clips that carry on by themselves (onEnd set, or `fade`) fade out at the end.
+  const playSong = useCallback((year: number, idx: number, onEnd?: () => void, seconds = CLIP_SECONDS, fade = !!onEnd) => {
+    playerRef.current?.play(clipOf(year, idx, seconds, fade), onEnd)
   }, [])
 
   /** Tap on a card: pause or resume its clip if it is the one on, else play it. */
@@ -140,10 +144,9 @@ export default function App() {
     return shuffled(songsFor(year).length)
   }
 
-  const start = (players: string[], startYear: number, count: number | null) => {
-    saveNames(players)
-    const ys = planYears(allYears, startYear, count)
-    act({ type: 'start', players, years: ys, order: newOrder(ys[0]), dataVersion })
+  const start = (players: string[], avatars: number[] | null, startYear: number) => {
+    const ys = planYears(allYears, startYear)
+    act({ type: 'start', players, ...(avatars ? { avatars } : {}), years: ys, order: newOrder(ys[0]), dataVersion })
     setSaved(null)
     setUnavailable(new Set())
     setCount(3)
@@ -175,6 +178,16 @@ export default function App() {
   const year = game.years[game.round]
   const songs = songsFor(year)
   const sc = scores(game)
+  // Home keeps the game: setup offers to resume it.
+  const goHome = () => {
+    halt()
+    setCount(null)
+    setNeedsTap(false)
+    const g = ref.current
+    ref.current = null
+    setGame(null)
+    setSaved(g && g.phase !== 'end' ? g : null)
+  }
   const endGame = () => {
     halt()
     act({ type: 'end' })
@@ -207,12 +220,8 @@ export default function App() {
                 onClick={(e) => {
                   e.stopPropagation()
                   halt()
+                  setSelected(null)
                   act({ type: 'startPredictions' })
-                  // One device, one group deciding together: no hand-off screen.
-                  if (game.players.length === 1) {
-                    setSelected(null)
-                    act({ type: 'showPicker' })
-                  }
                 }}
               >
                 Start picking
@@ -227,36 +236,11 @@ export default function App() {
       )
       break
     }
-    case 'handoff': {
-      const name = game.players[game.picker]
-      body = (
-        <main className="handoff">
-          <h1 className="logo">
-            Pass to <span>{name}</span>
-          </h1>
-          <p className="tagline">Pick the {year} song with the most YouTube views.</p>
-          <button
-            className="btn primary big"
-            onClick={() => {
-              setSelected(null)
-              act({ type: 'showPicker' })
-            }}
-          >
-            I'm {name}
-          </button>
-        </main>
-      )
-      break
-    }
     case 'pick': {
       const name = game.players[game.picker]
+      const cat = game.players.length > 1 ? (game.avatars?.[game.picker] ?? game.picker) : null
       body = (
         <main className="round-main">
-          {game.players.length > 1 && (
-            <p className="pick-prompt">
-              <b>{name}</b>, pick one
-            </p>
-          )}
           <Board
             year={year}
             songs={songs}
@@ -269,17 +253,35 @@ export default function App() {
             onToggle={(i) => toggle(year, i)}
           />
           <footer className="actions">
+            {/* Whose turn it is lives on the lock button: their cat + "now picking", then "Lock in" once they pick.
+                It re-mounts per player so the turn change pops. */}
             <button
-              className="btn primary big"
+              key={game.picker}
+              className={'btn primary big lock' + (cat != null ? ' turn' : '') + (selected == null ? ' waiting' : '')}
+              style={cat != null ? ({ '--cat': catColor(cat) } as React.CSSProperties) : undefined}
               disabled={selected == null}
+              aria-label={cat != null ? (selected == null ? `${name} now picking` : `Lock in for ${name}`) : 'Lock in'}
               onClick={() => {
                 if (selected == null) return
                 halt()
                 act({ type: 'lock', song: selected, views: songs.map((s) => s.views) })
                 setSelected(null)
+                // Last pick: the answer comes up and its winner plays by itself (inside this tap, so autoplay is allowed).
+                const g = ref.current
+                if (g?.phase === 'answer') {
+                  const top = songs.reduce((best, s, i) => (s.views > songs[best].views ? i : best), 0)
+                  playSong(year, top, undefined, WINNER_SECONDS, true)
+                }
               }}
             >
-              Lock in
+              {cat != null && <Cat cat={cat} size={34} />}
+              {cat != null && selected == null ? (
+                <span className="lock-txt">
+                  <b>{name}</b> now picking
+                </span>
+              ) : (
+                <span className="lock-txt">Lock in</span>
+              )}
             </button>
           </footer>
         </main>
@@ -307,7 +309,7 @@ export default function App() {
       body = (
         <EndScreen
           game={game}
-          onAgain={() => start(game.players, game.years[0], game.years.length)}
+          onAgain={() => start(game.players, game.avatars ?? null, game.years[0])}
           onSetup={() => {
             ref.current = null
             setGame(null)
@@ -320,12 +322,15 @@ export default function App() {
   return shell(
     game,
     <>
-      {game.phase !== 'end' && game.phase !== 'handoff' && (
+      {game.phase !== 'end' && (
         <Header
           year={year}
           round={game.round}
           totalRounds={game.years.length}
           players={game.players}
+          avatars={game.players.length > 1 ? (game.avatars ?? game.players.map((_, i) => i)) : undefined}
+          picker={game.phase === 'pick' ? game.picker : null}
+          onHome={goHome}
           scores={sc}
           played={game.results.length}
           volume={volume}

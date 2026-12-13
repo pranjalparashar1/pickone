@@ -1,37 +1,57 @@
 import { useState } from 'react'
 import { years } from '../data'
-import { loadNames } from '../storage'
+import { loadPlayers, savePlayers } from '../storage'
+import { CATS, Cat, catColor } from './Cat'
 import type { GameState } from '../types'
 import { Icon } from './Icon'
 
 export const MAX_PLAYERS = 8
-const LENGTHS: { label: string; count: number | null; tip: string }[] = [
-  { label: 'All', count: null, tip: 'Every year from the start year. End any time.' },
-  { label: '10', count: 10, tip: '10 years' },
-  { label: '5', count: 5, tip: '5 years' },
-]
 
 interface Props {
   saved: GameState | null
   onResume: () => void
   onDiscard: () => void
-  onStart: (players: string[], startYear: number, count: number | null) => void
+  onStart: (players: string[], avatars: number[] | null, startYear: number) => void
+}
+
+/** Default cats: each player gets the first cat nobody else has (repeats only past four players). */
+function fillCats(n: number, prev: number[]): number[] {
+  const out: number[] = []
+  for (let i = 0; i < n; i++) {
+    const p = prev[i]
+    if (p != null && p >= 0 && p < CATS.length && (!out.includes(p) || out.length >= CATS.length)) out.push(p)
+    else out.push([...CATS.keys()].find((c) => !out.includes(c)) ?? i % CATS.length)
+  }
+  return out
 }
 
 export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
-  const [names, setNames] = useState<string[]>(() => {
-    const n = loadNames()
-    return n.length ? n : ['Player 1', 'Player 2']
-  })
+  const [init] = useState(loadPlayers)
+  // Names start blank (placeholders say Player 1, 2, ...): no name carries over from an earlier game.
+  const [names, setNames] = useState<string[]>(() => Array(Math.max(1, Math.min(MAX_PLAYERS, init.count))).fill(''))
+  const [cats, setCats] = useState<number[]>(() => fillCats(names.length, init.avatars))
+  const [choosing, setChoosing] = useState<number | null>(null)
   const [startYear, setStartYear] = useState(years[0] ?? 1980)
-  const [lengthIdx, setLengthIdx] = useState(0)
+  const solo = names.length === 1
 
   const setCount = (c: number) => {
     const n = Math.max(1, Math.min(MAX_PLAYERS, c))
-    setNames((prev) => Array.from({ length: n }, (_, i) => prev[i] ?? `Player ${i + 1}`))
+    setNames((prev) => Array.from({ length: n }, (_, i) => prev[i] ?? ''))
+    setCats((prev) => fillCats(n, prev.slice(0, n)))
+    setChoosing(null)
   }
 
-  const count = LENGTHS[lengthIdx].count
+  /** Give player i a cat; whoever had it takes player i's old cat. */
+  const chooseCat = (i: number, cat: number) => {
+    setCats((prev) => {
+      const next = [...prev]
+      const other = prev.findIndex((c, j) => j !== i && c === cat)
+      if (other >= 0) next[other] = prev[i]
+      next[i] = cat
+      return next
+    })
+    setChoosing(null)
+  }
 
   if (years.length === 0) {
     return (
@@ -63,10 +83,11 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
         className="card-panel setup-form"
         onSubmit={(e) => {
           e.preventDefault()
+          savePlayers(names.length, cats)
           onStart(
             names.map((n, i) => n.trim() || `Player ${i + 1}`),
+            solo ? null : cats,
             startYear,
-            count,
           )
         }}
       >
@@ -83,56 +104,82 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
           </div>
         </div>
 
-        {names.length > 1 && (
-        <div className="names">
-          {names.map((n, i) => (
-            <input
-              key={i}
-              aria-label={`Name of player ${i + 1}`}
-              value={n}
-              maxLength={16}
-              onFocus={(e) => e.target.select()}
-              onChange={(e) => setNames((prev) => prev.map((p, j) => (j === i ? e.target.value : p)))}
-            />
-          ))}
-        </div>
+        {!solo && (
+          <ul className="players">
+            {names.map((n, i) => (
+              <li key={i} className={choosing === i ? 'choosing' : undefined}>
+                <div className="player-row">
+                  <button
+                    type="button"
+                    className="cat-btn"
+                    style={{ '--cat': catColor(cats[i]) } as React.CSSProperties}
+                    aria-label={`Choose a cat for player ${i + 1}`}
+                    aria-expanded={choosing === i}
+                    title="Choose a cat"
+                    onClick={() => setChoosing(choosing === i ? null : i)}
+                  >
+                    <Cat cat={cats[i]} size={40} />
+                  </button>
+                  <input
+                    aria-label={`Name of player ${i + 1}`}
+                    placeholder={`Player ${i + 1}`}
+                    value={n}
+                    maxLength={16}
+                    onFocus={() => setChoosing(null)}
+                    onChange={(e) => setNames((prev) => prev.map((p, j) => (j === i ? e.target.value : p)))}
+                  />
+                </div>
+                {choosing === i && (
+                  <div className="cat-choices" role="radiogroup" aria-label={`Cat for player ${i + 1}`}>
+                    {CATS.map((c, k) => {
+                      const owner = cats.findIndex((x, j) => j !== i && x === k)
+                      return (
+                        <button
+                          type="button"
+                          key={c.name}
+                          role="radio"
+                          aria-checked={cats[i] === k}
+                          aria-label={c.name}
+                          title={owner >= 0 ? `Swap with ${names[owner].trim() || `Player ${owner + 1}`}` : c.name}
+                          className={'cat-choice' + (cats[i] === k ? ' on' : '') + (owner >= 0 ? ' taken' : '')}
+                          style={{ '--cat': c.color } as React.CSSProperties}
+                          onClick={() => chooseCat(i, k)}
+                        >
+                          <Cat cat={k} size={48} />
+                        </button>
+                      )
+                    })}
+                  </div>
+                )}
+              </li>
+            ))}
+          </ul>
         )}
 
-        <label className="field">
+        <div className="field years-field">
           <span className="label">Start year</span>
-          <select value={startYear} onChange={(e) => setStartYear(Number(e.target.value))}>
-            {years.map((y) => (
-              <option key={y} value={y}>
-                {y}
-              </option>
-            ))}
-          </select>
-        </label>
-
-        <div className="field">
-          <span className="label">Years</span>
-          <div className="chips" role="radiogroup" aria-label="Number of years">
-            {LENGTHS.map((l, i) => (
+          <div className="year-grid" role="radiogroup" aria-label="Start year">
+            {years.map((y, i) => (
               <button
                 type="button"
-                key={l.label}
+                key={y}
                 role="radio"
-                aria-checked={i === lengthIdx}
-                className={'chip' + (i === lengthIdx ? ' on' : '')}
-                title={l.tip}
-                onClick={() => setLengthIdx(i)}
+                aria-checked={y === startYear}
+                className={'year-chip' + (y === startYear ? ' on' : '')}
+                // first year sits in its own column so every row starts on a round year
+                style={i === 0 ? ({ '--c5': (y % 5) + 1, '--c10': (y % 10) + 1 } as React.CSSProperties) : undefined}
+                onClick={() => setStartYear(y)}
               >
-                {l.label}
+                {y}
               </button>
             ))}
           </div>
         </div>
 
         <button type="submit" className="btn primary big">
-          Start
+          Start {startYear}
         </button>
       </form>
-
     </main>
   )
 }

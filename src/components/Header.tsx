@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Cat, catColor } from './Cat'
 import { Icon } from './Icon'
 
 interface Props {
@@ -6,20 +7,27 @@ interface Props {
   round: number
   totalRounds: number
   players: string[]
+  avatars?: number[]
+  /** Player whose turn it is to pick, if any. */
+  picker?: number | null
   scores: number[]
   /** Rounds scored so far (solo shows correct/rounds). */
   played: number
   volume: number
   onVolume: (v: number) => void
   onEnd: () => void
+  onHome: () => void
 }
 
-export function Header({ year, round, totalRounds, players, scores, played, volume, onVolume, onEnd }: Props) {
+export function Header({ year, round, totalRounds, players, avatars, picker, scores, played, volume, onVolume, onEnd, onHome }: Props) {
   const [confirm, setConfirm] = useState(false)
   const [lastOn, setLastOn] = useState(volume || 80)
   const solo = players.length === 1
   return (
     <header className="game-head">
+      <button className="home-btn" aria-label="Home" title="Home" onClick={onHome}>
+        <Icon name="home" size={22} />
+      </button>
       <span className="year" aria-label={`Year ${year}, round ${round + 1} of ${totalRounds}`} title={`Round ${round + 1} of ${totalRounds}`}>
         {year}
       </span>
@@ -33,13 +41,20 @@ export function Header({ year, round, totalRounds, players, scores, played, volu
             </li>
           ) : (
             players.map((p, i) => (
-              <li key={i} title={p}>
+              <li
+                key={i}
+                title={p}
+                className={picker === i ? 'turn' : undefined}
+                style={avatars ? ({ '--cat': catColor(avatars[i]) } as React.CSSProperties) : undefined}
+              >
+                {avatars && <Cat cat={avatars[i]} size={22} />}
                 <span className="pn">{p}</span>
                 <b>{scores[i]}</b>
               </li>
             ))
           )}
         </ul>
+        <div className="head-ctl">
         <div className="vol">
           <button
             className="vol-btn"
@@ -69,6 +84,7 @@ export function Header({ year, round, totalRounds, players, scores, played, volu
         >
           {confirm ? 'Yes, end' : 'End'}
         </button>
+        </div>
       </div>
     </header>
   )
