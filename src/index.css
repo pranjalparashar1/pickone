@@ -44,6 +44,10 @@ button, input, select { font: inherit; color: inherit; }
 .btn:disabled { opacity: 0.4; cursor: default; }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .btn.ghost { background: transparent; }
+/* reveal-phase Next: Raw Sienna fill, warms to Peach Red and grows slightly on hover */
+.btn.skip { border: 0; background: var(--sienna); color: var(--bg); transition: transform 0.15s ease, background 0.15s; }
+.btn.skip:hover { background: var(--peach); transform: scale(1.03); }
+.btn.skip:active { transform: scale(0.98); }
 .btn.danger { background: var(--danger); border-color: var(--danger); color: #fff; }
 .btn.big { min-height: 52px; font-size: 1rem; width: 100%; max-width: 420px; }
 .btn.round { width: 40px; height: 40px; min-height: 0; padding: 0; flex: none; border-radius: 50%; }
