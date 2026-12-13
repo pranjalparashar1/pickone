@@ -28,17 +28,15 @@ export function shuffled(n: number, rand: () => number = Math.random): number[] 
   return a
 }
 
-/** Years to play from a start year: `count` rounds, or all remaining when null. */
-export function planYears(available: number[], start: number, count: number | null): number[] {
-  const from = available.filter((y) => y >= start)
-  return count == null ? from : from.slice(0, count)
+/** Years to play from a start year: every year from there to the last. */
+export function planYears(available: number[], start: number): number[] {
+  return available.filter((y) => y >= start)
 }
 
 export type Action =
-  | { type: 'start'; players: string[]; years: number[]; order: number[]; dataVersion: string }
+  | { type: 'start'; players: string[]; avatars?: number[]; years: number[]; order: number[]; dataVersion: string }
   | { type: 'reveal' }
   | { type: 'startPredictions' }
-  | { type: 'showPicker' }
   | { type: 'lock'; song: number; views: number[] }
   | { type: 'nextYear'; order: number[] }
   | { type: 'end' }
@@ -49,6 +47,7 @@ export function reduce(state: GameState | null, action: Action): GameState | nul
       version: 1,
       dataVersion: action.dataVersion,
       players: action.players,
+      ...(action.avatars ? { avatars: action.avatars } : {}),
       years: action.years,
       round: 0,
       phase: 'reveal',
@@ -66,15 +65,13 @@ export function reduce(state: GameState | null, action: Action): GameState | nul
       return { ...state, revealed: state.revealed + 1 }
     case 'startPredictions':
       if (state.phase !== 'reveal') return state
-      return { ...state, revealed: state.order.length, phase: 'handoff', picker: 0, currentPicks: [] }
-    case 'showPicker':
-      if (state.phase !== 'handoff') return state
-      return { ...state, phase: 'pick' }
+      // Straight to the first player's pick: the board says whose turn it is.
+      return { ...state, revealed: state.order.length, phase: 'pick', picker: 0, currentPicks: [] }
     case 'lock': {
       if (state.phase !== 'pick') return state
       const currentPicks = [...state.currentPicks, action.song]
       if (currentPicks.length < state.players.length) {
-        return { ...state, currentPicks, picker: state.picker + 1, phase: 'handoff' }
+        return { ...state, currentPicks, picker: state.picker + 1 }
       }
       const result: RoundResult = {
         year: state.years[state.round],

@@ -18,6 +18,7 @@ export interface Song {
   sample?: boolean
 }
 
+/** 'handoff' only appears in games saved before v1.5; loading turns it into 'pick'. */
 export type Phase = 'reveal' | 'handoff' | 'pick' | 'answer' | 'end'
 
 export interface RoundResult {
@@ -32,6 +33,8 @@ export interface GameState {
   version: 1
   dataVersion: string
   players: string[]
+  /** Cat avatar (index into CATS) per player; absent in solo games and pre-v1.5 saves. */
+  avatars?: number[]
   /** Years planned for this game, in play order. */
   years: number[]
   round: number

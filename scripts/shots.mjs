@@ -45,11 +45,22 @@ async function run(name, viewport) {
       r.fulfill({ contentType: 'image/svg+xml', body: `<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300"><rect width="400" height="300" fill="hsl(${h},45%,40%)"/></svg>` })
     })
   }
+  // A name left over from an earlier game, as on the person's own device.
+  await page.addInitScript(() => localStorage.getItem('save-one-hindi:names:v1') || localStorage.setItem('save-one-hindi:names:v1', '["pranjal"]'))
   await page.goto(url)
-  if (process.env.SOLO) await page.getByRole('button', { name: 'Fewer players' }).click()
+  if (process.env.SOLO) while ((await page.locator('.stepper output').textContent()) !== '1') await page.getByRole('button', { name: 'Fewer players' }).click()
+  else while ((await page.locator('.stepper output').textContent()) !== '3') await page.getByRole('button', { name: 'More players' }).click()
+  await page.waitForTimeout(300)
+  await page.screenshot({ path: `${out}/${name}-0-setup.png`, fullPage: true })
+  if (await page.locator('.cat-btn').count()) {
+    await page.locator('.cat-btn').nth(1).click()
+    await page.waitForTimeout(300)
+    await page.screenshot({ path: `${out}/${name}-0a-cats.png`, fullPage: true })
+    await page.locator('.cat-choice').nth(3).click()
+  }
   await page.click('button[type=submit]')
   await page.waitForTimeout(1200)
-  await page.screenshot({ path: `${out}/${name}-0-countdown.png` })
+  await page.screenshot({ path: `${out}/${name}-0b-countdown.png` })
   await page.waitForTimeout(2800)
   for (let i = 0; i < 5; i++) {
     await page.getByRole('button', { name: 'Next', exact: true }).click()
@@ -62,24 +73,30 @@ async function run(name, viewport) {
     await page.waitForTimeout(300)
   }
   await page.getByRole('button', { name: 'Start picking' }).click()
+  await page.waitForTimeout(500)
+  await page.evaluate(() => window.scrollTo(0, 0))
+  await page.screenshot({ path: `${out}/${name}-2-turn.png` })
   const me = page.getByRole('button', { name: /^I'm / })
   if (await me.count()) await me.click()
   await page.waitForTimeout(400)
   const pick = page.locator('.plaster .pick')
   await ((await pick.count()) ? pick.nth(2) : page.locator('.slot .face').nth(2)).click()
   await page.waitForTimeout(400)
-  await page.screenshot({ path: `${out}/${name}-2-pick.png` })
+  await page.screenshot({ path: `${out}/${name}-2b-pick.png` })
   // every player locks in a pick
-  for (let n = 0; n < 8 && (await page.getByRole('button', { name: 'Lock in' }).count()); n++) {
+  const lock = page.locator('.actions .btn.lock, .actions button:has-text("Lock in")').first()
+  for (let n = 0; n < 8 && (await lock.count()); n++) {
     if (n) await ((await pick.count()) ? pick.nth(n) : page.locator('.slot .face').nth(n)).click()
-    await page.getByRole('button', { name: 'Lock in' }).click()
+    await lock.click()
     await page.waitForTimeout(200)
     const me2 = page.getByRole('button', { name: /^I'm / })
     if (await me2.count()) await me2.click()
     await page.waitForTimeout(300)
   }
-  await page.locator('.slot .art, .rank-row .play').first().click()
-  await page.waitForTimeout(2400)
+  // v1.5 plays the winner by itself; older builds need a tap.
+  await page.waitForTimeout(800)
+  if (!(await page.locator('.slot.live-playing, .slot.live-loading').count())) await page.locator('.slot .art').first().click()
+  await page.waitForTimeout(1800)
   await page.mouse.move(0, 0)
   await page.screenshot({ path: `${out}/${name}-3-answer.png` })
   await ctx.close()

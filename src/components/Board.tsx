@@ -1,6 +1,7 @@
 import { artFor, formatViews } from '../data'
 import type { RoundResult, Song } from '../types'
 import type { ClipState } from '../youtube'
+import { Cat, catColor } from './Cat'
 import { Icon } from './Icon'
 
 interface Props {
@@ -18,6 +19,8 @@ interface Props {
   /** Answer phase: cards are ranked by views. */
   result?: RoundResult
   players?: string[]
+  /** Answer phase: each player's cat (multiplayer only). */
+  avatars?: number[]
   /** Answer phase: the ranking has landed, so losing cards step back. */
   settled?: boolean
   /** Flip the newest card in (reveal phase only). */
@@ -27,7 +30,7 @@ interface Props {
 export const songKey = (year: number, i: number) => `${year}:${i}`
 
 export function Board(p: Props) {
-  const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, animateLast, settled } = p
+  const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, avatars, animateLast, settled } = p
   const total = songs.reduce((a, s) => a + s.views, 0) || 1
   const mode = result ? 'answer' : onSelect ? 'pick' : 'reveal'
   return (
@@ -48,7 +51,12 @@ export function Board(p: Props) {
         const noClip = unavailable.has(key) || live === 'unavailable'
         const art = artFor(s)
         const win = result?.winners.includes(songIdx)
-        const pickers = result && players ? players.filter((_, i) => result.picks[i] === songIdx) : []
+        const pickers = result && players ? players.flatMap((_, i) => (result.picks[i] === songIdx ? [i] : [])) : []
+        // A losing pick keeps its fade but gets a ring in each picker's cat colour, so it is easy to find.
+        const rings = !win && pickers.length ? pickers.map((i, k) => `0 0 0 ${3 + k * 4}px ${avatars ? catColor(avatars[i]) : 'var(--sienna)'}`) : null
+        const style: Record<string, string> = {}
+        if (result) style['--d'] = `${(order.length - slot) * 60}ms`
+        if (rings) style['--ring'] = rings.join(', ')
         const label = noClip ? 'Clip unavailable' : on ? 'Pause' : live === 'paused' ? 'Resume' : 'Play clip'
         const cls = ['slot', 'filled', 'live-' + live]
         if (animateLast && slot === revealed - 1) cls.push('flip')
@@ -56,8 +64,10 @@ export function Board(p: Props) {
         if (win) cls.push('win')
         if (pickers.length) cls.push('picked')
         if (noClip) cls.push('no-clip')
+        if (rings) cls.push('ringed')
+        if (live !== 'idle' && clip.key === key && clip.fading) cls.push('fading')
         return (
-          <li key={result ? songIdx : slot} className={cls.join(' ')} style={result ? ({ '--d': `${(order.length - slot) * 60}ms` } as React.CSSProperties) : undefined}>
+          <li key={result ? songIdx : slot} className={cls.join(' ')} style={result ? (style as React.CSSProperties) : undefined}>
             <button
               className="art"
               data-art={key}
@@ -117,9 +127,14 @@ export function Board(p: Props) {
                 <>
                   {pickers.length > 0 && (
                     <div className="pickers">
-                      {pickers.map((n, k) => (
-                        <span key={k} className="pick-chip">
-                          {n}
+                      {pickers.map((i) => (
+                        <span
+                          key={i}
+                          className={'pick-chip' + (avatars ? ' has-cat' : '')}
+                          style={avatars ? ({ '--cat': catColor(avatars[i]) } as React.CSSProperties) : undefined}
+                        >
+                          {avatars && <Cat cat={avatars[i]} size={18} />}
+                          {players![i]}
                         </span>
                       ))}
                     </div>

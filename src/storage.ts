@@ -2,6 +2,7 @@ import type { GameState } from './types'
 
 const KEY = 'save-one-hindi:game:v1'
 const NAMES = 'save-one-hindi:names:v1'
+const PLAYERS = 'pickone:players:v1'
 
 export function loadGame(dataVersion: string): GameState | null {
   try {
@@ -9,7 +10,8 @@ export function loadGame(dataVersion: string): GameState | null {
     if (!raw) return null
     const g = JSON.parse(raw) as GameState
     if (g.version !== 1 || g.dataVersion !== dataVersion || g.phase === 'end') return null
-    return g
+    // v1.5 dropped the hand-off screen.
+    return g.phase === 'handoff' ? { ...g, phase: 'pick' } : g
   } catch {
     return null
   }
@@ -24,7 +26,26 @@ export function saveGame(g: GameState | null) {
   }
 }
 
-export function loadNames(): string[] {
+/** Players and their cats from the last game. Only the count and cats are reused: names start blank. */
+export function loadPlayers(): { count: number; avatars: number[] } {
+  try {
+    const p = JSON.parse(localStorage.getItem(PLAYERS) ?? 'null')
+    if (p && Number.isInteger(p.count) && Array.isArray(p.avatars)) return { count: p.count, avatars: p.avatars.filter(Number.isInteger) }
+  } catch {
+    /* ignore */
+  }
+  return { count: loadNames().length || 2, avatars: [] }
+}
+
+export function savePlayers(count: number, avatars: number[]) {
+  try {
+    localStorage.setItem(PLAYERS, JSON.stringify({ count, avatars }))
+  } catch {
+    /* ignore */
+  }
+}
+
+function loadNames(): string[] {
   try {
     const n = JSON.parse(localStorage.getItem(NAMES) ?? '[]')
     return Array.isArray(n) ? n.filter((x) => typeof x === 'string') : []
@@ -33,13 +54,6 @@ export function loadNames(): string[] {
   }
 }
 
-export function saveNames(names: string[]) {
-  try {
-    localStorage.setItem(NAMES, JSON.stringify(names))
-  } catch {
-    /* ignore */
-  }
-}
 
 const VOLUME = 'pickone:volume:v1'
 
