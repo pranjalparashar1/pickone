@@ -91,15 +91,15 @@ button, input, select { font: inherit; color: inherit; }
 }
 .cat-choice:hover { transform: translateY(-2px) scale(1.05); }
 .cat-choice.on { background: color-mix(in srgb, var(--cat) 28%, var(--surface2)); box-shadow: 0 0 0 2px var(--cat); }
-/* start year: every year one tap away, rows start on a round year */
-.years-field { flex-direction: column; align-items: stretch; }
-.year-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
-.year-grid .year-chip:first-child { grid-column-start: var(--c5, 1); }
-@media (min-width: 560px) {
-  .setup { max-width: 640px; }
-  .year-grid { grid-template-columns: repeat(10, 1fr); }
-  .year-grid .year-chip:first-child { grid-column-start: var(--c10, 1); }
+/* start year: a compact button like the old dropdown; the grid of years opens under it on tap */
+.year-pick {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; min-width: 110px; padding: 0 12px 0 14px; justify-content: space-between;
+  border-radius: 10px; border: 1px solid var(--line2); background: var(--bg); font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer;
 }
+.year-pick .icon { transition: transform 0.15s; color: var(--muted); }
+.year-pick.open .icon { transform: rotate(180deg); }
+.year-grid { flex: 1 1 100%; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; animation: rise 0.2s both; }
+.year-grid .year-chip:first-child { grid-column-start: var(--c5, 1); }
 .year-chip {
   min-height: 34px; padding: 0; border: 0; border-radius: 8px; background: var(--surface2); color: var(--ink);
   font-weight: 600; font-size: 0.86rem; font-variant-numeric: tabular-nums; cursor: pointer; transition: background 0.12s, transform 0.1s;
