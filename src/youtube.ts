@@ -21,9 +21,6 @@ interface YTPlayer {
   pauseVideo(): void
   stopVideo(): void
   getIframe(): HTMLIFrameElement
-  getPlayerState(): number
-  isMuted(): boolean
-  unMute?(): void
 }
 interface YTNamespace {
   Player: new (
@@ -56,16 +53,11 @@ const LOAD_TIMEOUT_MS = 30000
 const UNAVAILABLE_PAUSE_MS = 1200
 const MIN_SIZE = 200
 const CUE_GRACE_MS = 900
-// A clip that hasn't started this long after the play request, with YouTube sitting unstarted, cued or
-// paused (not loading, not in an ad), was refused by the browser's autoplay policy. Phones and Safari
-// refuse sound that no tap started, so the first clip after the 3-2-1 countdown can be refused there.
-const BLOCK_CHECK_MS = 4000
 // Players kept alive: one on screen, one cueing the next clip, the rest holding
 // recently played clips paused so a replay is a seek, not a fresh load.
 const MAX_SLOTS = 5
 
-/** blocked: the browser refused to start it without a tap (autoplay policy); a tap on the card or Play starts it. */
-export type ClipStatus = 'idle' | 'loading' | 'playing' | 'paused' | 'unavailable' | 'blocked'
+export type ClipStatus = 'idle' | 'loading' | 'playing' | 'paused' | 'unavailable'
 export interface ClipState {
   key: string | null
   status: ClipStatus
@@ -340,16 +332,6 @@ export class ClipPlayer {
       this.later(LOAD_TIMEOUT_MS, () => {
         if (this.cur?.token === token && !this.cur.started) this.fail()
       })
-      this.later(BLOCK_CHECK_MS, () => {
-        if (this.cur?.token !== token || this.cur.started) return
-        let st = YT_STATE.BUFFERING
-        try {
-          st = slot.player!.getPlayerState()
-        } catch {
-          /* ignore */
-        }
-        if (st === -1 || st === YT_STATE.CUED || st === YT_STATE.PAUSED) this.blocked()
-      })
     }
     // Call synchronously when ready so the first tap counts as a user gesture.
     if (slot.ready) go()
@@ -439,14 +421,6 @@ export class ClipPlayer {
     }
     if (s === YT_STATE.BUFFERING || s === YT_STATE.PLAYING) cur.moving = true
     if (s === YT_STATE.PLAYING) {
-      // Some browsers let a refused clip play muted instead: that is a refusal too (we never mute).
-      let muted = false
-      try {
-        muted = !cur.started && slot.player!.isMuted()
-      } catch {
-        /* ignore */
-      }
-      if (muted) return this.blocked()
       cur.started = true
       this.clearTimers()
       cur.since = performance.now()
@@ -473,26 +447,6 @@ export class ClipPlayer {
     } else if (s === YT_STATE.ENDED && cur.started) {
       this.finish()
     }
-  }
-
-  /** The browser refused to start this clip without a tap: stop, and wait for one (nothing is marked unavailable). */
-  private blocked() {
-    const cur = this.cur
-    if (!cur) return
-    this.clearTimers()
-    this.unfade(cur)
-    try {
-      cur.slot.player?.stopVideo()
-      cur.slot.player?.unMute?.()
-    } catch {
-      /* ignore */
-    }
-    cancelAnimationFrame(this.raf)
-    this.park(cur.slot)
-    cur.slot.cued = cur.slot.held = null
-    this.token++
-    this.cur = null
-    this.set({ key: cur.key, status: 'blocked' })
   }
 
   private fail() {
