@@ -1,5 +1,37 @@
 [
   {
+    "title": "Pyar Kabhi Kam Nahi Karna",
+    "film": "Prem Pratigyaa",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Bappi Lahiri"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "DG2jnLw_S7k",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "\"Pyar Kabhi Kam Nahi Karna\" Lyrical Video | Prem Pratigyaa |Bappi Lahiri,Asha Bhosle |Mithun,Madhuri",
+    "viewsAtResolve": 514832849,
+    "uploads": [
+      "DG2jnLw_S7k",
+      "PywotRxzdvk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "PywotRxzdvk",
+        "title": "Pyar Kabhi Kam Nahi Karna -Video Song| Prem Pratigyaa |Bappi Lahiri,Asha Bhosle|Mithun,Madhuri Dixit",
+        "channel": "T-Series Bollywood Classics",
+        "views": 110048740,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
     "title": "Mitwa",
     "film": "Chandni",
     "isFilm": true,
@@ -9,7 +41,11 @@
     "videoId": "5txaRiJfQXM",
     "channel": "YRF",
     "videoTitle": "Mitwa | Full Song | Chandni | Sridevi, Rishi Kapoor | Lata Mangeshkar, Babla Mehta | Shiv-Hari",
-    "viewsAtResolve": 284449860,
+    "viewsAtResolve": 430695249,
+    "uploads": [
+      "5txaRiJfQXM",
+      "0sHzUBYWanQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -21,21 +57,89 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 60,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Main Sasural Nahin Jaoongi",
+    "title": "Sheeshe Ki Umar Pyale Ki",
+    "film": "Prem Pratigyaa",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "CM3bj87Mgh4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Shishe Ki Umar Lyrical Video | Prem Pratigyaa | Kishore Kumar | Bappi Lahiri | Mithun Chakraborty",
+    "viewsAtResolve": 416822285,
+    "uploads": [
+      "CM3bj87Mgh4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tera Naam Liya",
+    "film": "Ram Lakhan",
+    "isFilm": true,
+    "singers": [
+      "Manhar Udhas",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "WWGibhzNyR8",
+    "channel": "Tips Official",
+    "videoTitle": "Tera Naam Liya | Ram Lakhan | Jackie Shroff, Dimple Kapadia | Manhar, Anuradha | 80's Romantic Song",
+    "viewsAtResolve": 281408672,
+    "uploads": [
+      "WWGibhzNyR8",
+      "3odov2tyWss"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "3odov2tyWss",
+        "title": "Tera Naam Liya Tujhe Yaad Kiya with lyrics | तेरा नाम लिया | Jackie Shroff | Anuradha | Ram Lakhan",
+        "channel": "Saregama Music",
+        "views": 45094131,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "Fm8bxWNAfhE",
+        "title": "Tera Naam Liya Tujhe Yaad Kiya | Ram Lakhan | Jackie, Dimple | Manhar, Anuradha | 80's Love Song",
+        "channel": "Tips Official",
+        "views": 906821,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 60,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Sasural Nahi Jaaungi",
     "film": "Chandni",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Pamela Chopra"
+    ],
     "composer": null,
     "year": 1989,
     "videoId": "9USMYp-Dn5k",
     "channel": "YRF",
     "videoTitle": "Main Sasural Nahin Jaoongi | Full Song | Chandni | Sridevi, Rishi Kapoor | Pamela Chopra | Shiv-Hari",
-    "viewsAtResolve": 154580773,
+    "viewsAtResolve": 236554551,
+    "uploads": [
+      "9USMYp-Dn5k",
+      "7-q69xLB5G8"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -47,47 +151,70 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 60,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Tera Naam Liya",
-    "film": "Ram Lakhan",
+    "title": "Antakshari",
+    "film": "Maine Pyar Kiya",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Lata Mangeshkar",
+      "Usha Mangeshkar",
+      "Shailendra Singh"
+    ],
     "composer": null,
     "year": 1989,
-    "videoId": "WWGibhzNyR8",
-    "channel": "Tips Official",
-    "videoTitle": "Tera Naam Liya | Ram Lakhan | Jackie Shroff, Dimple Kapadia | Manhar, Anuradha | 80's Romantic Song",
-    "viewsAtResolve": 142508822,
+    "videoId": "LqoxPn3RBXU",
+    "channel": "Bollywood Classics",
+    "videoTitle": "Antakshari Video Song | Maine Pyar Kiya | Salman Khan, Bhagyashree | Lata Mangeshkar, S. P. B",
+    "viewsAtResolve": 233273465,
+    "uploads": [
+      "LqoxPn3RBXU",
+      "1ko0HW4VLvk"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "3odov2tyWss",
-        "title": "Tera Naam Liya Tujhe Yaad Kiya with lyrics | तेरा नाम लिया | Jackie Shroff | Anuradha | Ram Lakhan",
-        "channel": "Saregama Music",
-        "views": 45094131,
+        "videoId": "1ko0HW4VLvk",
+        "title": "Antakshari - Maine Pyar Kiya - Salman Khan, Bhagyashree & Lakshmikant Berde",
+        "channel": "Rajshri",
+        "views": 63664618,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "AFhnj10MkZg",
+        "title": "Antakshari - Maine Pyar Kiya - Salman Khan, Bhagyashree",
+        "channel": "Rajshri",
+        "views": 224660,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 60,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Mere Haathon Mein",
     "film": "Chandni",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar"
+    ],
     "composer": null,
     "year": 1989,
     "videoId": "Oo-WHs3bw34",
     "channel": "YRF",
     "videoTitle": "Mere Haathon Mein | Full Song | Chandni | Sridevi, Rishi Kapoor | Lata Mangeshkar | Shiv-Hari",
-    "viewsAtResolve": 114490545,
+    "viewsAtResolve": 188601902,
+    "uploads": [
+      "Oo-WHs3bw34",
+      "L8aczCXqeFw"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -107,55 +234,46 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 60,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Lagi Aaj Sawan Ki",
-    "film": "Chandni",
+    "title": "Kya Karthe The Saajna",
+    "film": "Lal Dupatta Malmal Ka",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1989,
-    "videoId": "0b29VucBWJ8",
-    "channel": "Saregama Music",
-    "videoTitle": "Lagi Aaj Sawan Ki | Lyrical | Chandni | Sridevi & Rishi Kapoor | Anupama Deshpande | Suresh Wadkar",
-    "viewsAtResolve": 83102647,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "_vyH0lskifo",
-        "title": "Lagi Aaj Sawan Ki Song | Chandni | Vinod Khanna | Sridevi | Anupama Deshpande | Suresh Wadkar",
-        "channel": "YRF",
-        "views": 15115662,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "qrNbG2W6IRE",
-        "title": "Lagi Aaj Sawan Ki | Full Song | Chandni | Vinod Khanna, Sridevi | Suresh Wadkar, Anupama Deshpande",
-        "channel": "YRF",
-        "views": 13517826,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
+    "videoId": "-NDTuIyTE6o",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Kya Karthe The Saajna Full Song |Lal Dupatta Malmal Ka|Anuradha Paudwal,Mohammad Aziz| Sahil,Veverly",
+    "viewsAtResolve": 172470533,
+    "uploads": [
+      "-NDTuIyTE6o"
     ],
+    "source": "index",
+    "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Dil Deewana",
     "film": "Maine Pyar Kiya",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
     "composer": null,
     "year": 1989,
     "videoId": "32tNhs2Vk8U",
     "channel": "Rajshri",
     "videoTitle": "Dil Deewana |  Maine Pyar Kiya | Salman Khan & Bhagyashree | Classic Romantic Old Hindi Song",
-    "viewsAtResolve": 77328258,
+    "viewsAtResolve": 155164748,
+    "uploads": [
+      "32tNhs2Vk8U",
+      "DUY9JhrHaZ4"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -207,47 +325,122 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 120,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 120
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Chandni O Meri Chandni",
+    "title": "Lagi Aaj Sawan Ki",
     "film": "Chandni",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Suresh Wadkar",
+      "Anupama Deshpande"
+    ],
     "composer": null,
     "year": 1989,
-    "videoId": "dRvvrAmcCJw",
-    "channel": "YRF",
-    "videoTitle": "Chandni O Meri Chandni | Full Song | Chandni | Sridevi, Rishi Kapoor | Jolly Mukherjee | Shiv-Hari",
-    "viewsAtResolve": 67677324,
+    "videoId": "0b29VucBWJ8",
+    "channel": "Saregama Music",
+    "videoTitle": "Lagi Aaj Sawan Ki | Lyrical | Chandni | Sridevi & Rishi Kapoor | Anupama Deshpande | Suresh Wadkar",
+    "viewsAtResolve": 147327800,
+    "uploads": [
+      "0b29VucBWJ8",
+      "_vyH0lskifo"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "bWjpHywOzYQ",
-        "title": "Chandni O Meri Chandni Song | Chandni | Sridevi | Rishi Kapoor | Jolly Mukherjee | Shiv-Hari",
+        "videoId": "_vyH0lskifo",
+        "title": "Lagi Aaj Sawan Ki Song | Chandni | Vinod Khanna | Sridevi | Anupama Deshpande | Suresh Wadkar",
         "channel": "YRF",
-        "views": 2182057,
+        "views": 15115662,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "qrNbG2W6IRE",
+        "title": "Lagi Aaj Sawan Ki | Full Song | Chandni | Vinod Khanna, Sridevi | Suresh Wadkar, Anupama Deshpande",
+        "channel": "YRF",
+        "views": 13517826,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 60,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 21
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Thare Vaste Re Dhola",
+    "film": "Batwara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "3KKz6a4_B9Q",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Thare Vaste Re Dhola (HD) | Batwara | Amrita Singh | Dimple Kapadia | Poonam Dhillon | Dharmendra",
+    "viewsAtResolve": 142022171,
+    "uploads": [
+      "3KKz6a4_B9Q",
+      "gT6zTyG-m-8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "gT6zTyG-m-8",
+        "title": "\"Thare Vaste Re Dhola\" Full Song With Lyrics | Batwara | Dharmendra, Vinod Khanna, Dimple Kapadia |",
+        "channel": "Ishtar Music",
+        "views": 6344710,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "6hmoly0asaE",
+        "title": "Thare Vaste Re Dhola | Batwara (1989) | Amrita Singh, Dimple Kapadia Poonam Dhillon | Popular Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 2384623,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "KxnDEnliMnQ",
+        "title": "Batwara : Thare Vaste Re Dhola Full Audio Song | Dharmendra, Vinod Khanna, Dimple Kapadia |",
+        "channel": "Ishtar Music",
+        "views": 270404,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "lDEcQ42FbQY",
+        "title": "Thare Vaste Re Dhola (4K Video) | Batwara (1994) | Dharmendra, Vinod Khanna | Alka Yagnik Hit Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 39736,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Kabootar Ja Ja Ja",
     "film": "Maine Pyar Kiya",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Lata Mangeshkar"
+    ],
     "composer": null,
     "year": 1989,
     "videoId": "a1tVvBxs4rk",
     "channel": "Rajshri",
     "videoTitle": "Kabootar Ja Ja Ja - Maine Pyar Kiya - Salman Khan & Bhagyashree - Evergreen Old Hindi Song",
-    "viewsAtResolve": 67542639,
+    "viewsAtResolve": 110814126,
+    "uploads": [
+      "a1tVvBxs4rk",
+      "YKp4DpsIguk"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -299,157 +492,27 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 304,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 304
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Antakshari",
+    "title": "Kahe Toh Se Sajne",
     "film": "Maine Pyar Kiya",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1989,
-    "videoId": "1ko0HW4VLvk",
-    "channel": "Rajshri",
-    "videoTitle": "Antakshari - Maine Pyar Kiya - Salman Khan, Bhagyashree & Lakshmikant Berde",
-    "viewsAtResolve": 63664575,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "AFhnj10MkZg",
-        "title": "Antakshari - Maine Pyar Kiya - Salman Khan, Bhagyashree",
-        "channel": "Rajshri",
-        "views": 224660,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
+    "singers": [
+      "Sharda Sinha }"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
-  },
-  {
-    "title": "Mere Do Anmol Ratan",
-    "film": "Ram Lakhan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1989,
-    "videoId": "bhJeXnzssS4",
-    "channel": "Saregama Music",
-    "videoTitle": "Mere Do Anmol Ratan with lyrics|मेरे दो अनमोल रतन गाने के बोल |Ram Lakhan| Anil Kapoor/Jackie Shroff",
-    "viewsAtResolve": 56149315,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "P7PIffz4xBw",
-        "title": "Mere Do Anmol Ratan - Mohammad Aziz - Kavita Krishnamurthy - Ram Lakhan [1989]",
-        "channel": "Saregama Music",
-        "views": 535573,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
-  },
-  {
-    "title": "Mere Rang Mein Rangne Wali",
-    "film": "Maine Pyar Kiya",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1989,
-    "videoId": "Kxd6po6wL4w",
-    "channel": "Rajshri",
-    "videoTitle": "Mere Rang Mein Rangne Wali - Maine Pyar Kiya - Salman Khan, Bhagyashree - Old Hindi Song",
-    "viewsAtResolve": 47896485,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "BkLOBuTAtS0",
-        "title": "Mere Rang Mein Rangne Wali | Maine Pyar Kiya | Salman Khan | Bhagyashree | S. P. Balasubrahmanyam",
-        "channel": "Saregama Music",
-        "views": 10346177,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "UF2g7ajnvQ4",
-        "title": "Mere Rang Mein Rangne Wali | Lyrical Song | Maine Pyar Kiya | Salman Khan, Bhagyashree | Hindi Songs",
-        "channel": "Rajshri",
-        "views": 768989,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "3HbTIFVtsKA",
-        "title": "Mere Rang Mein - Maine Pyar Kiya - Salman Khan, Bhagyashree",
-        "channel": "Rajshri",
-        "views": 666027,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "IJNXUu6i7TA",
-        "title": "Mere Rang Mein Rangne Wali | Salman Khan | S.P. Balasubrahmanyam | Maine Pyar Kiya | Raamlaxman",
-        "channel": "Saregama Music",
-        "views": 287603,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 139
-  },
-  {
-    "title": "Aa Meri Jaan",
-    "film": "Chandni",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1989,
-    "videoId": "EuaCZQtOuEg",
-    "channel": "YRF",
-    "videoTitle": "Aa Meri Jaan | Full Song | Chandni | Rishi Kapoor, Sridevi, Lata Mangeshkar, Shiv-Hari, Anand Bakshi",
-    "viewsAtResolve": 45754175,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "inBFQOnMovQ",
-        "title": "Aa Meri Jaan with lyrics | आ मेरी जान गाने के बोल | Chandni | Sridevi & Rishi Kapoor",
-        "channel": "Saregama Music",
-        "views": 3675973,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "dW2H54Bd-bw",
-        "title": "Aa Meri Jaan Song | Chandni | Rishi Kapoor | Sridevi | Lata Mangeshkar | Shiv-Hari | Anand Bakshi",
-        "channel": "YRF",
-        "views": 961317,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 143
-  },
-  {
-    "title": "Kahe Toh Se Sajna",
-    "film": "Maine Pyar Kiya",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
     "year": 1989,
     "videoId": "P9ub0HFDzrU",
     "channel": "Rajshri",
     "videoTitle": "Kahe Toh Se Sajna - Maine Pyar Kiya - Salman Khan, Bhagyashree",
-    "viewsAtResolve": 44145521,
+    "viewsAtResolve": 106214072,
+    "uploads": [
+      "P9ub0HFDzrU",
+      "qNhzEs3DzUk"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -469,14 +532,6 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "dZwWX1vH9f8",
-        "title": "Kahe Tose Sajna | Audio | Sharda Sinha | Maine Pyar Kiya | Salman Khan |Bhagyashree| कहे तोसे सजना",
-        "channel": "Saregama Music",
-        "views": 4172487,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
         "videoId": "tC0FWTetikI",
         "title": "Kahe Toh Se Sajna | Lyrical Song HD | Maine Pyar Kiya | Salman Khan, Bhagyashree | Salman Khan Songs",
         "channel": "Rajshri",
@@ -486,19 +541,92 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chandni O Meri Chandni",
+    "film": "Chandni",
+    "isFilm": true,
+    "singers": [
+      "Sridevi",
+      "Jolly Mukherjee"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "dRvvrAmcCJw",
+    "channel": "YRF",
+    "videoTitle": "Chandni O Meri Chandni | Full Song | Chandni | Sridevi, Rishi Kapoor | Jolly Mukherjee | Shiv-Hari",
+    "viewsAtResolve": 104789712,
+    "uploads": [
+      "dRvvrAmcCJw",
+      "bWjpHywOzYQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "bWjpHywOzYQ",
+        "title": "Chandni O Meri Chandni Song | Chandni | Sridevi | Rishi Kapoor | Jolly Mukherjee | Shiv-Hari",
+        "channel": "YRF",
+        "views": 2182057,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 21,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tera Bimar Mera Dil",
+    "film": "ChaalBaaz",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy",
+      "Mohammad Aziz"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "1tsEf5Vdq8U",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tera Bemar Mera Dil -Video Song | Chaalbaaz | Moh. Aziz, Kavita Krishnamurthy | Sunny Deol, Sridevi",
+    "viewsAtResolve": 96980271,
+    "uploads": [
+      "1tsEf5Vdq8U",
+      "5xtxe2KVA1k"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "5xtxe2KVA1k",
+        "title": "\"Tera Bemar Mera Dil\" Lyrical Video | ChaalBaaz | Mohd Aziz,Kavita Krishnamurthy |Sunny Deol,Sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 24481565,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "My Name Is Lakhan",
     "film": "Ram Lakhan",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Mohammed Aziz",
+      "Anuradha Paudwal",
+      "Nitin Mukesh"
+    ],
     "composer": null,
     "year": 1989,
     "videoId": "kKC1hAcPoI4",
     "channel": "Tips Official",
     "videoTitle": "My Name Is Lakhan | Ram Lakhan | Anil Kapoor, Madhuri Dixit | Mohammed Aziz, Anuradha Paudwal",
-    "viewsAtResolve": 41588113,
+    "viewsAtResolve": 91483976,
+    "uploads": [
+      "kKC1hAcPoI4",
+      "HYf0DzhYEc0"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -527,19 +655,250 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Parbat Se Kaali Ghata Takraee",
-    "film": "Chandni",
+    "title": "Mere Rang Me Rangne Wali",
+    "film": "Maine Pyar Kiya",
+    "isFilm": true,
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "Kxd6po6wL4w",
+    "channel": "Rajshri",
+    "videoTitle": "Mere Rang Mein Rangne Wali - Maine Pyar Kiya - Salman Khan, Bhagyashree - Old Hindi Song",
+    "viewsAtResolve": 87364058,
+    "uploads": [
+      "Kxd6po6wL4w",
+      "BkLOBuTAtS0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "BkLOBuTAtS0",
+        "title": "Mere Rang Mein Rangne Wali | Maine Pyar Kiya | Salman Khan | Bhagyashree | S. P. Balasubrahmanyam",
+        "channel": "Saregama Music",
+        "views": 10346177,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "UF2g7ajnvQ4",
+        "title": "Mere Rang Mein Rangne Wali | Lyrical Song | Maine Pyar Kiya | Salman Khan, Bhagyashree | Hindi Songs",
+        "channel": "Rajshri",
+        "views": 768989,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "IJNXUu6i7TA",
+        "title": "Mere Rang Mein Rangne Wali | Salman Khan | S.P. Balasubrahmanyam | Maine Pyar Kiya | Raamlaxman",
+        "channel": "Saregama Music",
+        "views": 287603,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 139,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mere Do Anmol Ratan",
+    "film": "Ram Lakhan",
     "isFilm": true,
     "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "bhJeXnzssS4",
+    "channel": "Saregama Music",
+    "videoTitle": "Mere Do Anmol Ratan with lyrics|मेरे दो अनमोल रतन गाने के बोल |Ram Lakhan| Anil Kapoor/Jackie Shroff",
+    "viewsAtResolve": 85027596,
+    "uploads": [
+      "bhJeXnzssS4",
+      "P7PIffz4xBw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "P7PIffz4xBw",
+        "title": "Mere Do Anmol Ratan - Mohammad Aziz - Kavita Krishnamurthy - Ram Lakhan [1989]",
+        "channel": "Saregama Music",
+        "views": 535573,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 60,
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Gazar Ne Kiya Hai Ishara",
+    "film": "Tridev",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "-1ujA6a_VPU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Gazar Ne Kiya Hai Ishara - Video Song | Tridev | Kalyanji - Anandji | Madhuri, Sonam, Sangeeta",
+    "viewsAtResolve": 80792907,
+    "uploads": [
+      "-1ujA6a_VPU",
+      "6mMNd-GZ0ko"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "6mMNd-GZ0ko",
+        "title": "Gazar Ne Kiya Hai Ishara - Lyrical Video Song | Tridev | Madhuri D, Sangeeta B | Alka,Sadhana, Sapna",
+        "channel": "T-Series Bollywood Classics",
+        "views": 3000091,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "pufocUsBH7Q",
+        "title": "Gazar Ne Kiya Hai Ishara - Video Song | Tridev | Madhuri D, Sangeeta B | Alka Y, Sadhana S, Sapna M",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2982165,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "an0AD82pb7E",
+        "title": "Gajar Ne Kiya Hai Ishara | Tridev(1989) | Madhuri Dixit, Sangeeta Bijlani, Sonam | Popular Hit Songs",
+        "channel": "Shudh Desi Gaane",
+        "views": 1730664,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "00I8w1zFA74",
+        "title": "Gazar Ne Kiya Hai Ishara Full Song (Audio) | Tridev | Naseeruddin, Jackie Shroff, Sunny, Madhuri",
+        "channel": "T-Series Bollywood Classics",
+        "views": 227232,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Aa Meri Jaan",
+    "film": "Chandni",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "EuaCZQtOuEg",
+    "channel": "YRF",
+    "videoTitle": "Aa Meri Jaan | Full Song | Chandni | Rishi Kapoor, Sridevi, Lata Mangeshkar, Shiv-Hari, Anand Bakshi",
+    "viewsAtResolve": 74145477,
+    "uploads": [
+      "EuaCZQtOuEg",
+      "inBFQOnMovQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "inBFQOnMovQ",
+        "title": "Aa Meri Jaan with lyrics | आ मेरी जान गाने के बोल | Chandni | Sridevi & Rishi Kapoor",
+        "channel": "Saregama Music",
+        "views": 3675973,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "dW2H54Bd-bw",
+        "title": "Aa Meri Jaan Song | Chandni | Rishi Kapoor | Sridevi | Lata Mangeshkar | Shiv-Hari | Anand Bakshi",
+        "channel": "YRF",
+        "views": 961317,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 143,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Raat Bhar Jaam Se",
+    "film": "Tridev",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "tlkINjSCp5I",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Raat Bhar Jaam Se - Full Video Song | Tridev | Alisha Chinoy | Anand Bakshi | Sunny Deol, Sonam",
+    "viewsAtResolve": 72592235,
+    "uploads": [
+      "tlkINjSCp5I",
+      "7lKYWzU5gWI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "7lKYWzU5gWI",
+        "title": "Raat Bhar Jaam Se Full HD Song | Tridev | Alisha Chinoy | Anand Bakshi | Sangeeta Bijlani,Sunny Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5247060,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "BLyGhxFkIWQ",
+        "title": "Raat Bhar Jaam Se - Lyrical Video Song | Tridev | Alisha Chinai | Sangeeta Bijlani, Madhuri Dixit",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1067970,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "NKUzWJSLXo8",
+        "title": "Raat Bhar Jaam Se - Video Song | Alisha Chinai | Tridev | Sangeeta Bijlani, Madhuri Dixit, Sonam",
+        "channel": "T-Series Bollywood Classics",
+        "views": 464667,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4G-oMlTwsf4",
+        "title": "Raat Bhar Jaam Se Full Song (Audio) | Tridev | Alisha Chinai | Sunny Deol, Sonam",
+        "channel": "T-Series Bollywood Classics",
+        "views": 254034,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Parbat Se Kaali",
+    "film": "Chandni",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Vinod Rathod"
+    ],
     "composer": null,
     "year": 1989,
     "videoId": "g5pCbgKA0kw",
     "channel": "YRF",
     "videoTitle": "Parbat Se Kaali Ghata Takraee Full Song | Chandni | Sridevi, Rishi Kapoor, Asha Bhosle, Vinod Rathod",
-    "viewsAtResolve": 37569328,
+    "viewsAtResolve": 64537973,
+    "uploads": [
+      "g5pCbgKA0kw",
+      "Rmy4VIy5RH0"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -560,7 +919,91 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Teri Mohabbat Mein",
+    "film": "Tridev",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "0B0YOzzcO-o",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Main Teri Mohabbat Mein - Video Song | Tridev | Mohd. Aziz, Sadhana Sargam| Sunny Deol,Madhuri Dixit",
+    "viewsAtResolve": 60034379,
+    "uploads": [
+      "0B0YOzzcO-o",
+      "CL6IoIzIGUk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CL6IoIzIGUk",
+        "title": "Main Teri Mohabbat Mein (Sad) Full HD Song | Tridev | Madhuri Dixit, Sunny Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2176074,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "sw37BI70UZM",
+        "title": "Main Teri Mohabbat Mein Full Song (Audio) | Tridev | Sunny Deol, Madhuri Dixit",
+        "channel": "T-Series Bollywood Classics",
+        "views": 800356,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Vlbjr4MYJ-E",
+        "title": "Main Teri Mohabbat Mein (Sad) Full Song (Audio) | Tridev | Madhuri Dixit, Sunny Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 40514,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Bada Dukh Dina O Ramji",
+    "film": "Ram Lakhan",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "wQb95lr3_RM",
+    "channel": "Saregama Music",
+    "videoTitle": "Bada Dukh Dina with lyrics |बड़ा दुःख दीना गाने के बोल |Ram Lakhan| Anil Kapoor/Jackie Shroff/Madhuri",
+    "viewsAtResolve": 50001185,
+    "uploads": [
+      "wQb95lr3_RM",
+      "B3TCNwdWfHw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "B3TCNwdWfHw",
+        "title": "Bada Dukh Dina Tere Lakhan Ne | Ram Lakhan | Madhuri Dixit, Jackie | Lata Mangeshkar | 80's Hits",
+        "channel": "Tips Official",
+        "views": 15455744,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "FpbiAEFBzhI",
+        "title": "Bada Dukh Dina O Ramji Tere Lakhan Ne | Ram Lakhan | Madhuri Dixit | Lata Mangeshkar | 80s Hit Song",
+        "channel": "Tips Official",
+        "views": 152028,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Oye Oye",
@@ -576,8 +1019,12 @@
     "videoId": "GKHtybylaSM",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "Ooye Ooye Oaa Full Video Song | Tridev | Amit Kumar, Udit Narayan, Joli Mukherjee | Madhuri Dixit",
-    "viewsAtResolve": 25378569,
-    "source": "search",
+    "viewsAtResolve": 44475536,
+    "uploads": [
+      "GKHtybylaSM",
+      "Yq2NNnRVhjw"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "Yq2NNnRVhjw",
@@ -588,12 +1035,12 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "BwPXNTlx66Y",
-        "title": "Sangeeta’s Tridev film Amrish Puri & Oye Oye Story! #sangeetabijlani #funnyshorts #oyeoye #misindia",
-        "channel": "Great Indian Comedy Central",
-        "views": 392573,
+        "videoId": "YM4vIEx1WHo",
+        "title": "Golden Classics : Ep 25 | TRIDEV | ‘Dhurandhar’ of Film Music | Oye Oye | Silver Jubilee Episode",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 197127,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "OfkHu_ufuSA",
@@ -602,6 +1049,14 @@
         "views": 145843,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "IyQbNdOhqCM",
+        "title": "Ooye Ooye Oaa HD Song | Tridev | Naseeruddin Shah, Jackie Shroff, Sunny Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 66634,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "mElP6Ws029o",
@@ -618,43 +1073,104 @@
         "views": 4785,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "SY2aSMv2mzQ",
-        "title": "Oye Oye Oye Oye | Tridev (1989) | Jackie Shroff, Sunny Deol, Naseeruddin Shah | 90s Fun Song",
-        "channel": "Udit Narayan Hit Songs",
-        "views": 4289,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+    "approved": true
   },
   {
-    "title": "Tumse Milke",
-    "film": "Parinda",
+    "title": "Lal Dupatta Malmal Ka",
+    "film": "Lal Dupatta Malmal Ka",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Mohammed Aziz"
+    ],
     "composer": null,
     "year": 1989,
-    "videoId": "9ieB2Pmq58E",
-    "channel": "Tips Official",
-    "videoTitle": "Tumse Milke Lyrical - Parinda | R. D. Burman | Asha Bhosle & Suresh Wadkar | Anil Kapoor, Madhuri",
-    "viewsAtResolve": 22841900,
+    "videoId": "PC2p8OleN3k",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lal Dupatta Malmal Ka Title Song | Mohammad Aziz | Gulshan Kumar, Sahil, Veverly Wheeler",
+    "viewsAtResolve": 42177989,
+    "uploads": [
+      "PC2p8OleN3k",
+      "EbiJXtoT0LA"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "KolxJ5fDOb4",
-        "title": "Tumse Milke Aisa Laga | Parinda | Anil Kapoor, Madhuri Dixit |  Asha Bhosle, Suresh Wadkar |80s Song",
-        "channel": "Tips Official",
-        "views": 62752,
+        "videoId": "EbiJXtoT0LA",
+        "title": "Laal Dupatta Malmal Ka Movie | Sahil Chadha and Viverely, Kalpana Iyer | Part - 1/4",
+        "channel": "T-Series Bollywood Classics",
+        "views": 3689369,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ftwbVh-a8KM",
+        "title": "Laal Dupatta Malmal Ka Movie | Sahil Chadha and Viverely, Kalpana Iyer | Part - 4/4",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1307391,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "y28IDKKlQdk",
+        "title": "Laal Dupatta Malmal Ka Movie | Sahil Chadha and Viverely, Kalpana Iyer | Part - 3/4",
+        "channel": "T-Series Bollywood Classics",
+        "views": 963566,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "m6mLqiy7Muc",
+        "title": "Laal Dupatta Malmal Ka Movie | Sahil Chadha and Viverely, Kalpana Iyer | Part - 2/4",
+        "channel": "T-Series Bollywood Classics",
+        "views": 889715,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "tSuaMR37Yfo",
+        "title": "Lal Dupatta Malmal Ka (Sad) Full Song | Lal Dupatta Malmal Ka | Sahil, Veverly Wheeler",
+        "channel": "T-Series Bollywood Classics",
+        "views": 279836,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aate Jaate Hanste Gaate",
+    "film": "Maine Pyar Kiya",
+    "isFilm": true,
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "PhkADyPektU",
+    "channel": "Rajshri",
+    "videoTitle": "Aate Jaate Haste Gaate - Maine Pyar Kiya - Salman Khan & Bhagyashree - Evergreen Romantic Song",
+    "viewsAtResolve": 39717279,
+    "uploads": [
+      "PhkADyPektU",
+      "WGtqzK0VIRc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "WGtqzK0VIRc",
+        "title": "Aate Jaate with lyrics | आते जाते गाने क बोल | Maine Pyar Kiya | Salman Khan, Bhagyashree",
+        "channel": "Saregama Music",
+        "views": 7502048,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Tirchi Topiwale",
@@ -670,8 +1186,12 @@
     "videoId": "eYl9i8mH1lI",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "Tirchi Topiwale -Lyrical Video Song | Tridev | Amit Kumar, Sapna Mukherjee | Naseeruddin Shah, Sonam",
-    "viewsAtResolve": 21596472,
-    "source": "search",
+    "viewsAtResolve": 36410667,
+    "uploads": [
+      "eYl9i8mH1lI",
+      "MehrfLCdB1s"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "MehrfLCdB1s",
@@ -714,20 +1234,150 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "approved": true
+  },
+  {
+    "title": "Tumse Milke",
+    "film": "Parinda",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "9ieB2Pmq58E",
+    "channel": "Tips Official",
+    "videoTitle": "Tumse Milke Lyrical - Parinda | R. D. Burman | Asha Bhosle & Suresh Wadkar | Anil Kapoor, Madhuri",
+    "viewsAtResolve": 34357043,
+    "uploads": [
+      "9ieB2Pmq58E",
+      "KolxJ5fDOb4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "KolxJ5fDOb4",
+        "title": "Tumse Milke Aisa Laga | Parinda | Anil Kapoor, Madhuri Dixit |  Asha Bhosle, Suresh Wadkar |80s Song",
+        "channel": "Tips Official",
+        "views": 62752,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Na Jaane Kahan Se Aayi Hai",
+    "film": "ChaalBaaz",
+    "isFilm": true,
+    "singers": [
+      "Amit Kumar",
+      "Kavita Krishnamurthy"
+    ],
+    "composer": "Laxmikant–Pyarelal",
+    "alsoSearch": true,
+    "filmAliases": [
+      "Chaalbaaz"
+    ],
+    "year": 1989,
+    "videoId": "UUT26pYNijk",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Na Jane Kahan Se Lyrical Video | Chaalbaaz | Amit Kumar, Kavita Krishnamurthy | Sunny Deol, Sridevi",
+    "viewsAtResolve": 32141291,
+    "uploads": [
+      "UUT26pYNijk",
+      "G1iss_Lze48"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "G1iss_Lze48",
+        "title": "Na Jane Kahan Se - Video Song | Chaalbaaz | Amit Kumar, Kavita Krishnamurthy | Sunny Deol, Sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2335584,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "fDXvrhKzbUM",
+        "title": "Na Jane💃 Kahan Se Ayi Hain HD || Sridevi, Sunny Deol || ChaalBaaz ||",
+        "channel": "Jit Music 🎶",
+        "views": 133556,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "HawdXtrvGFs",
+        "title": "Na Jane Kahan Se : ChaalBaaz | Shridevi | Sunny Deol | Choreography By VIJAY & PRONEETA SWARGIARY",
+        "channel": "PRONEETA SWARGIARY ",
+        "views": 122001,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "BLbxk0k-wQE",
+        "title": "Na Jaane Kahan Se Aayi Hai |Chaalbaaz 1989 film| Sridevi",
+        "channel": "LUCKY MOW LYRICS",
+        "views": 105854,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "0uhU5Xa3FpY",
+        "title": "Chaalbaaz - Na Jane Kahan Se Aayi",
+        "channel": "BollyFit4Ever",
+        "views": 74813,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "VCcfVo7fy7A",
+        "title": "Na Jaane Kahan Se Aayi Hai - { CHAALBAAZ }_official mrj 143",
+        "channel": "official mrj 143",
+        "views": 20894,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Mujrim Na Kehna Mujhe",
+    "film": "Mujrim",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "bEzZg8-kkX8",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Mujrim Na Kehna Mujhe | Mohammed Aziz | Mujrim | Madhuri Dixit, Mithun Chakraborty",
+    "viewsAtResolve": 30461505,
+    "uploads": [
+      "bEzZg8-kkX8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Aaja Shaam Hone Aayi",
     "film": "Maine Pyar Kiya",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Lata Mangeshkar"
+    ],
     "composer": null,
     "year": 1989,
     "videoId": "YKy-I7q5Kn0",
     "channel": "Rajshri",
     "videoTitle": "Aaja Shaam Hone Aayi - Maine Pyar Kiya - Salman Khan, Bhagyashree - Classic Old Hindi Songs",
-    "viewsAtResolve": 20101035,
+    "viewsAtResolve": 30447711,
+    "uploads": [
+      "YKy-I7q5Kn0",
+      "Eieo8N9gYZA"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -740,65 +1390,36 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Aate Jaate Haste Gaate",
-    "film": "Maine Pyar Kiya",
+    "title": "Aa Idhar Aa",
+    "film": "Batwara",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1989,
-    "videoId": "PhkADyPektU",
-    "channel": "Rajshri",
-    "videoTitle": "Aate Jaate Haste Gaate - Maine Pyar Kiya - Salman Khan & Bhagyashree - Evergreen Romantic Song",
-    "viewsAtResolve": 18976096,
+    "videoId": "XYtpXs9rrKc",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Aa Idhar Aa (HD) | Batwara Song |  Dharmendra | Vinod Khanna | Dimple Kapadia | Poonam Dhillon",
+    "viewsAtResolve": 28355532,
+    "uploads": [
+      "XYtpXs9rrKc",
+      "S1-psbydZ9E"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "WGtqzK0VIRc",
-        "title": "Aate Jaate with lyrics | आते जाते गाने क बोल | Maine Pyar Kiya | Salman Khan, Bhagyashree",
-        "channel": "Saregama Music",
-        "views": 7502048,
+        "videoId": "S1-psbydZ9E",
+        "title": "Aa Idhar Aa (HD) | Batwara Song | Dharmendra | Vinod Khanna | Dimple Kapadia | Poonam Dhillon",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 523615,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Bada Dukh Dina",
-    "film": "Ram Lakhan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1989,
-    "videoId": "wQb95lr3_RM",
-    "channel": "Saregama Music",
-    "videoTitle": "Bada Dukh Dina with lyrics |बड़ा दुःख दीना गाने के बोल |Ram Lakhan| Anil Kapoor/Jackie Shroff/Madhuri",
-    "viewsAtResolve": 17878299,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "B3TCNwdWfHw",
-        "title": "Bada Dukh Dina Tere Lakhan Ne | Ram Lakhan | Madhuri Dixit, Jackie | Lata Mangeshkar | 80's Hits",
-        "channel": "Tips Official",
-        "views": 15455744,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "FpbiAEFBzhI",
-        "title": "Bada Dukh Dina O Ramji Tere Lakhan Ne | Ram Lakhan | Madhuri Dixit | Lata Mangeshkar | 80s Hit Song",
-        "channel": "Tips Official",
-        "views": 152028,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Tere mere hothon pe",
@@ -810,11 +1431,14 @@
     "videoId": "h7Sf3v7qhmw",
     "channel": "Saregama Music",
     "videoTitle": "Tere mere hothon pe with lyrics | तेरे मेरे होठों पे गाने के बोल | Chandni | Sridevi & Rishi Kapoor",
-    "viewsAtResolve": 17687185,
+    "viewsAtResolve": 26530943,
+    "uploads": [
+      "h7Sf3v7qhmw"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Abhi Mood Nahi Hai",
@@ -826,68 +1450,590 @@
     "videoId": "pt2lGR6kRZ4",
     "channel": "Rajshri",
     "videoTitle": "Abhi Mood Nahi Hai | Salman Khan & Bhagyashree | Maine Pyar Kiya",
-    "viewsAtResolve": 17577795,
+    "viewsAtResolve": 26366697,
+    "uploads": [
+      "pt2lGR6kRZ4"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Bekhabar Bewafa",
-    "film": "Ram Lakhan",
+    "title": "Tu Mujhe Suna",
+    "film": "Chandni",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Nitin Mukesh",
+      "Suresh Wadkar"
+    ],
     "composer": null,
     "year": 1989,
-    "videoId": "cmvxx-YnK_c",
-    "channel": "Tips Official",
-    "videoTitle": "Bekhabar Bewafa | Ram Lakhan | Madhuri Dixit, Anil Kapoor | Anuradha Paudwal | 80's Hits",
-    "viewsAtResolve": 11043366,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "\"Thare Vaste Re Dhola\"",
-    "film": "Batwara",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1989,
-    "videoId": "gT6zTyG-m-8",
-    "channel": "Ishtar Music",
-    "videoTitle": "\"Thare Vaste Re Dhola\" Full Song With Lyrics | Batwara | Dharmendra, Vinod Khanna, Dimple Kapadia |",
-    "viewsAtResolve": 6344627,
+    "videoId": "ASeNdyCF-4s",
+    "channel": "YRF",
+    "videoTitle": "Tu Mujhe Suna | Full Song | Chandni | Rishi Kapoor | Vinod Khanna | Suresh Wadkar | Nitin Mukesh",
+    "viewsAtResolve": 25535907,
+    "uploads": [
+      "ASeNdyCF-4s",
+      "Yh3sUNB_AaU"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "KxnDEnliMnQ",
-        "title": "Batwara : Thare Vaste Re Dhola Full Audio Song | Dharmendra, Vinod Khanna, Dimple Kapadia |",
-        "channel": "Ishtar Music",
-        "views": 270404,
+        "videoId": "Yh3sUNB_AaU",
+        "title": "Tu Mujhe Suna WithLyrics | तू मुझे सुना  गाने के बोल |Chandni | Vinod Khanna & Rishi Kapoor |Sridevi",
+        "channel": "Saregama Music",
+        "views": 825558,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "96skTMqioSk",
+        "title": "Tu Mujhe Suna Song | Chandni | Rishi Kapoor, Vinod Khanna | Suresh Wadkar, Nitin Mukesh, Shiv-Hari",
+        "channel": "YRF",
+        "views": 342337,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Ye Isaq Dunk Bichhua Ka",
+    "title": "Tum Ladki Ho",
+    "film": "Maine Pyar Kiya",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "pAv48xBN2IQ",
+    "channel": "Rajshri",
+    "videoTitle": "Tum Ladki Ho - Salman Khan, Bhagyashree -  Maine Pyar Kiya - Best Romantic Song",
+    "viewsAtResolve": 25018346,
+    "uploads": [
+      "pAv48xBN2IQ",
+      "oJb_hqWWuWg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "oJb_hqWWuWg",
+        "title": "Tum Ladki Ho - Salman Khan & Bhagyashree -  Maine Pyar Kiya",
+        "channel": "Rajshri",
+        "views": 3941528,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Pyar Se Bhi Zyada",
+    "film": "Ilaaka",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Mohammed Aziz"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "H5VCvLcQzkE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pyar Se Bhi Ziada Tujhe -Full Song | Ilaaka | Mohd. Aziz | Asha Bhosle | Sameer | Mithun, Madhuri",
+    "viewsAtResolve": 22011470,
+    "uploads": [
+      "H5VCvLcQzkE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Teri Payal Baji Jahan",
+    "film": "Bade Ghar Ki Beti",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "33y0I9ZXrHQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Teri Payal Baji Jahan - Video Song | Bade Ghar Ki Beti | Mohd. Aziz, Anuradha Paudwal | Rishi Kappor",
+    "viewsAtResolve": 19839144,
+    "uploads": [
+      "33y0I9ZXrHQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Maine Pyar Kiya",
+    "film": "Maine Pyar Kiya",
+    "isFilm": true,
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "Hrb1vR9EhYs",
+    "channel": "Rajshri",
+    "videoTitle": "Maine Pyar Kiya (Title Song) - Salman Khan & Bhagyashree - Maine Pyar Kiya",
+    "viewsAtResolve": 18437241,
+    "uploads": [
+      "Hrb1vR9EhYs",
+      "QhXCiNBnfPo"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "QhXCiNBnfPo",
+        "title": "Maine Pyar Kiya - 7/16 - Bollywood Movie - Salman Khan & Bhagyashree",
+        "channel": "Rajshri",
+        "views": 3616703,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "2AXnBYMEKsg",
+        "title": "Maine Pyar Kiya - 8/16 - Bollywood Movie - Salman Khan & Bhagyashree",
+        "channel": "Rajshri",
+        "views": 3094154,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "_rW3Q6JeqB4",
+        "title": "Maine Pyar Kiya - 9/16 - Bollywood Movie - Salman Khan & Bhagyashree",
+        "channel": "Rajshri",
+        "views": 1742793,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "8KDgBOdHurs",
+        "title": "Maine Pyar Kiya - 12/16 - Bollywood Movie - Salman Khan & Bhagyashree",
+        "channel": "Rajshri",
+        "views": 1713370,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "gEU5XNbJzTw",
+        "title": "Maine Pyar Kiya - 6/16 - Bollywood Movie - Salman Khan & Bhagyashree",
+        "channel": "Rajshri",
+        "views": 1708948,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "wUS0ZhL-isw",
+        "title": "Maine Pyar Kiya - 16/16 - Bollywood Movie - Salman Khan & Bhagyashree",
+        "channel": "Rajshri",
+        "views": 1674757,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bekhabar Bewafa",
+    "film": "Ram Lakhan",
+    "isFilm": true,
+    "singers": [
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "cmvxx-YnK_c",
+    "channel": "Tips Official",
+    "videoTitle": "Bekhabar Bewafa | Ram Lakhan | Madhuri Dixit, Anil Kapoor | Anuradha Paudwal | 80's Hits",
+    "viewsAtResolve": 16565073,
+    "uploads": [
+      "cmvxx-YnK_c"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Naam Mera Premkali",
+    "film": "ChaalBaaz",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "-gqG_Xm7tLI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Naam Mera Premkali - Full Song | Chaalbaaz | Kavita Krishnamurthy | Anand Bakshi |Sunny Deol,Sridevi",
+    "viewsAtResolve": 15566427,
+    "uploads": [
+      "-gqG_Xm7tLI",
+      "n7WXg2jjWPk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "n7WXg2jjWPk",
+        "title": "Naam Mera Premkali - Video Song | Chaalbaaz | Kavita Krishnamurthy | Sunny Deol, Sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 151732,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Prem Ke Liye Ladki Dhoond Li Hai",
+    "film": "Maine Pyar Kiya",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "aj9GPpxWNOY",
+    "channel": "Rajshri",
+    "videoTitle": "Prem Ke Liye Ladki Dhoond Li Hai! - Salman Khan & Bhagyashree - Maine Pyar Kiya",
+    "viewsAtResolve": 10728915,
+    "uploads": [
+      "aj9GPpxWNOY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Dance",
+    "film": "ChaalBaaz",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "Gij_6qyUS7Y",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dance Music - Full Song | Chaalbaaz | Laxmikant-Pyarelal | Sunny Deol, Sridevi",
+    "viewsAtResolve": 10507067,
+    "uploads": [
+      "Gij_6qyUS7Y"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Mehbooba",
+    "film": "Chandni",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Vinod Rathod"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "gDV1G19aai0",
+    "channel": "YRF",
+    "videoTitle": "Mehbooba | Full Song | Chandni | Rishi Kapoor, Sridevi | Lata Mangeshkar, Vinod Rathod | Shiv-Hari",
+    "viewsAtResolve": 10478427,
+    "uploads": [
+      "gDV1G19aai0",
+      "hq9b6ictnpw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "hq9b6ictnpw",
+        "title": "Mehbooba Song | Chandni | Rishi Kapoor | Sridevi | Lata Mangeshkar | Vinod Rathod | Shiv-Hari",
+        "channel": "YRF",
+        "views": 910658,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "UoTs8mhnk60",
+        "title": "Mehbooba song lyrics | मेहबूबा गाने के बोल | Chandni | Sridevi & Rishi Kapoor",
+        "channel": "Saregama Music",
+        "views": 77859,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pyar Kahe Banaya",
+    "film": "Suryaa",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "UvrpfI0p9gg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pyar Kahe Banaya Ram Ne - Video Song | Alka Yagnik | Suryaa | Vinod Khanna, Raj Babbar, Bhanu Priya",
+    "viewsAtResolve": 9866556,
+    "uploads": [
+      "UvrpfI0p9gg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kal Se Chhod Dunga Main Sharab",
+    "film": "Ilaaka",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "62K823nW6cw",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Kal Se Chhod Dunga Main Sharab - Full Song | Ilaaka | Sameer | Mithun Chakraborty, Sanjay Dutt",
+    "viewsAtResolve": 9565607,
+    "uploads": [
+      "62K823nW6cw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Maine Tujhse Pyar Kiya Hai",
+    "film": "Suryaa",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "M_dStTtEIZg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Maine Tujhse Pyar Kiya Hai - Video Song | Suryaa | Mohammed Aziz, Anuradha Paudwal | Vinod Khanna",
+    "viewsAtResolve": 9166730,
+    "uploads": [
+      "M_dStTtEIZg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bade Ghar Ke Beti Ke Nakhre",
+    "film": "Bade Ghar Ki Beti",
+    "isFilm": true,
+    "singers": [
+      "Suresh Wadkar",
+      "Kavita Krishnamurthy",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "zyu33nAf6D4",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Bade Ghar Ke Bete Ke Nakhre Bade | Bade Ghar Ki Beti (1989) | Meenakshi Seshadri | Rishi Kapoor",
+    "viewsAtResolve": 8538542,
+    "uploads": [
+      "zyu33nAf6D4",
+      "7BzV6ZLLnEM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "7BzV6ZLLnEM",
+        "title": "Bade Ghar Ki Beti Ke Nakhre Full Song | Bade Ghar Ki Beti | Meenakshi, Rishi Kappor, Shammi Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1065235,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tandav",
+    "film": "ChaalBaaz",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "as7cUMmg84k",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tandav - Full Video Song | Chaalbaaz | Laxmikant-Pyarelal | Sunny Deol, Sridevi",
+    "viewsAtResolve": 8075442,
+    "uploads": [
+      "as7cUMmg84k"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Khali Bottle Ki Tarah",
+    "film": "Ilaaka",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "wk8wf6jXM58",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Khali Bottle Ki Tarah [Full Song] | Ilaaka | Kishore Kumar, Asha Bhosle | Mithun, Madhuri Dixit",
+    "viewsAtResolve": 6990287,
+    "uploads": [
+      "wk8wf6jXM58"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Suni Suni Ankhiyon Mein",
+    "film": "Lal Dupatta Malmal Ka",
+    "isFilm": true,
+    "singers": [
+      "Suresh Wadkar",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "Ywu9VSIxQ1g",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Suni Suni Ankhion Mein Full Song | Lal Dupatta Malmal Ka | Sahil, Veverly Wheeler",
+    "viewsAtResolve": 5398887,
+    "uploads": [
+      "Ywu9VSIxQ1g"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tu Yaa Main",
+    "film": "Chandni",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "CzIxQGNQuyo",
+    "channel": "Zee Music Company",
+    "videoTitle": "Chandni - Tu Yaa Main | Adarsh Gourav, Shanaya Kapoor | Bejoy N | 7Bantai'Z | Kataaksh, Aditya Bisht",
+    "viewsAtResolve": 4901298,
+    "uploads": [
+      "CzIxQGNQuyo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Deva O Deva",
+    "film": "Ilaaka",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "s6aMNHf-a7I",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Deva Ho Deva [Full Song] | Ilaaka | Kishore Kumar, Asha Bhosle | Mithun Chakraborty, Madhuri Dixit",
+    "viewsAtResolve": 4594058,
+    "uploads": [
+      "s6aMNHf-a7I",
+      "bLAjsZcjG34"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "bLAjsZcjG34",
+        "title": "Deva Ho Deva | Ilaaka | Kishore Kumar, Asha Bhosle | Ganesh Chaturthi Special 2025 | Mithun, Madhuri",
+        "channel": "T-Series Bollywood Classics",
+        "views": 165648,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Allam Gallam Sajana",
+    "film": "Suryaa",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "MBXfUP-N5xo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Allam Gallam Sajana - Video Song | Kavita Krishnamurthy, Uttara Kelkar | Suryaa | Vinod Khanna",
+    "viewsAtResolve": 4355030,
+    "uploads": [
+      "MBXfUP-N5xo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Raat Ke Baarah Baje",
+    "film": "Mujrim",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "bivnAAzr35c",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Raat Ke Baarah Baje | Amit Kumar, Alka Yagnik | Mujrim |  Madhuri Dixit, Mithun Chakraborty",
+    "viewsAtResolve": 3759150,
+    "uploads": [
+      "bivnAAzr35c"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Jo Mein Aisa",
     "film": "Batwara",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1989,
-    "videoId": "0J6KB9lu0I0",
-    "channel": "Ishtar Music",
-    "videoTitle": "Batwara : Ye Isaq Dunk Bichhua Ka Full Audio Song | Dharmendra, Vinod Khanna, Dimple Kapadia |",
-    "viewsAtResolve": 1602277,
+    "videoId": "s7TrQOjXcpc",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Jo Mein Aisa (HD) | Batwara (1989) |  Dharmendra | Vinod Khanna | Dimple Kapadia | Poonam Dhillon",
+    "viewsAtResolve": 3038360,
+    "uploads": [
+      "s7TrQOjXcpc"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Gali Gali Mein Phirta Hai",
@@ -903,7 +2049,11 @@
     "videoId": "R5cKzgd3FCU",
     "channel": "Koffee With FilmiGaane",
     "videoTitle": "Gali Gali Mein Phirta Hai – Tridev | Jackie Shroff & Sangeeta Bijlani Hit Song",
-    "viewsAtResolve": 1534828,
+    "viewsAtResolve": 2731025,
+    "uploads": [
+      "R5cKzgd3FCU",
+      "lJu3Nml21L0"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -959,6 +2109,291 @@
     "note": "Not a known official channel (Koffee With FilmiGaane). Check it."
   },
   {
+    "title": "Ye Eshke Dankh",
+    "film": "Batwara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "HquiVJkJ5fg",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Ye Eshke Dankh (HD) | Batwara (1989) |  Dharmendra | Vinod Khanna | Dimple Kapadia | Poonam Dhillon",
+    "viewsAtResolve": 2482868,
+    "uploads": [
+      "HquiVJkJ5fg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Ye Isaq Dunk Bichhua Ka",
+    "film": "Batwara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "0J6KB9lu0I0",
+    "channel": "Ishtar Music",
+    "videoTitle": "Batwara : Ye Isaq Dunk Bichhua Ka Full Audio Song | Dharmendra, Vinod Khanna, Dimple Kapadia |",
+    "viewsAtResolve": 2403414,
+    "uploads": [
+      "0J6KB9lu0I0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Tirchi Naino Wali",
+    "film": "Tridev",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "SEgA1fv4AOo",
+    "channel": "70s & 80s FilmiGaane",
+    "videoTitle": "Tirchi Naino Wali | Tridev Song | Sapna Mukherjee, Amit Kumar | Naseeruddin Shah, Sonam | 80s Song",
+    "viewsAtResolve": 2325461,
+    "uploads": [
+      "SEgA1fv4AOo",
+      "mf8vJRzteiI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mf8vJRzteiI",
+        "title": "Tirchhi Nainowali...O Baby Bholibhali | Tridev (1989) | Naseeruddin Shah, Sonam | 80s Bollywood Hit",
+        "channel": "Shudh Desi Gaane",
+        "views": 51971,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Karna Fhakiri Phir Kya",
+    "film": "Bade Ghar Ki Beti",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "0RpPpluvMJU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Karna Fhakiri Phir Kya Full Song | Bade Ghar Ki Beti | Meenakshi, Rishi Kappor, Shammi Kapoor",
+    "viewsAtResolve": 1757382,
+    "uploads": [
+      "0RpPpluvMJU",
+      "1fXO_E1K61M"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "1fXO_E1K61M",
+        "title": "Karna Fhakiri Phir Kya Song | Bade Ghar Ki Beti | Meenakshi, Rishi Kappor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 76996,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Samdhi Teri Ghodi",
+    "film": "Bade Ghar Ki Beti",
+    "isFilm": true,
+    "singers": [
+      "[[Hariharan (singer)"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "wbPbU6rWVHQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Samdhi Teri Ghodi Full Song | Bade Ghar Ki Beti | Meenakshi, Rishi Kappor, Shammi Kapoor",
+    "viewsAtResolve": 1725450,
+    "uploads": [
+      "wbPbU6rWVHQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kukudo Ku I Love You",
+    "film": "Mujrim",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "jJ5d3rhQ-5o",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Kukudo Ku I Love You | Diiraj Kaur | Mujrim | Mithun Chakraborty, Madhuri Dixit",
+    "viewsAtResolve": 1574280,
+    "uploads": [
+      "jJ5d3rhQ-5o"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Jinka Ghar Ho Ayodhya Jaisa",
+    "film": "Bade Ghar Ki Beti",
+    "isFilm": true,
+    "singers": [
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "-uX0Vje2MRE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Jinka Ghar Ho Ayodhaya Jaisa Full Song | Bade Ghar Ki Beti | Meenakshi, Rishi Kappor, Shammi Kapoor",
+    "viewsAtResolve": 1287282,
+    "uploads": [
+      "-uX0Vje2MRE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bhoot Raja",
+    "film": "ChaalBaaz",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy",
+      "Sudesh Bhosle",
+      "Johnny Lever"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "ZFpZrikBwiY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Bhoot Raja - Video Song | Chaalbaaz | Sudesh Bhonsle, Kavita Krishnamurthy | Sunny Deol, Sridevi",
+    "viewsAtResolve": 977825,
+    "uploads": [
+      "ZFpZrikBwiY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aayi Hai Aaj To",
+    "film": "Ilaaka",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Amit Kumar"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "tL-rxmhi8W4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aayee Hai Aaj To Holi Khelenge Jhoom [Full Song] | Ilaaka | Amit Kumar, Asha Bhosle |Mithun, Madhuri",
+    "viewsAtResolve": 858960,
+    "uploads": [
+      "tL-rxmhi8W4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aa Bhagwan Ke Ghar Aa",
+    "film": "Suryaa",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "dCXMfWAy7sA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aa Bhagwan Ke Ghar Aa - Video Song | Suryaa | Mohammed Aziz | Vinod Khanna, Rajkumar, Bhanu Priya",
+    "viewsAtResolve": 852962,
+    "uploads": [
+      "dCXMfWAy7sA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aaya Mausam Dosti Ka",
+    "film": "Maine Pyar Kiya",
+    "isFilm": true,
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Lata Mangeshkar",
+      "Usha Mangeshkar",
+      "[[Shailendra Singh (singer)"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "CX6c46xLa9k",
+    "channel": "Rajshri",
+    "videoTitle": "Aaya Mausam Dosti Ka | Lyrical Song | Maine Pyar Kiya | Salman Khan, Bhagyashree",
+    "viewsAtResolve": 779903,
+    "uploads": [
+      "CX6c46xLa9k"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Boom Boom",
+    "film": "Mujrim",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "IQ9MzOa1xSM",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Boom Boom | Mohammed Aziz | Mujrim | Mithun Chakraborty, Madhuri Dixit & Shakti Kapoor",
+    "viewsAtResolve": 704210,
+    "uploads": [
+      "IQ9MzOa1xSM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Daata Pyaar De",
+    "film": "Mujrim",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1989,
+    "videoId": "YOkDd3AXcQo",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Daata Pyaar De | Sadhana Sargam | Mujrim | Madhuri Dixit, Mithun Chakraborty",
+    "viewsAtResolve": 658143,
+    "uploads": [
+      "YOkDd3AXcQo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
     "title": "Aa Idhar Aa Meri Jaan",
     "film": "Batwara",
     "isFilm": true,
@@ -968,114 +2403,125 @@
     "videoId": "sDNEU5zZJig",
     "channel": "Ishtar Music",
     "videoTitle": "Batwara : Aa Idhar Aa Meri Jaan Full Audio Song | Dharmendra, Vinod Khanna, Dimple Kapadia |",
-    "viewsAtResolve": 294473,
+    "viewsAtResolve": 441710,
+    "uploads": [
+      "sDNEU5zZJig"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": false,
-    "note": "Duplicate of a bigger upload of the same song."
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Main Hoon Hero",
     "film": "Ram Lakhan",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Mohammed Aziz",
+      "Amit Kumar",
+      "Alisha Chinai"
+    ],
     "composer": null,
     "year": 1989,
     "videoId": "Y7Pm6sqmij8",
     "channel": "Saregama Music",
     "videoTitle": "Main Hoon Hero with lyrics | मैं हूँ हीरो गाने के बोल |Ram Lakhan| Anil Kapoor/Jackie Shroff/Madhuri",
-    "viewsAtResolve": 292210,
+    "viewsAtResolve": 438516,
+    "uploads": [
+      "Y7Pm6sqmij8"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Rajnikant",
-    "film": "ChaalBaaz",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1989,
-    "videoId": "NlEOZG2PRdk",
-    "channel": "Rajshri",
-    "videoTitle": "रजनीकांत हो गया परेशान जुड़वाँ श्रीदेवी की वजह से | Sridevi Double Role | Rajnikant | Chaalbaaz",
-    "viewsAtResolve": 290138,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Na Jaane Kahan Se Aayi Hai",
+    "title": "Gadbad Ho Gayee",
     "film": "ChaalBaaz",
     "isFilm": true,
     "singers": [
-      "Amit Kumar",
-      "Kavita Krishnamurthy"
+      "Kavita Krishnamurthy",
+      "Jolly Mukherjee",
+      "Amit Kumar"
     ],
-    "composer": "Laxmikant–Pyarelal",
-    "alsoSearch": true,
-    "filmAliases": [
-      "Chaalbaaz"
-    ],
+    "composer": null,
     "year": 1989,
-    "videoId": "fDXvrhKzbUM",
-    "channel": "Jit Music 🎶",
-    "videoTitle": "Na Jane💃 Kahan Se Ayi Hain HD || Sridevi, Sunny Deol || ChaalBaaz ||",
-    "viewsAtResolve": 133567,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "BLbxk0k-wQE",
-        "title": "Na Jaane Kahan Se Aayi Hai |Chaalbaaz 1989 film| Sridevi",
-        "channel": "LUCKY MOW LYRICS",
-        "views": 105854,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "0uhU5Xa3FpY",
-        "title": "Chaalbaaz - Na Jane Kahan Se Aayi",
-        "channel": "BollyFit4Ever",
-        "views": 74813,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "VCcfVo7fy7A",
-        "title": "Na Jaane Kahan Se Aayi Hai - { CHAALBAAZ }_official mrj 143",
-        "channel": "official mrj 143",
-        "views": 20894,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "AkCHr77RYjk",
-        "title": "Na Jane kaha se aai hai ☔️ | ChaalBaaz | Sridevi song | Dance with Umbrella | Zinshital",
-        "channel": "Zin Shital",
-        "views": 8995,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "4ztSLsiyLeI",
-        "title": "Na Jaane Kahan Se Aayi Hai 4K Video Song | Chaalbaaz | Sunny Deol | Sridevi | Kavita, Amit Kumar HD",
-        "channel": "M B C FRIENDS",
-        "views": 6884,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "3j9yp0ghtr8",
-        "title": "Na Jaane Kahan Se Aayi Hai 4K Video Song   Chaalbaaz   Sunny Deol   Sridevi   Kavita, Amit Kumar HD",
-        "channel": "T-Kush Music",
-        "views": 4515,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
+    "videoId": "c43Gj9eKLgg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Gadbad Ho Gayee - Video Song | Chaalbaaz | Amit Kumar, Kavita Krishnamurthy | Sunny Deol, Sridevi",
+    "viewsAtResolve": 305352,
+    "uploads": [
+      "c43Gj9eKLgg"
     ],
+    "source": "index",
+    "alternatives": [],
     "approved": true,
-    "note": "Not a known official channel (Jit Music 🎶). Check it."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ab Dawa Ki Jaroorat Nahin",
+    "film": "Lal Dupatta Malmal Ka",
+    "isFilm": true,
+    "singers": [
+      "Anuradha Paudwal",
+      "Mohammed Aziz"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "r-zcbOOFIe8",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ab Dava Ki Jarurat Nahin Full Song | Lal Dupatta Malmal Ka | Sahil, Veverly Wheeler",
+    "viewsAtResolve": 201684,
+    "uploads": [
+      "r-zcbOOFIe8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yeh Ladki Nahin Hai",
+    "film": "Bade Ghar Ki Beti",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "OOBTgZTY9nA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Yeh Ladki Nahin Hai Full Song | Bade Ghar Ki Beti | Meenakshi, Rishi Kappor, Shammi Kapoor",
+    "viewsAtResolve": 132045,
+    "uploads": [
+      "OOBTgZTY9nA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sehra Mein Dulha Hoga",
+    "film": "Parinda",
+    "isFilm": true,
+    "singers": [
+      "Suresh Wadkar",
+      "Shailendra Singh"
+    ],
+    "composer": null,
+    "year": 1989,
+    "videoId": "HdF3vifU1TA",
+    "channel": "Tips Official",
+    "videoTitle": "Sehre Mein Dulha Hoga | Parinda | Anil Kapoor, Jackie Shroff |  Suresh Wadkar, Shailender Singh",
+    "viewsAtResolve": 31022,
+    "uploads": [
+      "HdF3vifU1TA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   }
 ]

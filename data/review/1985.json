@@ -13,8 +13,12 @@
     "videoId": "w1Y0qWKV8kU",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "Tumse Milkar Na Jane Lyrical Video |Pyar Jhukta Nahin|Lata Mangeshkar,Shabbir Kumar|Mithun C,Padmini",
-    "viewsAtResolve": 471790913,
-    "source": "search",
+    "viewsAtResolve": 840150062,
+    "uploads": [
+      "w1Y0qWKV8kU",
+      "Uq4r60tgbQo"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "Uq4r60tgbQo",
@@ -49,41 +53,461 @@
         "fetchedAt": "2026-12-11"
       },
       {
+        "videoId": "p0hdHZ3EZVo",
+        "title": "Tumse Milkar Na Jane (Male Version) | Pyar Jhukta Nahin | Shabbir Kumar | Mithun Chakraborty",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5895236,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "WT7BFIH1HXU",
         "title": "Tumse Milkar Na Jane Kyon (HD Video & 5.1 Surround) - Pyar Jhukta Nahin | Mithun, Shabbir Kr., Lata",
         "channel": "Roy's Studio",
         "views": 2837073,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 169,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Zihaale",
+    "film": "Ghulami",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "QYiTtuwJzTQ",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Zihaale - E- Miskin (Original Song) Lata Mangeshkar, Shabbir Kumar | Ghulami 1985 Songs | Mithun",
+    "viewsAtResolve": 758719746,
+    "uploads": [
+      "QYiTtuwJzTQ",
+      "ZtbHrN8GBhg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ZtbHrN8GBhg",
+        "title": "Zihale - E- Miskin With Lyrics | Lata Mangeshkar, Shabbir Kumar | Ghulami 1985 Songs | Mithun",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 93405971,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Tu Hain Toh",
+    "film": "Saagar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "TVbI55pDdaI",
+    "channel": "Sony Music India",
+    "videoTitle": "Tu Hain Toh | Mr. & Mrs. Mahi | Rajkummar Rao, Janhvi Kapoor | Hunny, Bunny, Sagar | Team Jaani",
+    "viewsAtResolve": 347878295,
+    "uploads": [
+      "TVbI55pDdaI",
+      "tvAS-Uovq5o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "tvAS-Uovq5o",
+        "title": "Tu Hain Toh - Film Version | Mr. & Mrs. Mahi | Rajkummar Rao, Janhvi Kapoor | Hunny, Bunny, Sagar",
+        "channel": "Sony Music India",
+        "views": 2503899,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Kisi Nazar Ko Tera Intezar Aaj Bhi Hai",
+    "film": "Aitbaar",
+    "isFilm": true,
+    "singers": [
+      "Bhupinder Singh",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "j8qtywZ6L70",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Kisi Nazar Ko Tera Intezar Full Song | Aitbaar | Asha Bhosle,Bhupinder |Dimple Kapadia,Suresh Oberoi",
+    "viewsAtResolve": 285801020,
+    "uploads": [
+      "j8qtywZ6L70",
+      "7ub8DyewfHg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "7ub8DyewfHg",
+        "title": "Kisi Nazar Ko Tera Intezar Lyrical Video | Aitbaar | Asha Bhosle, Bhupinder | Dimple Kapadia, Suresh",
+        "channel": "T-Series Bollywood Classics",
+        "views": 33470132,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Teri Meherbaniyan",
+    "film": "Teri Meherbaniyan",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar }"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "CFdRScPNOxw",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Teri Meherbaniyan Title Track Lyrical Video | Shabbir Kumar | Jackie Shroff, Poonam Dhillon",
+    "viewsAtResolve": 251852702,
+    "uploads": [
+      "CFdRScPNOxw",
+      "8_0NUtw-9T0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "8_0NUtw-9T0",
+        "title": "Teri Meherbaniyan Title Song | Jackie Shroff, Poonam Dhillon",
+        "channel": "T-Series Bollywood Classics",
+        "views": 3615225,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Maa Sherawaali",
+    "film": "Mard",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "UpVyyolM2qQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Maa Sheranwali Full Video Song | Mard | Shabbir Kumar | Anu Malik | Amitabh Bachchan, Amrita Singh",
+    "viewsAtResolve": 165563304,
+    "uploads": [
+      "UpVyyolM2qQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dil Bekraar Tha Dil Bekraar Hai",
+    "film": "Teri Meherbaniyan",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "AHM0uK1Uq0c",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dil Bekraar Tha Dil Bekraar Hai -Full Song | Teri Meherbaniyan | Shabbir K,Anuradha P |Jackie Shroff",
+    "viewsAtResolve": 141804254,
+    "uploads": [
+      "AHM0uK1Uq0c"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chahe Lakh Toofan Ayen",
+    "film": "Pyar Jhukta Nahin",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Shabbir Kumar",
+      "Laxmikant"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "4paGvIhKS8k",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical: Chahe Lakh Toofan Ayen | Pyar Jhukta Nahin | Lata Mangeshkar, Shabbir Kumar |Mithun,Padmini",
+    "viewsAtResolve": 141566685,
+    "uploads": [
+      "4paGvIhKS8k",
+      "3y2wMW6Xorc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "3y2wMW6Xorc",
+        "title": "Chahe Lakh Tufan Ayen [Full Song] | Pyar Jhukta Nahin | Mithun Chakraborty, Padmini Kolhapure",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5325947,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "zD0SEbP32AQ",
-        "title": "Tumse Milkar Na Jane (III) | Pyar Jhukta Nahin | Kavita Krishnamurthy",
-        "channel": "SADABAHAR HITS",
-        "views": 1574511,
+        "videoId": "kXSEahIyiEU",
+        "title": "Chahe Lakh Toofan Aaye-Pyar Jhukta Nahin 1985,Full Video Song, Mithun Chakraborty, Padmini Kolhapure",
+        "channel": "Chand Lamhe Fursat Ke",
+        "views": 1490766,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 169
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Amrish Puri",
+    "title": "Aai Jawani Mori Chunariya",
     "film": "Teri Meherbaniyan",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "vX3H9lXyaUI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aai Jawani Mori Chunariya Full Song| Teri Meherbaniyan |Kavita Krishnamurthy |Jackie Shroff,Poonam D",
+    "viewsAtResolve": 84047724,
+    "uploads": [
+      "vX3H9lXyaUI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yaar Bina Chain Kahan Re",
+    "film": "Saaheb",
+    "isFilm": true,
+    "singers": [
+      "Bappi Lahiri",
+      "S. Janaki"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "yVImQoGNdTE",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Yaar Bina Chain Kahan Re (HD) | Saaheb Song | Anil Kapoor | Amrita Singh | Bappi lahiri Retro Hits",
+    "viewsAtResolve": 78586572,
+    "uploads": [
+      "yVImQoGNdTE",
+      "rHVB-w1Dt2g"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "PXc2wq4sQCM",
+        "title": "Yaar Bina Chain Kahan ❤️❤️With Lyrics | Saaheb (1985) | Anil Kapoor | Amrita Singh",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 781486,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "gQADuSLKrDg",
+        "title": "Yaar Bina Chain Kahan ❤️With Lyrics | Saaheb (1985) | Anil Kapoor | Amrita Singh",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 468828,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "TYFJq-cfPqw",
+        "title": "Yaar Bina Chain Kaha Re - Lyrical | Anil Kapoor | Amrita Singh | Bappi Lahiri | Saaheb (1985)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 185245,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "SrLrkbkt0p0",
+        "title": "Yaar Bina Chain Kahan Re | Saaheb (1985) | Anil Kapoor, Amrita Singh | Bappi Lahiri @filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 104309,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "i-SqGuxyr2s",
+        "title": "Yaar Bina Chain Kahan Re |  Bappi Lahiri | Anil Kapoor | Amrita Singh | Saaheb (1985)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 100324,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "00rbWJh-8tk",
+        "title": "Yaar Bina Chain Kahan Re | Saaheb (1985) | Anil Kapoor, Amrita Singh | S.Janaki, Bappi Lahiri Hits",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 61132,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tumhe Apna Saathi Banane",
+    "film": "Pyar Jhukta Nahin",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1985,
-    "videoId": "B9hv33kz_I4",
-    "channel": "Pen Movies",
-    "videoTitle": "मोती ने बड़ी हुशियार से पुलिस कमिशनर को दिया सबूत | Teri Meherbaniyan | Jackie Shroff, Amrish Puri",
-    "viewsAtResolve": 38156107,
+    "videoId": "iuIep0bBmgM",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tumhe Apna Saathi Banane Full Song | Pyar Jhukta Nahin|Lata Mangeshkar,Shabbir Kumar|Mithun, Padmini",
+    "viewsAtResolve": 77736683,
+    "uploads": [
+      "iuIep0bBmgM",
+      "xhZIcZ_unck"
+    ],
     "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "alternatives": [
+      {
+        "videoId": "xhZIcZ_unck",
+        "title": "Lyrical: Tumhe Apna Saathi Banane | Pyar Jhukta Nahin | Lata Mangeshkar,Shabbir Kumar|Mithun,Padmini",
+        "channel": "T-Series Bollywood Classics",
+        "views": 18620851,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Mere Peeko Pawan Kis Gali Le Chali",
+    "film": "Ghulami",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "uUjeJdaliK4",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Mere Peeko Pawan Kis Gali Le Chali | Lata Mangeshkar | Ghulami 1985 Songs | Reena Roy",
+    "viewsAtResolve": 57428351,
+    "uploads": [
+      "uUjeJdaliK4",
+      "8QDaXxfUVWI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "8QDaXxfUVWI",
+        "title": "Mere Peeko Pawan Kis Gali Le Chali (II) | Lata Mangeshkar | Ghulami 1985 Songs | Reena Roy",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 988433,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Xnow8rOb-t0",
+        "title": "Mere Peeko (Waqt Beeja Tha) (Part 1)  (Lyric Video) | Lata Mangeshkar | Dharmendra, Reena | Ghulami",
+        "channel": "Universal Music India",
+        "views": 184071,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Main Mard Tangewala",
+    "film": "Mard",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar"
+    ],
+    "composer": "Anu Malik",
+    "alsoSearch": true,
+    "year": 1985,
+    "videoId": "7FMXQxGwYQ4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mard Tangewala Full Song | Mard | Mohd. Aziz | Anu Malik | Amitabh Bachchan, Amrita Singh,Dara Singh",
+    "viewsAtResolve": 54583872,
+    "uploads": [
+      "7FMXQxGwYQ4",
+      "qnlvqa8Wfrs"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "qnlvqa8Wfrs",
+        "title": "Mard Tangewala Main Hoon 1080p HQ Audio",
+        "channel": "HD Filmi Gaane",
+        "views": 807013,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "zIWWxOmQtHI",
+        "title": "Mard Tangewala Main Hun Mard Tangewala Amitabh Bacchan",
+        "channel": "Vinod Tathagat",
+        "views": 232461,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "6JBt-cACNec",
+        "title": "Mard Tangewala | Mard | Mohd. Aziz | Anu Malik | Amitabh Bachchan, Amrita Singh, Dara Singh,",
+        "channel": " Dilkash World",
+        "views": 80360,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "4t0EEoNHL9Y",
+        "title": "Pak Reacts Mard Tangewala Full Song | Mard | Mohd. Aziz | Anu Malik | Amitabh Bachchan, Amrita Singh",
+        "channel": "Iman & Moazzam Entertainment",
+        "views": 31465,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "RLvNKUpTh7o",
+        "title": "Mard tangewala main hoon mard tangewala   Anu Malik crooning   360p",
+        "channel": "Om",
+        "views": 19702,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "LYt3vNuY9po",
+        "title": "Mard Tangewala - Mard (1985) - Amitabh Bacchan - Mohommed Aziz",
+        "channel": "Hit Se Superhit Songs",
+        "views": 1730,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
   },
   {
     "title": "Chehra Hai Ya Chand Khila Hai",
@@ -98,7 +522,11 @@
     "videoId": "3SuWLqcZ-Oc",
     "channel": "Universal Music India",
     "videoTitle": "Saagar Jaisi Aankhon Wali (Video) | Kishore Kumar, R. D. Burman | Chehra Hai Ya Chand Khila Hai",
-    "viewsAtResolve": 29105962,
+    "viewsAtResolve": 53889080,
+    "uploads": [
+      "3SuWLqcZ-Oc",
+      "8drSZlOo3Uo"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -142,119 +570,17 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "l7ZFLXA9ITs",
-        "title": "Chehra Hai Ya Chand Khila Hai | Rishi Kapoor, Dimple Kapadia | Saagar(1985) | R.D.Burman | Old Songs",
-        "channel": "Kishore Kumar Hit Songs",
-        "views": 869409,
+        "videoId": "v95hLG8u7pA",
+        "title": "Saagar Jaisi Aankhon Wali (Video) | Kishore Kumar, R. D. Burman | Chehra Hai Ya Chand Khila Hai",
+        "channel": "UMusicIndiaVEVO",
+        "views": 954852,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 86,
     "approved": true,
-    "clipStart": 86
-  },
-  {
-    "title": "Zindagi Har Kadam Ek Nayi Jung Hai",
-    "film": "Meri Jung",
-    "isFilm": true,
-    "singers": [
-      "Lata Mangeshkar",
-      "Nitin Mukesh"
-    ],
-    "composer": "Laxmikant–Pyarelal",
-    "alsoSearch": true,
-    "year": 1985,
-    "videoId": "3DdAOVyym0o",
-    "channel": "Saregama Music",
-    "videoTitle": "Zindagi Har Kadam Ek Nai Jung Hai with lyrics | ज़िन्दगी हर कदम एक नई जंग है गाने के बोल | Meri Jung",
-    "viewsAtResolve": 18719772,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "M8U7Tk6wDXo",
-        "title": "Zindagi Har kadam Ek Nayi | Meri Jung | Lata Mangeshkar, Nitin Mukesh, Anand Bakshi",
-        "channel": "Saregama Music",
-        "views": 2352522,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "M8U7Tk6wDXo",
-        "title": "Zindagi Har kadam Ek Nayi | Meri Jung | Lata Mangeshkar, Nitin Mukesh, Anand Bakshi",
-        "channel": "Saregama Music",
-        "views": 2352522,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "TQVe-JOEDes",
-        "title": "Zindagi Har Kadam Ek Nai Jung Hai  |  Meri Jung  |  Lata Mangeshkar  |  Nitin Mukesh Songs",
-        "channel": "80s Specials By Lata-Kishore",
-        "views": 2217803,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "E46qmqHpiQQ",
-        "title": "Zindagi Har Kadam Ek Nayi Jung Hai (video & 5.1 Surround) Meri Jung, Lata Mangeshkar, Nitin Mukesh",
-        "channel": "Roy's Studio",
-        "views": 882972,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "9-QnZm68ep4",
-        "title": "Zindagi Har Kadam Ek Nai Jung Hai | Meri Jung | Anil Kapoor | Meenakshi Seshadri |",
-        "channel": "MasterYt",
-        "views": 132132,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "dwkkWgYyyWk",
-        "title": "Meri Jung | Zindagi Har Kadam Ek Nai Jung Hai |  Bol Baby Bol Rock-N-Roll | Anil Kapoor |Meenakshi S",
-        "channel": "Saregama Music",
-        "views": 79335,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "clipStart": 176
-  },
-  {
-    "title": "Zeehal e muskin",
-    "film": "Ghulami",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1985,
-    "videoId": "tGg0W27GTWY",
-    "channel": "Universal Music India",
-    "videoTitle": "Zeehal e muskin (Video) Lata Mangeshkar, Shabbir Kumar | Mithun Chakraborty, Reena Roy | Ghulami",
-    "viewsAtResolve": 17410053,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
-  },
-  {
-    "title": "Ek Dukhiyari Kahe",
-    "film": "Ram Teri Ganga Maili",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1985,
-    "videoId": "qLRX9qwK5Zk",
-    "channel": "Saregama Music",
-    "videoTitle": "Ek Dukhiyari Kahe - Lata Mangeshkar - Ram Teri Ganga Maili [1985]",
-    "viewsAtResolve": 15004635,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 29
+    "note": "Matched to the Wikipedia track list."
   },
   {
     "title": "Saagar Kinare",
@@ -267,17 +593,21 @@
     "composer": "R. D. Burman",
     "alsoSearch": true,
     "year": 1985,
-    "videoId": "Ly49vgfhf_Y",
-    "channel": "NH Hindi Songs",
-    "videoTitle": "Saagar Kinare Dil Yeh Pukare | Saagar (1985) | Rishi Kapoor | Dimple Kapadia | Kishore Kumar",
-    "viewsAtResolve": 12910927,
+    "videoId": "6fiJxDecwj8",
+    "channel": "Strumm Sound",
+    "videoTitle": "Saagar Kinare (The Unwind Mix)  I Arnab Chakraborty & Anwesshaa I Sagar Kinare Dil Ye Pukare",
+    "viewsAtResolve": 48554210,
+    "uploads": [
+      "6fiJxDecwj8",
+      "Ly49vgfhf_Y"
+    ],
     "source": "search",
     "alternatives": [
       {
         "videoId": "Ly49vgfhf_Y",
         "title": "Saagar Kinare Dil Yeh Pukare | Saagar (1985) | Rishi Kapoor | Dimple Kapadia | Kishore Kumar",
         "channel": "NH Hindi Songs",
-        "views": 12910927,
+        "views": 12911146,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
@@ -285,15 +615,7 @@
         "videoId": "YGncgzRKb-o",
         "title": "Sagar Sang Kinare Hai | Vijaypath | Ajay Devgn, Tabu | Kumar Sanu, Alka Yagnik | 90's Hit Songs",
         "channel": "Tips Official",
-        "views": 11783958,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "YGncgzRKb-o",
-        "title": "Sagar Sang Kinare Hai | Vijaypath | Ajay Devgn, Tabu | Kumar Sanu, Alka Yagnik | 90's Hit Songs",
-        "channel": "Tips Official",
-        "views": 11783958,
+        "views": 11784021,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
@@ -320,11 +642,305 @@
         "views": 2806876,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "dNLBeP6n7oU",
+        "title": "Sagar kinare dil ye pukaare (Lyrics)-Arnab C & Anwesshaa",
+        "channel": "The Official HitS",
+        "views": 2496840,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 108,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Sun Rubia Tumse Pyar Ho Gaya",
+    "film": "Mard",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar",
+      "S. Janaki",
+      "Sharon Prabhakar",
+      "Amitabh Bachchan",
+      "Anu Malik"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "-zaeGxFDz0A",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Sun Rubia Tumse Pyar Ho Gaya - Full Video Song | Mard | Anu Malik | Amitabh Bachchan, Amrita Singh",
+    "viewsAtResolve": 45463508,
+    "uploads": [
+      "-zaeGxFDz0A"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Buri Nazarwaale",
+    "film": "Mard",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "dJb43obDZCM",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Buri Nazarwale Full Video Song | Mard | Shabbir Kumar | Anu Malik | Amitabh Bachchan, Amrita Singh",
+    "viewsAtResolve": 38540681,
+    "uploads": [
+      "dJb43obDZCM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Husn Pahadon Ka Kya Kehna",
+    "film": "Ram Teri Ganga Maili",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "MJAOjJX4FI4",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Husn Pahadon Ka Kya Kehna | Ram Teri Ganga Maili | Rajiv Kapoor & Mandakini",
+    "viewsAtResolve": 27790412,
+    "uploads": [
+      "MJAOjJX4FI4",
+      "zRW7b115T8c"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "zRW7b115T8c",
+        "title": "Husn Pahadon Ka - Lata Mangeshkar - Suresh Wadkar - Ram Teri Ganga Maili  | Rajiv Kapoor",
+        "channel": "Saregama Music",
+        "views": 8317179,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Replaced 6fiJxDecwj8 (Saagar Kinare (The Unwind Mix)  I Arnab ) with best clean upload.",
-    "clipStart": 108
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Zeehal e muskin",
+    "film": "Ghulami",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "tGg0W27GTWY",
+    "channel": "Universal Music India",
+    "videoTitle": "Zeehal e muskin (Video) Lata Mangeshkar, Shabbir Kumar | Mithun Chakraborty, Reena Roy | Ghulami",
+    "viewsAtResolve": 26119251,
+    "uploads": [
+      "tGg0W27GTWY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 60,
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Aag Lage Tanman Mein",
+    "film": "Teri Meherbaniyan",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "fVuk7m3QcO4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aag Lage Tanman Mein Full Video Song | Teri Meherbaniyan | Asha Bhosle |Jackie Shroff,Poonam Dhillon",
+    "viewsAtResolve": 25846109,
+    "uploads": [
+      "fVuk7m3QcO4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ek Dukhiyari Kahe",
+    "film": "Ram Teri Ganga Maili",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "qLRX9qwK5Zk",
+    "channel": "Saregama Music",
+    "videoTitle": "Ek Dukhiyari Kahe - Lata Mangeshkar - Ram Teri Ganga Maili [1985]",
+    "viewsAtResolve": 22507121,
+    "uploads": [
+      "qLRX9qwK5Zk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 29,
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Bahut Der Kardi",
+    "film": "Tawaif",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "olfrF7d9RuI",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Bahut Der Kardi (HD) | Tawaif (1985) Rati Agnihotri | Kader Khan | Asha Bhosle Song | Hindi Sad Song",
+    "viewsAtResolve": 20737505,
+    "uploads": [
+      "olfrF7d9RuI",
+      "x4OFxg6dwgQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "x4OFxg6dwgQ",
+        "title": "Bahut Der Kardi | Tawaif (1985) | Rati Agnihotri, Kader Khan | Asha Bhosle Hits | 80s Mujra Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 62331,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Sun Saiba Sun",
+    "film": "Ram Teri Ganga Maili",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "B7UvrqysBa8",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Sun Saiba Sun | Ram Teri Ganga Maili | Rajiv Kapoor & Mandakini | Lata Mangeshkar",
+    "viewsAtResolve": 24444920,
+    "uploads": [
+      "B7UvrqysBa8",
+      "a9RZ9sQTvo8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Hum To Tambu Mein Bambu",
+    "film": "Mard",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Mohammed Aziz"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "bQWHCJxJFZU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Hum To Tambu Mein Bambu Full Song | Mard | Asha Bhosle, Mohd. Aziz | Amitabh Bachchan, Amrita Singh",
+    "viewsAtResolve": 17311700,
+    "uploads": [
+      "bQWHCJxJFZU",
+      "y8A41XtmaqM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "y8A41XtmaqM",
+        "title": "Hum To Tambu Mein Bambu Lyrical Video | Mard | Amitabh Bachchan, Amrita Singh",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1162122,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mamaiya Kero Kero Kero Mama",
+    "film": "Arjun",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "MiDkB1pjt6A",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Mamaiya Kero Kero Kero Mama | Shailendra Singh | Arjun | Full HD Song | Sunny Deol, Dimple Kapadia",
+    "viewsAtResolve": 17067057,
+    "uploads": [
+      "MiDkB1pjt6A"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Ek Radha Ek Meera",
+    "film": "Ram Teri Ganga Maili",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "sVuxESeKWjA",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Ek Radha Ek Meera | Ram Teri Ganga Maili | Rajiv Kapoor & Mandakini | Lata Mangeshkar",
+    "viewsAtResolve": 13741248,
+    "uploads": [
+      "sVuxESeKWjA",
+      "f-Ec0L6l578"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "f-Ec0L6l578",
+        "title": "Ek Radha Ek Meera - Lata Mangeshkar - Ram Teri Ganga Maili [1985]",
+        "channel": "Saregama Music",
+        "views": 378394,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Ho Dilbar Janiya",
+    "film": "Pyar Jhukta Nahin",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "3YLZxWXmfmY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ho Dilbar Janiya - Full Song | Pyar Jhukta Nahin | Lata Mangeshkar, Shabbir Kumar | Mithun, Padmini",
+    "viewsAtResolve": 12707390,
+    "uploads": [
+      "3YLZxWXmfmY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Tujhe Bulayen Yeh Meri Bahen",
@@ -336,77 +952,118 @@
     "videoId": "e843HhTTfJA",
     "channel": "Saregama Music",
     "videoTitle": "Tujhe Bulayen Yeh Meri Bahen - Lata Mangeshkar - Ram Teri Ganga Maili [1985]",
-    "viewsAtResolve": 8323033,
+    "viewsAtResolve": 16411913,
+    "uploads": [
+      "e843HhTTfJA",
+      "dVlYoAWUkR4"
+    ],
     "source": "index",
     "alternatives": [],
+    "clipStart": 140,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 140
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Husn Pahadon Ka",
-    "film": "Ram Teri Ganga Maili",
+    "title": "Aanchal Udaya Maine",
+    "film": "Teri Meherbaniyan",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shabbir Kumar",
+      "Kavita Krishnamurthy"
+    ],
     "composer": null,
     "year": 1985,
-    "videoId": "zRW7b115T8c",
-    "channel": "Saregama Music",
-    "videoTitle": "Husn Pahadon Ka - Lata Mangeshkar - Suresh Wadkar - Ram Teri Ganga Maili  | Rajiv Kapoor",
-    "viewsAtResolve": 8316940,
+    "videoId": "ai-BXm_4ITs",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aanchal Udaya Maine -Full Song | Teri Meherbaniyan |Shabbir Kumar,Kavita Krishnamurthy|Jackie Shroff",
+    "viewsAtResolve": 12436941,
+    "uploads": [
+      "ai-BXm_4ITs"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 117
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Yashoda Ka Nandlala",
+    "title": "Zu Zu Zu",
     "film": "Sanjog",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar"
+    ],
     "composer": null,
     "year": 1985,
     "videoId": "52xDwH2K4Ro",
     "channel": "Saregama Music",
     "videoTitle": "Sanjog | Yashoda Ka Nandlala | Zu Zu Zu | Jeetendra | Jaya Prada | Vinod Mehra",
-    "viewsAtResolve": 6069395,
+    "viewsAtResolve": 9104154,
+    "uploads": [
+      "52xDwH2K4Ro"
+    ],
     "source": "index",
     "alternatives": [],
+    "clipStart": 60,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Ram Teri Ganga Maili",
+    "title": "Sun Sahiba Sun",
     "film": "Ram Teri Ganga Maili",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1985,
-    "videoId": "-6vf5UZ5GhM",
+    "videoId": "a9RZ9sQTvo8",
     "channel": "Saregama Music",
-    "videoTitle": "Ram Teri Ganga Maili Ho Gayee - Suresh Wadkar - Ram Teri Ganga Maili [1985]",
-    "viewsAtResolve": 4671298,
+    "videoTitle": "Ram Teri Ganga Maili | Sun Sahiba Sun | Ek Radha Ek Meera | Rajiv Kapoor | Mandakini",
+    "viewsAtResolve": 9010224,
+    "uploads": [
+      "a9RZ9sQTvo8",
+      "lMSbXOYtDI4"
+    ],
     "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 221
+    "alternatives": [
+      {
+        "videoId": "lMSbXOYtDI4",
+        "title": "Sun Sahiba Sun with lyrics | Ram Teri Ganga Maili | Rajeev Kapoor | Mandakini | Lata Mangeshkar",
+        "channel": "Saregama Music",
+        "views": 2666354,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 279,
+    "approved": false,
+    "note": "Same song as Sun Saiba Sun."
   },
   {
     "title": "Kya Khabar Kya Pata",
     "film": "Saaheb",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar"
+    ],
     "composer": null,
     "year": 1985,
     "videoId": "FQZtsTX5RXA",
     "channel": "Universal Music India",
     "videoTitle": "Kya Khabar Kya Pata (Official Lyric Video) | Kishore Kumar | Anil Kapoor, Amrita Singh | Saaheb",
-    "viewsAtResolve": 3673346,
+    "viewsAtResolve": 8178324,
+    "uploads": [
+      "FQZtsTX5RXA",
+      "S8Eivy8aR3U"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "S8Eivy8aR3U",
+        "title": "Kya Khabar Kya Pata (HD) - Saaheb Song - Anil Kapoor - Filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 1778832,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "U6EKnFMDNI0",
         "title": "Kya Khabar Kya Pata (Official Lyric Video) | Kishore Kumar | Anil Kapoor, Amrita Singh | Saaheb",
@@ -422,37 +1079,354 @@
         "views": 73670,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "diS7rolLD4U",
+        "title": "Kya Khabar Kya Pata | Saaheb (1985) | Anil Kapoor | Kishore Kumar | Hindi Sad Songs #SadSong",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 34643,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "RKFsTuYEFq4",
+        "title": "Kya Khabar Kya Pata | Saaheb (1985) | Anil Kapoor | Kishore Kumar Hit Song | 80s Hit Hindi Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 30462,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "vtkYaF79zjU",
+        "title": "Kya Khabar Kya Pata -Lyrical | Saaheb (1985) | Anil Kapoor, Amrita Singh | Kishore Kumar | Sad Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 25650,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 146,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 146
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Sun Sahiba Sun",
+    "title": "Tere Pyar Ki Tamanna",
+    "film": "Tawaif",
+    "isFilm": true,
+    "singers": [
+      "Mahendra Kapoor"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "zQ16T8V-Nsw",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Tere Pyar Ki Tamanna (HD) | Tawaif (1985) | Rishi Kapoor | Poonam Dhillon | Hindi Romantic Song",
+    "viewsAtResolve": 7528871,
+    "uploads": [
+      "zQ16T8V-Nsw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ram Teri Ganga Maili",
     "film": "Ram Teri Ganga Maili",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1985,
-    "videoId": "a9RZ9sQTvo8",
+    "videoId": "-6vf5UZ5GhM",
     "channel": "Saregama Music",
-    "videoTitle": "Ram Teri Ganga Maili | Sun Sahiba Sun | Ek Radha Ek Meera | Rajiv Kapoor | Mandakini",
-    "viewsAtResolve": 3340462,
+    "videoTitle": "Ram Teri Ganga Maili Ho Gayee - Suresh Wadkar - Ram Teri Ganga Maili [1985]",
+    "viewsAtResolve": 7006953,
+    "uploads": [
+      "-6vf5UZ5GhM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 221,
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Will You Marry Me",
+    "film": "Mard",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Anu Malik"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "LKt4XppbJ58",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Will You Marry Me Full Song | Mard | Amitabh Bachchan, Amrita Singh",
+    "viewsAtResolve": 6595554,
+    "uploads": [
+      "LKt4XppbJ58"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dhoop Mein Nikla Na Karo Roop Ki Rani",
+    "film": "Geraftaar",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "US2lSjVZcwY",
+    "channel": "Universal Music India",
+    "videoTitle": "Dhoop Mein Nikla Na Karo (Lyric Video) | Kishore Kumar, Asha Bhosle | Amitabh, Madhavi | Geraftaar",
+    "viewsAtResolve": 5440805,
+    "uploads": [
+      "US2lSjVZcwY",
+      "J1lKwfIVLCY"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "lMSbXOYtDI4",
-        "title": "Sun Sahiba Sun with lyrics | Ram Teri Ganga Maili | Rajeev Kapoor | Mandakini | Lata Mangeshkar",
-        "channel": "Saregama Music",
-        "views": 2666354,
+        "videoId": "J1lKwfIVLCY",
+        "title": "Dhoop Mein Nikla Na Karo (Music Video) Amitabh Bachchan, Madhavi | Geraftaar |Kishore Kumar, Asha B",
+        "channel": "UMusicIndiaVEVO",
+        "views": 222902,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ofovCWgP8ZE",
+        "title": "Dhoop Mein Nikla Na Karo (Lyric Video) | Kishore Kumar, Asha Bhosle | Amitabh, Madhavi | Geraftaar",
+        "channel": "Universal Music India",
+        "views": 219548,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "UQ9jg0NWTNI",
+        "title": "Dhoop Mein Nikla Na Karo (Lyric Video) | Kishore Kumar, Asha Bhosle | Amitabh, Madhavi | Geraftaar",
+        "channel": "Universal Music India",
+        "views": 190529,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tujhe Bulayein Yeh Meri Bahein",
+    "film": "Ram Teri Ganga Maili",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "dVlYoAWUkR4",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Tujhe Bulayein Yeh Meri Bahein | Ram Teri Ganga Maili | Rajiv Kapoor & Mandakini | Lata Mangeshkar",
+    "viewsAtResolve": 3927072,
+    "uploads": [
+      "dVlYoAWUkR4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": false,
+    "note": "Same song as Tujhe Bulayen Yeh Meri Bahen."
+  },
+  {
+    "title": "Zindagi Har Kadam Ek Nayi Jung Hai",
+    "film": "Meri Jung",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Nitin Mukesh"
+    ],
+    "composer": "Laxmikant–Pyarelal",
+    "alsoSearch": true,
+    "year": 1985,
+    "videoId": "X05YIxxqoUA",
+    "channel": "Classic Soundwaves",
+    "videoTitle": "ज़िन्दगी हर कदम एक नई जंग है | Meri Jung | Lata Mangeshkar | Nitin Mukesh Songs | Anil Kapoor",
+    "viewsAtResolve": 3485204,
+    "uploads": [
+      "X05YIxxqoUA",
+      "2oZ30I7zi90"
+    ],
+    "alternatives": [
+      {
+        "videoId": "2oZ30I7zi90",
+        "title": "ज़िन्दगी हर कदम एक नई जंग है | Meri Jung | Lata Mangeshkar | Nitin Mukesh Songs | Anil Kapoor",
+        "channel": "Javed Akhtar Golden Hits",
+        "views": 363089,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "-KgIkQq1IUI",
+        "title": "ज़िंदगी हर कदम एक नई जंग है | Meri Jung | Lata Mangeshkar | Nitin Mukesh Songs | Anil Kapoor",
+        "channel": "Javed Akhtar Golden Hits",
+        "views": 224867,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "9-QnZm68ep4",
+        "title": "Zindagi Har Kadam Ek Nai Jung Hai | Meri Jung | Anil Kapoor | Meenakshi Seshadri |",
+        "channel": "MasterYt",
+        "views": 132132,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "c8tmV3nBT-A",
+        "title": "जिंदगी हर कदम एक नई जंग है | नूतन, गिरीश कर्नाड | मेरी जंग (1985) | लता मंगेशकर | Motivational Song",
+        "channel": "Bollywood HD Songs",
+        "views": 68111,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "nHAFdbqIOKs",
+        "title": "ज़िन्दगी हर कदम एक नई जंग है: 4K Song | Meri Jung (1985) Lata M, Nitin Mukesh | Girish Karnad, Nutan",
+        "channel": "SuperHit Gaane",
+        "views": 48632,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ye0ssyRLpBc",
+        "title": "Zindagi Har Kadam Ek Nai Jung Hai, Pt.  3 -4k  -REMASTERED - Meri Jung 1985",
+        "channel": "HD WEB HD TV SONGS",
+        "views": 6414,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 176,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 279
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Tum Aur Main",
+    "film": "Aitbaar",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "bKRuCbXlwK0",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tum Aur Main Full Song | Aitbaar | Raj Babbar, Dimple Kapadia, Suresh Oberoi",
+    "viewsAtResolve": 3392102,
+    "uploads": [
+      "bKRuCbXlwK0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sach Mere Yaar Hai",
+    "film": "Saagar",
+    "isFilm": true,
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "BqfXqUcQG1E",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Sach Mere Yaar Hai | Saagar(1985) | Rishi Kapoor, Kamal Haasan,Dimple Kapadia | S.P.Balasubrahmanyam",
+    "viewsAtResolve": 3028439,
+    "uploads": [
+      "BqfXqUcQG1E",
+      "33vutClzvUY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "33vutClzvUY",
+        "title": "Sach Mere Yaar Hai | Saagar (1985) | Rishi Kapoor, Kamal Haasan, Dimple Kapadia | R.D. Burman Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 19459,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Peele Peele",
+    "film": "Ghulami",
+    "isFilm": true,
+    "singers": [
+      "Manhar Udhas",
+      "Shabbir Kumar",
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "IDxtn6J_QcE",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Peele Peele Sharab Hai Peele| Manhar Udhas, Shabbir Kumar, Suresh Wadkar | Ghulami Songs | Mithun",
+    "viewsAtResolve": 2661821,
+    "uploads": [
+      "IDxtn6J_QcE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Awaaz Di Hai Aaj Ek Nazar Ne",
+    "film": "Aitbaar",
+    "isFilm": true,
+    "singers": [
+      "Bhupinder Singh",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "hI8NbwkEAGs",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Awaaz Di Hai Full Song | Aitbaar | Raj Babbar, Dimple Kapadia, Suresh Oberoi",
+    "viewsAtResolve": 2321631,
+    "uploads": [
+      "hI8NbwkEAGs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ho Dil Se Dil Ki Pappi",
+    "film": "Geraftaar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1985,
+    "videoId": "NYcZ8pmeUfc",
+    "channel": "Universal Music India",
+    "videoTitle": "Ho Dil Se Dil Ki Pappi (Lyric Video) | Asha B, Mohd Aziz | Amitabh, Kamal, Madhavi | Geraftaar",
+    "viewsAtResolve": 2198754,
+    "uploads": [
+      "NYcZ8pmeUfc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Mamiya Kairo Mama",
@@ -464,7 +1438,11 @@
     "videoId": "AnhZx_-glYY",
     "channel": "Universal Music India",
     "videoTitle": "Mamiya Kairo Mama (Official Lyric Video) | Shailendra Singh | Sunny Deol, Dimple Kapadia | Arjun",
-    "viewsAtResolve": 1219150,
+    "viewsAtResolve": 1908656,
+    "uploads": [
+      "AnhZx_-glYY",
+      "3eDnTKG4KaQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -485,7 +1463,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Yaar Bina Chain Kanha Ray",
@@ -497,135 +1475,392 @@
     "videoId": "rHVB-w1Dt2g",
     "channel": "Universal Music India",
     "videoTitle": "Yaar Bina Chain Kanha Ray (Lyric Video) |Bappi Lahiri,S. Janaki | Anil Kapoor, Amrita Singh | Saaheb",
-    "viewsAtResolve": 1212831,
+    "viewsAtResolve": 1819311,
+    "uploads": [
+      "rHVB-w1Dt2g"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": false,
+    "note": "Same song as Yaar Bina Chain Kahan Re."
   },
   {
-    "title": "Main Mard Tangewala",
-    "film": "Mard",
-    "isFilm": true,
-    "singers": [
-      "Shabbir Kumar"
-    ],
-    "composer": "Anu Malik",
-    "alsoSearch": true,
-    "year": 1985,
-    "videoId": "qnlvqa8Wfrs",
-    "channel": "HD Filmi Gaane",
-    "videoTitle": "Mard Tangewala Main Hoon 1080p HQ Audio",
-    "viewsAtResolve": 806992,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "zIWWxOmQtHI",
-        "title": "Mard Tangewala Main Hun Mard Tangewala Amitabh Bacchan",
-        "channel": "Vinod Tathagat",
-        "views": 232461,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "RLvNKUpTh7o",
-        "title": "Mard tangewala main hoon mard tangewala   Anu Malik crooning   360p",
-        "channel": "Om",
-        "views": 19702,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "a81o7ZtF6S8",
-        "title": "Main Hoon Mard Tangewala | Old Is Gold Bollywood Song | Amitabh Bachchan",
-        "channel": "PURE GOLD  MUSIC",
-        "views": 64,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "note": "Not a known official channel (HD Filmi Gaane). Check it."
-  },
-  {
-    "title": "Ek Radha Ek Meera",
-    "film": "Ram Teri Ganga Maili",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1985,
-    "videoId": "f-Ec0L6l578",
-    "channel": "Saregama Music",
-    "videoTitle": "Ek Radha Ek Meera - Lata Mangeshkar - Ram Teri Ganga Maili [1985]",
-    "viewsAtResolve": 378394,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jaane Do Naa",
+    "title": "Yun Hi Gaate Raho",
     "film": "Saagar",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1985,
+    "videoId": "GYtwZ6plsyU",
+    "channel": "NH Bollywood Songs ",
+    "videoTitle": "Yun Hi Gaate Raho | Saagar (1985) | Rishi Kapoor | Kamal Haasan | Dimple | S.P.Balasubrahmanyam",
+    "viewsAtResolve": 1637855,
+    "uploads": [
+      "GYtwZ6plsyU",
+      "mjRpGcW0npg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mjRpGcW0npg",
+        "title": "Yun Hi Gaate Raho | Saagar (1985) | Rishi Kapoor, Kamal Haasan | R D Burman | Masti Bhare Geet",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 31868,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "YvvBnSYdGCE",
+        "title": "Yun Hi Gaate Raho | Saagar (1985) | Rishi Kapoor | Kamal Haasan | Dimple Kapadia",
+        "channel": "Bollywood Sadabahar Song",
+        "views": 6088,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "pzgmvHG6qMg",
+        "title": "Yun Hi Gaate Raho | Kishore Kumar & SP Balasubrahmanyam | Saagar (1985) Superhit Song",
+        "channel": "Retro Hit Songs",
+        "views": 1598,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "PL4wBF0X4Ng",
+        "title": "Yun Hi Gaate Raho (Saagar 1985) SPB & Kishore Da (R. D. BURMAN) Javed Akhtar (Remastered 320kbps)",
+        "channel": "GAUTAM's Music Gallery ",
+        "views": 1005,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "p5VSS8DGOOc",
+        "title": "Yun Hi Gaate Raho - Saagar (1985) 《6》#verticalhd4k #spbalasubrahmanyam #kishorekumar #kamalhaasan",
+        "channel": "Danny Edits",
+        "views": 186,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Dhadkan Pal Pal Badhti Jaaye",
+    "film": "Arjun",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "WB7rcANuql0",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Dhadkan Pal Pal | Asha Bhosle | Arjun | Full Song HD | Sunny Deol, Dimple Kapadia",
+    "viewsAtResolve": 1106618,
+    "uploads": [
+      "WB7rcANuql0",
+      "nHYBctKDyFU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "nHYBctKDyFU",
+        "title": "Dharkan Pal Pal Badhti Jaye (Music Video) Sunny Deol, Dimple Kapadia | Asha Bhosle | Arjun",
+        "channel": "Universal Music India",
+        "views": 19527,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aaj Ki Sham",
+    "film": "Tawaif",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "UzmTCzB3iPk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Aaj Ki Shaam (HD) | Tawaif (1985) | Rati Agnihotri | Rishi Kapoor | Popular Asha Bhosle Hits",
+    "viewsAtResolve": 940620,
+    "uploads": [
+      "UzmTCzB3iPk",
+      "oexi0X8xd3A"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "oexi0X8xd3A",
+        "title": "Aaj Ki Shaam Aap Ke Naam | Tawaif (1985) | Rati Agnihotri, Rishi Kapoor | Asha Bhosle |80s Love Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 22203,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mera Shauhar Bada Sharmeela",
+    "film": "Tawaif",
+    "isFilm": true,
+    "singers": [
+      "Mahendra Kapoor",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "eCiWkTqLwuM",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Mera Shauhar Bada (HD) | Tawaif (1985) | Rati Agnihotri | Rishi Kapoor| Asha Bhosle| Mahendra Kapoor",
+    "viewsAtResolve": 869114,
+    "uploads": [
+      "eCiWkTqLwuM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chalte Chale Laharon Ke Saath",
+    "film": "Saaheb",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "SKKlBDRyLHU",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Chalte Chale Lehron Ke Saath (HD) - Saaheb Song - Anil Kapoor - Amrita Singh",
+    "viewsAtResolve": 674864,
+    "uploads": [
+      "SKKlBDRyLHU",
+      "IvC32bOhNjM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "IvC32bOhNjM",
+        "title": "Chalte Chale Lehron Ke Saath | Saaheb Movie Song (1985) | Kishore Kumar Song | Anil Kapoor, Amrita S",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 20188,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "8G-5UBDl02s",
+        "title": "Chalte Chale Lehron Ke Saath | Saaheb | Anil Kapoor, Amrita Singh | Kishore Kumar | Bappi Lahiri",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 18464,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jaane Do Naa",
+    "film": "Saagar",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "[[Shailendra Singh (singer)"
+    ],
+    "composer": null,
+    "year": 1985,
     "videoId": "hifrzmXG8ew",
     "channel": "Universal Music India",
     "videoTitle": "Jaane Do Naa (Lyrical Video) - Asha Bhosle, Shailendra Singh | Rishi Kapoor, Dimple Kapadia | Saagar",
-    "viewsAtResolve": 284549,
+    "viewsAtResolve": 546872,
+    "uploads": [
+      "hifrzmXG8ew",
+      "SZsGKHTUHk8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "SZsGKHTUHk8",
+        "title": "Jaane Do Naa | Saagar | Rishi Kapoor, Dimple Kapadia | Asha Bhosle | R.D. Burman | Romantic Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 80032,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "KLQgqXOoehw",
+        "title": "Jaane Do Naa (Lyric Video) Rishi Kapoor, Dimple | Saagar | Asha B, Shailendra Singh | R. D. Burman",
+        "channel": "UMusicIndiaVEVO",
+        "views": 10361,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "68TWJJNV4kc",
+        "title": "Jaane Do Naa (From \"Saagar\") Rishi Kapoor, Dimple Kapadia | Asha Bhosle | Shailendra Singh",
+        "channel": "UMusicIndiaVEVO",
+        "views": 4687,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Joban Anmol Balma",
+    "film": "Tawaif",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "82iwKA5i-nk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Joban Anmol Baalma (HD) | Tawaif (1985) | Rati Agnihotri | Kader Khan | Popular Hindi Song",
+    "viewsAtResolve": 364566,
+    "uploads": [
+      "82iwKA5i-nk"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Vaar Vaar",
+    "title": "Munni Pappu Aur Chunnum",
+    "film": "Arjun",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "3jwoPWWzZSk",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Munni Pappu aur Chunmun | Asha Bhosle | Arjun | Full Song HD | Sunny Deol, Dimple Kapadia",
+    "viewsAtResolve": 282627,
+    "uploads": [
+      "3jwoPWWzZSk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jawan Hai Dil",
     "film": "Saaheb",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "S. Janaki"
+    ],
     "composer": null,
     "year": 1985,
-    "videoId": "Tmx4spEfLqo",
-    "channel": "YRF",
-    "videoTitle": "Vaar Vaar Song | ALPHA | Alia Bhatt, Sharvari, Anil Kapoor, Bobby Deol | Rohansh & Abeer, Ruaa,Sahib",
-    "viewsAtResolve": 235889,
+    "videoId": "MfWO37DFOLg",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Jawan Hai Dil Jawan Hai (HD) - Saaheb Song - Anil Kapoor - Amrita Singh",
+    "viewsAtResolve": 281474,
+    "uploads": [
+      "MfWO37DFOLg",
+      "TmeLL5X7U2w"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "TmeLL5X7U2w",
+        "title": "Jawan Hai Dil Jawan HD Songs | Saaheb (1985) | Anil Kapoor, Amrita Singh | Bappi Lahiri | Love Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 33893,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "g7djvHFnlDw",
+        "title": "Jawan Hai Dil Jawan Hai Hum | Saaheb Movie Song (1985) | S.Janki Song | Anil Kapoor, Amrita Singh",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 23862,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Mere Peeko",
-    "film": "Ghulami",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1985,
-    "videoId": "Xnow8rOb-t0",
-    "channel": "Universal Music India",
-    "videoTitle": "Mere Peeko (Waqt Beeja Tha) (Part 1)  (Lyric Video) | Lata Mangeshkar | Dharmendra, Reena | Ghulami",
-    "viewsAtResolve": 184071,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Bol Baby Bol",
+    "title": "Bol Baby Bol Rock-N-Roll",
     "film": "Meri Jung",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Javed Jaffrey",
+      "S. Janaki"
+    ],
     "composer": null,
     "year": 1985,
     "videoId": "4_Dj2tx2MCU",
     "channel": "Saregama Music",
     "videoTitle": "Bol Baby Bol with lyrics | बोल बेबी बोल गाने के बोल | Meri Jung | Ani Kapoor|Meenaksi Sheshadri",
-    "viewsAtResolve": 118950,
+    "viewsAtResolve": 178425,
+    "uploads": [
+      "4_Dj2tx2MCU"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aana Jana Laga Rahega",
+    "film": "Geraftaar",
+    "isFilm": true,
+    "singers": [
+      "Bappi Lahiri"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "zjSidTjDIcI",
+    "channel": "Universal Music India",
+    "videoTitle": "Aana Jana (Part 2) (Official Lyric Video) | Bappi Lahiri | Amitabh Bachchan,Kamal Haasan | Geraftaar",
+    "viewsAtResolve": 86193,
+    "uploads": [
+      "zjSidTjDIcI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Khali Peeli Pyar Se",
+    "film": "Aitbaar",
+    "isFilm": true,
+    "singers": [
+      "Ila Arun"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "dXRbC0fqLLY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Khali Peeli Pyar Se Full Song | Aitbaar | Raj Babbar, Dimple Kapadia, Suresh Oberoi",
+    "viewsAtResolve": 39366,
+    "uploads": [
+      "dXRbC0fqLLY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Yuhin Gaate Raho",
@@ -638,12 +1873,87 @@
     "composer": "R. D. Burman",
     "alsoSearch": true,
     "year": 1985,
-    "videoId": null,
-    "channel": null,
-    "videoTitle": null,
-    "viewsAtResolve": null,
+    "videoId": "ytjpg0af5T4",
+    "channel": "Universal Music India",
+    "videoTitle": "Yunhi Gate Raho  (Lyric Video) | Kishore Kumar, S P Balasubrahmanyam | Rishi, Kamal, Dimple | Saagar",
+    "viewsAtResolve": 33078,
+    "uploads": [
+      "ytjpg0af5T4",
+      "QHK34b6hK5o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "QHK34b6hK5o",
+        "title": "Yunhi Gaate Raho (From \"Saagar\" / Uncut Version)",
+        "channel": "Kishore Kumar - Topic",
+        "views": 1728,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "I1Tx8i_UCS0",
+        "title": "yunhi gaate raho | 'saagar' : : Music India stereo OST from LP",
+        "channel": "champak barua",
+        "views": 1602,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "6agnbEuPKgw",
+        "title": "Yunhi Gaate Raho Ho Muskurate Raho | Kishore Kumar & S.P. Balasubrahmanyam | Saagar (1985)",
+        "channel": "Shemaroo Musical Maestros",
+        "views": 1427,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "gLB8Vd7djJs",
+        "title": "Yunhi Gaate Raho | Saagar | Kishore Kumar and S P Balasubramanium | Debajyoti Chakraborty ",
+        "channel": "Debajyoti's Music Hub",
+        "views": 466,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ujtxRePH7iU",
+        "title": "यूही गाते रहो, हो मुस्कुराते रहो.. सागर Yunhi Gate raho.. Saagar ",
+        "channel": "Sanjeev - The Versatile Singer",
+        "views": 343,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "MiztucjiR7c",
+        "title": "7  Yunhi gaate Raho | Saagar | Lp Record",
+        "channel": "Extended & Long Play Vinyl Records",
+        "views": 119,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true
+  },
+  {
+    "title": "O Maria",
+    "film": "Saagar",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "S. P. Balasubrahmanyam"
+    ],
+    "composer": null,
+    "year": 1985,
+    "videoId": "0dDXZ8QPcLY",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "O Maria O Maria | Kamal Hassan, Dimple Kapadia | Saagar(1985) | Asha Bhosle SP Balasubrahmanyam Hits",
+    "viewsAtResolve": 29165,
+    "uploads": [
+      "0dDXZ8QPcLY"
+    ],
+    "source": "index",
     "alternatives": [],
-    "approved": false,
-    "note": "No plausible upload found. Paste a videoId by hand."
+    "approved": true,
+    "note": "From the Wikipedia track list."
   }
 ]

@@ -1,17 +1,39 @@
 [
   {
-    "title": "Tujh Mein Rab Dikhta Hai",
+    "title": "Tujh Mein Rab",
     "film": "Rab Ne Bana Di Jodi",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Roop Kumar Rathod"
+    ],
     "composer": null,
     "year": 2008,
     "videoId": "qoq8B8ThgEM",
     "channel": "YRF",
     "videoTitle": "Tujh Mein Rab Dikhta Hai Song | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka Sharma | Roop Kumar",
-    "viewsAtResolve": 1571839999,
+    "viewsAtResolve": 2435551035,
+    "uploads": [
+      "qoq8B8ThgEM",
+      "Vim6rhY_S0g"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "Vim6rhY_S0g",
+        "title": "Tujh Mein Rab Dikhta Hai Song | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka Sharma | Roop Kumar",
+        "channel": "YRF Music",
+        "views": 50606376,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "MAVzDNc-L4g",
+        "title": "Tujh Mein Rab Dikhta Hai Song | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka Sharma | Roop Kumar",
+        "channel": "YRF Music",
+        "views": 37769601,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "8ux-BqSBomE",
         "title": "Tujh Mein Rab Dikhta Hai Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma",
@@ -25,14 +47,6 @@
         "title": "Tujh Mein Rab Dikhta Hai Sad Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka | Shreya",
         "channel": "YRF",
         "views": 6728402,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "A8Fnwwfsqgw",
-        "title": "Tujh Mein Rab Dikhta Hai | Song Promo | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka Sharma",
-        "channel": "YRF",
-        "views": 6086867,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
@@ -51,31 +65,174 @@
         "views": 801097,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 39,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Teri Ore",
+    "film": "Singh Is Kinng",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "filmAliases": [
+      "Singh Is King"
+    ],
+    "year": 2008,
+    "videoId": "CWfCp96-yck",
+    "channel": "Times Music",
+    "videoTitle": "Teri Ore | Full Audio |Singh Is Kinng |Akshay K|Katrina K|Pritam|Rahat Fateh Ali Khan|Shreya Ghoshal",
+    "viewsAtResolve": 567231938,
+    "uploads": [
+      "CWfCp96-yck",
+      "GLEx6bhPu7s"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "GLEx6bhPu7s",
+        "title": "Teri Ore | Singh Is Kinng | Akshay Kumar| Katrina Kaif| Pritam| Rahat Fateh Ali Khan| Shreya Ghoshal",
+        "channel": "Times Music",
+        "views": 160766685,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "B65EZi4y_bQ",
-        "title": "Tujh Mein Rab Dikhta Hai - Full Song Audio | Rab Ne Bana Di Jodi | Shah Rukh khan | Anushka Sharma",
-        "channel": "YRF",
-        "views": 204319,
+        "videoId": "Em1ctB44q4E",
+        "title": "Teri Ore (Lyrical Video) | Singh Is Kinng | Akshay Kumar, Katrina Kaif | Pritam | Rahat F, Shreya G",
+        "channel": "Times Music",
+        "views": 7960401,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "i5--KP6U3y4",
+        "title": "TERI ORE LYRICS VIDEO | SHREYA GHOSHAL, RAHAT FATEH ALI KHAN | PRITAM, MAYUR PURI | SINGH IS KING",
+        "channel": "RB Lyrics Lover",
+        "views": 6835515,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "OQ3fxbhD-l0",
+        "title": "Teri Ore (Full Audio) | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Romantic Hindi Song",
+        "channel": "Junglee Music",
+        "views": 2382307,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "mTPw94GIEEE",
+        "title": "Teri Ore | Singh Is Kinng | Akshay Kumar| Katrina Kaif| Pritam| Rahat Fateh Ali Khan| Shreya Ghoshal",
+        "channel": "Junglee Music",
+        "views": 2271988,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Ybrefp2oAIs",
+        "title": "Teri Ore | Full Audio Singh Is Kinng | Akshay KKatrina K|Pritam| Rahat Fateh Ali Khan |ShreyaGhoshal",
+        "channel": "Heart Beats official",
+        "views": 1753924,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 208,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 39
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Zara Sa",
+    "film": "Jannat",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2008,
+    "videoId": "-8C_2BBVWk8",
+    "channel": "Sony Music India",
+    "videoTitle": "KK | Zara Sa - Audio Lyrical | Emraan Hashmi | Sonal Chauhan | Pritam | Sayeed Quadri | Jannat",
+    "viewsAtResolve": 527707241,
+    "uploads": [
+      "-8C_2BBVWk8",
+      "lUPltG1hb3k"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "lUPltG1hb3k",
+        "title": "Zara Sa - Lyrical Video | Emraan Hashmi, Sonal Chauhan | KK | Pritam | Sayeed Quadri | Jannat",
+        "channel": "Sony Music India",
+        "views": 166278538,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "5IY4BNj0-10",
+        "title": "Zara Sa - Full Video | Jannat | Emraan Hashmi, Sonal | KK | Pritam | Sayeed Quadri | Mahesh Bhatt",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 85193005,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "ZsAOnmByy38",
+        "title": "Zara Sa | 4K Music Video | Jannat | Emraan Hashmi | Sonal Chauhan | KK | Pritam | Sayeed Quadri",
+        "channel": "Sony Music India",
+        "views": 61386875,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "IN7E5WL29SE",
+        "title": "Zara Sa Audio Song - Jannat | Emraan Hashmi, Sonal | KK | Pritam | Sayeed Quadri | Mahesh Bhatt",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 31369028,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "NvkTqQCift4",
+        "title": "Zara Sa Lyrics | Jannat | KK | Pritam | Sayeed Quadri | Mahesh Bhatt | Emraan Hashmi, Sonal",
+        "channel": "Superhit Music",
+        "views": 26766625,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "-PDFj1Lm7r0",
+        "title": "Zara Sa - Power Ballad Best Audio Song - Jannat | Emraan Hashmi, Sonal Chauhan | Pritam | KK",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 11629880,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 135,
+    "approved": true
   },
   {
     "title": "Khuda Jaane",
     "film": "Bachna Ae Haseeno",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "KK",
+      "Shilpa Rao"
+    ],
     "composer": null,
     "year": 2008,
     "videoId": "cmMiyZaSELo",
     "channel": "YRF",
     "videoTitle": "Khuda Jaane | Full Song | Bachna Ae Haseeno | Ranbir Kapoor, Deepika | Vishal & Shekhar, KK, Shilpa",
-    "viewsAtResolve": 310945275,
+    "viewsAtResolve": 515932031,
+    "uploads": [
+      "cmMiyZaSELo",
+      "8Om8GqKTSp4"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -88,7 +245,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Haan Tu Hain",
@@ -100,9 +257,29 @@
     "videoId": "V1fbOsHBlZE",
     "channel": "Sony Music India",
     "videoTitle": "Haan Tu Hain - Full Video | Jannat | Emraan Hashmi, Sonal Chauhan | KK | Pritam | Sayeed Quadri",
-    "viewsAtResolve": 293043170,
+    "viewsAtResolve": 506515983,
+    "uploads": [
+      "V1fbOsHBlZE",
+      "plcI5i3uuTs"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "plcI5i3uuTs",
+        "title": "Haan Tu Hain Audio Song - Jannat| Emraan Hashmi, Sonal Chauhan | KK | Pritam | Sayeed Quadri",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 44372539,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "W91qBk35-d8",
+        "title": "Haan Tu Hain - Lyrical Video | Jannat | Emraan Hashmi, Sonal Chauhan | KK | Pritam | Sayeed Quadri",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 24885125,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "dnND99uRz5o",
         "title": "Haan Tu Hain - 8K/4K Music Video | Emraan Hashmi, Sonal Chauhan | KK | Pritam | Jannat",
@@ -128,34 +305,9 @@
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 143,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 143
-  },
-  {
-    "title": "Haule Haule",
-    "film": "Rab Ne Bana Di Jodi",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "XgdY_s1LsZc",
-    "channel": "YRF",
-    "videoTitle": "Haule Haule - Full Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma | Sukhwinder Singh",
-    "viewsAtResolve": 258085283,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "-T403ufmeg4",
-        "title": "Haule Haule Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma | Sukhwinder Singh",
-        "channel": "YRF",
-        "views": 612022,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Pehli Nazar Mein",
@@ -168,7 +320,11 @@
     "videoId": "BadBAMnPX0I",
     "channel": "Tips Official",
     "videoTitle": "Pehli Nazar Mein Kaise Jaado Kar Diya | Atif Aslam Hits | Race I Akshaye, Bipasha & Saif Ali",
-    "viewsAtResolve": 232218952,
+    "viewsAtResolve": 428067453,
+    "uploads": [
+      "BadBAMnPX0I",
+      "qdLYbA9Mu_M"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -188,22 +344,6 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "MofpuI_Vg_U",
-        "title": "Pehli Nazar Mein - Video Song | Race | Saif Ali Khan, Katrina Kaif, Bipasha Basu & Akshaye | Pritam",
-        "channel": "Tips Official",
-        "views": 5221498,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "JBCx0QyP8VQ",
-        "title": "Pehli Nazar Mein Full Video - Race I Akshaye Khanna, Bipasha Basu | Atif Aslam | Pritam",
-        "channel": "Tips Official",
-        "views": 4257367,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
         "videoId": "JBCx0QyP8VQ",
         "title": "Pehli Nazar Mein Full Video - Race I Akshaye Khanna, Bipasha Basu | Atif Aslam | Pritam",
         "channel": "Tips Official",
@@ -218,113 +358,128 @@
         "views": 3278933,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "clipStart": 19
-  },
-  {
-    "title": "Dance Pe Chance",
-    "film": "Rab Ne Bana Di Jodi",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "rap8SoUIPaw",
-    "channel": "YRF",
-    "videoTitle": "Dance Pe Chance | Full Song | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka | Sunidhi, Labh Janjua",
-    "viewsAtResolve": 228037182,
-    "source": "index",
-    "alternatives": [
+      },
       {
-        "videoId": "0Mi2W3uXTPQ",
-        "title": "Dance Pe Chance Song | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka | Sunidhi Chauhan, Labh Janjua",
-        "channel": "YRF",
-        "views": 25249135,
+        "videoId": "3wnTK_oaSrY",
+        "title": "Pehli Nazar Mein (Lyrics) - Atif Aslam | Race |",
+        "channel": "D-Muze India",
+        "views": 2591638,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "9HcgaEG0zu4",
-        "title": "Dance Pe Chance - Full Song Audio | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka | Sunidhi | Labh",
-        "channel": "YRF",
-        "views": 170973,
+        "videoId": "B4oIcNdaVFY",
+        "title": "Pehli Nazar Mein Kaise Jaado Kar Diya | Atif Aslam Hits | Race I Akshaye, Bipasha & Saif Ali",
+        "channel": "90's Music",
+        "views": 1522586,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 19,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 20
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Teri Ore",
-    "film": "Singh Is Kinng",
+    "title": "Guzarish",
+    "film": "Ghajini",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "alsoSearch": true,
-    "filmAliases": [
-      "Singh Is King"
-    ],
     "year": 2008,
-    "videoId": "CWfCp96-yck",
-    "channel": "Times Music",
-    "videoTitle": "Teri Ore | Full Audio |Singh Is Kinng |Akshay K|Katrina K|Pritam|Rahat Fateh Ali Khan|Shreya Ghoshal",
-    "viewsAtResolve": 217235862,
-    "source": "search",
+    "videoId": "clzuRgaV5dw",
+    "channel": "T-Series",
+    "videoTitle": "LYRICAL: Guzarish  | Ghajini feat. Aamir Khan | Asin | Love Song | T-Series",
+    "viewsAtResolve": 416212190,
+    "uploads": [
+      "clzuRgaV5dw",
+      "ztPa6vkM-yY"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "Em1ctB44q4E",
-        "title": "Teri Ore (Lyrical Video) | Singh Is Kinng | Akshay Kumar, Katrina Kaif | Pritam | Rahat F, Shreya G",
-        "channel": "Times Music",
-        "views": 7960401,
+        "videoId": "ztPa6vkM-yY",
+        "title": "Full Video: Guzarish | Ghajini | Aamir Khan, Asin | A.R. Rahman | Javed Ali, Sonu Nigam",
+        "channel": "T-Series",
+        "views": 129662472,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "i5--KP6U3y4",
-        "title": "TERI ORE LYRICS VIDEO | SHREYA GHOSHAL, RAHAT FATEH ALI KHAN | PRITAM, MAYUR PURI | SINGH IS KING",
-        "channel": "RB Lyrics Lover",
-        "views": 6835515,
+        "videoId": "T_QaWNTkXak",
+        "title": "Guzarish - Trending Version (Lyrics) | Aamir Khan | Asin | Ghajini | A.R. Rahman | Javed A, Sonu N",
+        "channel": "T-Series",
+        "views": 30623996,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "Ybrefp2oAIs",
-        "title": "Teri Ore | Full Audio Singh Is Kinng | Akshay KKatrina K|Pritam| Rahat Fateh Ali Khan |ShreyaGhoshal",
-        "channel": "Heart Beats official",
-        "views": 1753924,
+        "videoId": "V72DohvUhpo",
+        "title": "Guzarish sing along | Ghajini | Aamir Khan, Asin",
+        "channel": "T-Series",
+        "views": 20994193,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "UvQ2T50YiPE",
-        "title": "Teri Ore| Lyrical Video| Singh Is Kinng| Akshay Kumar| Katrina K| Pritam| Rahat Fateh|Shreya Ghoshal",
-        "channel": "Times Music",
-        "views": 1040258,
+        "videoId": "i4G1Y_FL5co",
+        "title": "Full Video: Guzarish | Ghajini | Aamir Khan, Asin | A.R. Rahman | Javed Ali, Sonu Nigam",
+        "channel": "Faisi Khan",
+        "views": 8304731,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "Rx8-A5v5ix0",
-        "title": "Teri Ore Singh is Kinng Full Song HD 1080p - Katrina Kaif",
-        "channel": "Nick15",
-        "views": 782575,
+        "videoId": "rU4qEtDXfnM",
+        "title": "Guzarish | Full Song | Ghajini | Javed Ali, Sonu Nigam",
+        "channel": "Need Of Humour Studios ; ",
+        "views": 5152636,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "RDGFPoqmHaE",
-        "title": "Teri Ore | Rahat Fateh Ali Khan & ShreyaGhoshal I Singh Is Kinng I Pritam | RomanticSong",
-        "channel": "TUNE TO LYRICS ",
-        "views": 129661,
+        "videoId": "N4Fl1e0crik",
+        "title": "Guzarish Lyrics - Ghajini | A. R. Rahman, Javed Ali, Sonu Nigam",
+        "channel": "Vibe Bird",
+        "views": 4665391,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "clipStart": 208
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Haule Haule",
+    "film": "Rab Ne Bana Di Jodi",
+    "isFilm": true,
+    "singers": [
+      "Sukhwinder Singh"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "XgdY_s1LsZc",
+    "channel": "YRF",
+    "videoTitle": "Haule Haule - Full Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma | Sukhwinder Singh",
+    "viewsAtResolve": 388521617,
+    "uploads": [
+      "XgdY_s1LsZc",
+      "-T403ufmeg4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "-T403ufmeg4",
+        "title": "Haule Haule Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma | Sukhwinder Singh",
+        "channel": "YRF",
+        "views": 612022,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Desi Girl",
@@ -337,7 +492,11 @@
     "videoId": "wDIrpvH8MzE",
     "channel": "Sony Music India",
     "videoTitle": "Desi Girl Full Video - Dostana |John, Abhishek, Priyanka | Sunidhi Chauhan, Vishal Dadlani",
-    "viewsAtResolve": 195327519,
+    "viewsAtResolve": 380356716,
+    "uploads": [
+      "wDIrpvH8MzE",
+      "oxO0C0Fj7bc"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -345,14 +504,6 @@
         "title": "Desi Girl Lyric Video - Dostana|John,Abhishek,Priyanka|Sunidhi Chauhan, Vishal Dadlani",
         "channel": "SonyMusicIndiaVEVO",
         "views": 58082738,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "DlCT0mL7rnU",
-        "title": "Desi Girl | Dostana | Priyanka Chopra, John Abraham, Abhishek Bachchan |Shankar, Sunidhi, Vishal| 4K",
-        "channel": "Sony Music India",
-        "views": 36069972,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
@@ -387,10 +538,60 @@
         "views": 1182978,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "28Zsch1QjPI",
+        "title": "Desi Girl Lyrics - Dostana | Vishal-Shekhar, Shankar Mahadevan, Sunidhi Chauhan, Vishal Dadlani",
+        "channel": "Vibe Bird",
+        "views": 1083678,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 48,
     "approved": true,
-    "clipStart": 48
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Dance Pe Chance",
+    "film": "Rab Ne Bana Di Jodi",
+    "isFilm": true,
+    "singers": [
+      "Sunidhi Chauhan",
+      "Labh Janjua"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "rap8SoUIPaw",
+    "channel": "YRF",
+    "videoTitle": "Dance Pe Chance | Full Song | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka | Sunidhi, Labh Janjua",
+    "viewsAtResolve": 380203872,
+    "uploads": [
+      "rap8SoUIPaw",
+      "0Mi2W3uXTPQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "0Mi2W3uXTPQ",
+        "title": "Dance Pe Chance Song | Rab Ne Bana Di Jodi | Shah Rukh Khan, Anushka | Sunidhi Chauhan, Labh Janjua",
+        "channel": "YRF",
+        "views": 25249135,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "9HcgaEG0zu4",
+        "title": "Dance Pe Chance - Full Song Audio | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka | Sunidhi | Labh",
+        "channel": "YRF",
+        "views": 170973,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 20,
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Kaise Mujhe",
@@ -403,7 +604,11 @@
     "videoId": "uC1iJcYOyeY",
     "channel": "T-Series",
     "videoTitle": "LYRICAL: Kaise Mujhe | Ghajini | Aamir Khan, Asin | Benny Dayal, Shreya Ghosal | A.R. Rahman",
-    "viewsAtResolve": 185068087,
+    "viewsAtResolve": 372237848,
+    "uploads": [
+      "uC1iJcYOyeY",
+      "MdhjLM-99lQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -455,74 +660,9 @@
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 214,
     "approved": true,
-    "clipStart": 214
-  },
-  {
-    "title": "Zara Sa",
-    "film": "Jannat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2008,
-    "videoId": "-8C_2BBVWk8",
-    "channel": "Sony Music India",
-    "videoTitle": "KK | Zara Sa - Audio Lyrical | Emraan Hashmi | Sonal Chauhan | Pritam | Sayeed Quadri | Jannat",
-    "viewsAtResolve": 184918879,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "lUPltG1hb3k",
-        "title": "Zara Sa - Lyrical Video | Emraan Hashmi, Sonal Chauhan | KK | Pritam | Sayeed Quadri | Jannat",
-        "channel": "Sony Music India",
-        "views": 166278538,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "lUPltG1hb3k",
-        "title": "Zara Sa - Lyrical Video | Emraan Hashmi, Sonal Chauhan | KK | Pritam | Sayeed Quadri | Jannat",
-        "channel": "Sony Music India",
-        "views": 166278538,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "5IY4BNj0-10",
-        "title": "Zara Sa - Full Video | Jannat | Emraan Hashmi, Sonal | KK | Pritam | Sayeed Quadri | Mahesh Bhatt",
-        "channel": "SonyMusicIndiaVEVO",
-        "views": 85193005,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ZsAOnmByy38",
-        "title": "Zara Sa | 4K Music Video | Jannat | Emraan Hashmi | Sonal Chauhan | KK | Pritam | Sayeed Quadri",
-        "channel": "Sony Music India",
-        "views": 61386875,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ZsAOnmByy38",
-        "title": "Zara Sa | 4K Music Video | Jannat | Emraan Hashmi | Sonal Chauhan | KK | Pritam | Sayeed Quadri",
-        "channel": "Sony Music India",
-        "views": 61386875,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "IN7E5WL29SE",
-        "title": "Zara Sa Audio Song - Jannat | Emraan Hashmi, Sonal | KK | Pritam | Sayeed Quadri | Mahesh Bhatt",
-        "channel": "SonyMusicIndiaVEVO",
-        "views": 31369028,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "clipStart": 135
+    "note": "Matched to the Wikipedia track list."
   },
   {
     "title": "Judai",
@@ -534,9 +674,29 @@
     "videoId": "sSFM_hCFgko",
     "channel": "Sony Music India",
     "videoTitle": "Judai - Full Video | Emraan Hashmi | Sonal Chauhan | Kamran Ahmed | Pritam | Jannat",
-    "viewsAtResolve": 154993842,
+    "viewsAtResolve": 316518453,
+    "uploads": [
+      "sSFM_hCFgko",
+      "EDu0YqjVgHw"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "EDu0YqjVgHw",
+        "title": "Judai Lyrical Video - Jannat | Emraan Hashmi, Sonal Chauhan | Pritam | Kamran Ahmed | Mahesh Bhatt",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 55563642,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "mG_bs463P8g",
+        "title": "Judai Audio Song - Jannat | Emraan Hashmi, Sonal Chauhan | Pritam | Kamran Ahmed",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 19091784,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "5NygygMq3g8",
         "title": "Judai - Lyrical Audio | Emraan Hashmi | Sonal Chauhan | Pritam | Kamran Ahmed | Jannat",
@@ -544,6 +704,14 @@
         "views": 15559289,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "b_jWkV827Pw",
+        "title": "Judai (Kilogram Mix) Full Video - Jannat|Emraan Hashmi, Sonal Chauhan|Kamran Ahmed|Pritam",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 7436174,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "Qb3JOTwGcGw",
@@ -563,188 +731,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Guzarish",
-    "film": "Ghajini",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2008,
-    "videoId": "clzuRgaV5dw",
-    "channel": "T-Series",
-    "videoTitle": "LYRICAL: Guzarish  | Ghajini feat. Aamir Khan | Asin | Love Song | T-Series",
-    "viewsAtResolve": 147365298,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "ztPa6vkM-yY",
-        "title": "Full Video: Guzarish | Ghajini | Aamir Khan, Asin | A.R. Rahman | Javed Ali, Sonu Nigam",
-        "channel": "T-Series",
-        "views": 129662472,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "T_QaWNTkXak",
-        "title": "Guzarish - Trending Version (Lyrics) | Aamir Khan | Asin | Ghajini | A.R. Rahman | Javed A, Sonu N",
-        "channel": "T-Series",
-        "views": 30623996,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "T_QaWNTkXak",
-        "title": "Guzarish - Trending Version (Lyrics) | Aamir Khan | Asin | Ghajini | A.R. Rahman | Javed A, Sonu N",
-        "channel": "T-Series",
-        "views": 30623996,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "V72DohvUhpo",
-        "title": "Guzarish sing along | Ghajini | Aamir Khan, Asin",
-        "channel": "T-Series",
-        "views": 20994193,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "i4G1Y_FL5co",
-        "title": "Full Video: Guzarish | Ghajini | Aamir Khan, Asin | A.R. Rahman | Javed Ali, Sonu Nigam",
-        "channel": "Faisi Khan",
-        "views": 8304731,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "rU4qEtDXfnM",
-        "title": "Guzarish | Full Song | Ghajini | Javed Ali, Sonu Nigam",
-        "channel": "Need Of Humour Studios ; ",
-        "views": 5152636,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Mannata Ve",
-    "film": "Heroes",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "LRAqXObBJrY",
-    "channel": "Sony Music India",
-    "videoTitle": "Mannata Ve | Full Video Song | Heroes | Salman Khan & Preity Zinta | Sonu Nigam, Kavita Krishnamurty",
-    "viewsAtResolve": 98722067,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "A4zoR-uhHRo",
-        "title": "Mannata Ve | Full Video Song | Heroes | Salman Khan & Preity Zinta",
-        "channel": "Sony Music India",
-        "views": 9137810,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Phir Milenge Chalte Chalte",
-    "film": "Rab Ne Bana Di Jodi",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "jDErhADhhmg",
-    "channel": "YRF",
-    "videoTitle": "Phir Milenge Chalte Chalte - Full Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Sonu Nigam",
-    "viewsAtResolve": 93204740,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "6wOykpgGBPc",
-        "title": "Phir Milenge Chalte Chalte Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Sonu Nigam",
-        "channel": "YRF",
-        "views": 1375109,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "UwzieaVlzQc",
-        "title": "Phir Milenge Chalte Chalte - Full Song Audio | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka | Sonu",
-        "channel": "YRF",
-        "views": 87542,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Khwab Dekhe",
-    "film": "Race",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "kCQ6zaHDXj4",
-    "channel": "Tips Official",
-    "videoTitle": "Lyrical: Khwab Dekhe (Sexy Lady) - Race | Saif Ali Khan, Katrina Kaif |Monali Thakur, Neeraj| Pritam",
-    "viewsAtResolve": 87505563,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "1CgdP4cjeMw",
-        "title": "Khwab Dekhe Jhoote Moote - 8K | Race | Saif Ali Khan, Katrina Kaif | Monali Thakur, Neeraj | Pritam",
-        "channel": "Tips Official",
-        "views": 1068051,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "_6RhAUoDl2o",
-        "title": "Khwab Dekhe Jhoote Moote | Race | Saif Ali Khan, Katrina Kaif | Monali Thakur | Neeraj Shridhar",
-        "channel": "Tips Official",
-        "views": 157149,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dancing Jodi",
-    "film": "Rab Ne Bana Di Jodi",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "ZOEmagVFe1o",
-    "channel": "YRF",
-    "videoTitle": "Dancing Jodi Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma",
-    "viewsAtResolve": 80963515,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "b6C4V-8RsCU",
-        "title": "Dancing Jodi - Full Song Audio | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma",
-        "channel": "YRF",
-        "views": 1966734,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Kabhi Kabhi Aditi",
@@ -760,7 +747,11 @@
     "videoId": "HIbzXaBdwZw",
     "channel": "T-Series",
     "videoTitle": "Full Video: Kabhi Kabhi Aditi Zindagi | Jaane Tu Ya Jaane Na | A.R. Rahman | Rashid Ali",
-    "viewsAtResolve": 78973475,
+    "viewsAtResolve": 211054413,
+    "uploads": [
+      "HIbzXaBdwZw",
+      "AX7t8ZwroHQ"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -768,22 +759,6 @@
         "title": "Lyrical: Kabhi Kabhi Aditi Zindagi | Jaane Tu Ya Jaane Na | A.R. Rahman | Rashid Ali",
         "channel": "T-Series",
         "views": 61715227,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "AX7t8ZwroHQ",
-        "title": "Lyrical: Kabhi Kabhi Aditi Zindagi | Jaane Tu Ya Jaane Na | A.R. Rahman | Rashid Ali",
-        "channel": "T-Series",
-        "views": 61715227,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "cSOvELyZbYY",
-        "title": "Kabhi Kabhi Aditi 8K Video Song | Jaane Tu Ya Jaane Na | Imran Khan, Genelia Dsouza | A.R. Rahman",
-        "channel": "T-Series",
-        "views": 4078839,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
@@ -810,59 +785,439 @@
         "views": 1512058,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "3kHB6H6Lqj0",
+        "title": "Kabhi Kabhi Aditi Zindagi | Jaane Tu Ya Jaane Na | A.R. Rahman | Rashid Ali",
+        "channel": "Viloury",
+        "views": 767848,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "djWbKYlP4xI",
+        "title": "kabhi kabhi Aditi | jaane tu ya jaane na edit | #imrankhan | #geneliadsouza #edit #bollywood",
+        "channel": "piyu",
+        "views": 405506,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Bachna Ae Haseeno",
+    "film": "Bachna Ae Haseeno",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Sumeet Kumar",
+      "Vishal Dadlani }"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "bh2O4oyB1UM",
+    "channel": "YRF",
+    "videoTitle": "Bachna Ae Haseeno Title Song | Ranbir, Deepika, Bipasha, Minissha |Kishore Kumar, Vishal and Shekhar",
+    "viewsAtResolve": 193145145,
+    "uploads": [
+      "bh2O4oyB1UM",
+      "k4PMUZ055vc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "k4PMUZ055vc",
+        "title": "Bachna Ae Haseeno Title Song | Ranbir, Deepika, Bipasha, Minissha | Kishore Kumar | Vishal & Shekhar",
+        "channel": "YRF",
+        "views": 56009013,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "zgcW44Id114",
+        "title": "Bachna Ae Haseeno with lyrics | बचना ऐ हसीनो गाने के बोल | Hum Kisise Kum Nahin | Rishi Kapoor  |",
+        "channel": "Saregama Music",
+        "views": 853188,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Khwab Dekhe",
+    "film": "Race",
+    "isFilm": true,
+    "singers": [
+      "[[Pritam Chakraborty"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "kCQ6zaHDXj4",
+    "channel": "Tips Official",
+    "videoTitle": "Lyrical: Khwab Dekhe (Sexy Lady) - Race | Saif Ali Khan, Katrina Kaif |Monali Thakur, Neeraj| Pritam",
+    "viewsAtResolve": 185041232,
+    "uploads": [
+      "kCQ6zaHDXj4",
+      "6FuItxLckvA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "6FuItxLckvA",
+        "title": "Khwab Dekhe (Sexy Lady) -Song  Video | Race | Saif Ali & Katrina | Monali T & Neeraj S | Pritam",
+        "channel": "Tips Official",
+        "views": 35814508,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mannata Ve",
+    "film": "Heroes",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "LRAqXObBJrY",
+    "channel": "Sony Music India",
+    "videoTitle": "Mannata Ve | Full Video Song | Heroes | Salman Khan & Preity Zinta | Sonu Nigam, Kavita Krishnamurty",
+    "viewsAtResolve": 219739469,
+    "uploads": [
+      "LRAqXObBJrY",
+      "ZMmZYW68xV4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "YLcVBmshcwA",
+        "title": "Mannata Ve – Lyrical Video | Sonu Nigam | Kavita Krishnamurty | Salman Khan | Preity Zinta | Heroes",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 16187743,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "A4zoR-uhHRo",
+        "title": "Mannata Ve | Full Video Song | Heroes | Salman Khan & Preity Zinta",
+        "channel": "Sony Music India",
+        "views": 9137810,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Zara Zara Touch Me",
+    "film": "Race",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2008,
+    "videoId": "Sv_kEdNwYtQ",
+    "channel": "Tips Official",
+    "videoTitle": "Zara Zara Touch Me Song | Race | Katrina Kaif & Saif Ali Khan | Monali Thakur, Earl Edgar | Pritam",
+    "viewsAtResolve": 145982487,
+    "uploads": [
+      "Sv_kEdNwYtQ",
+      "K9XxmYsyQZE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "K9XxmYsyQZE",
+        "title": "Zara Zara Touch Me Lyrical- Race | Katrina Kaif, Saif Ali Khan | Monali Thakur | Pritam",
+        "channel": "Tips Official",
+        "views": 31217786,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "M7Skw6yBp-E",
+        "title": "Zara Zara Touch Me | Race | Katrina Kaif | Saif Ali Khan | Monali Thakur | Earl Edgar | Pritam",
+        "channel": "Bollywood Hits",
+        "views": 14187259,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "PifTuxrPubo",
+        "title": "Zara Zara Touch Me - Race | Katrina Kaif, Saif Ali Khan | Monali Thakur | Pritam",
+        "channel": "DJ Party Songs",
+        "views": 7044668,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "GuYx-R-cF1Q",
+        "title": "Zara Zara Touch Me Full Video - Race | Katrina Kaif, Saif Ali Khan | Monali Thakur | Pritam",
+        "channel": "Tips Official",
+        "views": 2872157,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "oPNV0dZKzhw",
+        "title": "Zara Zara Touch Me Touch Me Touch Me - Race | Katrina Kaif, Saif Ali Khan| Monali Thakur| Hindi Song",
+        "channel": "Hindi Film Music",
+        "views": 779075,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "Hd_KRZ6OecU",
+        "title": "Race - Zara Zara Touch Me - Official | Pritam",
+        "channel": "Tips Official",
+        "views": 572908,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Phir Milenge Chalte Chalte",
+    "film": "Rab Ne Bana Di Jodi",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "jDErhADhhmg",
+    "channel": "YRF",
+    "videoTitle": "Phir Milenge Chalte Chalte - Full Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Sonu Nigam",
+    "viewsAtResolve": 141955991,
+    "uploads": [
+      "jDErhADhhmg",
+      "6wOykpgGBPc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "6wOykpgGBPc",
+        "title": "Phir Milenge Chalte Chalte Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Sonu Nigam",
+        "channel": "YRF",
+        "views": 1375109,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "UwzieaVlzQc",
+        "title": "Phir Milenge Chalte Chalte - Full Song Audio | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka | Sonu",
+        "channel": "YRF",
+        "views": 87542,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Jogi Mahi",
     "film": "Bachna Ae Haseeno",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sukhwinder Singh",
+      "Shekhar Ravjiani",
+      "Himani Kapoor"
+    ],
     "composer": null,
     "year": 2008,
     "videoId": "GKyMgyNsRKI",
     "channel": "YRF",
     "videoTitle": "Jogi Mahi Song | Bachna Ae Haseeno | Ranbir Kapoor | Minissha Lamba | Sukhwinder, Shekhar, Himani",
-    "viewsAtResolve": 78571090,
+    "viewsAtResolve": 137924130,
+    "uploads": [
+      "GKyMgyNsRKI",
+      "d8K2iH0eJBo"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "uX_OhmZkkic",
-        "title": "Jogi Mahi | Song Promo | Bachna Ae Haseeno | Ranbir Kapoor | Minissha Lamba | Kunal Kapoor",
+        "videoId": "d8K2iH0eJBo",
+        "title": "Jogi Mahi - Full Song | Bachna Ae Haseeno | Ranbir | Minissha | Sukhwinder | Shekhar | Himani",
         "channel": "YRF",
-        "views": 535780,
+        "views": 13370723,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "NZ5BvC2FqU4",
+        "title": "Jogi Mahi Song | Bachna Ae Haseeno | Ranbir | Minissha | Sukhwinder | Shekhar | Himani",
+        "channel": "YRF",
+        "views": 3309055,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "qH2f6jHdyRc",
+        "title": "Did someone say wedding season? | Jogi Mahi | Bachna Ae Haseeno | Ranbir Kapoor",
+        "channel": "YRF",
+        "views": 58408,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "MHdHxc6aHfM",
+        "title": "Did someone say wedding season? | Jogi Mahi | Bachna Ae Haseeno | Ranbir Kapoor",
+        "channel": "YRF Music",
+        "views": 10893,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Mar Jawaan",
-    "film": "Fashion",
+    "title": "Azeem-O-Shaan Shahenshah",
+    "film": "Jodhaa Akbar",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Mohammed Aslam",
+      "Bonnie Chakraborty",
+      "Rahul Nambiar",
+      "Gopika Poornima",
+      "Fathima"
+    ],
     "composer": null,
     "year": 2008,
-    "videoId": "YhUAM0oNWB0",
-    "channel": "T-Series",
-    "videoTitle": "Mar Jawaan Lyrical | Fashion | Priyanka Chopra, Kangna Ranawat | Shruti Pathak, Salim Merchant",
-    "viewsAtResolve": 76919347,
+    "videoId": "eNSkhTmLO7s",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Azeem - Azeem-O-Shaan Shahenshah | Jodhaa Akbar | A. R. Rahman | Hrithik Roshan | Aishwarya Rai",
+    "viewsAtResolve": 129110756,
+    "uploads": [
+      "eNSkhTmLO7s",
+      "QUohoYLdALQ"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "wpszF496nsc",
-        "title": "Mar Jawaan (Lyrical Video) Trending Version | Fashion | Priyanka Chopra, Kangna | Salim-Sulaiman",
-        "channel": "T-Series",
-        "views": 110277,
+        "videoId": "QUohoYLdALQ",
+        "title": "Azeem-O-Shaan Shahenshah - 4K Video | Jodhaa Akbar | A. R. Rahman | Hrithik | Aishwarya Rai",
+        "channel": "Sony Music India",
+        "views": 11359406,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ends0-xKdQg",
+        "title": "A.R. Rahman - Azeem-O-Shaan Shahenshah |Lyrical| Jodhaa Akbar |Hrithik |Aishwarya",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 3791091,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dancing Jodi",
+    "film": "Rab Ne Bana Di Jodi",
+    "isFilm": true,
+    "singers": [
+      "Instrumental"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "ZOEmagVFe1o",
+    "channel": "YRF",
+    "videoTitle": "Dancing Jodi Song | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma",
+    "viewsAtResolve": 124511643,
+    "uploads": [
+      "ZOEmagVFe1o",
+      "b6C4V-8RsCU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "b6C4V-8RsCU",
+        "title": "Dancing Jodi - Full Song Audio | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma",
+        "channel": "YRF",
+        "views": 1966734,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Shut Up & Bounce",
+    "film": "Dostana",
+    "isFilm": true,
+    "singers": [
+      "Vishal Dadlani",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "0akqVN4ts0w",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Shut Up & Bounce Full Video - Dostana|John,Abhishek,Shilpa Shetty|Sunidhi Chauhan",
+    "viewsAtResolve": 123746322,
+    "uploads": [
+      "0akqVN4ts0w",
+      "Z60aj4uLabw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Z60aj4uLabw",
+        "title": "Shut Up & Bounce Lyric Video - Dostana|John,Abhishek,Shilpa Shetty|Sunidhi Chauhan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 16485968,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "D_iugpTFDos",
+        "title": "Shut Up & Bounce Best Song - Dostana|Shilpa Shetty|John Abraham|Abhishek|Sunidhi Chauhan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1484692,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "P5UfkTJU47g",
+        "title": "Shut Up & Bounce | Dostana | John Abraham, Abhishek Bachchan, Shilpa Shetty | Sunidhi Chauhan | 4K",
+        "channel": "Sony Music India",
+        "views": 628182,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "7kQRQpV60pg",
+        "title": "Shut Up & Bounce 8K/4K Music Video | Shilpa Shetty, John Abraham, Abhishek B | Sunidhi C | Dostana",
+        "channel": "Sony Music India",
+        "views": 506456,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "R1lzFAQ06Hk",
+        "title": "Shut Up & Bounce - Lyrical Video | Shilpa Shetty, John A, Abhishek B | Sunidhi Chauhan | Dostana",
+        "channel": "Sony Music India",
+        "views": 310803,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Aahista Aahista",
@@ -874,7 +1229,11 @@
     "videoId": "-m9IGI5EgyM",
     "channel": "YRF",
     "videoTitle": "Aahista Aahista Song | Bachna Ae Haseeno | Ranbir Kapoor, Minissha Lamba | Lucky Ali, Shreya Ghoshal",
-    "viewsAtResolve": 73025245,
+    "viewsAtResolve": 123145185,
+    "uploads": [
+      "-m9IGI5EgyM",
+      "Sj9P6mmfCL4"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -895,7 +1254,120 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Bakhuda Tumhi Ho",
+    "film": "Kismat Konnection",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "filmAliases": [
+      "Kismat Connection"
+    ],
+    "year": 2008,
+    "videoId": "Jpq9tm0gnTM",
+    "channel": "Tips Official",
+    "videoTitle": "Bakhuda Tumhi Ho Full Video - Kismat Konnection | Shahid & Vidya | Atif Aslam & Alka Yagnik | Pritam",
+    "viewsAtResolve": 117190247,
+    "uploads": [
+      "Jpq9tm0gnTM",
+      "lfz4Lefac1Y"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "lfz4Lefac1Y",
+        "title": "Bakhuda Tumhi Ho | Atif Aslam | Alka Yagnik | Kismat Konnection | 2009",
+        "channel": "Bollywood Classic Hits",
+        "views": 33190633,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "-kI769Xigik",
+        "title": "Bakhuda Tumhi Ho | Atif Aslam | Alka Yagnik | Kismat Konnection | 2009",
+        "channel": "Gaane Filmi",
+        "views": 30150046,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "PP7WOMnT288",
+        "title": "Bakhuda Tumhi Ho Lyrical - Kismat Konnection |Shahid, Vidya Balan | Atif Aslam, Alka Yagnik | Pritam",
+        "channel": "Tips Official",
+        "views": 29313831,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "1-Z6bd7SRBA",
+        "title": "Bakhuda Tumhi Ho | Atif Aslam | Alka Yagnik | Kismat Konnection | 2009",
+        "channel": "Golden Hits",
+        "views": 19107034,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "-oE00BpIcMs",
+        "title": "Bakhuda Tumhi Ho | Atif Aslam | Alka Yagnik | Kismat Konnection | Shahid Kapoor, Vidya Balan",
+        "channel": "Best Of Atif Aslam",
+        "views": 17253908,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "mb_smFcWcxs",
+        "title": "Bakhuda Tumhi Ho - Atif Aslam | Alka Yagnik | Kismat Konnection | Romantic Bollywood Song 🎶",
+        "channel": "Old Is Gold",
+        "views": 1343016,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Mar Jawaan",
+    "film": "Fashion",
+    "isFilm": true,
+    "singers": [
+      "Salim Merchant",
+      "Shruti Pathak"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "YhUAM0oNWB0",
+    "channel": "T-Series",
+    "videoTitle": "Mar Jawaan Lyrical | Fashion | Priyanka Chopra, Kangna Ranawat | Shruti Pathak, Salim Merchant",
+    "viewsAtResolve": 115810040,
+    "uploads": [
+      "YhUAM0oNWB0",
+      "t4tW12-QiR8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "t4tW12-QiR8",
+        "title": "Mar Jawaan - Video Song | Shruti Pathak, Salim Merchant | Fashion | Priyanka Chopra, Kangna Ranawat",
+        "channel": "T-Series Bollywood Classics",
+        "views": 190945,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "wpszF496nsc",
+        "title": "Mar Jawaan (Lyrical Video) Trending Version | Fashion | Priyanka Chopra, Kangna | Salim-Sulaiman",
+        "channel": "T-Series",
+        "views": 110277,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Khwaja Mere Khwaja",
@@ -911,17 +1383,13 @@
     "videoId": "4YbAaRFk70o",
     "channel": "SonyMusicIndiaVEVO",
     "videoTitle": "Khwaja Mere Khwaja - Jodhaa Akbar | A. R. Rahman | Hrithik Roshan | Aishwarya Rai",
-    "viewsAtResolve": 71774943,
-    "source": "search",
+    "viewsAtResolve": 111932057,
+    "uploads": [
+      "4YbAaRFk70o",
+      "z4RvWbJlbPU"
+    ],
+    "source": "index",
     "alternatives": [
-      {
-        "videoId": "z4RvWbJlbPU",
-        "title": "A. R. Rahman - Khwaja Mere Khwaja | 4K Music Video | Jodhaa Akbar | Hrithik Roshan | Aishwarya Rai",
-        "channel": "Sony Music India",
-        "views": 2761070,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
       {
         "videoId": "z4RvWbJlbPU",
         "title": "A. R. Rahman - Khwaja Mere Khwaja | 4K Music Video | Jodhaa Akbar | Hrithik Roshan | Aishwarya Rai",
@@ -961,86 +1429,175 @@
         "views": 157764,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "ZgulAfWFMcA",
+        "title": "A R Rahman Live Performance Khwaja Mere Khwaja Jodha Akber",
+        "channel": "Ali Asgar Millwala",
+        "views": 92137,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Zara Zara Touch Me",
-    "film": "Race",
+    "title": "Jee Karda",
+    "film": "Singh Is Kinng",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Suzanne D'Mello",
+      "Labh Janjua"
+    ],
     "composer": null,
-    "alsoSearch": true,
     "year": 2008,
-    "videoId": "Sv_kEdNwYtQ",
-    "channel": "Tips Official",
-    "videoTitle": "Zara Zara Touch Me Song | Race | Katrina Kaif & Saif Ali Khan | Monali Thakur, Earl Edgar | Pritam",
-    "viewsAtResolve": 66088676,
+    "videoId": "40IlftR0R_U",
+    "channel": "Times Music",
+    "videoTitle": "Jee Karda | Singh Is Kinng | Akshay Kumar, Katrina Kaif | Pritam | Party Song | Bollywood Song",
+    "viewsAtResolve": 100870485,
+    "uploads": [
+      "40IlftR0R_U",
+      "Oq7FS5Q2cn4"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "K9XxmYsyQZE",
-        "title": "Zara Zara Touch Me Lyrical- Race | Katrina Kaif, Saif Ali Khan | Monali Thakur | Pritam",
+        "videoId": "Oq7FS5Q2cn4",
+        "title": "Jee Karda | Singh Is Kinng | Akshay Kumar | Katrina Kaif Song | Pritam | Latest Movie Songs",
+        "channel": "Junglee Music",
+        "views": 10582734,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "zvIb38w42hs",
+        "title": "Jee Karda (8K Video) | Singh Is Kinng | Akshay Kumar | Katrina Kaif Song | Pritam | Labh J | Suzie Q",
+        "channel": "Times Music",
+        "views": 656248,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "0TMvXHTjNbQ",
+        "title": "Jee Karda (8K Video) | Singh Is Kinng | Akshay Kumar, Katrina Kaif | Pritam | Bollywood Party Song",
+        "channel": "Junglee Music",
+        "views": 524366,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "fDSE41IeF8I",
+        "title": "Jee Karda (Lyrical Video) | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Pritam | Labh J | Suzie Q",
+        "channel": "Times Music",
+        "views": 293639,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Uwpx0OA72KE",
+        "title": "Jee Karda | Full Audio | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Labh Janjua| Suzie Q| Pritam",
+        "channel": "Times Music",
+        "views": 185485,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ayxVr1POuxM",
+        "title": "Jee Karda (Lyrical Video) | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Pritam | Bollywood Song",
+        "channel": "Times Music",
+        "views": 88130,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Race Saanson Ki",
+    "film": "Race",
+    "isFilm": true,
+    "singers": [
+      "Sunidhi Chauhan",
+      "Neeraj Shridhar",
+      "[[Pritam Chakraborty"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "n-bsPnT5ZpQ",
+    "channel": "Tips Official",
+    "videoTitle": "Race Saanson Ki - Allah Duhai Hai - Race | Saif Ali, Anil, Katrina,Bipasha, Akshaye | Pritam",
+    "viewsAtResolve": 96369012,
+    "uploads": [
+      "n-bsPnT5ZpQ",
+      "QCfMs3O8oTc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "QCfMs3O8oTc",
+        "title": "Race Saanson Ki - Allah Duhai Hai Song Video - Race | Saif Ali Khan & Bipasha Basu | Pritam",
         "channel": "Tips Official",
-        "views": 31217786,
+        "views": 5884104,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "K9XxmYsyQZE",
-        "title": "Zara Zara Touch Me Lyrical- Race | Katrina Kaif, Saif Ali Khan | Monali Thakur | Pritam",
+        "videoId": "FkLh8KJrrBc",
+        "title": "Race Saanson Ki Full Video - Race | Sunidhi Chauhan, Neeraj | Saif Ali Khan, Bipasha Basu | Pritam",
         "channel": "Tips Official",
-        "views": 31217786,
+        "views": 5795464,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "M7Skw6yBp-E",
-        "title": "Zara Zara Touch Me | Race | Katrina Kaif | Saif Ali Khan | Monali Thakur | Earl Edgar | Pritam",
-        "channel": "Bollywood Hits",
-        "views": 14187259,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "PifTuxrPubo",
-        "title": "Zara Zara Touch Me - Race | Katrina Kaif, Saif Ali Khan | Monali Thakur | Pritam",
-        "channel": "DJ Party Songs",
-        "views": 7044668,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "GuYx-R-cF1Q",
-        "title": "Zara Zara Touch Me Full Video - Race | Katrina Kaif, Saif Ali Khan | Monali Thakur | Pritam",
+        "videoId": "t0BYh5stK44",
+        "title": "Race Saanson Ki Lyrical - Race | Saif Ali Khan, Bipasha Basu, Katrina Kaif & Akshaye Khanna | Pritam",
         "channel": "Tips Official",
-        "views": 2872157,
+        "views": 3943067,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "GuYx-R-cF1Q",
-        "title": "Zara Zara Touch Me Full Video - Race | Katrina Kaif, Saif Ali Khan | Monali Thakur | Pritam",
+        "videoId": "gfkOgriDT9s",
+        "title": "Race Saanson Ki - Video Song | Race | Saif Ali Khan & Bipasha Basu | Sunidhi & Neeraj S | Pritam",
         "channel": "Tips Official",
-        "views": 2872157,
+        "views": 3503147,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "cqGc6n05sl0",
+        "title": "Race Saanson Ki - Allah Duhai Hai Song Video - Race | Saif Ali Khan & Bipasha Basu | Pritam",
+        "channel": "Tips Official",
+        "views": 559535,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Lucky Boy",
     "film": "Bachna Ae Haseeno",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sunidhi Chauhan",
+      "Hard Kaur",
+      "Raja Hasan"
+    ],
     "composer": null,
     "year": 2008,
     "videoId": "0AqZzax9_Og",
     "channel": "YRF",
     "videoTitle": "Lucky Boy Song | Bachna Ae Haseeno | Bipasha Basu | Sunidhi Chauhan, Hard Kaur, Raja, Vishal-Shekhar",
-    "viewsAtResolve": 62753566,
+    "viewsAtResolve": 96218361,
+    "uploads": [
+      "0AqZzax9_Og",
+      "isqjDYRh-tM"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1053,148 +1610,172 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Kahin To Hogi Woh",
-    "film": "Jaane Tu... Ya Jaane Na",
+    "title": "Jaane Kyun",
+    "film": "Dostana",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Vishal Dadlani"
+    ],
     "composer": null,
     "year": 2008,
-    "videoId": "hCsY8T0uBGA",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical : Kahin To Hogi Woh | Jaane Tu Ya Jaane Na | Imran Khan, Genelia D'Souza | A.R. Rahman",
-    "viewsAtResolve": 48612462,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mannata",
-    "film": "Heroes",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "ZMmZYW68xV4",
-    "channel": "Sony Music India",
-    "videoTitle": "Mannata | Full Audio Song | Heroes | Salman Khan, Sunny Deol, Bobby Deol & Preity Zinta",
-    "viewsAtResolve": 47729761,
+    "videoId": "n0PoVxBMUyE",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Jaane Kyun Full Video - Dostana|John,Abhishek,Priyanka|Vishal Dadlani|Vishal & Shekhar",
+    "viewsAtResolve": 94069946,
+    "uploads": [
+      "n0PoVxBMUyE",
+      "K-etE2uLMpM"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "i0-pj-uVXjU",
-        "title": "Mannata (Lover's Paradise)| Audio Song | Heroes | Salman Khan, Sunny Deol, Bobby Deol & Preity Zinta",
-        "channel": "Sony Music India",
-        "views": 276719,
+        "videoId": "K-etE2uLMpM",
+        "title": "Jaane Kyun Lyric Video - Dostana|John,Abhishek,Priyanka|Vishal Dadlani|Vishal & Shekhar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 402267,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "QpMMlRHC2R0",
-        "title": "Mannata | Full Audio Song | Heroes | Salman Khan & Preity Zinta | Sonu Nigam | Kavita Krishnamurthy",
+        "videoId": "DRgsMh1zwsc",
+        "title": "Jaane Kyun | Dostana | John Abraham, Abhishek Bachchan, Priyanka Chopra | Vishal Dadlani | 4K",
         "channel": "Sony Music India",
-        "views": 195374,
+        "views": 388384,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "50XjXNsK0Dc",
+        "title": "Jaane Kyun Best Audio Song - Dostana|Priyanka Chopra|John Abraham|Abhishek|Vishal Dadlani",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 366150,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "qvXuV6KG6QA",
-        "title": "Mannata (Lover's Paradise)| Audio Song | Heroes | Salman Khan, Sunny Deol, Bobby Deol & Preity Zinta",
-        "channel": "Sony Music India",
-        "views": 79476,
+        "videoId": "WYfDvOhlub8",
+        "title": "Jaane Kyu - Lyrical Video|Priyanka, John| Abhishek|Vishal D|Dostana",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 102336,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Bakhuda Tumhi Ho",
-    "film": "Kismat Konnection",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "alsoSearch": true,
+    "title": "Pappu Can't Dance",
+    "film": "Jaane Tu... Ya Jaane Na",
     "filmAliases": [
-      "Kismat Connection"
+      "Jaane Tu Ya Jaane Na"
     ],
     "year": 2008,
-    "videoId": "Jpq9tm0gnTM",
-    "channel": "Tips Official",
-    "videoTitle": "Bakhuda Tumhi Ho Full Video - Kismat Konnection | Shahid & Vidya | Atif Aslam & Alka Yagnik | Pritam",
-    "viewsAtResolve": 44934093,
-    "source": "index",
+    "videoId": "dbdtBQ16CXc",
+    "channel": "T-Series",
+    "videoTitle": "Full Video: Pappu Can't Dance | Jaane Tu Ya Jaane Na | Imran Khan | A.R. Rahman",
+    "viewsAtResolve": 84634704,
+    "uploads": [
+      "dbdtBQ16CXc",
+      "AHKxmjwakb8"
+    ],
+    "source": "search",
     "alternatives": [
       {
-        "videoId": "lfz4Lefac1Y",
-        "title": "Bakhuda Tumhi Ho | Atif Aslam | Alka Yagnik | Kismat Konnection | 2009",
-        "channel": "Bollywood Classic Hits",
-        "views": 33190633,
+        "videoId": "AHKxmjwakb8",
+        "title": "Lyrical: Pappu Can't Dance | Jaane Tu Ya Jaane Na | Imran Khan, Genelia Dsouza | A.R. Rahman",
+        "channel": "T-Series",
+        "views": 554099,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "IqNTc5YvB_g",
+        "title": "Pappu Can't Dance Sala | 4K | Jaane Tu... Ya Jaane Na | 2008",
+        "channel": "Hindi “Hindimuzik07” muzik07",
+        "views": 538200,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "YAlMJvvlOig",
+        "title": "Pappu Can't Dance 8K Video Song | Jaane Tu Ya Jaane Na | Imran Khan, Genelia Dsouza | A.R. Rahman",
+        "channel": "T-Series",
+        "views": 366208,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "-kI769Xigik",
-        "title": "Bakhuda Tumhi Ho | Atif Aslam | Alka Yagnik | Kismat Konnection | 2009",
-        "channel": "Gaane Filmi",
-        "views": 30150046,
+        "videoId": "-FhFqut3OJE",
+        "title": "Pappu Can't Dance - Video Song | A.R. Rahman | Jaane Tu... Ya Jaane Na | Imran Khan, Genelia D'souza",
+        "channel": "T-Series Bollywood Classics",
+        "views": 343040,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "PP7WOMnT288",
-        "title": "Bakhuda Tumhi Ho Lyrical - Kismat Konnection |Shahid, Vidya Balan | Atif Aslam, Alka Yagnik | Pritam",
-        "channel": "Tips Official",
-        "views": 29313831,
+        "videoId": "tFCOySEqu_c",
+        "title": "Pappu Can't Dance Sala | Jaane Tu Ya Jaane Na | Xtremez",
+        "channel": "Xtremez 101",
+        "views": 48736,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "PP7WOMnT288",
-        "title": "Bakhuda Tumhi Ho Lyrical - Kismat Konnection |Shahid, Vidya Balan | Atif Aslam, Alka Yagnik | Pritam",
-        "channel": "Tips Official",
-        "views": 29313831,
+        "videoId": "ogP_2NXCZms",
+        "title": "Jaane Tu... Ya Jaane Na - Pappu Can't Dance / German Subtitle / [2008]",
+        "channel": "BollywoodMusicGerman",
+        "views": 20515,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "1-Z6bd7SRBA",
-        "title": "Bakhuda Tumhi Ho | Atif Aslam | Alka Yagnik | Kismat Konnection | 2009",
-        "channel": "Golden Hits",
-        "views": 19107034,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "-oE00BpIcMs",
-        "title": "Bakhuda Tumhi Ho | Atif Aslam | Alka Yagnik | Kismat Konnection | Shahid Kapoor, Vidya Balan",
-        "channel": "Best Of Atif Aslam",
-        "views": 17253908,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Fashion Ka Jalwa Lyrcial",
-    "film": "Fashion",
+    "title": "Lambi Judai",
+    "film": "Jannat",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "vlBzYHDRwhg",
-    "channel": "T-Series",
-    "videoTitle": "Fashion Ka Jalwa Lyrcial | Fashion | Priyanka Chopra, Kangna Ranawat | Sukhwinder Singh",
-    "viewsAtResolve": 44038926,
+    "videoId": "e0DhOAEUTAs",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Lambi Judai Full Video - Jannat|Emraan Hashmi, Sonal|Pritam|Richa Sharma|Sayeed Quadri",
+    "viewsAtResolve": 82610769,
+    "uploads": [
+      "e0DhOAEUTAs",
+      "aolmP1cDjXo"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "aolmP1cDjXo",
+        "title": "Lambi Judai Audio Song - Jannat | Emraan Hashmi, Sonal | Pritam | Richa Sharma | Sayeed Quadri",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 2880334,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "oh9T1y08HrI",
+        "title": "Lambi Judai Lyric Video - Jannat|Emraan Hashmi, Sonal|Pritam|Richa Sharma|Sayeed Quadri",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 371352,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Jashn-E-Bahaara",
@@ -1210,8 +1791,12 @@
     "videoId": "4h1WFyOQv0Y",
     "channel": "SonyMusicIndiaVEVO",
     "videoTitle": "Jashn-E-Bahaaraa - Jodhaa Akbar | A. R. Rahman | Hrithik Roshan | Aishwarya Rai | Javed Ali",
-    "viewsAtResolve": 41069117,
-    "source": "search",
+    "viewsAtResolve": 79539581,
+    "uploads": [
+      "4h1WFyOQv0Y",
+      "Slk_x2y8VoM"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "Slk_x2y8VoM",
@@ -1262,32 +1847,351 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "KUCH KHAAS",
-    "film": "Fashion",
+    "title": "Is This Love",
+    "film": "Kismat Konnection",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shreya Ghoshal",
+      "Mohit Chauhan"
+    ],
     "composer": null,
     "year": 2008,
-    "videoId": "O7tvHh3MPSs",
-    "channel": "T-Series",
-    "videoTitle": "KUCH KHAAS Lyrical | Fashion | Priyanka Chopra, Kangna Ranawat | Mohit Chauhan, Neha Bhasin",
-    "viewsAtResolve": 39660719,
+    "videoId": "bCZ8F-QweM8",
+    "channel": "Tips Official",
+    "videoTitle": "Is This Love Lyrical - Kismat Konnection | Shahid Kapoor, Vidya Balan | Mohit C, Shreya G | Pritam",
+    "viewsAtResolve": 75746706,
+    "uploads": [
+      "bCZ8F-QweM8",
+      "ydWsfNb4GME"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "r7HJ_LI6EAk",
-        "title": "Fashion: Kuch Khaas (Lyrical Video) - Trending Version | Priyanka Chopra | Mohit Chauhan | T-Series",
-        "channel": "T-Series",
-        "views": 700035,
+        "videoId": "ydWsfNb4GME",
+        "title": "Is this Love - Kismat Konnection | Shahid Kapoor & Vidya Balan | Mohit & Shreya Ghoshal | Pritam",
+        "channel": "Tips Official",
+        "views": 21067252,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kahin To",
+    "film": "Jaane Tu... Ya Jaane Na",
+    "isFilm": true,
+    "singers": [
+      "Rashid Ali",
+      "Vasundhara Das"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "hCsY8T0uBGA",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical : Kahin To Hogi Woh | Jaane Tu Ya Jaane Na | Imran Khan, Genelia D'Souza | A.R. Rahman",
+    "viewsAtResolve": 73087893,
+    "uploads": [
+      "hCsY8T0uBGA",
+      "g4kWE94XG8o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "g4kWE94XG8o",
+        "title": "Kahin To - Video Song | A.R. Rahman | Jaane Tu... Ya Jaane Na | Imran Khan, Genelia D'souza",
+        "channel": "T-Series Bollywood Classics",
+        "views": 77359,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mannata",
+    "film": "Heroes",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "ZMmZYW68xV4",
+    "channel": "Sony Music India",
+    "videoTitle": "Mannata | Full Audio Song | Heroes | Salman Khan, Sunny Deol, Bobby Deol & Preity Zinta",
+    "viewsAtResolve": 72042330,
+    "uploads": [
+      "ZMmZYW68xV4",
+      "i0-pj-uVXjU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "i0-pj-uVXjU",
+        "title": "Mannata (Lover's Paradise)| Audio Song | Heroes | Salman Khan, Sunny Deol, Bobby Deol & Preity Zinta",
+        "channel": "Sony Music India",
+        "views": 276719,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "QpMMlRHC2R0",
+        "title": "Mannata | Full Audio Song | Heroes | Salman Khan & Preity Zinta | Sonu Nigam | Kavita Krishnamurthy",
+        "channel": "Sony Music India",
+        "views": 195374,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "qvXuV6KG6QA",
+        "title": "Mannata (Lover's Paradise)| Audio Song | Heroes | Salman Khan, Sunny Deol, Bobby Deol & Preity Zinta",
+        "channel": "Sony Music India",
+        "views": 79476,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": false,
+    "note": "Same song as Mannata Ve."
+  },
+  {
+    "title": "Fashion Ka Jalwa",
+    "film": "Fashion",
+    "isFilm": true,
+    "singers": [
+      "Sukhwinder Singh",
+      "Satya Hinduja",
+      "Robert Bob Omulo"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "vlBzYHDRwhg",
+    "channel": "T-Series",
+    "videoTitle": "Fashion Ka Jalwa Lyrcial | Fashion | Priyanka Chopra, Kangna Ranawat | Sukhwinder Singh",
+    "viewsAtResolve": 71829551,
+    "uploads": [
+      "vlBzYHDRwhg",
+      "_Nhpu5iU56A"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "loPaPySt6rU",
+        "title": "Fashion Ka Jalwa - Video Song | Fashion | Sukhwinder Singh | Priyanka Chopra, Kangna Ranawat",
+        "channel": "T-Series Bollywood Classics",
+        "views": 255896,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Khabar Nahin",
+    "film": "Dostana",
+    "isFilm": true,
+    "singers": [
+      "Vishal Dadlani",
+      "Shreya Ghoshal",
+      "Amanat Ali",
+      "Raja Hasan"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "tTqaMRea9GM",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Khabar Nahi Lyric Video - Dostana|John,Abhishek,Priyanka|Shreya Ghoshal|Amanat Ali",
+    "viewsAtResolve": 65715087,
+    "uploads": [
+      "tTqaMRea9GM",
+      "eIjFX9fVgv0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "eIjFX9fVgv0",
+        "title": "Khabar Nahi Full Video - Dostana|John,Abhishek,Priyanka|Shreya Ghoshal|Amanat Ali",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 15517998,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4HzgdWnfJXk",
+        "title": "Khabar Nahi Best Song - Dostana|Priyanka Chopra|John Abraham|Abhishek|Shreya Ghoshal",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 285520,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "YxVWMQtqnl0",
+        "title": "Khabar Nahi - Lyrical Video | Dostana | Priyanka Chopra, John, Abhishek Bachchan, | Vishal & Shekhar",
+        "channel": "Sony Music India",
+        "views": 186117,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "xyvo1sl-1nA",
+        "title": "Khabar Nahi Full Video - Dostana|John,Abhishek,Priyanka|Shreya Ghoshal|Amanat Ali | 4K",
+        "channel": "Sony Music India",
+        "views": 102139,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "yfRKFZDKPb4",
+        "title": "Khabar Nahi - Lyrical Audio | Priyanka C, Abhishek, John | Shreya G, Amanat Ali | Dostana",
+        "channel": "Sony Music India",
+        "views": 24313,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kuch Khaas Hai",
+    "film": "Fashion",
+    "isFilm": true,
+    "singers": [
+      "Mohit Chauhan",
+      "Neha Bhasin"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "O7tvHh3MPSs",
+    "channel": "T-Series",
+    "videoTitle": "KUCH KHAAS Lyrical | Fashion | Priyanka Chopra, Kangna Ranawat | Mohit Chauhan, Neha Bhasin",
+    "viewsAtResolve": 59777583,
+    "uploads": [
+      "O7tvHh3MPSs",
+      "CEq3dkMySa4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CEq3dkMySa4",
+        "title": "Kuchh Khaas - Video Song | Mohit Chauhan, Neha Bhasin | Fashion | Priyanka Chopra, Arbaaz Khan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 156416,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bhootni Ke",
+    "film": "Singh Is Kinng",
+    "isFilm": true,
+    "singers": [
+      "Daler Mehndi"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "pNLW5d02BOA",
+    "channel": "Times Music",
+    "videoTitle": "Bhootni Ke (Official Video) | Singh Is Kinng | Akshay Kumar, Katrina Kaif | Pritam | Daler Mehndi",
+    "viewsAtResolve": 55988187,
+    "uploads": [
+      "pNLW5d02BOA",
+      "X1y_sUO41t0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "X1y_sUO41t0",
+        "title": "Bhootni Ke | Lyrical Video | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Pritam | Daler Mehndi",
+        "channel": "Times Music",
+        "views": 9689833,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "0EHNgr_ZHJs",
+        "title": "Bhootni Ke: Singh Is Kinng | Akshay Kumar | Pritam | Katrina Kaif | Punjabi Wedding Song",
+        "channel": "Junglee Music",
+        "views": 343411,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "l5xVHs2_eM4",
+        "title": "Bhootni Ke (8K Video) | Singh Is Kinng | Akshay Kumar | Pritam | Katrina Kaif | Punjabi Wedding Song",
+        "channel": "Times Music",
+        "views": 129653,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "0QDOgbNEpSI",
+        "title": "Bhootni Ke | Full Audio | Singh Is Kinng | Daler Mehndi | Akshay Kumar | Pritam | Katrina Kaif",
+        "channel": "Times Music",
+        "views": 80503,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Z48QdVWZvBI",
+        "title": "Bhootni Ke (8K Video) | Singh Is Kinng | Akshay Kumar, Katrina Kaif | Daler Mehndi | Wedding Song",
+        "channel": "Junglee Music",
+        "views": 73917,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "eB3adByhWqE",
+        "title": "Bhootni Ke (Tiger Style Mix) (Full Audio)| Singh Is Kinng| |Akshay Kumar| Katrina K| Pritam| Daler M",
+        "channel": "Times Music",
+        "views": 39449,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dekho Nashe Mein",
+    "film": "Race",
+    "isFilm": true,
+    "singers": [
+      "Sunidhi Chauhan",
+      "[[Krishnakumar Kunnath"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "YxyMY6PJOIw",
+    "channel": "Tips Official",
+    "videoTitle": "Dekho Nashe Mein | Race | Shaan, Sunidhi Chauhan, K.K. | Saif, Katrina, Bipasha & Akshaye | Pritam",
+    "viewsAtResolve": 54691568,
+    "uploads": [
+      "YxyMY6PJOIw",
+      "41wHHp1L1-4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "41wHHp1L1-4",
+        "title": "Dekho Nashe Mein - Video Song | Race | Saif Ali Khan, Katrina, Bipasha & Akshaye | Pritam",
+        "channel": "Tips Official",
+        "views": 10379665,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Tu Meri Dost Hain",
@@ -1299,9 +2203,21 @@
     "videoId": "NWdasSZcvHY",
     "channel": "Tips Official",
     "videoTitle": "Tu Meri Dost Hain Full Video - Yuvvraaj |Salman Khan, Katrina Kaif| Shreya Ghoshal, Benny|A.R Rahman",
-    "viewsAtResolve": 31144011,
+    "viewsAtResolve": 52619414,
+    "uploads": [
+      "NWdasSZcvHY",
+      "nAFb2LQ87pE"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "nAFb2LQ87pE",
+        "title": "Tu Hi Meri Dost Hai | Salman K | Katrina K | A R Rahman | Benny B | Shreya G | Yuvvraaj Movie Song",
+        "channel": "Tips Official",
+        "views": 3907768,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "fLBqlXhF4lI",
         "title": "Tu Meri Dost Hain - Lyrical | Yuvvraj | Salman Khan, Katrina Kaif| A R Rahman, Shreya Ghoshal, Benny",
@@ -1312,52 +2228,143 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Is This Love",
-    "film": "Kismat Konnection",
+    "title": "Maa Da Laadla",
+    "film": "Dostana",
+    "isFilm": true,
+    "singers": [
+      "Master Saleem",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "wVCZmXiK-6k",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Maa Da Laadla Full Video - Dostana|John, Abhishek|Master Saleem|Vishal & Shekhar",
+    "viewsAtResolve": 49469973,
+    "uploads": [
+      "wVCZmXiK-6k",
+      "LCqEVvBcg04"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "LCqEVvBcg04",
+        "title": "Maa Da Laadla Full Video - Dostana|John, Abhishek|Master Saleem|Vishal & Shekhar | 4K",
+        "channel": "Sony Music India",
+        "views": 4022049,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "mgqDJV0S1w8",
+        "title": "Maa Da Laadla Lyric Video - Dostana|John, Abhishek|Master Saleem|Vishal & Shekhar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1144481,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "9gbHD_n-7z8",
+        "title": "Maa Da Laadla Best Audio Song - Dostana|Shilpa Shetty|John Abraham|Abhishek|Master Saleem",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 495250,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jodhaa Akbar",
+    "film": "Jodhaa Akbar",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "bCZ8F-QweM8",
-    "channel": "Tips Official",
-    "videoTitle": "Is This Love Lyrical - Kismat Konnection | Shahid Kapoor, Vidya Balan | Mohit C, Shreya G | Pritam",
-    "viewsAtResolve": 29395105,
+    "videoId": "tx-gTxzrdss",
+    "channel": "UTV Motion Pictures",
+    "videoTitle": "Jodhaa Akbar - Hrithik Roshan controls a wild Elephant HQ",
+    "viewsAtResolve": 36213279,
+    "uploads": [
+      "tx-gTxzrdss",
+      "VI-nSWuyax0"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "ydWsfNb4GME",
-        "title": "Is this Love - Kismat Konnection | Shahid Kapoor & Vidya Balan | Mohit & Shreya Ghoshal | Pritam",
-        "channel": "Tips Official",
-        "views": 21067252,
+        "videoId": "VI-nSWuyax0",
+        "title": "Hrithik Roshan's Dynamic Entry - Jodhaa Akbar",
+        "channel": "UTV Motion Pictures",
+        "views": 372264,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "RnwuFrfB1vQ",
-        "title": "Is This Love X Bakhuda Tumhi Ho | Kismat Konnection | Shahid Kapoor, Vidya Balan | Hindi Love Songs",
-        "channel": "Tips Official",
-        "views": 60934,
+        "videoId": "TnpmD9gw880",
+        "title": "Hrithik Roshan battles in Jodha Akbar",
+        "channel": "UTV Motion Pictures",
+        "views": 323912,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "_wUzFyJZEx0",
+        "title": "Hrithik Delighted By Aishwarya's Return - Jodhaa Akbar",
+        "channel": "UTV Motion Pictures",
+        "views": 149714,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "k2Jr3avW89s",
+        "title": "Hrithik Roshan in the Battlefield -- Jodha Akbar",
+        "channel": "UTV Motion Pictures",
+        "views": 41246,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "EB4mn7KrP_A",
+        "title": "Hrithik Roshan fights with wild Elephant -- Jodha Akbar",
+        "channel": "UTV Motion Pictures",
+        "views": 35700,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "q506LP2_l5Y",
+        "title": "Aishwarya Rai's Fighting Entrance - Jodhaa Akbar",
+        "channel": "UTV Motion Pictures",
+        "views": 15860,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Soniye Ve",
     "film": "Kismat Konnection",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sonu Nigam",
+      "Sunidhi Chauhan"
+    ],
     "composer": null,
     "year": 2008,
     "videoId": "u58dPU5ym9k",
     "channel": "Tips Official",
     "videoTitle": "Soniye Ve - Kismat Konnection | Shahid Kapoor & Vidya Balan | Sonu Nigam & Sunidhi Chauhan",
-    "viewsAtResolve": 23478730,
+    "viewsAtResolve": 35649057,
+    "uploads": [
+      "u58dPU5ym9k",
+      "Nt_XhXFmnYk"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1370,7 +2377,151 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bas Ek Kinng",
+    "film": "Singh Is Kinng",
+    "isFilm": true,
+    "singers": [
+      "Mika Singh",
+      "Neeraj Shridhar",
+      "Hard Kaur",
+      "Ashish Pandit"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "8FV773r_zB4",
+    "channel": "Junglee Music",
+    "videoTitle": "Bas Ek Kinng | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Mika Singh | Hard Kaur | Pritam",
+    "viewsAtResolve": 33245903,
+    "uploads": [
+      "8FV773r_zB4",
+      "06Q-B1nxnck"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "06Q-B1nxnck",
+        "title": "Bas Ek Kinng | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Pritam | Mika Singh | Hard Kaur",
+        "channel": "Times Music",
+        "views": 10438348,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "gVW6b-pelhI",
+        "title": "Bas Ek Kinng | Full Audio| Singh Is Kinng| Akshay Kumar| Katrina Kaif| Pritam| Mika Singh| Hard Kaur",
+        "channel": "Times Music",
+        "views": 4552912,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "XE-Bf5yFmWo",
+        "title": "Bas Ek Kinng (Lyrical Video) | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Pritam| Mika S| Hard K",
+        "channel": "Times Music",
+        "views": 897530,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "fn5nN_ZODLI",
+        "title": "Bas Ek Kinng (Lyrical Video)| Singh Is Kinng| Akshay Kumar| Katrina Kaif| Pritam| Mika Singh| Hard K",
+        "channel": "Times Music",
+        "views": 652118,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "GLnpEielYLM",
+        "title": "Bas Ek Kinng (8K Video) | Singh Is Kinng | Akshay Kumar, Katrina Kaif| Pritam| Mika Singh, Hard Kaur",
+        "channel": "Times Music",
+        "views": 437965,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "xfdLzzyXHcQ",
+        "title": "Bas Ek Kinng (Lyrical Video) | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Pritam | Mika Singh",
+        "channel": "Times Music",
+        "views": 202799,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Small Town Girl",
+    "film": "Bachna Ae Haseeno",
+    "isFilm": true,
+    "singers": [
+      "Shankar Mahadevan"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "VKdseOYqtOE",
+    "channel": "YRF",
+    "videoTitle": "Small Town Girl Song | Bachna Ae Haseeno | Ranbir Kapoor | Bipasha Basu | Shankar Mahadevan",
+    "viewsAtResolve": 31209009,
+    "uploads": [
+      "VKdseOYqtOE",
+      "kDQ2-BHSVZE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "kDQ2-BHSVZE",
+        "title": "Small Town Girl | Full Song | Bachna Ae Haseeno | Ranbir Kapoor | Bipasha Basu | Shankar Mahadevan",
+        "channel": "YRF",
+        "views": 7369189,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Nazrein Milana Nazrein Churana",
+    "film": "Jaane Tu... Ya Jaane Na",
+    "isFilm": true,
+    "singers": [
+      "Benny Dayal",
+      "Satish Chakravarthy",
+      "Naresh Iyer",
+      "Darshana KT",
+      "Swetha Mohan",
+      "Tanvi Shah",
+      "Sayanora Philip",
+      "Bhargavi",
+      "Anupama"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "PFVwNbhVqkw",
+    "channel": "T-Series",
+    "videoTitle": "Full Video: Nazrein Milaana Nazrein Churaana | Jaane Tu Ya Jaane Na | Imran Khan , Genelia D'Souza",
+    "viewsAtResolve": 30786615,
+    "uploads": [
+      "PFVwNbhVqkw",
+      "vhXJM7_dBTY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "vhXJM7_dBTY",
+        "title": "Lyrical: Nazrein Milaana Nazrein Churaana | Jaane Tu Ya Jaane Na | Imran Khan | Genelia D'Souza",
+        "channel": "T-Series",
+        "views": 624216,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Behka",
@@ -1383,7 +2534,11 @@
     "videoId": "ME7yIky1pgI",
     "channel": "T-Series",
     "videoTitle": "Behka Main behka Full HD Video Song Ghajini | Aamir Khan, Asin",
-    "viewsAtResolve": 19530306,
+    "viewsAtResolve": 30521600,
+    "uploads": [
+      "ME7yIky1pgI",
+      "X7ydyJxQJE4"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -1438,16 +2593,165 @@
     "approved": true
   },
   {
+    "title": "In Lamhon Ke Daaman Mein",
+    "film": "Jodhaa Akbar",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Madhushree"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "ve4IQMlTMuY",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "In Lamhon Ke Daaman Mein - Jodhaa Akbar | @A. R. Rahman | Hrithik Roshan | Aishwarya | Sonu Nigam",
+    "viewsAtResolve": 28616352,
+    "uploads": [
+      "ve4IQMlTMuY",
+      "hoOjmZv7jjo"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "hoOjmZv7jjo",
+        "title": "In Lamhon Ke Daaman Mein (4K Video) 🌙💖: Jodhaa Akbar|A. R. Rahman|Hrithik|Aishwarya|Sonu Nigam",
+        "channel": "Sony Music India",
+        "views": 1097273,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Talli Hua",
+    "film": "Singh Is Kinng",
+    "isFilm": true,
+    "singers": [
+      "Labh Janjua",
+      "Neeraj Shridhar"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "wsM2z8oRZu8",
+    "channel": "Times Music",
+    "videoTitle": "Top Hit Party Song | Talli Hua: Singh Is Kinng | Akshay Kumar, Katrina Kaif | Pritam| Bollywood Song",
+    "viewsAtResolve": 28309427,
+    "uploads": [
+      "wsM2z8oRZu8",
+      "lWRpwxRqxRY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "lWRpwxRqxRY",
+        "title": "Talli Hua: Singh Is Kinng | Akshay Kumar, Pritam, Katrina Kaif | Bollywood Song | Top Hit Party Song",
+        "channel": "Junglee Music",
+        "views": 5290684,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "SrBfu5zDqXA",
+        "title": "Talli Hua (Lyrical Video) | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Pritam | Labh Janjua",
+        "channel": "Times Music",
+        "views": 2226537,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "5zaX0RuaikA",
+        "title": "Talli Hua | Lyrical Video | Singh Is Kinng | Akshay Kumar | Katrina Kaif | Pritam | Labh Janjua",
+        "channel": "Times Music",
+        "views": 1913570,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "kVtcPbtJ8Do",
+        "title": "Talli Hua| Full Audio| Singh Is Kinng| Akshay Kumar|Katrina K|Labh Janjua|Neeraj Shridhar|  Pritam|",
+        "channel": "Times Music",
+        "views": 62540,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "LPbA9FK95Fc",
+        "title": "Talli Hua (8K Video) | Singh Is Kinng | Akshay Kumar, Katrina Kaif | Pritam | Bollywood Party Song",
+        "channel": "Times Music",
+        "views": 57790,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ru9EujqMGr8",
+        "title": "Yaara Dekho Yaara Mera Talli Hua | Singh Is Kinng | Akshay Kumar | Pritam | Katrina Kaif",
+        "channel": "Junglee Music",
+        "views": 20981,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mann Mohana",
+    "film": "Jodhaa Akbar",
+    "isFilm": true,
+    "singers": [
+      "Bela Shende"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "9alqwyaSOiU",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Mann Mohanaa - Jodhaa Akbar|@A. R. Rahman|Hrithik Roshan|Aishwarya Rai|Javed A.",
+    "viewsAtResolve": 24381233,
+    "uploads": [
+      "9alqwyaSOiU",
+      "G6NlEJSRMQ8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "G6NlEJSRMQ8",
+        "title": "Mann Mohanaa - 4K Music Video | Jodhaa Akbar | A. R. Rahman | Hrithik & Aishwarya Rai | Love Hits",
+        "channel": "Sony Music India",
+        "views": 3053970,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "DJJdcApFfQ8",
+        "title": "Mann Mohanaa - Lyrical Video | Jodhaa Akbar | Hrithik, Aishwarya | Bela Shende | A.R. Rahman Hits",
+        "channel": "Sony Music India",
+        "views": 78027,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
     "title": "Aai Paapi",
     "film": "Kismat Konnection",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Neeraj Shridhar"
+    ],
     "composer": null,
     "year": 2008,
     "videoId": "najaQf-EvKc",
     "channel": "Tips Official",
     "videoTitle": "Aai Paapi Full Video - Kismat Konnection | Shahid Kapoor, Vidya Balan | Neeraj Shridhar | Pritam",
-    "viewsAtResolve": 14790052,
+    "viewsAtResolve": 23942603,
+    "uploads": [
+      "najaQf-EvKc",
+      "2IWAS_pMWHs"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1468,32 +2772,78 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Small Town Girl",
-    "film": "Bachna Ae Haseeno",
+    "title": "Natwest Series Match",
+    "film": "Jannat",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "VKdseOYqtOE",
-    "channel": "YRF",
-    "videoTitle": "Small Town Girl Song | Bachna Ae Haseeno | Ranbir Kapoor | Bipasha Basu | Shankar Mahadevan",
-    "viewsAtResolve": 13424218,
+    "videoId": "kObARHnrdLs",
+    "channel": "Vishesh Films",
+    "videoTitle": "Emraan Hashmi betting on India vs England Cricket Match | Jannat Movie | Natwest Series Match",
+    "viewsAtResolve": 20335412,
+    "uploads": [
+      "kObARHnrdLs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Sheetal visits Vijay in the jail",
+    "film": "Dostana",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "TMKnnykdZXc",
+    "channel": "Dharma Productions",
+    "videoTitle": "Sheetal visits Vijay in the jail | Dostana (1980) | Amitabh Bachchan, Shatrughan Sinha, Zeenat Aman",
+    "viewsAtResolve": 18727529,
+    "uploads": [
+      "TMKnnykdZXc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Race Is on My Mind",
+    "film": "Race",
+    "isFilm": true,
+    "singers": [
+      "Sunidhi Chauhan",
+      "Neeraj Shridhar",
+      "[[Pritam Chakraborty"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "KPaveek6BiM",
+    "channel": "Tips Official",
+    "videoTitle": "Race Is On My Mind - Official Video Song | Race | Saif Ali Khan, Bipasha Basu | Pritam",
+    "viewsAtResolve": 18666606,
+    "uploads": [
+      "KPaveek6BiM",
+      "1zL8UxLpZgo"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "kDQ2-BHSVZE",
-        "title": "Small Town Girl | Full Song | Bachna Ae Haseeno | Ranbir Kapoor | Bipasha Basu | Shankar Mahadevan",
-        "channel": "YRF",
-        "views": 7369189,
+        "videoId": "1zL8UxLpZgo",
+        "title": "Race is On My Mind | Race | Pritam |  Bipasha, Katrina, Saif, Akshaye | Sunidhi Chauhan, Neeraj",
+        "channel": "Tips Official",
+        "views": 692741,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Back To Back Cuts",
@@ -1505,116 +2855,14 @@
     "videoId": "aiKFG-rMBsU",
     "channel": "YRF",
     "videoTitle": "Rab Ne Bana Di Jodi | Back To Back Song Cuts | Shah Rukh Khan, Anushka Sharma | Salim - Sulaiman",
-    "viewsAtResolve": 12074080,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Race Is On My Mind",
-    "film": "Race",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "KPaveek6BiM",
-    "channel": "Tips Official",
-    "videoTitle": "Race Is On My Mind - Official Video Song | Race | Saif Ali Khan, Bipasha Basu | Pritam",
-    "viewsAtResolve": 11751591,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Azeem-O-Shaan Shahenshah",
-    "film": "Jodhaa Akbar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "QUohoYLdALQ",
-    "channel": "Sony Music India",
-    "videoTitle": "Azeem-O-Shaan Shahenshah - 4K Video | Jodhaa Akbar | A. R. Rahman | Hrithik | Aishwarya Rai",
-    "viewsAtResolve": 11332966,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tere Mere Dil",
-    "film": "Rock On!!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "hbT-SyjmjXA",
-    "channel": "Zee Music Company",
-    "videoTitle": "Tere Mere Dil - Rock On 2 | Farhan Akhtar & Shraddha Kapoor | Shankar Ehsaan Loy",
-    "viewsAtResolve": 11016822,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "dyNzyyu2lBI",
-        "title": "Tere Mere Dil - Full Song | Rock On 2 | Farhan Akhtar & Shraddha Kapoor | Shankar Ehsaan Loy",
-        "channel": "Zee Music Company",
-        "views": 427226,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "4ZrJYa5RPig",
-        "title": "Tere Mere Dil - Lyrical | Rock On 2 | Farhan Akhtar & Shraddha Kapoor | Shankar Ehsaan Loy",
-        "channel": "Zee Music Company",
-        "views": 283378,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "lKnjOt7C34M",
-        "title": "Tere Mere Dil - Full Video | Rock On 2 | Farhan Akhtar & Shraddha Kapoor | Shankar Ehsaan Loy",
-        "channel": "Zee Music Company",
-        "views": 65298,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "viewsAtResolve": 18111638,
+    "uploads": [
+      "aiKFG-rMBsU"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Title",
-    "film": "Singh Is Kinng",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "sK0iiiUKAS0",
-    "channel": "Zee Music Company",
-    "videoTitle": "Singh Is Kinng - Title Song | Singh Is Kinng | RDB Ft. Snoop Dogg & Akshay Kumar | Katrina Kaif",
-    "viewsAtResolve": 10509869,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Dekho Nashe Mein",
-    "film": "Race",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "41wHHp1L1-4",
-    "channel": "Tips Official",
-    "videoTitle": "Dekho Nashe Mein - Video Song | Race | Saif Ali Khan, Katrina, Bipasha & Akshaye | Pritam",
-    "viewsAtResolve": 10379044,
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Vaada Tumse Hai Vaada",
@@ -1627,7 +2875,11 @@
     "videoId": "85O5SRIHjzA",
     "channel": "T-Series",
     "videoTitle": "Vaada Tumse Hain Vaada Full Video | 1920 | Rajneesh Duggal, Adah Sharma | Pandit Jasraj | Adnan Sami",
-    "viewsAtResolve": 10252063,
+    "viewsAtResolve": 16316111,
+    "uploads": [
+      "85O5SRIHjzA",
+      "AqdzjfmxFzQ"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -1682,91 +2934,56 @@
     "approved": true
   },
   {
-    "title": "Shraddha Kapoor",
-    "film": "Rock On!!",
+    "title": "Singh Is Kinng",
+    "film": "Singh Is Kinng",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "MHdsrhdHz-o",
-    "channel": "T-Series",
-    "videoTitle": "ROCK ON REVISITED Video Song | Rock On 2 | Farhan Akhtar, Shraddha Kapoor, Arjun Rampal, Purab Kohli",
-    "viewsAtResolve": 8378688,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "jNKQvJMGVrY",
-        "title": "ROCK ON REVISITED Full Song (Audio) | Rock On 2 | Farhan Akhtar,Shraddha Kapoor,Arjun Rampal,Purab",
-        "channel": "T-Series",
-        "views": 198069,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "singers": [
+      "Snoop Dogg",
+      "[[RDB (band)"
     ],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Ye Tumhari Meri Baatein",
-    "film": "Rock On!!",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "pXZFuJKhBKA",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Ye Tumhari Meri Baatein | Rock On | Farhan Akhtar, Prachi Desai | Shankar Ehsaan Loy",
-    "viewsAtResolve": 8134315,
+    "videoId": "sK0iiiUKAS0",
+    "channel": "Zee Music Company",
+    "videoTitle": "Singh Is Kinng - Title Song | Singh Is Kinng | RDB Ft. Snoop Dogg & Akshay Kumar | Katrina Kaif",
+    "viewsAtResolve": 15764804,
+    "uploads": [
+      "sK0iiiUKAS0"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Zayed Khan",
-    "film": "Yuvvraaj",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "U3b_Fv1FxnE",
-    "channel": "Tips Official",
-    "videoTitle": "Shano Shano Full Video - Yuvvraaj | Zayed Khan, Salman Khan  | Sonu Nigam | A.R. Rahman | Katrina",
-    "viewsAtResolve": 7763691,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Awarapan",
-    "film": "Jannat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "cRKyEdeLGPs",
-    "channel": "Sony Music India",
-    "videoTitle": "Best of Emraan Hashmi Songs | Awarapan Songs | Jannat | Raaz | Top Hits Hindi Sad Romantic Songs",
-    "viewsAtResolve": 7376322,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Move your Body",
+    "title": "Move Your Body Now",
     "film": "Kismat Konnection",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shaan",
+      "Akriti Kakar",
+      "Hard Kaur"
+    ],
     "composer": null,
     "year": 2008,
     "videoId": "RDWprFC58Io",
     "channel": "Tips Official",
     "videoTitle": "Move your Body Lyrical - Kismat Konnection | Shahid Kapoor & Vidya Balan | Shaan, Hard Kaur | Pritam",
-    "viewsAtResolve": 7191638,
+    "viewsAtResolve": 13380525,
+    "uploads": [
+      "RDWprFC58Io",
+      "_5Ed_YjO38M"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "_5Ed_YjO38M",
+        "title": "Sade Naal Karle Party - Move Your Body Now - Kismat Konnection - Shahid & Vidya | Pritam",
+        "channel": "Tips Official",
+        "views": 1723341,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "NqpIQAb71Dw",
         "title": "Move Your Body Now - Kismat Konnection | Shahid Kapoor & Vidya Balan |Adeel, Hard Kaur, Akriti Kakar",
@@ -1785,72 +3002,204 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Pichle Saat Dinon Mein",
+    "title": "Kuch Kum",
+    "film": "Dostana",
+    "isFilm": true,
+    "singers": [
+      "[[Shaan (singer)"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "TenVw8ojifY",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Kuch Kam Lyric Video - Dostana|John,Abhishek,Priyanka|Shaan|Vishal & Shekhar|Karan Johar",
+    "viewsAtResolve": 12847748,
+    "uploads": [
+      "TenVw8ojifY",
+      "JJXPTjNCBj0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "JJXPTjNCBj0",
+        "title": "Kuch Kam Full Video - Dostana|John,Abhishek,Priyanka|Shaan|Vishal & Shekhar|Karan Johar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 2197803,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "6qjEzhLqYuk",
+        "title": "Kuch Kam Best Audio Song - Dostana|Priyanka Chopra|John Abraham|Abhishek|Shaan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 70528,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "2WQPHQtSbKc",
+        "title": "Kuch Kam Full Video - Dostana|John,Abhishek,Priyanka|Shaan|Vishal & Shekhar|Karan Johar | 4K",
+        "channel": "Sony Music India",
+        "views": 44067,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ye Tumhari Meri Baatein",
     "film": "Rock On!!",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "gzHy-AJFB-k",
+    "videoId": "pXZFuJKhBKA",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Pichle Saat Dinon Mein | Rock On | Farhan Akhtar, Prachi Desai | Shankar-Ehsaan-Loy",
-    "viewsAtResolve": 6060089,
+    "videoTitle": "Lyrical: Ye Tumhari Meri Baatein | Rock On | Farhan Akhtar, Prachi Desai | Shankar Ehsaan Loy",
+    "viewsAtResolve": 12236456,
+    "uploads": [
+      "pXZFuJKhBKA",
+      "PAIKnE7qz1A"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "PAIKnE7qz1A",
+        "title": "Ye Tumhari Meri Baatein - Video Song | Rock On | Dominique | Arjun Rampal,Farhan Akhtar,Prachi Desai",
+        "channel": "T-Series Bollywood Classics",
+        "views": 16831,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Race Saanson Ki",
-    "film": "Race",
+    "title": "Jannat Jahan",
+    "film": "Jannat",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "QCfMs3O8oTc",
-    "channel": "Tips Official",
-    "videoTitle": "Race Saanson Ki - Allah Duhai Hai Song Video - Race | Saif Ali Khan & Bipasha Basu | Pritam",
-    "viewsAtResolve": 5883978,
+    "videoId": "23fUsaBeeYw",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Jannat Jahan - Full Video | Jannat | Emraan Hashmi | Sonal Chauhan | Rupam Islam | Pritam",
+    "viewsAtResolve": 11762363,
+    "uploads": [
+      "23fUsaBeeYw",
+      "yLc6yYxK0Tc"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "FkLh8KJrrBc",
-        "title": "Race Saanson Ki Full Video - Race | Sunidhi Chauhan, Neeraj | Saif Ali Khan, Bipasha Basu | Pritam",
-        "channel": "Tips Official",
-        "views": 5795464,
+        "videoId": "yLc6yYxK0Tc",
+        "title": "Jannat Jahan Full Video - Jannat | Emraan Hashmi, Sonal Chauhan | Pritam | Rupam Islam",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1043881,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "t0BYh5stK44",
-        "title": "Race Saanson Ki Lyrical - Race | Saif Ali Khan, Bipasha Basu, Katrina Kaif & Akshaye Khanna | Pritam",
-        "channel": "Tips Official",
-        "views": 3943067,
+        "videoId": "7tUVDWvKOEI",
+        "title": "Jannat Jahan - Audio Song | Jannat | Emraan Hashmi, Sonal Chauhan | Pritam | Rupam Islam",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 664644,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "gfkOgriDT9s",
-        "title": "Race Saanson Ki - Video Song | Race | Saif Ali Khan & Bipasha Basu | Sunidhi & Neeraj S | Pritam",
-        "channel": "Tips Official",
-        "views": 3503147,
+        "videoId": "pDJGtxEE6U4",
+        "title": "Jannat Jahan (Audio Lyrical) | Emraan Hashmi | Sonal Chauhan | Rupam Islam | Pritam | Jannat",
+        "channel": "Sony Music India",
+        "views": 117144,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "cqGc6n05sl0",
-        "title": "Race Saanson Ki - Allah Duhai Hai Song Video - Race | Saif Ali Khan & Bipasha Basu | Pritam",
-        "channel": "Tips Official",
-        "views": 559535,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Zayed Khan",
+    "film": "Yuvvraaj",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "U3b_Fv1FxnE",
+    "channel": "Tips Official",
+    "videoTitle": "Shano Shano Full Video - Yuvvraaj | Zayed Khan, Salman Khan  | Sonu Nigam | A.R. Rahman | Katrina",
+    "viewsAtResolve": 11645537,
+    "uploads": [
+      "U3b_Fv1FxnE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Awarapan",
+    "film": "Jannat",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "cRKyEdeLGPs",
+    "channel": "Sony Music India",
+    "videoTitle": "Best of Emraan Hashmi Songs | Awarapan Songs | Jannat | Raaz | Top Hits Hindi Sad Romantic Songs",
+    "viewsAtResolve": 11588531,
+    "uploads": [
+      "cRKyEdeLGPs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Daaga kidnaps Ravi and Sheetal",
+    "film": "Dostana",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "4kCJEQMIZPQ",
+    "channel": "Dharma Productions",
+    "videoTitle": "Daaga kidnaps Ravi and Sheetal | Dostana (1980) | Amitabh Bachchan, Shatrughan Sinha, Zeenat Aman",
+    "viewsAtResolve": 10736040,
+    "uploads": [
+      "4kCJEQMIZPQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Daaga tortures Vijay for details",
+    "film": "Dostana",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "qZwKqR13Zpg",
+    "channel": "Dharma Productions",
+    "videoTitle": "Daaga tortures Vijay for details | Dostana (1980) | Amitabh Bachchan, Shatrughan Sinha, Zeenat Aman",
+    "viewsAtResolve": 9946655,
+    "uploads": [
+      "qZwKqR13Zpg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Socha Hai",
@@ -1862,117 +3211,122 @@
     "videoId": "dnXGxMlV-rU",
     "channel": "T-Series",
     "videoTitle": "Socha Hai Lyrical | Rock On | Arjun Rampal, Farhan Akhtar, Prachi Desai, Purab Kohli, Koel Puri",
-    "viewsAtResolve": 5575686,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hoi Kiw/Chalo Chalo",
-    "film": "Rock On!!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "eAUUVnaKvG4",
-    "channel": "Zee Music Company",
-    "videoTitle": "Hoi Kiw/Chalo Chalo - Full Video | Rock On 2 | Farhan Akhtar & Shraddha Kapoor",
-    "viewsAtResolve": 4474761,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Manzar Naya",
-    "film": "Rock On!!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "awaSW33N8N8",
-    "channel": "Zee Music Company",
-    "videoTitle": "Manzar Naya - Rock On 2 | Farhan Akhtar, Arjun Rampal, Purab Kholi, Prachi Desai & Shahana Goswami",
-    "viewsAtResolve": 4357625,
+    "viewsAtResolve": 9251145,
+    "uploads": [
+      "dnXGxMlV-rU",
+      "YwSQ-4LUuoA"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "xxj6-u3rVpE",
-        "title": "Manzar Naya - Farhan Akhtar, Shraddha K, Arjun R, Prachi D | Shankar Ehsaan Loy | Rock On 2",
-        "channel": "Zee Music Company",
-        "views": 31403,
+        "videoId": "YwSQ-4LUuoA",
+        "title": "Socha Hai - Video Song | Rock On | Shankar-Ehsaan-Loy | Farhan Akhtar, Prachi Desai, Arjun Rampal",
+        "channel": "T-Series Bollywood Classics",
+        "views": 584878,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "MzD0JPejfaw",
-        "title": "Manzar Naya - Full Video | Rock On 2 | Farhan Akhtar, Arjun Rampal, Purab Kholi, Prachi D, Shahana G",
-        "channel": "Zee Music Company",
-        "views": 27447,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "hzmZnj1V0yE",
-        "title": "Manzar Naya | Rock On 2 | Farhan Akhtar, Arjun Rampal, Purab Kholi, Prachi D, Shahana G | Full Audio",
-        "channel": "Zee Music Company",
-        "views": 18942,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "5Z71E3lNTKo",
-        "title": "Manzar Naya | Farhan Akhtar, Arjun Rampal, Purab Kholi, Prachi D, Shahana G | Rock On 2 | Lyrical",
-        "channel": "Zee Music Company",
-        "views": 17018,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Jaago",
+    "title": "Pichle Saat Dinon Mein",
     "film": "Rock On!!",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "xl6FhsnxBcE",
-    "channel": "Zee Music Company",
-    "videoTitle": "Jaago - Rock On 2 | Farhan Akhtar, Arjun Rampal & Purab Kholi | Shankar Ehsaan Loy | Siddharth M",
-    "viewsAtResolve": 4273541,
+    "videoId": "gzHy-AJFB-k",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Pichle Saat Dinon Mein | Rock On | Farhan Akhtar, Prachi Desai | Shankar-Ehsaan-Loy",
+    "viewsAtResolve": 9198215,
+    "uploads": [
+      "gzHy-AJFB-k",
+      "leDorikHn0s"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "kOej7P3mDSA",
-        "title": "Jaago - Full Video|  Rock On 2 | Farhan Akhtar, Arjun Rampal & Purab Kholi | Shankar Ehsaan Loy",
-        "channel": "Zee Music Company",
-        "views": 263605,
+        "videoId": "leDorikHn0s",
+        "title": "Pichle Saat Dinon Mein - Video Song | Rock On | Arjun Rampal, Farhan Akhtar, Prachi Desai",
+        "channel": "T-Series Bollywood Classics",
+        "views": 63518,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ojXWBLbZFKo",
-        "title": "Jaago -Lyrical |Rock On 2 | Farhan Akhtar, Arjun Rampal,Purab Kholi |Shankar Ehsaan Loy |Siddharth M",
-        "channel": "Zee Music Company",
-        "views": 63764,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "gyaOJ6Bu9iw",
-        "title": "Jaago | Rock On 2 | Farhan Akhtar, Arjun Rampal & Purab Kholi | Shankar Ehsaan Loy | Full Audio",
-        "channel": "Zee Music Company",
-        "views": 7835,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Fashion",
+    "film": "Fashion",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "_Nhpu5iU56A",
+    "channel": "UTV Motion Pictures",
+    "videoTitle": "Priyanka Chopra Breaks Down - Fashion",
+    "viewsAtResolve": 6550359,
+    "uploads": [
+      "_Nhpu5iU56A",
+      "8DqZwueo4A0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "8DqZwueo4A0",
+        "title": "Priyanka Chopra And Arbaaz Get Emotional - Fashion",
+        "channel": "UTV Motion Pictures",
+        "views": 561522,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "lFJVvtgrs5Y",
+        "title": "Priyanka Chopra Drink & Drive Case - Fashion",
+        "channel": "UTV Motion Pictures",
+        "views": 385314,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Miksm--18mE",
+        "title": "Kangana Ranaut Abuses Her Boyfriend - Fashion",
+        "channel": "UTV Motion Pictures",
+        "views": 230810,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "RiQPKHUsTxU",
+        "title": "Priyanka Chopra's Sexy Lingerie Photoshoot - Fashion",
+        "channel": "UTV Motion Pictures",
+        "views": 183047,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "XDLv8IL26ZQ",
+        "title": "Priyanka Chopra Comes To Mumbai - Fashion",
+        "channel": "UTV Motion Pictures",
+        "views": 167926,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "eDFy551C5ik",
+        "title": "Kangana Ranaut Doing Drugs In A Sports Bar - Fashion",
+        "channel": "UTV Motion Pictures",
+        "views": 164317,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": false,
+    "note": "Same song as Fashion Ka Jalwa."
   },
   {
     "title": "#TuMuskura",
@@ -1984,101 +3338,239 @@
     "videoId": "U0nfYIIT4cU",
     "channel": "Tips Official",
     "videoTitle": "Full Video: #TuMuskura - Yuvvraaj | Katrina Kaif, Salman Khan | Alka Yagnik, Javed Ali | A.R. Rahman",
-    "viewsAtResolve": 4273051,
+    "viewsAtResolve": 6418091,
+    "uploads": [
+      "U0nfYIIT4cU"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Promo",
-    "film": "Rab Ne Bana Di Jodi",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "MQj-2fBHodY",
-    "channel": "YRF",
-    "videoTitle": "Song Promo | Dance Pe Chance | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma",
-    "viewsAtResolve": 3558225,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "qAaZUM5qmnw",
-        "title": "Song Promo | Phir Milenge Chalte Chalte | Rab Ne Bana Di Jodi | Shah Rukh Khan",
-        "channel": "YRF",
-        "views": 2211667,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "R9xUxd-S9pY",
-        "title": "Song Promo | Haule Haule | Rab Ne Bana Di Jodi | Shah Rukh Khan | Anushka Sharma",
-        "channel": "YRF",
-        "views": 1672373,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
     "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
+    "note": "Not a song title."
   },
   {
-    "title": "Mann Mohanaa",
+    "title": "Netflix India",
     "film": "Jodhaa Akbar",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "G6NlEJSRMQ8",
-    "channel": "Sony Music India",
-    "videoTitle": "Mann Mohanaa - 4K Music Video | Jodhaa Akbar | A. R. Rahman | Hrithik & Aishwarya Rai | Love Hits",
-    "viewsAtResolve": 3046727,
+    "videoId": "hDulf7189zs",
+    "channel": "Netflix India",
+    "videoTitle": "Hrithik Roshan vs. Aishwarya Rai Bachchan | Jodhaa Akbar | Netflix India",
+    "viewsAtResolve": 5404472,
+    "uploads": [
+      "hDulf7189zs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Race",
+    "film": "Race",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "xogETftUyB8",
+    "channel": "UTV Motion Pictures",
+    "videoTitle": "Akshaye Khanna Is Katrina Kaif's Lover - Race",
+    "viewsAtResolve": 5093124,
+    "uploads": [
+      "xogETftUyB8",
+      "jjUa0OgkTro"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "DJJdcApFfQ8",
-        "title": "Mann Mohanaa - Lyrical Video | Jodhaa Akbar | Hrithik, Aishwarya | Bela Shende | A.R. Rahman Hits",
-        "channel": "Sony Music India",
-        "views": 78027,
+        "videoId": "jjUa0OgkTro",
+        "title": "Stylish Saif Ali Khan With His Sports Car - Race",
+        "channel": "UTV Motion Pictures",
+        "views": 1463804,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "1lEeJ2Lyqp0",
+        "title": "Saif Gets Intimate With Bipasha Basu - Race",
+        "channel": "UTV Motion Pictures",
+        "views": 1387809,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "N9QkM-W904Q",
+        "title": "Saif Ali Khan & Akshaye Khanna Race For $200,000,000 - Race",
+        "channel": "UTV Motion Pictures",
+        "views": 1367865,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "WblRFiKGtpU",
+        "title": "Saif Ali Khan Is On To Akshaye Khanna's Plan - Race",
+        "channel": "UTV Motion Pictures",
+        "views": 1165224,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "DdL_j2nx8m4",
+        "title": "Akshaye Khanna Abuses Anil Kapoor - Race",
+        "channel": "UTV Motion Pictures",
+        "views": 1092716,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "lQqZWvWUH1w",
+        "title": "Akshaye Khanna & Katrina Kaif Caught On Camera - Race",
+        "channel": "UTV Motion Pictures",
+        "views": 827602,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Aashiyana",
+    "title": "Kangana's Photoshoot",
     "film": "Fashion",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "uQ4H8m-_pGs",
-    "channel": "T-Series",
-    "videoTitle": "Aashiyana Lyrical | Fashion | Priyanka Chopra, Kangna Ranawat | Salim Merchant",
-    "viewsAtResolve": 1971427,
+    "videoId": "xc-xCF1FZZY",
+    "channel": "UTV Motion Pictures",
+    "videoTitle": "Fashion - Kangana's Photoshoot HD",
+    "viewsAtResolve": 4863602,
+    "uploads": [
+      "xc-xCF1FZZY"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Dil Ka Rishta",
-    "film": "Yuvvraaj",
+    "title": "Tum Ho Toh",
+    "film": "Rock On!!",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "wSWw2H67Wgw",
-    "channel": "Tips Official",
-    "videoTitle": "Dil Ka Rishta Full Video - Yuvvraaj | Katrina Kaif, Salman Khan | Sonu Nigam, Roop Kumar|A.R. Rahman",
-    "viewsAtResolve": 1666245,
+    "videoId": "poYtscS7bto",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Tum Ho Toh | Rock On | Arjun Rampal, Farhan Akhtar | Shankar-Ehsaan-Loy",
+    "viewsAtResolve": 4619907,
+    "uploads": [
+      "poYtscS7bto",
+      "RUJQSufl20Y"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "RUJQSufl20Y",
+        "title": "Tum Ho Toh - Video Song | Rock On | Shankar-Ehsaan-Loy | Arjun Rampal, Farhan Akhtar, Prachi Desai",
+        "channel": "T-Series Bollywood Classics",
+        "views": 20362,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Aashiyaana",
+    "film": "Fashion",
+    "isFilm": true,
+    "singers": [
+      "Salim Merchant"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "uQ4H8m-_pGs",
+    "channel": "T-Series",
+    "videoTitle": "Aashiyana Lyrical | Fashion | Priyanka Chopra, Kangna Ranawat | Salim Merchant",
+    "viewsAtResolve": 3012927,
+    "uploads": [
+      "uQ4H8m-_pGs",
+      "FG4b_WNPYFQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "FG4b_WNPYFQ",
+        "title": "Aashiyana - Video Song | Salim Merchant | Fashion | Priyanka Chopra, Arbaaz Khan, Kangna Ranawat",
+        "channel": "T-Series Bollywood Classics",
+        "views": 34691,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Khwab Dekhe Jhoote Moote",
+    "film": "Race",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "1CgdP4cjeMw",
+    "channel": "Tips Official",
+    "videoTitle": "Khwab Dekhe Jhoote Moote - 8K | Race | Saif Ali Khan, Katrina Kaif | Monali Thakur, Neeraj | Pritam",
+    "viewsAtResolve": 1837800,
+    "uploads": [
+      "1CgdP4cjeMw",
+      "_6RhAUoDl2o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "_6RhAUoDl2o",
+        "title": "Khwab Dekhe Jhoote Moote | Race | Saif Ali Khan, Katrina Kaif | Monali Thakur | Neeraj Shridhar",
+        "channel": "Tips Official",
+        "views": 157149,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Arjun Helps Zoya Achieve Her Monthly Target",
+    "film": "Jannat",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "lRbtp6JG_Aw",
+    "channel": "Vishesh Films",
+    "videoTitle": "Arjun Helps Zoya Achieve Her Monthly Target | Jannat | Emraan Hashmi | Sonal Chauhan",
+    "viewsAtResolve": 1786365,
+    "uploads": [
+      "lRbtp6JG_Aw",
+      "VYrMCk52KdY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "VYrMCk52KdY",
+        "title": "Arjun Helps Zoya Achieve Her Monthly Target | Jannat | Emraan Hashmi | Sonal Chauhan",
+        "channel": "Vishesh Films",
+        "views": 337,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Lyircal",
@@ -2090,27 +3582,33 @@
     "videoId": "r-xEaHxYock",
     "channel": "T-Series",
     "videoTitle": "Lyircal: Aye Bachchu |  Ghajini | Aamir Khan, Asin  | A.R. Rahman | T-Series",
-    "viewsAtResolve": 1179260,
+    "viewsAtResolve": 1770176,
+    "uploads": [
+      "r-xEaHxYock"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "In Lamhon Ke Daaman Mein",
-    "film": "Jodhaa Akbar",
+    "title": "Priyanka's Showdown",
+    "film": "Fashion",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "hoOjmZv7jjo",
-    "channel": "Sony Music India",
-    "videoTitle": "In Lamhon Ke Daaman Mein (4K Video) 🌙💖: Jodhaa Akbar|A. R. Rahman|Hrithik|Aishwarya|Sonu Nigam",
-    "viewsAtResolve": 1093186,
+    "videoId": "s17rWG0FxIo",
+    "channel": "UTV Motion Pictures",
+    "videoTitle": "Priyanka's Showdown - Fashion",
+    "viewsAtResolve": 1628475,
+    "uploads": [
+      "s17rWG0FxIo"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Contest",
@@ -2122,174 +3620,120 @@
     "videoId": "hJ4k1zXkOiI",
     "channel": "YRF",
     "videoTitle": "Rab Ne Bana Di Jodi | Contest Video | Shah Rukh Khan | Anushka Sharma",
-    "viewsAtResolve": 1082056,
+    "viewsAtResolve": 1623134,
+    "uploads": [
+      "hJ4k1zXkOiI"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Manmohini Morey",
-    "film": "Yuvvraaj",
+    "title": "Sinbad The Sailor",
+    "film": "Rock On!!",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "A--GVhJbzkw",
-    "channel": "Tips Official",
-    "videoTitle": "Manmohini Morey | Katrina Kaif | Anil Kapoor | Vijay Prakash | AR Rahman | Yuvvraaj | Classical Song",
-    "viewsAtResolve": 966790,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mastam Mastam",
-    "film": "Yuvvraaj",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "9GJqoAVX_8E",
-    "channel": "Tips Official",
-    "videoTitle": "Mastam Mastam Full Video - Yuvvraaj | Salman Khan, Katrina Kaif | Sonu, Alka Yagnik| A.R Rahman",
-    "viewsAtResolve": 883030,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tu Bole Main Boloon",
-    "film": "Jaane Tu... Ya Jaane Na",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "RzgezQh6900",
+    "videoId": "x0HzGDBR88g",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Tu Bole Main Boloon | Jaane Tu... Ya Jaane Na | A.R. Rahman | Imran Khan, Genelia Dsouza",
-    "viewsAtResolve": 872543,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Promo",
-    "film": "Bachna Ae Haseeno",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "HOnNeZ2e8dc",
-    "channel": "YRF",
-    "videoTitle": "Song Promo | Lucky Boy | Bachna Ae Haseeno | Bipasha Basu",
-    "viewsAtResolve": 721319,
+    "videoTitle": "Lyrical: Sinbad The Sailor | Rock On | Farhan Akhtar, Raman Mahadevan | Shankar-Ehsaan-Loy",
+    "viewsAtResolve": 1569369,
+    "uploads": [
+      "x0HzGDBR88g",
+      "sVJkv7E3Wck"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "1HS38vnLfQA",
-        "title": "Song Promo - Small Town Girl | Bachna Ae Haseeno | Ranbir Kapoor | Bipasha Basu",
-        "channel": "YRF",
-        "views": 480675,
+        "videoId": "sVJkv7E3Wck",
+        "title": "Sinbad The Sailor - Video Song | Rock On | Arjun Rampal, Farhan Akhtar, Prachi Desai",
+        "channel": "T-Series Bollywood Classics",
+        "views": 23498,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "hK42AWnuB2Y",
-        "title": "Song Promo 1 - Khuda Jaane | Bachna Ae Haseeno | Ranbir Kapoor | Deepika Padukone",
-        "channel": "YRF",
-        "views": 358580,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ubW39UZBjRI",
-        "title": "Song Promo | Aahista Aahista | Bachna Ae Haseeno | Ranbir Kapoor | Minissha Lamba",
-        "channel": "YRF",
-        "views": 236350,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "FdIF2zxluv0",
-        "title": "Song Promo - Khuda Jaane | Bachna Ae Haseeno | Ranbir Kapoor | Deepika Padukone",
-        "channel": "YRF",
-        "views": 202897,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Shut Up & Bounce",
-    "film": "Dostana",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "P5UfkTJU47g",
-    "channel": "Sony Music India",
-    "videoTitle": "Shut Up & Bounce | Dostana | John Abraham, Abhishek Bachchan, Shilpa Shetty | Sunidhi Chauhan | 4K",
-    "viewsAtResolve": 627525,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "7kQRQpV60pg",
-        "title": "Shut Up & Bounce 8K/4K Music Video | Shilpa Shetty, John Abraham, Abhishek B | Sunidhi C | Dostana",
-        "channel": "Sony Music India",
-        "views": 506456,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Nazrein Milaana Nazrein Churaana",
-    "film": "Jaane Tu... Ya Jaane Na",
+    "title": "Door Na Ja",
+    "film": "Jannat",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "vhXJM7_dBTY",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Nazrein Milaana Nazrein Churaana | Jaane Tu Ya Jaane Na | Imran Khan | Genelia D'Souza",
-    "viewsAtResolve": 623779,
+    "videoId": "zgsT4epSmpU",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Pritam - Door Na Ja Best Audio Song | Jannat | Emraan Hashmi | Sonal Chauhan | Rana Mazumder",
+    "viewsAtResolve": 1394609,
+    "uploads": [
+      "zgsT4epSmpU"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Pappu Can't Dance",
-    "film": "Jaane Tu... Ya Jaane Na",
+    "title": "Phir Dekhiye",
+    "film": "Rock On!!",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "AHKxmjwakb8",
+    "videoId": "nrZGQEnOGog",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Pappu Can't Dance | Jaane Tu Ya Jaane Na | Imran Khan, Genelia Dsouza | A.R. Rahman",
-    "viewsAtResolve": 553810,
+    "videoTitle": "Lyrical : Phir Dekhiye | Rock On | Arjun Rampal, Farhan Akhtar, Prachi Desai | Shankar-Ehsaan-Loy",
+    "viewsAtResolve": 1155974,
+    "uploads": [
+      "nrZGQEnOGog",
+      "qKsrgSqGuo4"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "YAlMJvvlOig",
-        "title": "Pappu Can't Dance 8K Video Song | Jaane Tu Ya Jaane Na | Imran Khan, Genelia Dsouza | A.R. Rahman",
-        "channel": "T-Series",
-        "views": 366208,
+        "videoId": "qKsrgSqGuo4",
+        "title": "Phir Dekhiye - Video Song | Rock On | Shankar-Ehsaan-Loy | Arjun Rampal, Farhan Akhtar, Prachi Desai",
+        "channel": "T-Series Bollywood Classics",
+        "views": 7473,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Rock On!!",
+    "film": "Rock On!!",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2008,
+    "videoId": "Pc5E85h1NcM",
+    "channel": "T-Series",
+    "videoTitle": "Rock On (Title Track) Lyrical | Arjun Rampal, Farhan Akhtar, Prachi Desai, Purab Kohli, Koel Puri",
+    "viewsAtResolve": 1021607,
+    "uploads": [
+      "Pc5E85h1NcM",
+      "bKXKyHqAAI8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "bKXKyHqAAI8",
+        "title": "Rock On!! Title Track - Video Song | Shankar-Ehsaan-Loy | Arjun Rampal, Farhan Akhtar, Prachi Desai",
+        "channel": "T-Series Bollywood Classics",
+        "views": 80040,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Badmash Launde",
@@ -2301,7 +3745,11 @@
     "videoId": "8z37prICrKk",
     "channel": "Sony Music India",
     "videoTitle": "Badmash Launde | Full Video Song | Heroes | Sohail Khan, Vatsal Sheth & Riya Sen",
-    "viewsAtResolve": 516468,
+    "viewsAtResolve": 1010651,
+    "uploads": [
+      "8z37prICrKk",
+      "63yMa_3RjiQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2346,39 +3794,36 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Jaane Kyun",
-    "film": "Dostana",
+    "title": "Golmaal",
+    "film": "Golmaal Returns",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2008,
-    "videoId": "DRgsMh1zwsc",
-    "channel": "Sony Music India",
-    "videoTitle": "Jaane Kyun | Dostana | John Abraham, Abhishek Bachchan, Priyanka Chopra | Vishal Dadlani | 4K",
-    "viewsAtResolve": 387790,
+    "videoId": "czdrS7aZANo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Golmaal - Video Song | Golmaal Returns | Shaan, K.K., Vishal Dadlani | Ajay Devgn,Kareena Kapoor",
+    "viewsAtResolve": 632502,
+    "uploads": [
+      "czdrS7aZANo",
+      "ff71udC_6g8"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "ff71udC_6g8",
+        "title": "Golmaal - Video Song | Golmaal Returns | Anushka Manchanda,Vishal Dadlani |Ajay Devgn,Kareena Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 83619,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Allah Duhai Hai",
-    "film": "Race",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "Td95utUnTQY",
-    "channel": "Tips Official",
-    "videoTitle": "Allah Duhai Hai - Race | Saif Ali Khan, Katrina Kaif, Bipasha, Akshaye, Anil, Sameera | Pritam",
-    "viewsAtResolve": 364577,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Heroes Theme",
@@ -2390,11 +3835,14 @@
     "videoId": "_jeTsR9vAg4",
     "channel": "Sony Music India",
     "videoTitle": "Heroes Theme (Video Song) | Heroes | Preity Zinta, Sohail Khan & Vatsal Sheth",
-    "viewsAtResolve": 250151,
+    "viewsAtResolve": 375246,
+    "uploads": [
+      "_jeTsR9vAg4"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": false,
+    "note": "Not a song title."
   },
   {
     "title": "Makhana",
@@ -2406,7 +3854,11 @@
     "videoId": "--8ScZdffLc",
     "channel": "Sony Music India",
     "videoTitle": "Makhana | Full Audio Song | Heroes | Salman Khan, Sunny Deol, Bobby Deol & Preity Zinta",
-    "viewsAtResolve": 194445,
+    "viewsAtResolve": 338523,
+    "uploads": [
+      "--8ScZdffLc",
+      "Mam3GyFLbxQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2435,39 +3887,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Party",
-    "film": "Race",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "STCBOK-BeaU",
-    "channel": "Tips Official",
-    "videoTitle": "Party Songs | Katrina Kaif | Saif Ali Khan | Party Songs | Dance Hits | Hindi Romantic Songs | Race",
-    "viewsAtResolve": 186456,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Khabar Nahi",
-    "film": "Dostana",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2008,
-    "videoId": "YxVWMQtqnl0",
-    "channel": "Sony Music India",
-    "videoTitle": "Khabar Nahi - Lyrical Video | Dostana | Priyanka Chopra, John, Abhishek Bachchan, | Vishal & Shekhar",
-    "viewsAtResolve": 185398,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Theme",
@@ -2479,7 +3899,11 @@
     "videoId": "1YolNaODiRI",
     "channel": "Sony Music India",
     "videoTitle": "Heroes (Theme Song) | Salman Khan, Sunny Deol, Bobby Deol & Preity Zinta",
-    "viewsAtResolve": 149727,
+    "viewsAtResolve": 253440,
+    "uploads": [
+      "1YolNaODiRI",
+      "FpjU6v7HfPc"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2491,8 +3915,8 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": false,
+    "note": "Not a song title."
   },
   {
     "title": "Wats Up My Bro",
@@ -2504,7 +3928,11 @@
     "videoId": "b2mQDf0D6Lc",
     "channel": "Sony Music India",
     "videoTitle": "Wats Up My Bro | Full Video Song | Heroes | Sohail Khan & Vatsal Sheth",
-    "viewsAtResolve": 134576,
+    "viewsAtResolve": 241163,
+    "uploads": [
+      "b2mQDf0D6Lc",
+      "1z7mO87XN_c"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2517,22 +3945,48 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Jannat Jahan",
-    "film": "Jannat",
+    "title": "Latoo",
+    "film": "Ghajini",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shreya Ghoshal Backing vocals: [[Tippu (singer)"
+    ],
     "composer": null,
     "year": 2008,
-    "videoId": "pDJGtxEE6U4",
-    "channel": "Sony Music India",
-    "videoTitle": "Jannat Jahan (Audio Lyrical) | Emraan Hashmi | Sonal Chauhan | Rupam Islam | Pritam | Jannat",
-    "viewsAtResolve": 114385,
+    "videoId": "gAPk_7kV2bc",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Latoo - Video Song | Ghajini | A.R. Rahman | Shreya Ghoshal | Aamir Khan, Asin, Riyaz Khan",
+    "viewsAtResolve": 212984,
+    "uploads": [
+      "gAPk_7kV2bc"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sita Ram Sita Ram",
+    "film": "Welcome to Sajjanpur",
+    "isFilm": true,
+    "singers": [
+      "[[KK (singer)"
+    ],
+    "composer": null,
+    "year": 2008,
+    "videoId": "ls_qBqwb-EQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Sita Ram Sita Ram (Song): Shreyas Talpade, Amrita Rao | Krishna Kumar | Welcome to Sajjanpur",
+    "viewsAtResolve": 8450,
+    "uploads": [
+      "ls_qBqwb-EQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   }
 ]

@@ -1,68 +1,58 @@
 [
   {
-    "title": "Main Agar Kahoon",
-    "film": "Om Shanti Om",
+    "title": "Bum Bum Bole",
+    "film": "Taare Zameen Par",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Shaan (singer)"
+    ],
     "composer": null,
-    "alsoSearch": true,
     "year": 2007,
-    "videoId": "DAYszemgPxc",
+    "videoId": "NJ1NIIdHhXs",
     "channel": "T-Series",
-    "videoTitle": "LYRICAL: Main Agar Kahoon | Om Shanti Om | Shahrukh Khan,Deepika Padukone | Sonu Nigam,Shreya Ghosal",
-    "viewsAtResolve": 516665091,
+    "videoTitle": "Bum Bum Bole (Full Song) Film - Taare Zameen Par |  Shaan, Aamir Khan",
+    "viewsAtResolve": 2539373100,
+    "uploads": [
+      "NJ1NIIdHhXs",
+      "1QQuReNLi-o"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "o-Gmhk90JOE",
-        "title": "Main Agar Kahoon Full HD Video Song Om Shanti Om | ShahRukh Khan",
+        "videoId": "1QQuReNLi-o",
+        "title": "Lyrical: Bum Bum Bole |  Taare Zameen Par | Aamir Khan | Shaan | T-Series",
         "channel": "T-Series",
-        "views": 33814437,
+        "views": 65599219,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "Kq3GX0BFGJg",
-        "title": "Main Agar Kahoon (Lyrics)|Om Shanti Om|Sonu Nigam, Shreya Ghoshal|@tseries #songlyrics #viral",
-        "channel": "Sankalp",
-        "views": 5025410,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "R6KvmB3XI-E",
-        "title": "Main Agar Kahoon Lyrics - Om Shanti Om | Sonu Nigam, Shreya Ghoshal • tumko paaya hu toh jaise",
-        "channel": "Vibe Bird",
-        "views": 4052246,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "sAjDONNZp_0",
-        "title": "Main Agar Kahoon 8k Video: Shah Rukh Khan,Deepika Padukone |Sonu Nigam,Shreya Ghosal |Om Shanti Om",
+        "videoId": "051eI28XUnU",
+        "title": "Bum Bum Bole (Full Video Song) [8K] | Taare Zameen Par | Aamir Khan | Darsheel Safary | Shaan",
         "channel": "T-Series",
-        "views": 3501978,
+        "views": 52520928,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "sAjDONNZp_0",
-        "title": "Main Agar Kahoon 8k Video: Shah Rukh Khan,Deepika Padukone |Sonu Nigam,Shreya Ghosal |Om Shanti Om",
+        "videoId": "qbjghzE9ENc",
+        "title": "Bum Bum Bole (Full Song Lyrics) - Aamir Khan | Taare Zameen Par | Darsheel Safary | T-Series",
         "channel": "T-Series",
-        "views": 3501978,
+        "views": 25565361,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "qLB_wcBslIM",
-        "title": "Main Agar Kahoon | Rohit & Aaliya | Choreography | Dance | Om Shanti Om",
-        "channel": "Rohit Gijare",
-        "views": 3020903,
+        "videoId": "j5-oX_pPjT4",
+        "title": "Bum Bum Bole (Audio Lyrical) | Aamir Khan | Taare Zameen Par | Darsheel Safary | T-Series",
+        "channel": "T-Series",
+        "views": 185523,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Tum Se Hi",
@@ -75,7 +65,11 @@
     "videoId": "Cb6wuzOurPc",
     "channel": "T-Series",
     "videoTitle": "Tum Se Hi Lyrcial | Jab We Met | Kareena Kapoor, Shahid Kapoor | Pritam | Mohit Chauhan",
-    "viewsAtResolve": 409207089,
+    "viewsAtResolve": 840695907,
+    "uploads": [
+      "Cb6wuzOurPc",
+      "mt9xg0mmt28"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -111,86 +105,322 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "eLbDMz9q81g",
-        "title": "Tum Se Hi 8K Full Song | Jab We Met | Kareena Kapoor Khan, Shahid Kapoor | Pritam | Mohit Chauhan",
-        "channel": "T-Series",
-        "views": 1203268,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
         "videoId": "TTuGBS9CHSQ",
         "title": "Tum Se Hi, Jab We Met, Stardom Wedding Sangeet, Kareena Kapoor, Shahid Kapoor",
         "channel": "Stardom Wedding Sangeet",
         "views": 682639,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Yeh Ishq Hai",
-    "film": "Jab We Met",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "b_sCZbYyuO4",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Yeh Ishq Hai | Jab We Met | Kareena Kapoor, Shahid Kapoor | Pritam | Shreya Ghoshal",
-    "viewsAtResolve": 280554367,
-    "source": "index",
-    "alternatives": [
+      },
       {
-        "videoId": "9LIR1R_vxHM",
-        "title": "Yeh Ishq Hai 8K Video Song | Jab We Met | Kareena Kapoor Khan, Shahid Kapoor| Pritam| Shreya Ghoshal",
-        "channel": "T-Series",
-        "views": 278933,
+        "videoId": "OkMnl-m2FC0",
+        "title": "Tum Se Hi | Song Lyrics | Jab We Met | Kareena Kapoor, Shahid Kapoor | Mohit Chauhan | Pritam",
+        "channel": "Hinal Chudasama",
+        "views": 563759,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Labon Ko",
-    "film": "Bhool Bhulaiyaa",
+    "title": "Main Agar Kahoon",
+    "film": "Om Shanti Om",
     "isFilm": true,
     "singers": [],
     "composer": null,
+    "alsoSearch": true,
     "year": 2007,
-    "videoId": "-FP2Cmc7zj4",
+    "videoId": "DAYszemgPxc",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Labon Ko | Bhool Bhulaiyaa | Pritam | K.K.| Akshay Kumar, Shiney Ahuja, Vidya Balan",
-    "viewsAtResolve": 270306174,
+    "videoTitle": "LYRICAL: Main Agar Kahoon | Om Shanti Om | Shahrukh Khan,Deepika Padukone | Sonu Nigam,Shreya Ghosal",
+    "viewsAtResolve": 826468361,
+    "uploads": [
+      "DAYszemgPxc",
+      "o-Gmhk90JOE"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "pHpn3rAvFvY",
-        "title": "Labon Ko 8K Full Video Song | Bhool Bhulaiyaa |Pritam, K.K.| Akshay Kumar, Shiney Ahuja, Vidya Balan",
+        "videoId": "o-Gmhk90JOE",
+        "title": "Main Agar Kahoon Full HD Video Song Om Shanti Om | ShahRukh Khan",
         "channel": "T-Series",
-        "views": 179912,
+        "views": 33814437,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "Kq3GX0BFGJg",
+        "title": "Main Agar Kahoon (Lyrics)|Om Shanti Om|Sonu Nigam, Shreya Ghoshal|@tseries #songlyrics #viral",
+        "channel": "Sankalp",
+        "views": 5025410,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "R6KvmB3XI-E",
+        "title": "Main Agar Kahoon Lyrics - Om Shanti Om | Sonu Nigam, Shreya Ghoshal • tumko paaya hu toh jaise",
+        "channel": "Vibe Bird",
+        "views": 4052246,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "sAjDONNZp_0",
+        "title": "Main Agar Kahoon 8k Video: Shah Rukh Khan,Deepika Padukone |Sonu Nigam,Shreya Ghosal |Om Shanti Om",
+        "channel": "T-Series",
+        "views": 3501978,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "qLB_wcBslIM",
+        "title": "Main Agar Kahoon | Rohit & Aaliya | Choreography | Dance | Om Shanti Om",
+        "channel": "Rohit Gijare",
+        "views": 3020903,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "QMm1YjmewF4",
+        "title": "Main Agar  Kahoon | Om Shanti Om | Tumko Paya Hai To Jaise Khoya Hoon | #trending #like",
+        "channel": "@mpshortmusic",
+        "views": 514141,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 130
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Dupatta Tera Nau Rang Da",
+    "film": "Partner",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal",
+      "Kunal Ganjawala Sukhwinder Singh",
+      "Suzanne D'Mello"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "W2mjfazc9eM",
+    "channel": "T-Series",
+    "videoTitle": "Full Video: Dupatta Tera Nau Rang Da | Partner | Salman Khan, Govinda, Katrina, Lara Dutta",
+    "viewsAtResolve": 821039367,
+    "uploads": [
+      "W2mjfazc9eM",
+      "cS5O8wrRPns"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "cS5O8wrRPns",
+        "title": "Lyrical: Dupatta Tera Nau Rang Da | Partner | Salman Khan, Govinda, Katrina, Lara Dutta",
+        "channel": "T-Series",
+        "views": 104759080,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "gqKDYbSSPbg",
+        "title": "Dupatta Tera Nau Rang Da - Video Song | Partner | Salman Khan, Govinda, Katrina Kaif, Lara Datta",
+        "channel": "T-Series Bollywood Classics",
+        "views": 13337861,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "vLNiaU5CLho",
+        "title": "Dupatta Tera Nau Rang Da 8K Video Song | Partner | Salman Khan, Govinda, Katrina Kaif, Lara Dutta",
+        "channel": "T-Series",
+        "views": 2617784,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Soni De Nakhre",
+    "film": "Partner",
+    "isFilm": true,
+    "singers": [
+      "Labh Janjua",
+      "Sneha Pant",
+      "Wajid"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "GFljvZMZI0U",
+    "channel": "T-Series",
+    "videoTitle": "Full Video: Soni De Nakhre | Partner | Govinda, Salman Khan, Katrina Kaif | Sajid - Wajid",
+    "viewsAtResolve": 810783801,
+    "uploads": [
+      "GFljvZMZI0U",
+      "kvBDSquAyu4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "kvBDSquAyu4",
+        "title": "Lyrical: Soni De Nakhre | Partner | Govinda, Salman Khan, Katrina Kaif | Sajid - Wajid",
+        "channel": "T-Series",
+        "views": 56242331,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "AbPqLvaLN6w",
+        "title": "Soni De Nakhre - Video Song | Partner | Govinda, Salman Khan, Katrina Kaif | Sajid - Wajid",
+        "channel": "T-Series Bollywood Classics",
+        "views": 20962781,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "OMwwEJHqipo",
+        "title": "Soni De Nakhre 8K Video Song | Govinda | Salman Khan | Katrina Kaif | Sajid-Wajid | Partner",
+        "channel": "T-Series",
+        "views": 530669,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "O Re Piya",
+    "film": "Aaja Nachle",
+    "isFilm": true,
+    "singers": [
+      "Rahat Fateh Ali Khan"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "iv7lcUkFVSc",
+    "channel": "YRF",
+    "videoTitle": "O Re Piya | Full Song | Aaja Nachle | Madhuri Dixit | Rahat Fateh Ali Khan | Salim-Sulaiman, Jaideep",
+    "viewsAtResolve": 757385462,
+    "uploads": [
+      "iv7lcUkFVSc",
+      "JyvX1LkNXz8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "JyvX1LkNXz8",
+        "title": "Lyrical: O Re Piya Song with Lyrics | Aaja Nachle | Madhuri Dixit | Salim-Sulaiman | Jaideep Sahni",
+        "channel": "YRF",
+        "views": 80852600,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Ko5Mn5SBCe4",
+        "title": "O Re Piya Song | Extended Version | Aaja Nachle | Madhuri Dixit, Rahat Fateh Ali Khan, Jaideep Sahni",
+        "channel": "YRF",
+        "views": 11448396,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "_9WJMUHV084",
+        "title": "O Re Piya Song | Aaja Nachle | Madhuri Dixit | Rahat Fateh Ali Khan | Salim-Sulaiman, Jaideep Sahni",
+        "channel": "YRF",
+        "views": 2330534,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "jFSCxX2d1f8",
+        "title": "The aura and grace is something else 🙌 | Madhuri Dixit | O Re Piya | Aaja Nachle",
+        "channel": "YRF",
+        "views": 172873,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "oQkXhDVz--U",
+        "title": "The aura and grace is something else 🙌 | Madhuri Dixit | O Re Piya | Aaja Nachle",
+        "channel": "YRF Music",
+        "views": 45963,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Deewangi Deewangi",
+    "film": "Om Shanti Om",
+    "isFilm": true,
+    "singers": [
+      "[[Shaan (singer)"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "VzLG6OqOcn8",
+    "channel": "T-Series",
+    "videoTitle": "Full Video: Deewangi Deewangi |  Om Shanti Om | Shahrukh Khan | Vishal Dadlani, Shekhar Ravjiani",
+    "viewsAtResolve": 736153742,
+    "uploads": [
+      "VzLG6OqOcn8",
+      "Yx7KURxk5AQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Yx7KURxk5AQ",
+        "title": "Lyrical: Deewangi Deewangi |  Om Shanti Om | Shahrukh Khan | Deepika Padukone | Vishal-Shekhar",
+        "channel": "T-Series",
+        "views": 51675156,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "8ytVgSNR8aE",
+        "title": "Deewangi Deewangi - Video Song | Om Shanti Om | Vishal-Shekhar | Shahrukh Khan, Deepika Padukone",
+        "channel": "T-Series Bollywood Classics",
+        "views": 32482418,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "7JFFl0lGrac",
+        "title": "Deewangi Deewangi 8K Video Song | Om Shanti Om | Shahrukh Khan | Vishal-Shekhar | T-Series",
+        "channel": "T-Series",
+        "views": 400482,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Tere Bina",
     "film": "Guru",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "A. R. Rahman",
+      "[[Chinmayi Sripada"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "9JDSGhhiOwI",
     "channel": "Sony Music India",
     "videoTitle": "Tere Bina - Full Video | A. R. Rahman | Aishwarya Rai | Abhishek Bachchan | Guru",
-    "viewsAtResolve": 255985845,
+    "viewsAtResolve": 732319503,
+    "uploads": [
+      "9JDSGhhiOwI",
+      "_mwqXnTEHSc"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -210,6 +440,14 @@
         "fetchedAt": "2026-12-09"
       },
       {
+        "videoId": "7HKbt19q3Rc",
+        "title": "A.R. Rahman - Tere Bina - Audio | Guru | Aishwarya Rai | Abhishek Bachchan | A. R. Rahman | Chinmayi",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 33283595,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "wYxIfCXWvNI",
         "title": "Tere Bina - 8K/4K Music Video | A.R. Rahman | Abhishek Bachchan | Aishwarya Rai Bachchan | Guru",
         "channel": "Sony Music India",
@@ -218,135 +456,409 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "UgrKm14WYUo",
-        "title": "Tere Bina (Heartfelt Version) | A.R. Rahman | Guru | Aishwarya Rai | Abhishek Bachchan",
-        "channel": "Sony Music India",
-        "views": 103330,
+        "videoId": "Jpnr-3H38Yg",
+        "title": "A.R. Rahman - Tere Bina Best Video|Guru|Aishwarya Rai|Abhishek Bachchan|Chinmayi",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 2112181,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "IUrLqRQsHPQ",
+        "title": "Tere Bina – Heartfelt Version | Lyrical | Aishwarya Rai, Abhishek Bachchan | Guru | Sarthak Bhave",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 318330,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 195,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 195
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Hey Shona",
-    "film": "Ta Ra Rum Pum",
+    "title": "Aaja Nachle",
+    "film": "Aaja Nachle",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sunidhi Chauhan"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "vxVsDSB5UWw",
+    "videoId": "MP4F0ZcW_G0",
     "channel": "YRF",
-    "videoTitle": "Hey Shona | Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Shaan, Sunidhi, Vishal-Shekhar",
-    "viewsAtResolve": 205298058,
+    "videoTitle": "Aaja Nachle Title Song | Madhuri Dixit | Sunidhi Chauhan | Salim–Sulaiman, Piyush Mishra | Full Song",
+    "viewsAtResolve": 703174727,
+    "uploads": [
+      "MP4F0ZcW_G0",
+      "q42IpVY_kNY"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "f9FlMihf0QE",
-        "title": "Hey Shona Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Shaan, Sunidhi | Vishal and Shekhar",
+        "videoId": "q42IpVY_kNY",
+        "title": "Aaja Nachle Title Song | Madhuri Dixit | Sunidhi Chauhan | Salim–Sulaiman, Piyush Mishra | Full Song",
+        "channel": "YRF Music",
+        "views": 58203466,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Q0RkPxC1XHg",
+        "title": "Aaja Nachle Title Song | Madhuri Dixit | Sunidhi Chauhan, Salim-Sulaiman, Piyush Mishra | Dance Song",
         "channel": "YRF",
-        "views": 10818287,
+        "views": 22598869,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 136
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Barso Re",
-    "film": "Guru",
+    "title": "Yeh Ishq Hai",
+    "film": "Jab We Met",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2007,
-    "videoId": "asw-wTDzGUQ",
-    "channel": "Sony Music India",
-    "videoTitle": "Barso Re - Full Video | A.R. Rahman | Shreya Ghoshal | Aishwarya Rai | Uday Mazumdar | Guru",
-    "viewsAtResolve": 203594924,
+    "videoId": "b_sCZbYyuO4",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Yeh Ishq Hai | Jab We Met | Kareena Kapoor, Shahid Kapoor | Pritam | Shreya Ghoshal",
+    "viewsAtResolve": 605558001,
+    "uploads": [
+      "b_sCZbYyuO4",
+      "dXpG0kavjUo"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "pHkCDCrvOjo",
-        "title": "Barso Re - Audio Lyrical | Aishwarya Rai | Shreya Ghoshal | Guru | A.R. Rahman | Gulzar",
-        "channel": "Sony Music India",
-        "views": 6451644,
+        "videoId": "dXpG0kavjUo",
+        "title": "Full Video: Yeh Ishq Hai | Jab We Met | Kareena Kapoor, Shahid Kapoor | Pritam | Shreya Ghoshal",
+        "channel": "T-Series",
+        "views": 122888688,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "9LIR1R_vxHM",
+        "title": "Yeh Ishq Hai 8K Video Song | Jab We Met | Kareena Kapoor Khan, Shahid Kapoor| Pritam| Shreya Ghoshal",
+        "channel": "T-Series",
+        "views": 278933,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "T1Y2fVgSKhU",
+        "title": "Ye Ishq Hai - Video Song | Jab We Met | Pritam | Shreya Ghoshal | Kareena Kapoor, Shahid Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 235546,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 22
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Dard-E-Disco",
-    "film": "Om Shanti Om",
+    "title": "Kiya Kiya",
+    "film": "Welcome",
+    "isFilm": true,
+    "singers": [
+      "Anand Raj Anand",
+      "Shweta Pandit"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "phcltUsSYbI",
+    "channel": "Times Music",
+    "videoTitle": "Kiya Kiya | Full Audio | Welcome Movie Song | Akshay Kumar, Katrina Kaif, Nana Patekar, Anil Kapoor",
+    "viewsAtResolve": 595655093,
+    "uploads": [
+      "phcltUsSYbI",
+      "qEsAp_rLwa0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "qEsAp_rLwa0",
+        "title": "Kiya Kiya | Welcome Movie | Akshay Kumar | Katrina Kaif | Nana Patekar | Anil Kapoor| Mallika",
+        "channel": "Times Music",
+        "views": 182292222,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "dLMGRsAC4d8",
+        "title": "Kiya Kiya | Welcome Movie | Akshay Kumar | Katrina Kaif | Nana Patekar | Anil Kapoor| Mallika",
+        "channel": "Junglee Music",
+        "views": 11633050,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "fQS3aZFM_OI",
+        "title": "Kiya Kiya Full Audio 🔥 | Welcome | Akshay Kumar | Katrina Kaif | Wedding Dance Song | Shaadi Hit",
+        "channel": "Junglee Music",
+        "views": 6212978,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "7H9DGVUkHeg",
+        "title": "Kiya Kiya (Lyrical Video) | Welcome | Akshay Kumar | Katrina Kaif | Nana Patekar | Anil Kapoor",
+        "channel": "Times Music",
+        "views": 3098651,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "hW2jsW6VgG8",
+        "title": "Kiya Kiya | Welcome | Remembering Nana Patekar 🙏 | Akshay Kumar | Katrina Kaif | Anil Kapoor",
+        "channel": "Junglee Music",
+        "views": 1646626,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ABKyxi6Qp1k",
+        "title": "Kiya Kiya | Lyrical Video | Welcome | Akshay Kumar | Katrina Kaif | Nana Patekar | Anil Kapoor",
+        "channel": "Times Music",
+        "views": 219323,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Jahaan Rahoon",
+    "film": "Namastey London",
+    "isFilm": true,
+    "singers": [
+      "Rahat Fateh Ali Khan",
+      "Krishna Beura"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "dovWTFlRIWs",
+    "channel": "Sony Music India",
+    "videoTitle": "Main Jahaan Rahoon - Full Audio Song | Namastey London | Akshay, Katrina | Rahat Fateh Ali Khan",
+    "viewsAtResolve": 445861989,
+    "uploads": [
+      "dovWTFlRIWs",
+      "ZQlH0D_GPiE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ZQlH0D_GPiE",
+        "title": "Main Jahaan Rahoon - Lyrical Video | Akshay Kumar, Katrina K | Himesh Reshammiya | Namastey London",
+        "channel": "Sony Music India",
+        "views": 42819832,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "awqW_Ym91UA",
+        "title": "Main Jahaan Rahoon - Video Song | Namastey London | Katrina Kaif & Akshay Kumar | Krishna Beura",
+        "channel": "Sony Music India",
+        "views": 4400190,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "Fcvv0JyHMvQ",
+        "title": "Main Jahaan Rahoon - 8K/4K Video | Akshay Kumar, Katrina K | Himesh Reshammiya | Namastey London",
+        "channel": "Sony Music India",
+        "views": 1758354,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "myBkQxlXUH0",
+        "title": "Main Jahaan Rahoon (Mehfil Mix) | Full Audio Song | Namastey London | Akshay Kumar, Katrina Kaif",
+        "channel": "Sony Music India",
+        "views": 337890,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "-DcdDuMeMok",
+        "title": "Main Jahan Rahoon (Sad Version) | Namastey London | Akshay Kumar & Katrina Kaif",
+        "channel": "Sony Music India",
+        "views": 65505,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "qSirtqEL-c8",
+        "title": "मैं जहां रहूँ (Full Video Song) | नमस्ते लंदन | अक्षय कुमार, कैटरीना कैफ़ | राहत फ़तेह अली ख़ान",
+        "channel": "Sony Music India",
+        "views": 7424,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tera Mera Rishta",
+    "film": "Awarapan",
+    "isFilm": true,
+    "singers": [
+      "Mustafa Zahid"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "0J0HZrDvbjY",
+    "channel": "Vishesh Films",
+    "videoTitle": "Tera Mera Rishta Purana (HD) Video Song | Awarapan Movie Song | Emraan Hashmi Songs | Mustafa Zahid",
+    "viewsAtResolve": 431555348,
+    "uploads": [
+      "0J0HZrDvbjY",
+      "g23pmazHwgE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "g23pmazHwgE",
+        "title": "Tera Mera Rishta Purana - 8K/4K Music Video | Awarapan | Emraan Hashmi Song | Mustafa Zahid | Pritam",
+        "channel": "Sony Music India",
+        "views": 32163769,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "JLrWnsxbLTk",
+        "title": "Tera Mera Rishta Purana (4K) Video Song | Awarapan Movie Song | Emraan Hashmi Songs | Mustafa Zahid",
+        "channel": "Vishesh Films",
+        "views": 9068522,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "BCkXEwIg4xs",
+        "title": "Tera Mera Rishta Purana (4K) Lyric Video | Awarapan Movie Song | Emraan Hashmi Songs | Mustafa Zahid",
+        "channel": "Vishesh Films",
+        "views": 936041,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ucha Lamba Kad",
+    "film": "Welcome",
     "isFilm": true,
     "singers": [],
     "composer": null,
-    "alsoSearch": true,
     "year": 2007,
-    "videoId": "cKs83ZQxYKA",
-    "channel": "T-Series",
-    "videoTitle": "Dard E Disco Full Video HD Song | Om Shanti Om | ShahRukh Khan",
-    "viewsAtResolve": 180013378,
-    "source": "search",
+    "videoId": "WZ_U_nDi-Zs",
+    "channel": "Times Music",
+    "videoTitle": "Ucha Lamba Kad: Welcome | Akshay Kumar | Katrina Kaif | Bollywood Song | Dance Song | Movie Song",
+    "viewsAtResolve": 424684602,
+    "uploads": [
+      "WZ_U_nDi-Zs",
+      "cnnrZTP1H6c"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "9HSxYztyXTY",
-        "title": "Dard - E - Disco | Video Song | Om Shanti Om | Sukhwinder Singh | Shahrukh Khan, Deepika Padukone",
-        "channel": "T-Series Bollywood Classics",
-        "views": 10109104,
+        "videoId": "cnnrZTP1H6c",
+        "title": "Ucha Lamba Kad (Lyrical Video) | Welcome | Akshay Kumar | Katrina Kaif | Bollywood Dance Song",
+        "channel": "Times Music",
+        "views": 118213010,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "AD7tPGGxE2k",
-        "title": "Dard E Disco - Sukhwinder Singh | Om Shanti Om | Burdwan Kanchan Utsav 2021 | @m3entertainmentin",
-        "channel": "m3 entertainment",
-        "views": 3778212,
+        "videoId": "qG4rvr7Iggc",
+        "title": "Ucha Lamba Kad (Full Audio) | Welcome | Akshay Kumar | Katrina Kaif | Anil Kapoor | Party Song",
+        "channel": "Times Music",
+        "views": 107411914,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "GBVbEaXp060",
-        "title": "Dil Mein Mere Hai Dard E Disco 8K Full Video Song | Shah Rukh Khan | Om Shanti Om",
-        "channel": "T-Series",
-        "views": 2174161,
+        "videoId": "G3eacaumZxE",
+        "title": "Ucha Lamba Kad (Full Audio) | Welcome | Akshay Kumar | Katrina Kaif | Anil Kapoor | Party Song",
+        "channel": "Junglee Music",
+        "views": 17765180,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "GBVbEaXp060",
-        "title": "Dil Mein Mere Hai Dard E Disco 8K Full Video Song | Shah Rukh Khan | Om Shanti Om",
-        "channel": "T-Series",
-        "views": 2174161,
+        "videoId": "3P1UxI4ms4A",
+        "title": "Ucha Lamba Kad (Lyrical Video) | Welcome | Akshay Kumar | Katrina Kaif | Nana Patekar | Anil Kapoor",
+        "channel": "Times Music",
+        "views": 800207,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "O1Yyo1LwQWU",
-        "title": "Dard-E-Disco (Lyrics) Full Song - Om Shanti Om | Marianne D'Cruz, Caralisa, Sukhwinder Singh, Nisha",
-        "channel": "AKAA Music",
-        "views": 1355151,
+        "videoId": "xHQrM6gC-UU",
+        "title": "Ucha Lamba Kad (8K Video) | Welcome | Akshay Kumar | Katrina Kaif | Nana Patekar | Anil Kapoor",
+        "channel": "Times Music",
+        "views": 286956,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "f1-cAgpd9rA",
-        "title": "Dard-e-Disco - Om Shanti Om (2007) Full Video Song *HD*",
-        "channel": "A.K Music",
-        "views": 731773,
+        "videoId": "CfkhoEKn0FI",
+        "title": "Ucha Lamba Kad | Lyrical Video | Welcome | Akshay Kumar | Katrina Kaif | Nana Patekar | Anil Kapoor",
+        "channel": "Times Music",
+        "views": 56832,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "clipStart": 183
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Labon Ko Labon Pe",
+    "film": "Bhool Bhulaiyaa",
+    "isFilm": true,
+    "singers": [
+      "[[Krishnakumar Kunnath"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "-FP2Cmc7zj4",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Labon Ko | Bhool Bhulaiyaa | Pritam | K.K.| Akshay Kumar, Shiney Ahuja, Vidya Balan",
+    "viewsAtResolve": 406470120,
+    "uploads": [
+      "-FP2Cmc7zj4",
+      "pHpn3rAvFvY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "pHpn3rAvFvY",
+        "title": "Labon Ko 8K Full Video Song | Bhool Bhulaiyaa |Pritam, K.K.| Akshay Kumar, Shiney Ahuja, Vidya Balan",
+        "channel": "T-Series",
+        "views": 179912,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "vT5VCRp4FZ4",
+        "title": "K.K. \"Labon Ko\" Video Song | Pritam | Bhool Bhulaiyaa | Akshay Kumar, Vidya Balan, Shiney Ahuja",
+        "channel": "T-Series Bollywood Classics",
+        "views": 86584,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 130,
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Mauja Hi Mauja",
@@ -359,7 +871,11 @@
     "videoId": "PaDaoNnOQaM",
     "channel": "T-Series",
     "videoTitle": "Full Video: Mauja Hi Mauja | Jab We Met | Shahid kapoor, Kareena Kapoor | Pritam | Mika Singh",
-    "viewsAtResolve": 178221994,
+    "viewsAtResolve": 372615450,
+    "uploads": [
+      "PaDaoNnOQaM",
+      "aPHsp9X2mBE"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -367,22 +883,6 @@
         "title": "Lyrical: Mauja Hi Mauja | Jab We Met | Shahid Kapoor, Kareena Kapoor | Pritam | Mika Singh",
         "channel": "T-Series",
         "views": 70080569,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "aPHsp9X2mBE",
-        "title": "Lyrical: Mauja Hi Mauja | Jab We Met | Shahid Kapoor, Kareena Kapoor | Pritam | Mika Singh",
-        "channel": "T-Series",
-        "views": 70080569,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "c7ZGREbEFa0",
-        "title": "Mauja Hi Mauja 8K Full Song | Shahid Kapoor, Kareena Kapoor Khan | Jab We Met | Pritam | Mika Singh",
-        "channel": "T-Series",
-        "views": 12643106,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
@@ -409,36 +909,167 @@
         "views": 366427,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "_TRibebQ81w",
+        "title": "4K Remastered - Mauja Hi Mauja | Kareena Kapoor, Shahid Kapoor | Jab We Met",
+        "channel": "Music Remastered ♪",
+        "views": 188509,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "4-JXoe_SZH0",
+        "title": "Jab We Met: 'Mauja hi mauja' Shahid & Kareena Kapoor | Do you miss this jodi? #jabwemet #edit",
+        "channel": "MELOPHILIC_ SELENOPHILE",
+        "views": 166708,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 104,
     "approved": true,
-    "clipStart": 104
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Aaoge Jab Tum",
-    "film": "Jab We Met",
+    "title": "Barso Re",
+    "film": "Guru",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shreya Ghoshal",
+      "[[Udhai Mazumdar"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "CNZMIhckaA0",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Aaoge Jab Tum | Jab We Met | Kareena  Kapoor, Shahid Kapoor | Ustad Rashid Khan",
-    "viewsAtResolve": 163807501,
+    "videoId": "asw-wTDzGUQ",
+    "channel": "Sony Music India",
+    "videoTitle": "Barso Re - Full Video | A.R. Rahman | Shreya Ghoshal | Aishwarya Rai | Uday Mazumdar | Guru",
+    "viewsAtResolve": 363351452,
+    "uploads": [
+      "asw-wTDzGUQ",
+      "xj_OHHWcPNw"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "mQBCrVsMlkk",
-        "title": "Aaoge Jab Tum 8K Full Song | Shahid Kapoor | Kareena Kapoor Khan | Jab We Met | Ustad Rashid Khan",
+        "videoId": "xj_OHHWcPNw",
+        "title": "@ARRahman  - Barso Re | Guru | Aishwarya Rai Bachchan | Shreya Ghoshal | Gulzar | 4K",
+        "channel": "Sony Music India",
+        "views": 38556298,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ZCkM1wDc880",
+        "title": "A.R. Rahman - Barso Re Best Video|Guru|Aishwarya Rai|Shreya Ghoshal|Uday Mazumdar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 14911930,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "pHkCDCrvOjo",
+        "title": "Barso Re - Audio Lyrical | Aishwarya Rai | Shreya Ghoshal | Guru | A.R. Rahman | Gulzar",
+        "channel": "Sony Music India",
+        "views": 6451644,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "41CfWq2R2Ds",
+        "title": "A.R. Rahman - Barso Re Best Audio Song|Guru|Aishwarya Rai|Shreya Ghoshal|Uday Mazumdar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 967919,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 22,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hey Shona",
+    "film": "Ta Ra Rum Pum",
+    "isFilm": true,
+    "singers": [
+      "Shaan",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "vxVsDSB5UWw",
+    "channel": "YRF",
+    "videoTitle": "Hey Shona | Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Shaan, Sunidhi, Vishal-Shekhar",
+    "viewsAtResolve": 353331567,
+    "uploads": [
+      "vxVsDSB5UWw",
+      "uQqkbHfEPho"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "uQqkbHfEPho",
+        "title": "Hey Shona | Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Shaan, Sunidhi, Vishal-Shekhar",
+        "channel": "YRF Music",
+        "views": 30014024,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "f9FlMihf0QE",
+        "title": "Hey Shona Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Shaan, Sunidhi | Vishal and Shekhar",
+        "channel": "YRF",
+        "views": 10818287,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 136,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "You’re My Love",
+    "film": "Partner",
+    "isFilm": true,
+    "singers": [
+      "Shaan",
+      "Shweta Pandit",
+      "Suzanne D'Mello",
+      "Earl D’Souza"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "dBUxfFoQpuo",
+    "channel": "T-Series",
+    "videoTitle": "You'Re My Love Full Video | Partner | Salman Khan, Lara Dutta, Govinda, Katreena Kaif |Sajid - Wajid",
+    "viewsAtResolve": 327709724,
+    "uploads": [
+      "dBUxfFoQpuo",
+      "EHj51Hun6sY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "EHj51Hun6sY",
+        "title": "Lyrical: You'Re My Love | Partner | Salman Khan, Lara Dutta, Govinda, Katreena Kaif |Sajid - Wajid",
         "channel": "T-Series",
-        "views": 187897,
+        "views": 92383301,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "JglhH_v4o_8",
+        "title": "You'Re My Love - Video Song | Partner | Salman Khan, Lara Dutta, Govinda, Katreena Kaif",
+        "channel": "T-Series Bollywood Classics",
+        "views": 22458911,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 145
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Ajab Si",
@@ -451,22 +1082,18 @@
     "videoId": "7KKVb0_IdD4",
     "channel": "T-Series",
     "videoTitle": "Aankhon Mein Teri Ajab Si (Lyrical) Om Shanti Om | K.K. | Shahrukh Khan | Deepika Padukone",
-    "viewsAtResolve": 148342796,
-    "source": "index",
+    "viewsAtResolve": 296177099,
+    "uploads": [
+      "7KKVb0_IdD4",
+      "2drIKUOCZxU"
+    ],
+    "source": "search",
     "alternatives": [
       {
         "videoId": "2drIKUOCZxU",
         "title": "Aankhon Mein Teri Ajab Si | Om Shanti Om | Shahrukh Khan | Deepika Padukone",
         "channel": "T-Series",
         "views": 48590457,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "irRjRIaqs3A",
-        "title": "Aankhon Mein Teri Ajab Si Full HD | K.K | Om Shanti Om#lyricsedits",
-        "channel": "Srishti X Lyrcsol",
-        "views": 5844786,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
@@ -479,18 +1106,10 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "Pn2z-Wxr5SM",
-        "title": "Aankhon Mein Teri Ajab Si Full HD | K.K | Om Shanti Om | #love",
+        "videoId": "PlUZqx0dIRE",
+        "title": "Aankhon Mein Teri Ajab Si Full HD | K.K | Om Shanti Om | Shahrukh Khan | Deepika Padukone//",
         "channel": "Srishti X Lyrcsol",
-        "views": 3504865,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "8tAxzESfBl4",
-        "title": "Lyrics: Aankhon Mein Teri Ajab Si | Om Shanti Om",
-        "channel": "LYRICAL BAM HINDI",
-        "views": 3380938,
+        "views": 1403269,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
@@ -501,92 +1120,137 @@
         "views": 1057618,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "D_fb91OGc2s",
+        "title": "Aankhon Mein Teri Ajab Si | Om Shanti Om 2007 | Deepika Padukone and Sharukh Khan",
+        "channel": "LUCKY MOW LYRICS",
+        "views": 481821,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "Ha4BUOcLQE4",
+        "title": "Aankhon Mein Teri Ajab Si (8K Video Song) Om Shanti Om | K.K. | Shahrukh Khan | Deepika Padukone",
+        "channel": "T-Series",
+        "views": 348084,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Same upload (7KKVb0_IdD4) as: Aankhon Mein Teri. One match is wrong."
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Aankhon Mein Teri",
+    "title": "Dard-E-Disco",
     "film": "Om Shanti Om",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "alsoSearch": true,
     "year": 2007,
-    "videoId": "7KKVb0_IdD4",
+    "videoId": "cKs83ZQxYKA",
     "channel": "T-Series",
-    "videoTitle": "Aankhon Mein Teri Ajab Si (Lyrical) Om Shanti Om | K.K. | Shahrukh Khan | Deepika Padukone",
-    "viewsAtResolve": 148342796,
-    "source": "index",
+    "videoTitle": "Dard E Disco Full Video HD Song | Om Shanti Om | ShahRukh Khan",
+    "viewsAtResolve": 275928839,
+    "uploads": [
+      "cKs83ZQxYKA",
+      "AD7tPGGxE2k"
+    ],
+    "source": "search",
     "alternatives": [
       {
-        "videoId": "2drIKUOCZxU",
-        "title": "Aankhon Mein Teri Ajab Si | Om Shanti Om | Shahrukh Khan | Deepika Padukone",
+        "videoId": "AD7tPGGxE2k",
+        "title": "Dard E Disco - Sukhwinder Singh | Om Shanti Om | Burdwan Kanchan Utsav 2021 | @m3entertainmentin",
+        "channel": "m3 entertainment",
+        "views": 3778212,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "GBVbEaXp060",
+        "title": "Dil Mein Mere Hai Dard E Disco 8K Full Video Song | Shah Rukh Khan | Om Shanti Om",
         "channel": "T-Series",
-        "views": 48590457,
+        "views": 2174161,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "miEmOaBvvrQ",
-        "title": "Ankhon Mein Teri - Om Shanti Om (with Eng translations)",
-        "channel": "Eye Love Dior",
-        "views": 18949150,
+        "videoId": "O1Yyo1LwQWU",
+        "title": "Dard-E-Disco (Lyrics) Full Song - Om Shanti Om | Marianne D'Cruz, Caralisa, Sukhwinder Singh, Nisha",
+        "channel": "AKAA Music",
+        "views": 1355151,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "tqmqB-4Xt9U",
-        "title": "Aankhon Mein Teri-Audio Song | Om Shanti Om | K.K. | Shahrukh Khan, Deepika Padukone |",
-        "channel": "Using Music",
-        "views": 7973397,
+        "videoId": "f1-cAgpd9rA",
+        "title": "Dard-e-Disco - Om Shanti Om (2007) Full Video Song *HD*",
+        "channel": "A.K Music",
+        "views": 731773,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "irRjRIaqs3A",
-        "title": "Aankhon Mein Teri Ajab Si Full HD | K.K | Om Shanti Om#lyricsedits",
-        "channel": "Srishti X Lyrcsol",
-        "views": 5844786,
+        "videoId": "mbebIG_7Fhk",
+        "title": "Dard E Disco | 4K | Om Shanti Om | 2007",
+        "channel": "Hindi “Hindimuzik07” muzik07",
+        "views": 391706,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "Rtpx0haI5xQ",
-        "title": "Aankhon Mein Teri - 1 - Om Shanti Om",
-        "channel": "T-Series",
-        "views": 4156385,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "Pn2z-Wxr5SM",
-        "title": "Aankhon Mein Teri Ajab Si Full HD | K.K | Om Shanti Om | #love",
-        "channel": "Srishti X Lyrcsol",
-        "views": 3504865,
+        "videoId": "p8o8yFgLOtM",
+        "title": "Dard E Disco Full Video HD Song | Om Shanti Om | ShahRukh Khan",
+        "channel": "DJ MANNi BABU HI-TECH 🌹N1 ",
+        "views": 276608,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": false,
-    "note": "Duplicate of Ajab Si (same upload)."
+    "clipStart": 183,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Maria Maria",
-    "film": "Partner",
+    "title": "Aaoge Jab Tum",
+    "film": "Jab We Met",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Rashid Khan (musician)"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "jH4_GTRUC14",
+    "videoId": "CNZMIhckaA0",
     "channel": "T-Series",
-    "videoTitle": "\"Maria Maria\" Lyrical | Partner | Salman Khan, Lara Dutta | Sonu Nigam, Sajid, Sunidhi Chauhan",
-    "viewsAtResolve": 144895777,
+    "videoTitle": "Lyrical: Aaoge Jab Tum | Jab We Met | Kareena  Kapoor, Shahid Kapoor | Ustad Rashid Khan",
+    "viewsAtResolve": 246609548,
+    "uploads": [
+      "CNZMIhckaA0",
+      "3N_VMU-SnXo"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "3N_VMU-SnXo",
+        "title": "Aaoge Jab Tum - Video Song | Jab We Met | Kareena Kapoor, Shahid Kapoor | Ustad Rashid Khan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 361970,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "mQBCrVsMlkk",
+        "title": "Aaoge Jab Tum 8K Full Song | Shahid Kapoor | Kareena Kapoor Khan | Jab We Met | Ustad Rashid Khan",
+        "channel": "T-Series",
+        "views": 187897,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 145,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Toh Phir Aao",
@@ -599,17 +1263,13 @@
     "videoId": "h5-Kq9k3zeo",
     "channel": "Vishesh Films",
     "videoTitle": "Toh Phir Aao Video Song (4K) | Awarapan Movie Song | Emraan Hashmi | Shriya Saran | Vishesh Films",
-    "viewsAtResolve": 135179648,
-    "source": "search",
+    "viewsAtResolve": 232164386,
+    "uploads": [
+      "h5-Kq9k3zeo",
+      "n_VrRuNkbrE"
+    ],
+    "source": "index",
     "alternatives": [
-      {
-        "videoId": "n_VrRuNkbrE",
-        "title": "Toh Phir Aao - 8K/4K Music Video | Awarapan | Emraan Hashmi Song | Mustafa Zahid | Pritam",
-        "channel": "Sony Music India",
-        "views": 19180483,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
       {
         "videoId": "n_VrRuNkbrE",
         "title": "Toh Phir Aao - 8K/4K Music Video | Awarapan | Emraan Hashmi Song | Mustafa Zahid | Pritam",
@@ -649,101 +1309,75 @@
         "views": 4773216,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "NkCUu3kBhIc",
+        "title": "To Phir Aao- Awarapan To Phir Aao Slowest Version Ever - Emraan Hashmi by JAYRAJ MAKWANA",
+        "channel": "Pip the Billionaire",
+        "views": 3966569,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it."
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Jag Soona Soona Lage",
-    "film": "Om Shanti Om",
+    "title": "Maria Maria",
+    "film": "Partner",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Wajid",
+      "Sonu Nigam",
+      "Shakib",
+      "Sunidhi Chauhan",
+      "Naresh Iyer"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "4BjGoXdpk2o",
+    "videoId": "jH4_GTRUC14",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Jag Soona Soona Lage | Om Shanti Om | Shahrukh Khan, Deepika Padukon",
-    "viewsAtResolve": 127737904,
+    "videoTitle": "\"Maria Maria\" Lyrical | Partner | Salman Khan, Lara Dutta | Sonu Nigam, Sajid, Sunidhi Chauhan",
+    "viewsAtResolve": 225624179,
+    "uploads": [
+      "jH4_GTRUC14",
+      "IwBba-TJCKw"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "l_hTZ7tWtOU",
-        "title": "Jag Soona Soona Lage 8K Video Song | Om Shanti Om| Chan Se Jo Tute Koi Sapna| Shahrukh Khan| Deepika",
-        "channel": "T-Series",
-        "views": 188060,
+        "videoId": "IwBba-TJCKw",
+        "title": "Maria Maria - Video Song | Partner | Sajid, Wajid | Salman Khan, Govinda, Katrina Kaif, Lara Dutta",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5298929,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Ab To Forever",
-    "film": "Ta Ra Rum Pum",
+    "title": "Dekhoon Tujhe To Pyaar Aaye",
+    "film": "Apne",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "xM_GfQvb36U",
-    "channel": "YRF",
-    "videoTitle": "Ab To Forever | Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | KK, Shreya Ghoshal, Vishal",
-    "viewsAtResolve": 114005901,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "uOcNutyyy20",
-        "title": "Ab To Forever Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji |KK, Shreya Ghoshal, Vishal Dadlani",
-        "channel": "YRF",
-        "views": 16861939,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "singers": [
+      "Himesh Reshammiya",
+      "Akriti Kakkar"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chak De India",
-    "film": "Chak De! India",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
     "year": 2007,
-    "videoId": "bnqLzCsffwY",
-    "channel": "YRF",
-    "videoTitle": "Chak De India Song | Title Song | Shah Rukh Khan | Sukhwinder Singh | Salim-Sulaiman | Jaideep Sahni",
-    "viewsAtResolve": 107908397,
+    "videoId": "gO9kzioFA5c",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "\"Dekhoon Tujhe To Pyaar Aaye\" Lyrical Video Song | Apne | Himesh Reshammiya |Katrina Kaif,Bobby Deol",
+    "viewsAtResolve": 218416662,
+    "uploads": [
+      "gO9kzioFA5c"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Renamed from 'Title'."
-  },
-  {
-    "title": "Dupatta Tera Nau Rang Da",
-    "film": "Partner",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "cS5O8wrRPns",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Dupatta Tera Nau Rang Da | Partner | Salman Khan, Govinda, Katrina, Lara Dutta",
-    "viewsAtResolve": 104678939,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "vLNiaU5CLho",
-        "title": "Dupatta Tera Nau Rang Da 8K Video Song | Partner | Salman Khan, Govinda, Katrina Kaif, Lara Dutta",
-        "channel": "T-Series",
-        "views": 2617784,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Maa",
@@ -756,17 +1390,13 @@
     "videoId": "pOK08cRwE6c",
     "channel": "T-Series",
     "videoTitle": "Maa (Song) | Taare Zameen Par | Shankar Mahadevan",
-    "viewsAtResolve": 100751329,
+    "viewsAtResolve": 216287291,
+    "uploads": [
+      "pOK08cRwE6c",
+      "oL75W3ubBgQ"
+    ],
     "source": "search",
     "alternatives": [
-      {
-        "videoId": "oL75W3ubBgQ",
-        "title": "LYRICAL : Maa (Song) | Taare Zameen Par | Aamir Khan, Darsheel Safary | Shankar Mahadevan",
-        "channel": "T-Series",
-        "views": 43387756,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
       {
         "videoId": "oL75W3ubBgQ",
         "title": "LYRICAL : Maa (Song) | Taare Zameen Par | Aamir Khan, Darsheel Safary | Shankar Mahadevan",
@@ -806,41 +1436,208 @@
         "views": 6850255,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "fYTmkIgTFYQ",
+        "title": "MAA (Full Video Song) [8K] | Taare Zameen Par | Aamir Khan | Darsheel Safary | Shankar-Ehsaan-Loy",
+        "channel": "T-Series",
+        "views": 1104879,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Mahalaxmi Iyer",
+    "title": "Ab To Forever",
     "film": "Ta Ra Rum Pum",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "K.K.",
+      "Vishal Dadlani",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "SgFsAX2qulY",
+    "videoId": "xM_GfQvb36U",
     "channel": "YRF",
-    "videoTitle": "Ta Ra Rum Pum Full Title Song | Saif Ali Khan | Rani Mukerji | Shaan | Mahalaxmi Iyer | Kids Song",
-    "viewsAtResolve": 99564741,
+    "videoTitle": "Ab To Forever | Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | KK, Shreya Ghoshal, Vishal",
+    "viewsAtResolve": 209981586,
+    "uploads": [
+      "xM_GfQvb36U",
+      "U6D6_3Snhz4"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "U6D6_3Snhz4",
+        "title": "Ab To Forever | Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | KK, Shreya Ghoshal, Vishal",
+        "channel": "YRF Music",
+        "views": 25880722,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "uOcNutyyy20",
+        "title": "Ab To Forever Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji |KK, Shreya Ghoshal, Vishal Dadlani",
+        "channel": "YRF",
+        "views": 16861939,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "You'Re My Love",
-    "film": "Partner",
+    "title": "Dastaan-E-Om Shanti Om",
+    "film": "Om Shanti Om",
+    "isFilm": true,
+    "singers": [
+      "[[Shaan (singer)"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "ymuNkKuToao",
+    "channel": "T-Series",
+    "videoTitle": "Dastaan-E-Om Shanti Om [Full Song] | Om Shanti Om | Shahrukh Khan",
+    "viewsAtResolve": 197529218,
+    "uploads": [
+      "ymuNkKuToao",
+      "Nj4J7PDmoxE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Nj4J7PDmoxE",
+        "title": "Dastaan-E-Om Shanti Om (Lyrical) Om Shanti Om | Shahrukh Khan | Vishal-Shekhar | Shaan |Javed Akhtar",
+        "channel": "T-Series",
+        "views": 10549470,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jag Soona Soona Lage",
+    "film": "Om Shanti Om",
+    "isFilm": true,
+    "singers": [
+      "Rahat Fateh Ali Khan",
+      "[[Richa Sharma (singer)"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "4BjGoXdpk2o",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Jag Soona Soona Lage | Om Shanti Om | Shahrukh Khan, Deepika Padukon",
+    "viewsAtResolve": 192014424,
+    "uploads": [
+      "4BjGoXdpk2o",
+      "l_hTZ7tWtOU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "l_hTZ7tWtOU",
+        "title": "Jag Soona Soona Lage 8K Video Song | Om Shanti Om| Chan Se Jo Tute Koi Sapna| Shahrukh Khan| Deepika",
+        "channel": "T-Series",
+        "views": 188060,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "p1sEacglZvg",
+        "title": "Jag Soona Soona Lage - Video Song | Om Shanti Om | Rahat Fateh Ali Khan | Shahrukh Khan, Deepika",
+        "channel": "T-Series Bollywood Classics",
+        "views": 183443,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chak De! India",
+    "film": "Chak De! India",
+    "isFilm": true,
+    "singers": [
+      "Sukhwinder Singh",
+      "Salim–Sulaiman",
+      "Marianne D'Cruz"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "bnqLzCsffwY",
+    "channel": "YRF",
+    "videoTitle": "Chak De India Song | Title Song | Shah Rukh Khan | Sukhwinder Singh | Salim-Sulaiman | Jaideep Sahni",
+    "viewsAtResolve": 185147231,
+    "uploads": [
+      "bnqLzCsffwY",
+      "wvjbCSYmVNM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "wvjbCSYmVNM",
+        "title": "Chak De India Title Song | Shah Rukh Khan | Sukhwinder Singh | Salim-Sulaiman | Jaideep Sahni",
+        "channel": "YRF",
+        "views": 15455073,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "qNzRegSmiFk",
+        "title": "Chak De India | Shah Rukh Khan",
+        "channel": "YRF",
+        "views": 110475,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bhool Bhulaiyaa",
+    "film": "Bhool Bhulaiyaa",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2007,
-    "videoId": "EHj51Hun6sY",
+    "videoId": "B9_nql5xBFo",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: You'Re My Love | Partner | Salman Khan, Lara Dutta, Govinda, Katreena Kaif |Sajid - Wajid",
-    "viewsAtResolve": 92359086,
+    "videoTitle": "Bhool Bhulaiyaa Title Track (Full Video) | Akshay Kumar, Vidya Balan | Pritam | Neeraj Shridhar",
+    "viewsAtResolve": 183618516,
+    "uploads": [
+      "B9_nql5xBFo",
+      "VcMyjaVW1rQ"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "VcMyjaVW1rQ",
+        "title": "Lyrical: Bhool Bhulaiyaa Title Track | Akshay Kumar, Vidya Balan | Pritam | Neeraj Shridhar",
+        "channel": "T-Series",
+        "views": 2290202,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "wh6gX8YMNf0",
+        "title": "Bhool Bhulaiyaa Title Track 8K Full Video | Akshay Kumar, Vidya Balan | Pritam l Neeraj Shridhar ",
+        "channel": "T-Series",
+        "views": 550956,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Mere Dholna",
@@ -852,129 +1649,113 @@
     "videoId": "lL0ULDPCqIA",
     "channel": "T-Series",
     "videoTitle": "Lyrical: Mere Dholna | Bhool Bhulaiyaa | Vidya Balan | Pritam | Shreya Ghoshal, M.G. Sreekumar",
-    "viewsAtResolve": 87355325,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "MERI DUNIYA TU HI RE",
-    "film": "Heyy Babyy",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "vCvzc2LSlWw",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: MERI DUNIYA TU HI RE | Heyy Babyy | Akshay Kumar, Ritesh Deshmukh, Fardeen Khan",
-    "viewsAtResolve": 76320025,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Bum Bum Bole",
-    "film": "Taare Zameen Par",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "1QQuReNLi-o",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Bum Bum Bole |  Taare Zameen Par | Aamir Khan | Shaan | T-Series",
-    "viewsAtResolve": 65596221,
+    "viewsAtResolve": 182236905,
+    "uploads": [
+      "lL0ULDPCqIA",
+      "BYJmcXkI8a4"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "051eI28XUnU",
-        "title": "Bum Bum Bole (Full Video Song) [8K] | Taare Zameen Par | Aamir Khan | Darsheel Safary | Shaan",
+        "videoId": "BYJmcXkI8a4",
+        "title": "Full Video: Mere Dholna | Bhool Bhulaiyaa | Vidya Balan | Pritam | Shreya Ghoshal, M.G. Sreekumar",
         "channel": "T-Series",
-        "views": 52520928,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "qbjghzE9ENc",
-        "title": "Bum Bum Bole (Full Song Lyrics) - Aamir Khan | Taare Zameen Par | Darsheel Safary | T-Series",
-        "channel": "T-Series",
-        "views": 25565361,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "j5-oX_pPjT4",
-        "title": "Bum Bum Bole (Audio Lyrical) | Aamir Khan | Taare Zameen Par | Darsheel Safary | T-Series",
-        "channel": "T-Series",
-        "views": 185523,
+        "views": 34067329,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Chakna Chakna",
-    "film": "Namastey London",
     "isFilm": true,
     "singers": [],
     "composer": null,
+    "alsoSearch": true,
+    "title": "Ishq Hua",
+    "film": "Aaja Nachle",
     "year": 2007,
-    "videoId": "Kt0f9md9-dk",
-    "channel": "Sony Music India",
-    "videoTitle": "Chakna Chakna - Official Video Song | Namastey London | Akshay Kumar & Katrina Kaif",
-    "viewsAtResolve": 60511565,
+    "videoId": "CgQn3gsrIRc",
+    "channel": "YRF",
+    "videoTitle": "Ishq Hua | Full Song | Aaja Nachle | Konkona Sen, Kunal Kapoor, Madhuri | Sonu Nigam, Shreya Ghoshal",
+    "viewsAtResolve": 181958423,
+    "uploads": [
+      "CgQn3gsrIRc",
+      "-yI46PEWlXc"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "5T289bIIoO0",
-        "title": "Chakna Chakna (Video Song) | Namastey London | Katrina Kaif & Akshay Kumar",
-        "channel": "Sony Music India",
-        "views": 1359219,
+        "videoId": "-yI46PEWlXc",
+        "title": "Ishq Hua Song | Aaja Nachle | Konkona Sen, Kunal Kapoor, Madhuri Dixit | Sonu Nigam | Shreya Ghoshal",
+        "channel": "YRF",
+        "views": 8552658,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "phV8F72xTLE",
-        "title": "Chakna Chakna (Uncut Video Song) | Namastey London | Akshay Kumar & Katrina Kaif",
-        "channel": "Sony Music India",
-        "views": 116155,
+        "videoId": "RaRA79fG6Go",
+        "title": "Ishq Hua Lyrics - Aaja Nachle | Sonu Nigam, Shreya Ghoshal • aise chale jab hawaa",
+        "channel": "Vibe Bird",
+        "views": 1180169,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "wflQWKvFFLU",
-        "title": "Chakna Chakna (Song Promo) | Namastey London | Akshay Kumar & Katrina Kaif",
-        "channel": "Sony Music India",
-        "views": 71756,
+        "videoId": "Eb_39GwASyg",
+        "title": "ISHQ HUA | Naina Batra Choreo | Aaja Nachle",
+        "channel": "Naina Batra",
+        "views": 577553,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "ARfHeXPhgZ8",
-        "title": "CHAKNA CHAKNA (Full Audio Song) | NAMASTEY LONDON | Akshay Kumar & Katrina Kaif | Himesh Reshammiya",
-        "channel": "Sony Music India",
-        "views": 20590,
+        "videoId": "DlMM1wAqpTc",
+        "title": "Flute Version: Ishq Hua | Aaja Nachle | Salim-Sulaiman | Jaideep Sahni | Vijay Tambe",
+        "channel": "YRF",
+        "views": 471859,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "BlBtOpBj9yM",
+        "title": "Aaja Nachle - Ishq Hua",
+        "channel": "guckmaleinerschau",
+        "views": 165790,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "HM2RV56EO3A",
+        "title": "Ishq Hua - Aaja Nachle",
+        "channel": "Beezaar27",
+        "views": 33490,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Matched to the Wikipedia track list."
   },
   {
     "title": "Yahi Hota Pyaar",
     "film": "Namastey London",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Himesh Reshammiya",
+      "Sunidhi Chauhan"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "ZYrykKFSAiU",
     "channel": "Sony Music India",
     "videoTitle": "Yahi Hota Pyaar - Full Video Song | Namastey London | Akshay Kumar & Katrina Kaif",
-    "viewsAtResolve": 60047789,
+    "viewsAtResolve": 161128274,
+    "uploads": [
+      "ZYrykKFSAiU",
+      "Clt8Exonaus"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1002,6 +1783,14 @@
         "fetchedAt": "2026-12-09"
       },
       {
+        "videoId": "RAJZBXEiAVI",
+        "title": "Yahi Hota Pyaar - Mehfil Mix | Lyrical Video | Akshay, Katrina | Himesh Reshammiya| Namastey London",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 402368,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "l8KIhx4IN0w",
         "title": "Yahi Hota Pyaar (Mehfil Mix) | Full Audio Song | Namastey London | Akshay Kumar, Katrina Kaif",
         "channel": "Sony Music India",
@@ -1011,71 +1800,121 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Soni De Nakhre",
-    "film": "Partner",
+    "title": "Ta Ra Rum Pum Ver.",
+    "film": "Ta Ra Rum Pum",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "kvBDSquAyu4",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Soni De Nakhre | Partner | Govinda, Salman Khan, Katrina Kaif | Sajid - Wajid",
-    "viewsAtResolve": 56198642,
+    "videoId": "SgFsAX2qulY",
+    "channel": "YRF",
+    "videoTitle": "Ta Ra Rum Pum Full Title Song | Saif Ali Khan | Rani Mukerji | Shaan | Mahalaxmi Iyer | Kids Song",
+    "viewsAtResolve": 155448243,
+    "uploads": [
+      "SgFsAX2qulY",
+      "2jVqaShdWrc"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "OMwwEJHqipo",
-        "title": "Soni De Nakhre 8K Video Song | Govinda | Salman Khan | Katrina Kaif | Sajid-Wajid | Partner",
-        "channel": "T-Series",
-        "views": 530669,
+        "videoId": "2jVqaShdWrc",
+        "title": "Ta Ra Rum Pum Title Song | Saif Ali Khan | Rani Mukerji | Shaan, Mahalaxmi, Sneha, Shravan Suresh",
+        "channel": "YRF",
+        "views": 3975979,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": false,
+    "note": "Not a song title."
   },
   {
-    "title": "Deewangi Deewangi",
-    "film": "Om Shanti Om",
+    "title": "Mahiya",
+    "film": "Awarapan",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Suzanne D'Mello"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "Yx7KURxk5AQ",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Deewangi Deewangi |  Om Shanti Om | Shahrukh Khan | Deepika Padukone | Vishal-Shekhar",
-    "viewsAtResolve": 51502510,
+    "videoId": "vU3X1Bv18Ac",
+    "channel": "Vishesh Films",
+    "videoTitle": "Mahiya Mahiya (HD) Video Song | Awarapan Movie | Mrinalini Sharma, Emraan Hashmi | Hindi Songs",
+    "viewsAtResolve": 132518918,
+    "uploads": [
+      "vU3X1Bv18Ac",
+      "b42_llWyz10"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "7JFFl0lGrac",
-        "title": "Deewangi Deewangi 8K Video Song | Om Shanti Om | Shahrukh Khan | Vishal-Shekhar | T-Series",
-        "channel": "T-Series",
-        "views": 400482,
+        "videoId": "b42_llWyz10",
+        "title": "Mahiya Mahiya (4K) Video Song | Awarapan Movie | Mrinalini Sharma, Emraan Hashmi | Hindi Songs",
+        "channel": "Vishesh Films",
+        "views": 7148379,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "FJzE1p3mvw8",
+        "title": "Mahiya - 8K/4K Music Video | Awarapan | Emraan Hashmi, Mrinalini Sharma | Pritam | Sayeed Quadri",
+        "channel": "Sony Music India",
+        "views": 2551037,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "OtL2srMU2ww",
+        "title": "Mahiya Mahiya (4K) Lyric Video | Awarapan Movie | Mrinalini Sharma, Emraan Hashmi | Hindi Songs",
+        "channel": "Vishesh Films",
+        "views": 382316,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Jab Se Tere Naina",
     "film": "Saawariya",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Shaan (singer)"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "6_1p9FZSSUs",
     "channel": "Sony Music India",
     "videoTitle": "Jab Se Tere Naina Lyrical Video - Saawariya | Ranbir Kapoor | Sonam Kapoor | Shaan",
-    "viewsAtResolve": 50600630,
+    "viewsAtResolve": 117831609,
+    "uploads": [
+      "6_1p9FZSSUs",
+      "jUfsdDJFYXI"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "jUfsdDJFYXI",
+        "title": "Jab Se Tere Naina | Saawariya | Ranbir Kapoor, Sonam Kapoor | Shaan | Sameer Anjaan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 27849002,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "3XtUEgQLI5Y",
+        "title": "Jab Se Tere Naina Full Video - Saawariya|Ranbir Kapoor,Sonam Kapoor|Shaan|Sameer Anjaan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 27634293,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "AV0RlQlog3M",
         "title": "Jab Se Tere Naina (4k Video) - Saawariya | Ranbir Kapoor | Sonam Kapoor | Shaan | Sameer Anjaan",
@@ -1083,193 +1922,241 @@
         "views": 2045009,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "NJiFkosja-s",
+        "title": "Jab Se Tere Naina Best Lyric - Saawariya|Ranbir Kapoor,Sonam Kapoor|Shaan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1377298,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Ami Je Tomar",
-    "film": "Bhool Bhulaiyaa",
+    "title": "Meri Duniya Tu Hi Re",
+    "film": "Heyy Babyy",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sonu Nigam",
+      "[[Shaan (singer)"
+    ],
     "composer": null,
-    "alsoSearch": true,
     "year": 2007,
-    "videoId": "q3nIItk0-wU",
+    "videoId": "vCvzc2LSlWw",
     "channel": "T-Series",
-    "videoTitle": "Ami Je Tomar (Video) Bhool Bhulaiyaa 2 | Kartik Kiara Tabu | Pritam Arijit Singh Sameer | Bhushan K",
-    "viewsAtResolve": 43862240,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "rJA5BA_e1JE",
-        "title": "Ami Je Tomar (Kiara Scare Version) Bhool Bhulaiyaa 2 | Kartik Kiara Tabu | Pritam | Shreya G |Sameer",
-        "channel": "T-Series",
-        "views": 35873224,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "rJA5BA_e1JE",
-        "title": "Ami Je Tomar (Kiara Scare Version) Bhool Bhulaiyaa 2 | Kartik Kiara Tabu | Pritam | Shreya G |Sameer",
-        "channel": "T-Series",
-        "views": 35873224,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "leFCh9HJey0",
-        "title": "Ami Je Tomar - Kartik x Vidya || Arijit Singh, Shreya Ghoshal || Bhool Bhulaiyaa 1-2 || Bhushan K",
-        "channel": "T-Series",
-        "views": 25426722,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "leFCh9HJey0",
-        "title": "Ami Je Tomar - Kartik x Vidya || Arijit Singh, Shreya Ghoshal || Bhool Bhulaiyaa 1-2 || Bhushan K",
-        "channel": "T-Series",
-        "views": 25426722,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "GmoLMwtkRBc",
-        "title": "Ami je tomar (bhool bhulaiyaa) - Ananya Sharma",
-        "channel": "Ananya Sharma",
-        "views": 17383162,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "L0bv9D3epkA",
-        "title": "Aami je tomar - 720p  Bhool Bhulaiya Shreya Ghoshal",
-        "channel": "hindiHDvideos",
-        "views": 12030726,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "videoTitle": "Lyrical: MERI DUNIYA TU HI RE | Heyy Babyy | Akshay Kumar, Ritesh Deshmukh, Fardeen Khan",
+    "viewsAtResolve": 114577197,
+    "uploads": [
+      "vCvzc2LSlWw"
     ],
-    "approved": true
-  },
-  {
-    "title": "Main Jahaan Rahoon",
-    "film": "Namastey London",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "ZQlH0D_GPiE",
-    "channel": "Sony Music India",
-    "videoTitle": "Main Jahaan Rahoon - Lyrical Video | Akshay Kumar, Katrina K | Himesh Reshammiya | Namastey London",
-    "viewsAtResolve": 42527592,
     "source": "index",
-    "alternatives": [
-      {
-        "videoId": "awqW_Ym91UA",
-        "title": "Main Jahaan Rahoon - Video Song | Namastey London | Katrina Kaif & Akshay Kumar | Krishna Beura",
-        "channel": "Sony Music India",
-        "views": 4400190,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "Fcvv0JyHMvQ",
-        "title": "Main Jahaan Rahoon - 8K/4K Video | Akshay Kumar, Katrina K | Himesh Reshammiya | Namastey London",
-        "channel": "Sony Music India",
-        "views": 1758354,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "myBkQxlXUH0",
-        "title": "Main Jahaan Rahoon (Mehfil Mix) | Full Audio Song | Namastey London | Akshay Kumar, Katrina Kaif",
-        "channel": "Sony Music India",
-        "views": 337890,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "-DcdDuMeMok",
-        "title": "Main Jahan Rahoon (Sad Version) | Namastey London | Akshay Kumar & Katrina Kaif",
-        "channel": "Sony Music India",
-        "views": 65505,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
+    "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Maula Mere Lele Meri Jaan",
-    "film": "Chak De! India",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "90hNT7UYlZA",
-    "channel": "YRF",
-    "videoTitle": "Maula Mere Lele Meri Jaan | Full Song | Chak De India | Shah Rukh Khan | Krishna | Salim-Sulaiman",
-    "viewsAtResolve": 41306899,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "XJ_o0YX6Hfg",
-        "title": "Maula Mere Lele Meri Jaan | Song Promo | Chak De India | Shah Rukh Khan",
-        "channel": "YRF",
-        "views": 417760,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "@ARRahman",
+    "title": "Mayya Mayya",
     "film": "Guru",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Chinmayi Sripada"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "xj_OHHWcPNw",
-    "channel": "Sony Music India",
-    "videoTitle": "@ARRahman  - Barso Re | Guru | Aishwarya Rai Bachchan | Shreya Ghoshal | Gulzar | 4K",
-    "viewsAtResolve": 38547853,
+    "videoId": "i0BURncJM9Q",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "A.R. Rahman - Mayya Mayya | Guru | Mallika Sherawat | Abhishek Bachchan | Chinmayi",
+    "viewsAtResolve": 110248460,
+    "uploads": [
+      "i0BURncJM9Q",
+      "ZAGBPpE3gu4"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "ZAGBPpE3gu4",
+        "title": "Mayya Mayya | Guru | A. R. Rahman | Chinmayi | Mallika Sherawat | Abhishek Bachchan | Lyric Video",
+        "channel": "Sony Music India",
+        "views": 4230051,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ZUTWFy2sPdQ",
+        "title": "A.R. Rahman - Mayya Best Audio Song|Guru|Mallika Sherawat|Abhishek Bachchan|Chinmayi",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 3398757,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "rMRT3PFgBY4",
+        "title": "A.R. Rahman - Mayya Best Video|Guru|Mallika Sherawat|Abhishek Bachchan|Chinmayi",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 663282,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "wb9FAP6gMiw",
+        "title": "Mayya Mayya | Guru | @ARRahman | Chinmayi | Mallika Sherawat | Abhishek Bachchan | 4K",
+        "channel": "Sony Music India",
+        "views": 526551,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "iRtsx71w5QE",
+        "title": "Mayya Mayya - 8K/4K Music Video | Abhishek Bachchan, Malika Sherawat | A.R. Rahman | Guru",
+        "channel": "Sony Music India",
+        "views": 407651,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Chak De India",
-    "film": "Taare Zameen Par",
+    "title": "Honth Rasiley",
+    "film": "Welcome",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shankar Mahadevan",
+      "Anand Raj Anand",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "kaMB6Rw8XzA",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical : Taare Zameen Par  (Title Song) | Aamir Khan, Darsheel Safary | Shankar, Ehsaan, Loy |",
-    "viewsAtResolve": 38367264,
+    "videoId": "huWzhZrazTk",
+    "channel": "Times Music",
+    "videoTitle": "Hoth Rasiley: Lyrical Video | Welcome | Malaika Arora | Nana Patekar | Anil Kapoor | Akshay Kumar",
+    "viewsAtResolve": 100867208,
+    "uploads": [
+      "huWzhZrazTk",
+      "J2eowfwH7gE"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "J2eowfwH7gE",
+        "title": "Hoth Rasiley | Full Audio | Welcome | Malaika Arora | Nana Patekar | Anil Kapoor | Akshay Kapoor",
+        "channel": "Times Music",
+        "views": 29913430,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Tizh9yd6Qbo",
+        "title": "Hoth Rasiley (Lyrical Video) | Welcome | Malaika Arora | Nana Patekar | Anil Kapoor | Akshay Kumar",
+        "channel": "Times Music",
+        "views": 12246498,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "zcvDu3SJnYA",
+        "title": "Hoth Rasiley (Lyrical Video) | Welcome| Malaika Arora| Anil Kapoor| Akshay Kumar| Bollywood Hit Song",
+        "channel": "Times Music",
+        "views": 1215800,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "xUB5-pGninY",
+        "title": "Hoth Rasiley | Welcome | Remembering Nana Patekar 🙏 | Malaika Arora | Anil Kapoor | Akshay Kumar",
+        "channel": "Times Music",
+        "views": 382827,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ZmCXwB8safg",
+        "title": "Hoth Rasiley | Welcome | Remembering Nana Patekar 🙏 | Malaika Arora | Anil Kapoor | Akshay Kumar",
+        "channel": "Junglee Music",
+        "views": 172546,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "-yANor-xiAc",
+        "title": "Hoth Rasiley (8K Video) | Welcome | Malaika Arora, Nana P, Anil Kapoor, Anand R, Shankar M, Shreya G",
+        "channel": "Times Music",
+        "views": 102047,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "note": "Renamed from 'Title'."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chakna Chakna",
+    "film": "Namastey London",
+    "isFilm": true,
+    "singers": [
+      "Himesh Reshammiya"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "Kt0f9md9-dk",
+    "channel": "Sony Music India",
+    "videoTitle": "Chakna Chakna - Official Video Song | Namastey London | Akshay Kumar & Katrina Kaif",
+    "viewsAtResolve": 92837756,
+    "uploads": [
+      "Kt0f9md9-dk",
+      "5T289bIIoO0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "5T289bIIoO0",
+        "title": "Chakna Chakna (Video Song) | Namastey London | Katrina Kaif & Akshay Kumar",
+        "channel": "Sony Music India",
+        "views": 1359219,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "phV8F72xTLE",
+        "title": "Chakna Chakna (Uncut Video Song) | Namastey London | Akshay Kumar & Katrina Kaif",
+        "channel": "Sony Music India",
+        "views": 116155,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "ARfHeXPhgZ8",
+        "title": "CHAKNA CHAKNA (Full Audio Song) | NAMASTEY LONDON | Akshay Kumar & Katrina Kaif | Himesh Reshammiya",
+        "channel": "Sony Music India",
+        "views": 20590,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Rafta Rafta",
     "film": "Namastey London",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[RDB (Rhythm Dhol Bass)"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "IJxkxyLYlMY",
     "channel": "Sony Music India",
     "videoTitle": "Rafta Rafta - Official Song Video | Namastey London | Akshay Kumar & Katrina Kaif",
-    "viewsAtResolve": 34095090,
+    "viewsAtResolve": 79152830,
+    "uploads": [
+      "IJxkxyLYlMY",
+      "EslZAf1g_oc"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1279,6 +2166,14 @@
         "views": 18662868,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "WcDb_yxM3_c",
+        "title": "Rafta Rafta - 8K/4K Music Video | Akshay, Katrina | Himesh Reshammiya | RDB | Namastey London",
+        "channel": "Sony Music India",
+        "views": 2854238,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "7l7OToeMoiA",
@@ -1306,101 +2201,183 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Tera Mera Rishta Purana",
-    "film": "Awarapan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "g23pmazHwgE",
-    "channel": "Sony Music India",
-    "videoTitle": "Tera Mera Rishta Purana - 8K/4K Music Video | Awarapan | Emraan Hashmi Song | Mustafa Zahid | Pritam",
-    "viewsAtResolve": 31975151,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Badal Pe Paon Hain",
-    "film": "Chak De! India",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "DmsOinqrPvQ",
-    "channel": "YRF",
-    "videoTitle": "Badal Pe Paon Hain Song | Chak De India | Shah Rukh Khan | Hema Sardesai | Salim-Sulaiman, Jaideep S",
-    "viewsAtResolve": 29286041,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "zR0fKzRKoH8",
-        "title": "Badal Pe Paon Hain | Song Promo | Chak De India | Shah Rukh Khan | Shimit Amin",
-        "channel": "YRF",
-        "views": 148690,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Nachle Ve",
-    "film": "Ta Ra Rum Pum",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "fTkapG6OL3Y",
-    "channel": "YRF",
-    "videoTitle": "Nachle Ve | Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Sonu Nigam, Somya | Kids Song",
-    "viewsAtResolve": 28082034,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "JRcJtvEVos8",
-        "title": "Nachle Ve Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Sonu Nigam, Somya Raoh | Kids Song",
-        "channel": "YRF",
-        "views": 5551836,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Nagada Nagada",
+    "title": "Aao Milo Chalen",
     "film": "Jab We Met",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2007,
-    "videoId": "mS9J-a5W1Xc",
+    "videoId": "Mo5tQDcs__g",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Nagada Nagada | Jab We Met | Kareena Kapoor, Shahid Kapoor | Pritam | Sonu Nigam, Javed Ali",
-    "viewsAtResolve": 25496534,
+    "videoTitle": "Full Video:Aao Milo Chalen|Jab We Met|Shahid Kapoor, Kareena Kapoor|Pritam, Shaan, Ustad Sultan Khan",
+    "viewsAtResolve": 65657471,
+    "uploads": [
+      "Mo5tQDcs__g",
+      "u7hfwX81bY4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "u7hfwX81bY4",
+        "title": "Lyrical: Aao Milo Chalen| Jab We Met| Shahid Kapoor,Kareena Kapoor| Pritam, Shaan, Ustad Sultan Khan",
+        "channel": "T-Series",
+        "views": 11377042,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "5kP4RFM0vE0",
+        "title": "Aao Milo Chalen -Video Song |Jab We Met|Shahid Kapoor,Kareena Kapoor|Pritam, Shaan,Ustad Sultan Khan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 127639,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Ami Je Tomar",
+    "film": "Bhool Bhulaiyaa",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2007,
+    "videoId": "leFCh9HJey0",
+    "channel": "T-Series",
+    "videoTitle": "Ami Je Tomar - Kartik x Vidya || Arijit Singh, Shreya Ghoshal || Bhool Bhulaiyaa 1-2 || Bhushan K",
+    "viewsAtResolve": 64214826,
+    "uploads": [
+      "leFCh9HJey0",
+      "GmoLMwtkRBc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "GmoLMwtkRBc",
+        "title": "Ami je tomar (bhool bhulaiyaa) - Ananya Sharma",
+        "channel": "Ananya Sharma",
+        "views": 17383162,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "L0bv9D3epkA",
+        "title": "Aami je tomar - 720p  Bhool Bhulaiya Shreya Ghoshal",
+        "channel": "hindiHDvideos",
+        "views": 12030726,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "DrLhBMKh39I",
+        "title": "Manjulika Dances on Ami Je Tomar 😱😨 | Akshay Kumar | Bhool Bhulaiyaa",
+        "channel": "T-Series",
+        "views": 6564169,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "IRrvni-DRoQ",
+        "title": "Ami Je Tomar (Fan Edit) - Arijit Singh, Shreya Ghoshal || Bhool Bhulaiyaa 1-2 || Kartik A, Vidya B",
+        "channel": "T-Series",
+        "views": 6428343,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "VkkEpVD4cWg",
+        "title": "Mere Dholna/Ami Je Tomar (Duet) | Bhool Bhoolaiya | Arijit Singh, Shreya Ghoshal",
+        "channel": "Musical Recreations",
+        "views": 6142870,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "cvyKp4iR40Q",
+        "title": "Ami Je Tomar - Bhul Bhulaiya 2 || A Horor dance by Tithi Dey |Manjulika| Shreya Ghosal, Arijit Singh",
+        "channel": "Official Tithi Dey",
+        "views": 1707880,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true
+  },
+  {
+    "title": "Taare Zameen Par",
+    "film": "Taare Zameen Par",
+    "isFilm": true,
+    "singers": [
+      "Shankar Mahadevan",
+      "Dominique Cerejo",
+      "Vivienne Pocha"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "kaMB6Rw8XzA",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical : Taare Zameen Par  (Title Song) | Aamir Khan, Darsheel Safary | Shankar, Ehsaan, Loy |",
+    "viewsAtResolve": 63621101,
+    "uploads": [
+      "kaMB6Rw8XzA",
+      "3Vn0SOzTmEI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "3Vn0SOzTmEI",
+        "title": "Taare Zameen Par (Full Video Song) [8K] | Aamir Khan | Darsheel Safary | Shankar Mahadevan",
+        "channel": "T-Series",
+        "views": 4016870,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Maula Mere Lele Meri Jaan",
+    "film": "Chak De! India",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "90hNT7UYlZA",
+    "channel": "YRF",
+    "videoTitle": "Maula Mere Lele Meri Jaan | Full Song | Chak De India | Shah Rukh Khan | Krishna | Salim-Sulaiman",
+    "viewsAtResolve": 62003660,
+    "uploads": [
+      "90hNT7UYlZA"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Viraaniya",
     "film": "Namastey London",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Himesh Reshammiya"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "GOzafXB1r50",
     "channel": "Sony Music India",
     "videoTitle": "Viraaniya | Full Audio Song | Namastey London | Akshay Kumar & Katrina Kaif | Himesh Reshammiya",
-    "viewsAtResolve": 24993697,
+    "viewsAtResolve": 56555895,
+    "uploads": [
+      "GOzafXB1r50",
+      "hRrlP5uFhKo"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1444,41 +2421,227 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "sloT-vfBVbI",
-        "title": "VIRAANIYA - MEHFIL MIX | Namastey London | Akshay Kumar & Katrina Kaif",
+        "videoId": "O9bud4jOt_c",
+        "title": "Viraaniya Mehfil Mix - Full Audio | Namastey London | Akshay Kumar, Katrina Kaif | Himesh Reshammiya",
         "channel": "Sony Music India",
-        "views": 35219,
+        "views": 63477,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Saaiyaan",
-    "film": "Ta Ra Rum Pum",
+    "title": "Yun Shabnami",
+    "film": "Saawariya",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Parthiv Gohil"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "bctCJ1OS2zU",
-    "channel": "YRF",
-    "videoTitle": "Saaiyaan Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Vishal Dadlani | Vishal & Shekhar",
-    "viewsAtResolve": 21307367,
+    "videoId": "HAKp1hyeaFU",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Yoon Shabnami Full Video - Saawariya|Ranbir,Sonam Kapoor|Parthiv Gohil|Monty Sharma",
+    "viewsAtResolve": 56274987,
+    "uploads": [
+      "HAKp1hyeaFU",
+      "kOBA0XtPIcU"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "nBdJzx84rxQ",
-        "title": "Saaiyaan Song | Ta Ra Rum Pum | Saif Ali Khan | Rani Mukerji | Vishal Dadlani | Vishal and Shekhar",
+        "videoId": "kOBA0XtPIcU",
+        "title": "Yoon Shabnami Best Audio Song - Saawariya|Ranbir Kapoor,Sonam Kapoor|Parthiv Gohil",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 2613250,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "SK9So2K_7Eg",
+        "title": "Yoon Shabnami Lyric Video - Saawariya|Ranbir,Sonam Kapoor|Parthiv Gohil|Monty Sharma",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1941788,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Nachle Ve",
+    "film": "Ta Ra Rum Pum",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Sowmya Raoh"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "fTkapG6OL3Y",
+    "channel": "YRF",
+    "videoTitle": "Nachle Ve | Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Sonu Nigam, Somya | Kids Song",
+    "viewsAtResolve": 50451987,
+    "uploads": [
+      "fTkapG6OL3Y",
+      "JRcJtvEVos8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "JRcJtvEVos8",
+        "title": "Nachle Ve Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Sonu Nigam, Somya Raoh | Kids Song",
         "channel": "YRF",
-        "views": 3919802,
+        "views": 5551836,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Uncha Lamba Kad",
+    "film": "Welcome",
+    "isFilm": true,
+    "singers": [
+      "Anand Raj Anand",
+      "Kalpana Patowary"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "hNU55KK4w1o",
+    "channel": "Junglee Music",
+    "videoTitle": "Uncha Lamba Kad | Welcome | Akshay Kumar, Katrina Kaif | Anand Raj Anand | Bollywood Song",
+    "viewsAtResolve": 50204924,
+    "uploads": [
+      "hNU55KK4w1o",
+      "_rMttJqHRZc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "_rMttJqHRZc",
+        "title": "Uncha Lamba Kad (Lyrical Video) | Welcome | Akshay Kumar | Katrina Kaif | Nana Patekar | Anil Kapoor",
+        "channel": "Times Music",
+        "views": 920747,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "jMNEWF9APRA",
+        "title": "Uncha Lamba Kad (Lyrical Video) | Welcome | Akshay Kumar, Katrina Kaif | Anand Raj Anand  Hindi Song",
+        "channel": "Junglee Music",
+        "views": 13980,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "In Dino",
+    "film": "Life in a... Metro",
+    "isFilm": true,
+    "singers": [
+      "Soham Chakrabarty"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "dXFVOkq41us",
+    "channel": "Sony Music India",
+    "videoTitle": "In Dino 4K Music Video - Life In A Metro | Pritam | Soham |Shilpa | Shiney Ahuja | Kay Kay Menon",
+    "viewsAtResolve": 48192722,
+    "uploads": [
+      "dXFVOkq41us",
+      "1vZxq-OpVXU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "1vZxq-OpVXU",
+        "title": "In Dino - Life In A Metro | Pritam | Soham | Shilpa | Shiney Ahuja | Kay Kay Menon",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 9348907,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "wuWGPFBgM_g",
+        "title": "In Dino - 8K/4K Music Video | Shilpa Shetty, Kangana, Dharmendra | Life in a Metro | Soham, Pritam",
+        "channel": "Sony Music India",
+        "views": 3841514,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Nagada Nagada",
+    "film": "Jab We Met",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Javed Ali"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "mS9J-a5W1Xc",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Nagada Nagada | Jab We Met | Kareena Kapoor, Shahid Kapoor | Pritam | Sonu Nigam, Javed Ali",
+    "viewsAtResolve": 46847297,
+    "uploads": [
+      "mS9J-a5W1Xc",
+      "_2XqcdqTaFo"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "_2XqcdqTaFo",
+        "title": "Nagada Nagada -Video Song | Jab We Met | Sonu Nigam,Javed Ali | Pritam |Shahid Kapoor,Kareena Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5707523,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Ur8AIQmFPUc",
+        "title": "Nagada Nagada Baja 4K Video Song | Jab We Met | Shahid Kapoor, Kareena Kapoor | Javed Ali,Sonu Nigam",
+        "channel": "BollyHD 1080p Music",
+        "views": 1188212,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Badal Pe Paaon Hai",
+    "film": "Chak De! India",
+    "isFilm": true,
+    "singers": [
+      "Hema Sardesai"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "DmsOinqrPvQ",
+    "channel": "YRF",
+    "videoTitle": "Badal Pe Paon Hain Song | Chak De India | Shah Rukh Khan | Hema Sardesai | Salim-Sulaiman, Jaideep S",
+    "viewsAtResolve": 43976754,
+    "uploads": [
+      "DmsOinqrPvQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Do You Wanna Partner",
@@ -1491,7 +2654,11 @@
     "videoId": "37ciobbzY3Q",
     "channel": "T-Series",
     "videoTitle": "Do U Wanna Partner Full Song | Partner | Salman Khan | Govinda",
-    "viewsAtResolve": 19127900,
+    "viewsAtResolve": 43358741,
+    "uploads": [
+      "37ciobbzY3Q",
+      "tJHMbry4CWY"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -1511,22 +2678,6 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "dST6vYVJ47c",
-        "title": "Udd Jaavan | Do You Wanna Partner | @TamannaahSpeaks, Diana Penty | @royaljasleen  @RonitVinta",
-        "channel": "Ishtar Music",
-        "views": 2184372,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "OYiCabB_2IE",
-        "title": "Ishqa Music Video | Do You Wanna Partner | @TamannaahSpeaks, Diana Penty | Rajan Batra, Harsh",
-        "channel": "Ishtar Music",
-        "views": 1075090,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
         "videoId": "OYiCabB_2IE",
         "title": "Ishqa Music Video | Do You Wanna Partner | @TamannaahSpeaks, Diana Penty | Rajan Batra, Harsh",
         "channel": "Ishtar Music",
@@ -1541,121 +2692,369 @@
         "views": 979508,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "hgxrkwEamRA",
+        "title": "Do you wanna partner _ avirbhav cute performance   @aniirvinhyaavirbhav  @RealUditNarayan",
+        "channel": "CHINGLOY WORLD",
+        "views": 393358,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "cObZHEPRlfg",
+        "title": "Do U Wanna Partner - Video Song | Partner | Sajid, Wajid | Salman Khan, Govinda, Katrina Kaif",
+        "channel": "T-Series Bollywood Classics",
+        "views": 352184,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Taare Zameen Par",
-    "film": "Taare Zameen Par",
+    "title": "Laila Majnu",
+    "film": "Aaja Nachle",
     "isFilm": true,
     "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "Q23crxA_kjA",
+    "channel": "YRF",
+    "videoTitle": "Laila Majnu | Full Song | Aaja Nachle | Madhuri Dixit | Konkana Sen | Kunal Kapoor",
+    "viewsAtResolve": 41676077,
+    "uploads": [
+      "Q23crxA_kjA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Aankhon Mein Teri",
+    "film": "Om Shanti Om",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2007,
+    "videoId": "miEmOaBvvrQ",
+    "channel": "Eye Love Dior",
+    "videoTitle": "Ankhon Mein Teri - Om Shanti Om (with Eng translations)",
+    "viewsAtResolve": 40383821,
+    "uploads": [
+      "miEmOaBvvrQ",
+      "tqmqB-4Xt9U"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "tqmqB-4Xt9U",
+        "title": "Aankhon Mein Teri-Audio Song | Om Shanti Om | K.K. | Shahrukh Khan, Deepika Padukone |",
+        "channel": "Using Music",
+        "views": 7973397,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "Rtpx0haI5xQ",
+        "title": "Aankhon Mein Teri - 1 - Om Shanti Om",
+        "channel": "T-Series",
+        "views": 4156385,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "si3DkwjrTT4",
+        "title": "Aankhon Mein Teri (Teri Nazaron Ne Dil Ka Kiya Jo Hashar)-KK | Lyrics| Vishal Shekhar | Om Shanti Om",
+        "channel": "C-zanMusicWorld",
+        "views": 1040341,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "XIM9reXaY-Q",
+        "title": "4K Remastered -  Aankhon Mein Teri | Deepika Padukone, Shahrukh Khan | Om Shanti Om",
+        "channel": "Music Remastered ♪",
+        "views": 412589,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "HnpCi0gnXo8",
+        "title": "Day 9/100 – Aankhon Mein Teri Ajab Si ❤️ | KK | Om Shanti Om | SRK x Deepika #",
+        "channel": "🎧 Blooming Love 💖",
+        "views": 231266,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "tuzpv9fzQhU",
+        "title": "Aankhon Mein Teri Ajab SiFull Hd |K.K |Om Shanti Om |Shahrukh Khan |Deepika Padukone#songs",
+        "channel": "Nalanda Entertainment Network 9.8",
+        "views": 7351,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Not a known official channel (Eye Love Dior). Check it."
+  },
+  {
+    "title": "Saaiyaan",
+    "film": "Ta Ra Rum Pum",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "bctCJ1OS2zU",
+    "channel": "YRF",
+    "videoTitle": "Saaiyaan Full Song | Ta Ra Rum Pum | Saif Ali Khan, Rani Mukerji | Vishal Dadlani | Vishal & Shekhar",
+    "viewsAtResolve": 37866306,
+    "uploads": [
+      "bctCJ1OS2zU",
+      "nBdJzx84rxQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "nBdJzx84rxQ",
+        "title": "Saaiyaan Song | Ta Ra Rum Pum | Saif Ali Khan | Rani Mukerji | Vishal Dadlani | Vishal and Shekhar",
+        "channel": "YRF",
+        "views": 3919802,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Ay Hairathe",
+    "film": "Guru",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "038jmlSH3iM",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Ay Hairathe - Audio | Guru | Aishwarya Rai | Abhishek Bachchan | Alka Yagnik | A. R. Rahman",
+    "viewsAtResolve": 34462205,
+    "uploads": [
+      "038jmlSH3iM",
+      "rKpZTSpksRE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "rKpZTSpksRE",
+        "title": "Ay Hairathe - Audio Lyrical | A.R. Rahman | Aishwarya Rai | Abhishek Bachchan | Alka Yagnik | Guru",
+        "channel": "Sony Music India",
+        "views": 1986344,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "1vp6u1WEA5w",
+        "title": "Ay Hairathe (4K Video) | Guru | A.R. Rahman | Aishwarya Rai | Abhishek Bachchan | Alka Yagnik",
+        "channel": "Sony Music India",
+        "views": 366500,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "jqFeR2Dikaw",
+        "title": "Ay Hairathe - Hariharan & Alka Yagnik | Guru | Abhishek Bachchan| Aishwarya Rai",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 46293,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "O Meri Jaan",
+    "film": "Life in a... Metro",
+    "isFilm": true,
+    "singers": [
+      "KK"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "jZi8TI050ec",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "O Meri Jaan - Life In A Metro | Kangana Ranaut, Shilpa Shetty, Sharman | KK | Pritam",
+    "viewsAtResolve": 28745535,
+    "uploads": [
+      "jZi8TI050ec",
+      "s641QVbuOfw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "s641QVbuOfw",
+        "title": "O Meri Jaan - 4K video | Life in a Metro|Kangna Ranaut, Shilpa Shetty, Sharman|KK|Pritam",
+        "channel": "Sony Music India",
+        "views": 163219,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "6UKZyWydPi8",
+        "title": "O Meri Jaan (4K Video) | Life In A Metro | Kangana, Shilpa, Sharman | KK | Pritam 🌆🎤",
+        "channel": "Sony Music India",
+        "views": 128200,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Maula Maula{{efn",
+    "film": "Awarapan",
+    "isFilm": true,
+    "singers": [
+      "Rafaqat Ali Khan"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "7xPo_XaxSJU",
+    "channel": "Vishesh Films",
+    "videoTitle": "Maula Maula Video Song (HD) | Awarapan Movie | Emraan Hashmi | Shriya Saran | Rafaqat Ali Khan Songs",
+    "viewsAtResolve": 27445916,
+    "uploads": [
+      "7xPo_XaxSJU",
+      "T-tnZFrsQAg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "T-tnZFrsQAg",
+        "title": "Maula Maula - Official Lyrical Video | Emraan Hashmi, Shriya Saran | Rafaqat Ali Khan | Awarapan",
+        "channel": "Sony Music India",
+        "views": 725806,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "hmadBZri-IQ",
+        "title": "Maula Maula Video Song (4K) | Awarapan Movie | Emraan Hashmi | Shriya Saran | Rafaqat Ali Khan Songs",
+        "channel": "Vishesh Films",
+        "views": 683926,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kola Laka Vellari",
+    "film": "Welcome",
+    "isFilm": true,
+    "singers": [
+      "Himesh Reshammiya"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "BVZvo_AmCUw",
+    "channel": "Times Music",
+    "videoTitle": "Kola Laka Vellari | Welcome Movie | Akshay Kumar | Katrina Kaif | Anil Kapoor | Himesh Reshammiya",
+    "viewsAtResolve": 25739654,
+    "uploads": [
+      "BVZvo_AmCUw",
+      "6W6uanJyoik"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "6W6uanJyoik",
+        "title": "Kola Laka Vellari | Full Audio | Welcome | Himesh Reshammiya | Akshay Kumar | Katrina Kaif | Anil K",
+        "channel": "Times Music",
+        "views": 5468992,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "gJBaRjMXCYE",
+        "title": "Kola Laka Vellari | Welcome Movie | Akshay Kumar | Katrina Kaif | Anil Kapoor | Himesh Reshammiya",
+        "channel": "Junglee Music",
+        "views": 1058776,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "Wz3TY37x5Uw",
+        "title": "Kola Laka Vellari | Lyrical Video | Welcome | Akshay Kumar | Katrina Kaif | Himesh Reshammiya",
+        "channel": "Times Music",
+        "views": 705426,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4TfZBbInYQI",
+        "title": "Kola Laka Vellari (Full Audio) | Welcome Movie Songs | Akshay Kumar | Anil Kapoor | Times Music",
+        "channel": "Junglee Music",
+        "views": 243858,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "6NTrIg8XcnY",
+        "title": "Kola Laka Vellari (8K Video) | Welcome | Akshay Kumar | Katrina Kaif| Anil Kapoor| Himesh Reshammiya",
+        "channel": "Times Music",
+        "views": 35387,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "RYenDN61qME",
+        "title": "Kola Laka Vellari (Full Lyrical) | Welcome | Akshay Kumar | Katrina Kaif",
+        "channel": "Junglee Music",
+        "views": 15448,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kholo Kholo",
+    "film": "Taare Zameen Par",
+    "isFilm": true,
+    "singers": [
+      "Raman Mahadevan"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "VNdRK4YC4QA",
     "channel": "T-Series",
     "videoTitle": "LYRICAL: Kholo Kholo Song Taare Zameen Par | Aamir Khan, Darsheel Safary",
-    "viewsAtResolve": 16269117,
+    "viewsAtResolve": 25271658,
+    "uploads": [
+      "VNdRK4YC4QA",
+      "sAZSjZvW3TY"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "sAZSjZvW3TY",
+        "title": "Kholo Kholo (Full Video Song) [8K] | Taare Zameen Par | Aamir Khan | Darsheel Safary",
+        "channel": "T-Series",
+        "views": 559001,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Salim-Sulaiman",
-    "film": "Chak De! India",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "wvjbCSYmVNM",
-    "channel": "YRF",
-    "videoTitle": "Chak De India Title Song | Shah Rukh Khan | Sukhwinder Singh | Salim-Sulaiman | Jaideep Sahni",
-    "viewsAtResolve": 15447298,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dholna",
-    "film": "Heyy Babyy",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "BF6ndd6w4bE",
-    "channel": "T-Series",
-    "videoTitle": "LYRICAL: Dholna | Heyy Babyy | Akshay Kumar | Vidya Balan | Shankar-Ehsaan-Loy",
-    "viewsAtResolve": 13599837,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aao Milo Chalen",
-    "film": "Jab We Met",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "u7hfwX81bY4",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Aao Milo Chalen| Jab We Met| Shahid Kapoor,Kareena Kapoor| Pritam, Shaan, Ustad Sultan Khan",
-    "viewsAtResolve": 11359133,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Vishal-Shekhar",
-    "film": "Om Shanti Om",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "Nj4J7PDmoxE",
-    "channel": "T-Series",
-    "videoTitle": "Dastaan-E-Om Shanti Om (Lyrical) Om Shanti Om | Shahrukh Khan | Vishal-Shekhar | Shaan |Javed Akhtar",
-    "viewsAtResolve": 10531099,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Allah Hafiz",
-    "film": "Bhool Bhulaiyaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "np5bNTK37Ic",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Allah Hafiz | Bhool Bhulaiyaa | Akshay Kumar, Vidya Balan | Pritam | K.K.",
-    "viewsAtResolve": 9973107,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Winning Moments",
-    "film": "Chak De! India",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "rh-FabKhfdE",
-    "channel": "YRF",
-    "videoTitle": "Winning Moments | Chak De India | Shah Rukh Khan | Sukhvinder Singh | Salim-Sulaiman | Jaideep Sahni",
-    "viewsAtResolve": 9662204,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Insha Allah",
@@ -1668,8 +3067,12 @@
     "videoId": "IcjRNNbYEkM",
     "channel": "Times Music",
     "videoTitle": "Insha Allah | Welcome Movie | Akshay Kumar | Katrina Kaif | Nana Patekar | Anil Kapoor | Mallika",
-    "viewsAtResolve": 9607194,
-    "source": "search",
+    "viewsAtResolve": 24673011,
+    "uploads": [
+      "IcjRNNbYEkM",
+      "t_HllaL4Owc"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "t_HllaL4Owc",
@@ -1720,19 +3123,195 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Thode Badmaash",
+    "film": "Saawariya",
+    "isFilm": true,
+    "singers": [
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "LrU5XWgF8A4",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Thode Badmash - Lyric Video | Saawariya | Ranbir K, Sonam | Shreya Ghoshal | Sanjay Leela Bhansali",
+    "viewsAtResolve": 21503738,
+    "uploads": [
+      "LrU5XWgF8A4",
+      "lUYyFOccsTA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "lUYyFOccsTA",
+        "title": "Thode Badmash Audio Song - Saawariya|Ranbir,Sonam|Shreya Ghoshal|Sanjay Leela Bhansali",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1799322,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "b9yFXYjBtcE",
+        "title": "Thode Badmash Full Video - Saawariya|Ranbir,Sonam|Shreya Ghoshal|Sanjay Leela Bhansali",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1010075,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "RGhStbKxdM4",
+        "title": "Thode Badmash - Lyrical Song | Ranbir Kapoor | Sonam Kapoor | Saawariya | Shreya Ghoshal",
+        "channel": "Sony Music India",
+        "views": 36242,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dholna",
+    "film": "Heyy Babyy",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "BF6ndd6w4bE",
+    "channel": "T-Series",
+    "videoTitle": "LYRICAL: Dholna | Heyy Babyy | Akshay Kumar | Vidya Balan | Shankar-Ehsaan-Loy",
+    "viewsAtResolve": 20618825,
+    "uploads": [
+      "BF6ndd6w4bE",
+      "AqQpVdMjCBQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "AqQpVdMjCBQ",
+        "title": "Dholna - Video Song | Sonu Nigam, Shreya Ghoshal | Heyy Babyy | Akshay Kumar, Vidya Balan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 127874,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "XLCikDn4mDM",
+        "title": "Dholna - Video Song | Sonu Nigam, Shreya Ghoshal | Heyy Babyy | Akshay Kumar, Vidya Balan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 69169,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dhoom Taana",
+    "film": "Om Shanti Om",
+    "isFilm": true,
+    "singers": [
+      "Abhijeet Bhattacharya",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "l3OW1hgxo4c",
+    "channel": "T-Series",
+    "videoTitle": "Dhoom Taana (Lyrical Video Song) | Shah Rukh Khan, Deepika Padukone | Om Shanti Om | Vishal-Sheykhar",
+    "viewsAtResolve": 16218153,
+    "uploads": [
+      "l3OW1hgxo4c",
+      "C07oT0W_jU4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "C07oT0W_jU4",
+        "title": "Dhoom Taana - Video Song | Om Shanti Om | Shreya Ghoshal, Abhijeet | Shahrukh Khan, Deepika Padukone",
+        "channel": "T-Series Bollywood Classics",
+        "views": 3226312,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Alvida",
+    "film": "Life in a... Metro",
+    "isFilm": true,
+    "singers": [
+      "[[KK (singer)"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "dlBX5YKuanI",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Alvida Full Video - Life In A Metro | Kangana | Shilpa Shetty | Irrfan Khan | Pritam | KK",
+    "viewsAtResolve": 15734847,
+    "uploads": [
+      "dlBX5YKuanI",
+      "cgZa220VNIA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "cgZa220VNIA",
+        "title": "Pritam, KK - Alvida | Life in a Metro | Kangana, Shilpa Shetty, Irrfan Khan, Sharman J | James",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 5200964,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "h8YDX_8slxA",
+        "title": "Alvida - Life in a Metro | @pritam7415 | James | Kangna, Shilpa Shetty, Irrfan Khan | KK | 4K",
+        "channel": "Sony Music India",
+        "views": 121364,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ywk4puRqaEY",
+        "title": "Alvida - Lyrical Video | Life in a Metro | Kangana, Shilpa Shetty, Irrfan Khan, Sharman J | James",
+        "channel": "Sony Music India",
+        "views": 104330,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Mera Jahan",
     "film": "Taare Zameen Par",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Adnan Sami",
+      "Auriel Cordo",
+      "Ananya Wadkar",
+      "Amole Gupte"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "b3J1waKpCE8",
     "channel": "T-Series",
     "videoTitle": "Lyrical : Mera Jahan | Taare Zameen Par | Aamir Khan, Darsheel Safary | Shailendra Barve",
-    "viewsAtResolve": 8388113,
+    "viewsAtResolve": 15316932,
+    "uploads": [
+      "b3J1waKpCE8",
+      "wLJKU2ZJJ_U"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1745,19 +3324,114 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dard",
+    "film": "Om Shanti Om",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "9HSxYztyXTY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dard - E - Disco | Video Song | Om Shanti Om | Sukhwinder Singh | Shahrukh Khan, Deepika Padukone",
+    "viewsAtResolve": 15163656,
+    "uploads": [
+      "9HSxYztyXTY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Allah Hafiz Keh Raha",
+    "film": "Bhool Bhulaiyaa",
+    "isFilm": true,
+    "singers": [
+      "K.K."
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "np5bNTK37Ic",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Allah Hafiz | Bhool Bhulaiyaa | Akshay Kumar, Vidya Balan | Pritam | K.K.",
+    "viewsAtResolve": 14981603,
+    "uploads": [
+      "np5bNTK37Ic"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Masha-Allah",
+    "film": "Saawariya",
+    "isFilm": true,
+    "singers": [
+      "Kunal Ganjawala",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "q5Mecg0ycWk",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Masha-Allah Full Video - Saawariya|Ranbir,Sonam Kapoor|Shreya Ghoshal,Kunal Ganjawala",
+    "viewsAtResolve": 14876700,
+    "uploads": [
+      "q5Mecg0ycWk",
+      "G75LsxUld8I"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "G75LsxUld8I",
+        "title": "Masha-Allah Best Lyric Video - Saawariya|Ranbir Kapoor,Sonam Kapoor|Shreya Ghoshal",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1123736,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "mc-PGmrWyi4",
+        "title": "Masha-Allah Best Audio Song - Saawariya|Ranbir Kapoor,Sonam Kapoor|Shreya Ghoshal",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 930304,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "S8vmOHyg6xI",
+        "title": "Masha Allah - Audio Lyrical | Ranbir Kapoor | Sonam K | Shreya Ghoshal, Kunal Ganjawala | Saawariya",
+        "channel": "Sony Music India",
+        "views": 35364,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Dilruba",
     "film": "Namastey London",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Zubeen Garg",
+      "Alisha Chinai"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "SEZhjOI5Hjs",
     "channel": "Sony Music India",
     "videoTitle": "Dilruba (Video Song) | Namastey London | Akshay Kumar & Katrina Kaif",
-    "viewsAtResolve": 8246738,
+    "viewsAtResolve": 14714523,
+    "uploads": [
+      "SEZhjOI5Hjs",
+      "5ugZABHrAVM"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1802,23 +3476,163 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Dhoom Taana",
+    "title": "Tainu Leke",
+    "film": "Salaam-E-Ishq",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "g1CgoHutsPg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tainu Leke - Video Song | Salaam-E-Ishq | Sonu Nigam, Mahalakshmi Iyer | Salman Khan, Priyanka",
+    "viewsAtResolve": 14626595,
+    "uploads": [
+      "g1CgoHutsPg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Winning Moments",
+    "film": "Chak De! India",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "rh-FabKhfdE",
+    "channel": "YRF",
+    "videoTitle": "Winning Moments | Chak De India | Shah Rukh Khan | Sukhvinder Singh | Salim-Sulaiman | Jaideep Sahni",
+    "viewsAtResolve": 14508090,
+    "uploads": [
+      "rh-FabKhfdE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": false,
+    "note": "Not a song title."
+  },
+  {
+    "title": "Baatein Kuch Ankahee",
+    "film": "Life in a... Metro",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "LdFFPkiS-9w",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Baatein Kuch Ankahee - Life In A Metro | Dharmendra | Nafisa | Irrfan | Pritam | Suhail Kaul",
+    "viewsAtResolve": 13377248,
+    "uploads": [
+      "LdFFPkiS-9w"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Om Shanti Om",
+    "film": "Om Shanti Om",
+    "isFilm": true,
+    "singers": [
+      "Sukhwinder Singh",
+      "Caralisa Monteiro",
+      "Nisha",
+      "Marianne",
+      "Shaan",
+      "Udit Narayan",
+      "Shreya Ghoshal",
+      "Sunidhi Chauhan",
+      "Rahul Saxena",
+      "Abhijeet Bhattacharya"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "X7u6fEuvn3c",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Om Shanti Om | Press Conference | Deepika Padukone, Shah Rukh Khan, Shreyas Talpade & Arjun Rampal",
+    "viewsAtResolve": 13276623,
+    "uploads": [
+      "X7u6fEuvn3c",
+      "XIeB_nn-bZM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "XIeB_nn-bZM",
+        "title": "Om Shanti Om | Bloopers | Shah Rukh Khan, Deepika Padukone, Sanjay Dutt & Salman Khan",
+        "channel": "Red Chillies Entertainment",
+        "views": 3815057,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4xB3CYt4ukI",
+        "title": "Om Shanti Om | Bloopers | Shah Rukh Khan, Deepika Padukone | A film by Farah Khan",
+        "channel": "Red Chillies Entertainment",
+        "views": 112767,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "88z0Xt7q3kc",
+        "title": "Om Shanti Om | Bloopers | Shah Rukh Khan, Deepika Padukone | A film by Farah Khan",
+        "channel": "Red Chillies Entertainment",
+        "views": 96923,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "v0uVvZpnR6w",
+        "title": "Om Shanti Om | Premiere | Shah Rukh Khan, Deepika Padukone | A Film by Farah Khan",
+        "channel": "Red Chillies Entertainment",
+        "views": 77056,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "FpNaNarJPiE",
+        "title": "Om Shanti Om | Fashion Show | Deepika Padukone, Shah Rukh Khan | A Film by Farah Khan",
+        "channel": "Red Chillies Entertainment",
+        "views": 76628,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "14f7RuCCzDg",
+        "title": "Om Shanti Om | Bloopers | Shah Rukh Khan, Deepika Padukone & Shreyas Talpade | A film by Farah Khan",
+        "channel": "Red Chillies Entertainment",
+        "views": 68147,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dastaan",
     "film": "Om Shanti Om",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2007,
-    "videoId": "l3OW1hgxo4c",
-    "channel": "T-Series",
-    "videoTitle": "Dhoom Taana (Lyrical Video Song) | Shah Rukh Khan, Deepika Padukone | Om Shanti Om | Vishal-Sheykhar",
-    "viewsAtResolve": 7509767,
+    "videoId": "egd-86smC8s",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dastaan - E - Om Shanti Om - Video Song | Shaan | Vishal-Shekhar | Shahrukh Khan, Deepika Padukone",
+    "viewsAtResolve": 12643013,
+    "uploads": [
+      "egd-86smC8s"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Jannat",
@@ -1830,11 +3644,36 @@
     "videoId": "cRKyEdeLGPs",
     "channel": "Sony Music India",
     "videoTitle": "Best of Emraan Hashmi Songs | Awarapan Songs | Jannat | Raaz | Top Hits Hindi Sad Romantic Songs",
-    "viewsAtResolve": 7376322,
+    "viewsAtResolve": 11588531,
+    "uploads": [
+      "cRKyEdeLGPs"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Is Pal",
+    "film": "Aaja Nachle",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "d9p32sk1L-g",
+    "channel": "YRF",
+    "videoTitle": "Is Pal Song | Aaja Nachle | Kunal Kapoor, Konkona Sen | Sonu Nigam | Shreya Ghoshal | Salim-Sulaiman",
+    "viewsAtResolve": 10015151,
+    "uploads": [
+      "d9p32sk1L-g"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Yeh Ishq Haaye",
@@ -1847,7 +3686,11 @@
     "videoId": "BY05I8SZYUA",
     "channel": "srkchannel",
     "videoTitle": "YEH ISHQ HAAYE (JAB WE MET) - SHREYA GOSHAL (PRITAM)",
-    "viewsAtResolve": 5815106,
+    "viewsAtResolve": 9594555,
+    "uploads": [
+      "BY05I8SZYUA",
+      "mxMn1KXCMnM"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -1883,89 +3726,80 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true,
-    "note": "Not a known official channel (srkchannel). Check it."
-  },
-  {
-    "title": "RomCom",
-    "film": "Partner",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "KUTWEqCfr9I",
-    "channel": "Rajshri",
-    "videoTitle": "Partner Full HD Movie | Salman Khan, Govinda Comedy Movie | Lara Dutta, Katrina | Hindi RomCom Movie",
-    "viewsAtResolve": 5254091,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "This Diwali🪔",
-    "film": "Bhool Bhulaiyaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "Iq_SAWTCKPM",
-    "channel": "T-Series",
-    "videoTitle": "Watch Bhool Bhulaiyaa 3😱 | This Diwali🪔 | Kartik Aaryan, Vidya Balan, Madhuri Dixiti, Triptii Dimri",
-    "viewsAtResolve": 5008052,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Shreya Ghoshal",
-    "film": "Bhool Bhulaiyaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "MRfdvm3nUww",
-    "channel": "T-Series",
-    "videoTitle": "Vidya Balan's Iconic Dance on Ami Je Tomar 3.0😍 | Bhool Bhulaiyaa 3 | Shreya Ghoshal",
-    "viewsAtResolve": 4273485,
-    "source": "index",
-    "alternatives": [],
     "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
+    "note": "Same song as Yeh Ishq Hai."
   },
   {
-    "title": "Mayya Mayya",
-    "film": "Guru",
+    "title": "Mast Kalandar",
+    "film": "Heyy Babyy",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Rehan Khan",
+      "Master Saleem",
+      "Shankar Mahadevan"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "ZAGBPpE3gu4",
-    "channel": "Sony Music India",
-    "videoTitle": "Mayya Mayya | Guru | A. R. Rahman | Chinmayi | Mallika Sherawat | Abhishek Bachchan | Lyric Video",
-    "viewsAtResolve": 4215873,
+    "videoId": "dbz6gTHZY9U",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mast Kalandar -Video Song | Heyy Babyy | Shah Rukh Khan, Akshay Kumar, Vidya Balan, Riteish Deshmukh",
+    "viewsAtResolve": 8009715,
+    "uploads": [
+      "dbz6gTHZY9U",
+      "xtkeK-KI1wg"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "wb9FAP6gMiw",
-        "title": "Mayya Mayya | Guru | @ARRahman | Chinmayi | Mallika Sherawat | Abhishek Bachchan | 4K",
-        "channel": "Sony Music India",
-        "views": 526551,
+        "videoId": "xtkeK-KI1wg",
+        "title": "LYRICAL: Mast Kalandar | Heyy Babyy | Akshay Kumar, Vidya Balan, Fardeen Khan, Riteish Deshmukh",
+        "channel": "T-Series",
+        "views": 2196012,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "iRtsx71w5QE",
-        "title": "Mayya Mayya - 8K/4K Music Video | Abhishek Bachchan, Malika Sherawat | A.R. Rahman | Guru",
-        "channel": "Sony Music India",
-        "views": 407651,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chhabeela",
+    "film": "Saawariya",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "W6eShPudSGU",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Chhabeela Full Video - Saawariya|Ranbir Kapoor,Rani Mukerji|Alka Yagnik|Monty Sharma",
+    "viewsAtResolve": 7627925,
+    "uploads": [
+      "W6eShPudSGU",
+      "zsTUy1hj9tM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "zsTUy1hj9tM",
+        "title": "Chhabeela Lyric Video - Saawariya|Ranbir Kapoor,Rani Mukerji|Alka Yagnik|Monty Sharma",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 807269,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "bQ-yjW5qJKw",
+        "title": "Chhabeela Best Audio Song - Saawariya|Ranbir Kapoor,Rani Mukerji|Alka Yagnik|Monty Sharma",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 343124,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Ta Ra Ra Ra Rum TaRaRumPum",
@@ -1977,332 +3811,277 @@
     "videoId": "2vKO2jIUDYs",
     "channel": "YRF",
     "videoTitle": "Ta Ra Ra Ra Rum TaRaRumPum Song | Ta Ra Rum Pum | Saif Ali Khan | Rani Mukerji | Shreya Ghoshal",
-    "viewsAtResolve": 4010454,
+    "viewsAtResolve": 6022205,
+    "uploads": [
+      "2vKO2jIUDYs"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "8K",
-    "film": "Taare Zameen Par",
+    "title": "Welcome",
+    "film": "Welcome",
+    "isFilm": true,
+    "singers": [
+      "Shaan",
+      "Sowmya Raoh",
+      "[[Sajid–Wajid"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "6eyAFKMrAuU",
+    "channel": "Times Music",
+    "videoTitle": "Welcome | Title Track | Lyrical Video | Nana Patekar | Anil Kapoor | Akshay Kumar | Katrina Kaif",
+    "viewsAtResolve": 5970129,
+    "uploads": [
+      "6eyAFKMrAuU",
+      "L2TfmGS0n60"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "L2TfmGS0n60",
+        "title": "Welcome | Title Track | Nana Patekar | Anil Kapoor | Akshay Kumar | Katrina Kaif",
+        "channel": "Junglee Music",
+        "views": 204844,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "QeDsgh5Hjg4",
+        "title": "Welcome (Title Track) | Lyrical Video | Akshay Kumar | Anil Kapoor | Nana Patekar | Katrina Kaif",
+        "channel": "Times Music",
+        "views": 49687,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "dKbTZ217gaQ",
+        "title": "Welcome | Title Track | Full Audio | Shaan | Soumya Rao | Wajid | Akshay Kumar | Katrina Kaif | Anil",
+        "channel": "Times Music",
+        "views": 35528,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "31H_E7ZOqD0",
+        "title": "Welcome (Title Track) | Lyrical Video | Nana Patekar | Anil Kapoor | Akshay Kumar | Katrina Kaif",
+        "channel": "Times Music",
+        "views": 32295,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Netflix India",
+    "film": "Om Shanti Om",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2007,
-    "videoId": "3Vn0SOzTmEI",
-    "channel": "T-Series",
-    "videoTitle": "Taare Zameen Par (Full Video Song) [8K] | Aamir Khan | Darsheel Safary | Shankar Mahadevan",
-    "viewsAtResolve": 4006696,
+    "videoId": "fYBBK6w5u04",
+    "channel": "Netflix India",
+    "videoTitle": "Deepika Padukone & Shah Rukh Khan's Romantic Reunion | Om Shanti Om | Netflix India",
+    "viewsAtResolve": 5060849,
+    "uploads": [
+      "fYBBK6w5u04"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Mahalaxmi",
-    "film": "Ta Ra Rum Pum",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "2jVqaShdWrc",
-    "channel": "YRF",
-    "videoTitle": "Ta Ra Rum Pum Title Song | Saif Ali Khan | Rani Mukerji | Shaan, Mahalaxmi, Sneha, Shravan Suresh",
-    "viewsAtResolve": 3975884,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "In Dino",
-    "film": "Life in a... Metro",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "wuWGPFBgM_g",
-    "channel": "Sony Music India",
-    "videoTitle": "In Dino - 8K/4K Music Video | Shilpa Shetty, Kangana, Dharmendra | Life in a Metro | Soham, Pritam",
-    "viewsAtResolve": 3837278,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "JAANE BHI DE",
+    "title": "Jaane Bhi De",
     "film": "Heyy Babyy",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shankar Mahadevan",
+      "Loy Mendonsa"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "dpyrwKsNIMU",
     "channel": "T-Series",
     "videoTitle": "Lyrical: JAANE BHI DE |  Heyy Babyy | Akshay Kumar & Vidya Balan |  SHANKAR MAHADEVAN, LOY",
-    "viewsAtResolve": 2880991,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kartik Aaryan",
-    "film": "Bhool Bhulaiyaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "WimOfW-rZ_4",
-    "channel": "T-Series",
-    "videoTitle": "Bhool Bhulaiyaa 3 Begins | Kartik Aaryan, Vidya Balan, Tripti Dimri | Anees Bazmee | Bhushan Kumar",
-    "viewsAtResolve": 2591135,
+    "viewsAtResolve": 4428476,
+    "uploads": [
+      "dpyrwKsNIMU",
+      "FTR-zSIIQSs"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "GqZrdIJ_N1k",
-        "title": "\"Raktghat Ka Chupa Hua Sach💀\" Bhool Bhulaiyaa 3 | Kartik Aaryan, Vidya Balan, Madhuri Dixit, Triptii",
-        "channel": "T-Series",
-        "views": 2033777,
+        "videoId": "FTR-zSIIQSs",
+        "title": "Jaane Bhi De - Video Song | Shankar Mahadevan, Loy | Heyy Babyy | Akshay Kumar, Vidya Balan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 68598,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "oigYKbXTLBQ",
-        "title": "Kartik Aaryan's Dashing Entry🔥\" Bhool Bhulaiyaa 3 | Kartik Aaryan,Vidya Balan,Madhuri Dixit,Triptii",
-        "channel": "T-Series",
-        "views": 1862399,
+        "videoId": "jnNQLOfEnu4",
+        "title": "Jaane Bhi De - Video Song | Shankar Mahadevan, Loy | Heyy Babyy | Akshay Kumar, Vidya Balan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 41484,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "Mb8RjlHxg2U",
-        "title": "\"Rooh Baba Pahuche Raktghat🩸\" Bhool Bhulaiyaa 3 | Kartik Aaryan, Vidya Balan, Madhuri Dixit, Triptii",
-        "channel": "T-Series",
-        "views": 1145686,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "p54wZdXa9A8",
-        "title": "\"Tum Toh Ghatiya Aadmi Ho😂\" Bhool Bhulaiyaa 3 | Kartik Aaryan, Vidya Balan, Madhuri Dixit, Triptii",
-        "channel": "T-Series",
-        "views": 932083,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "Ei0ksTG2Lm0",
-        "title": "Bhool Bhulaiyaa 3 Reviews😍 | Kartik Aaryan, VIdya Balan, Madhuri Dixit, Tripitii Dimri",
-        "channel": "T-Series",
-        "views": 40274,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "kB8nuhexPoM",
-        "title": "What Audience Has To Say For Bhool Bhulaiyaa 3😍 | Kartik Aaryan, Vidya Balan, Madhuri Dixit",
-        "channel": "T-Series",
-        "views": 33464,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Mahiya",
-    "film": "Awarapan",
+    "title": "Show Me Your Jalwa",
+    "film": "Aaja Nachle",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kailash Kher",
+      "[[Richa Sharma (singer)"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "FJzE1p3mvw8",
-    "channel": "Sony Music India",
-    "videoTitle": "Mahiya - 8K/4K Music Video | Awarapan | Emraan Hashmi, Mrinalini Sharma | Pritam | Sayeed Quadri",
-    "viewsAtResolve": 2509167,
+    "videoId": "2DHYL87Bns4",
+    "channel": "YRF",
+    "videoTitle": "Show Me Your Jalwa | Full Song | Aaja Nachle | Madhuri Dixit | Richa | Kailash | Salim | Jaideep",
+    "viewsAtResolve": 4151759,
+    "uploads": [
+      "2DHYL87Bns4",
+      "sS0hlTyEfto"
+    ],
     "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Pritam",
-    "film": "Bhool Bhulaiyaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "VcMyjaVW1rQ",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Bhool Bhulaiyaa Title Track | Akshay Kumar, Vidya Balan | Pritam | Neeraj Shridhar",
-    "viewsAtResolve": 2284381,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hare Ram Hare Ram",
-    "film": "Bhool Bhulaiyaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2007,
-    "videoId": "q8I0_s_tFW0",
-    "channel": "Krishnansh",
-    "videoTitle": "Bhool Bhulaiya 3 Hare Krishna Hare Ram 🦚 Dance #kartikaaryan",
-    "viewsAtResolve": 2277715,
-    "source": "search",
     "alternatives": [
       {
-        "videoId": "VYBq42ylGCg",
-        "title": "Bhool Bhulaiyaa 3 | Title Track | Hare Ram Hare Ram | Kartik Aryan | Diljit | Pritam | Sommya Jain",
-        "channel": "Sommya Jain",
-        "views": 1865706,
+        "videoId": "sS0hlTyEfto",
+        "title": "Show Me Your Jalwa Song | Aaja Nachle | Madhuri Dixit | Richa Sharma | Kailash Kher | Salim Merchant",
+        "channel": "YRF",
+        "views": 1110444,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "XolCIkNMoOk",
-        "title": "Bhool Bhulaiyaa 3 - Hare Ram Hare Ram Hare Krishna Hare Ram | Kartik A | Pitbull, Diljit D, Pritam",
-        "channel": "VAB Show",
-        "views": 677845,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "lzc_LYBiyK0",
-        "title": "hare Ram hare Ram hare Krishna  hare Ram HD VIDEO Kartik Aryan bhool bhulaiya 2",
-        "channel": "1S SAMEER",
-        "views": 463913,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "SP3_a9lLSJY",
-        "title": "Bhool Bhulaiya 2 - 3 Title Track Mix ( Hare Ram Hare Ram Hare Krishna Hare Ram) Kartik Aaryan ||",
-        "channel": "Lyrical Landscapes",
-        "views": 1520,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Krishnansh). Check it."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Mast Kalandar",
-    "film": "Heyy Babyy",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "xtkeK-KI1wg",
-    "channel": "T-Series",
-    "videoTitle": "LYRICAL: Mast Kalandar | Heyy Babyy | Akshay Kumar, Vidya Balan, Fardeen Khan, Riteish Deshmukh",
-    "viewsAtResolve": 2192525,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Majulika Ka Shastr Gyaan⚔️",
-    "film": "Bhool Bhulaiyaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "2AX5x_5bvVA",
-    "channel": "T-Series",
-    "videoTitle": "\"Majulika Ka Shastr Gyaan⚔️\" | Bhool Bhulaiyaa 3 | Kartik Aaryan, Vidya Balan, Madhuri Dixit,Triptii",
-    "viewsAtResolve": 1977857,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ay Hairathe",
+    "title": "Guru",
     "film": "Guru",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2007,
-    "videoId": "rKpZTSpksRE",
-    "channel": "Sony Music India",
-    "videoTitle": "Ay Hairathe - Audio Lyrical | A.R. Rahman | Aishwarya Rai | Abhishek Bachchan | Alka Yagnik | Guru",
-    "viewsAtResolve": 1962164,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "1vp6u1WEA5w",
-        "title": "Ay Hairathe (4K Video) | Guru | A.R. Rahman | Aishwarya Rai | Abhishek Bachchan | Alka Yagnik",
-        "channel": "Sony Music India",
-        "views": 366500,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "videoId": "ei9Z4jPBQK0",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Abhishek Bachchan's Best Dialogues from Guru | Aishwarya Rai",
+    "viewsAtResolve": 3820308,
+    "uploads": [
+      "ei9Z4jPBQK0"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "BHEJA KUM",
-    "film": "Taare Zameen Par",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "18O6rRt8WiQ",
-    "channel": "T-Series",
-    "videoTitle": "BHEJA KUM (Full Video Song) [8K] | Taare Zameen Par | Aamir Khan | Darsheel | Shankar-Ehsaan-Loy",
-    "viewsAtResolve": 1583854,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "k5AHW7o9clw",
-        "title": "LYRICAL: Bheja Kum | Taare Zameen Par | Aamir Khan, Darsheel Safary,",
-        "channel": "T-Series",
-        "views": 390590,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ek Hockey Doongi Rakh Ke",
-    "film": "Chak De! India",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "nAnHpG9TUOw",
-    "channel": "YRF",
-    "videoTitle": "Ek Hockey Doongi Rakh Ke | Full Song | Chak De India | Shah Rukh Khan | KK, Salim-Sulaiman, Jaideep",
-    "viewsAtResolve": 1526889,
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Aanan Faanan",
+    "title": "Salaam-E-Ishq",
+    "film": "Salaam-E-Ishq",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal",
+      "Kunal Ganjawala",
+      "Sadhana Sargam",
+      "Shankar Mahadevan"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "Oi8YUtO8Ogg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Salaam-E-Ishq Title Track - Video Song | Sonu Nigam, Shreya Ghoshal | Salman Khan, Priyanka Chopra",
+    "viewsAtResolve": 3591143,
+    "uploads": [
+      "Oi8YUtO8Ogg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jaage Hain",
+    "film": "Guru",
+    "isFilm": true,
+    "singers": [
+      "[[K. S. Chithra"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "r8vZ3I4b9XU",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "A.R. Rahman - Jaage Hain Best Audio Song|Guru|Aishwarya Rai|Abhishek Bachchan|Chithra",
+    "viewsAtResolve": 3227166,
+    "uploads": [
+      "r8vZ3I4b9XU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jame Raho",
+    "film": "Taare Zameen Par",
+    "isFilm": true,
+    "singers": [
+      "Vishal Dadlani"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "naqaOXOkcbI",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Jame Raho Song | Taare Zameen Par | Vishal Dadlani | Aamir Khan, Darsheel Safary",
+    "viewsAtResolve": 3192617,
+    "uploads": [
+      "naqaOXOkcbI",
+      "CguJihro6rk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CguJihro6rk",
+        "title": "Jame Raho (Full Video Song) [8K] | Aamir Khan | Taare Zameen Par | Darsheel | Shankar-Ehsaan-Loy",
+        "channel": "T-Series",
+        "views": 990408,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Annan Faanan",
     "film": "Namastey London",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Jayesh Gandhi",
+      "Akriti Kakkar"
+    ],
     "composer": null,
     "year": 2007,
     "videoId": "oLGy6X3_ZpI",
     "channel": "Sony Music India",
     "videoTitle": "Aanan Faanan (Video Song) | Namastey London | Katrina Kaif & Akshay Kumar",
-    "viewsAtResolve": 1439861,
+    "viewsAtResolve": 3095603,
+    "uploads": [
+      "oLGy6X3_ZpI",
+      "wrG_yBW96xU"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2347,201 +4126,637 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Jame Raho",
+    "title": "Dance With Me",
+    "film": "Aaja Nachle",
+    "isFilm": true,
+    "singers": [
+      "Sonia Saigal"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "9qausvvbvXo",
+    "channel": "YRF",
+    "videoTitle": "Dance With Me Song | Aaja Nachle | Madhuri Dixit | Sonia Saigal | Salim-Sulaiman | Asif Ali Beg",
+    "viewsAtResolve": 3070904,
+    "uploads": [
+      "9qausvvbvXo",
+      "Cg2waiF4-BY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Cg2waiF4-BY",
+        "title": "Dance With Me | Full Song | Aaja Nachle | Madhuri Dixit | Sonia Saigal, Salim-Sulaiman, Asif Ali Beg",
+        "channel": "YRF",
+        "views": 958629,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "AW2AaiMPHHw",
+        "title": "Dance With Me Song | Aaja Nachle | Madhuri Dixit | Sonia Saigal",
+        "channel": "YRF",
+        "views": 381394,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bheja Kum",
     "film": "Taare Zameen Par",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shankar Mahadevan",
+      "Bugs Bhargava",
+      "Shankar Sachdev",
+      "Roaj Gopal Iyer",
+      "Ravi Khanwiker",
+      "Loy Mendonsa",
+      "Amole Gupte",
+      "Kiran Rao",
+      "Aamir Khan",
+      "Ram Madhavni",
+      "Haji Springer"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "naqaOXOkcbI",
+    "videoId": "18O6rRt8WiQ",
     "channel": "T-Series",
-    "videoTitle": "Lyrical: Jame Raho Song | Taare Zameen Par | Vishal Dadlani | Aamir Khan, Darsheel Safary",
-    "viewsAtResolve": 1137243,
+    "videoTitle": "BHEJA KUM (Full Video Song) [8K] | Taare Zameen Par | Aamir Khan | Darsheel | Shankar-Ehsaan-Loy",
+    "viewsAtResolve": 2973807,
+    "uploads": [
+      "18O6rRt8WiQ",
+      "k5AHW7o9clw"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "CguJihro6rk",
-        "title": "Jame Raho (Full Video Song) [8K] | Aamir Khan | Taare Zameen Par | Darsheel | Shankar-Ehsaan-Loy",
+        "videoId": "k5AHW7o9clw",
+        "title": "LYRICAL: Bheja Kum | Taare Zameen Par | Aamir Khan, Darsheel Safary,",
         "channel": "T-Series",
-        "views": 990408,
+        "views": 390590,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Promo",
-    "film": "Ta Ra Rum Pum",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "-n4y4EpihAM",
-    "channel": "YRF",
-    "videoTitle": "Song Promo | Nachle Ve | Ta Ra Rum Pum | Saif Ali Khan | Rani Mukerji",
-    "viewsAtResolve": 962914,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "e94a07HCRJo",
-        "title": "Song Promo | Ta Ra Ra Ra Rum TaRaRumPum | Ta Ra Rum Pum | Saif Ali Khan | Rani Mukerji",
-        "channel": "YRF",
-        "views": 953947,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ZiStGmx5E2A",
-        "title": "Song Promo | Saaiyaan | Ta Ra Rum Pum | Saif Ali Khan | Rani Mukerji",
-        "channel": "YRF",
-        "views": 446265,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "5aBUsIkbFZE",
-        "title": "Song Promo | Ab To Forever | Ta Ra Rum Pum | Saif Ali Khan | Rani Mukerji",
-        "channel": "YRF",
-        "views": 249185,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ckFWeFZqrug",
-        "title": "Song Promo | Hey Shona | Ta Ra Rum Pum | Saif Ali Khan | Rani Mukerji",
-        "channel": "YRF",
-        "views": 107364,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Chak De India",
-    "film": "Heyy Babyy",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "yzfemEozlZs",
-    "channel": "T-Series",
-    "videoTitle": "Lyrical: Heyy Babyy (Title Song) | Akshay Kumar, Fardeen Khan, Riteish Deshmukh",
-    "viewsAtResolve": 761820,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Renamed from 'Title'."
-  },
-  {
-    "title": "Maula Maula",
-    "film": "Awarapan",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "T-tnZFrsQAg",
-    "channel": "Sony Music India",
-    "videoTitle": "Maula Maula - Official Lyrical Video | Emraan Hashmi, Shriya Saran | Rafaqat Ali Khan | Awarapan",
-    "viewsAtResolve": 720218,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Title Track 💖",
+    "title": "Title Track Ranbir",
     "film": "Saawariya",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2007,
-    "videoId": "36yimX3bk2w",
-    "channel": "Sony Music India",
-    "videoTitle": "Saawariya (4K Video) | Title Track 💖| Ranbir Kapoor | Sonam Kapoor | Rani Mukerji | Shail Hada",
-    "viewsAtResolve": 621774,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kholo Kholo",
-    "film": "Taare Zameen Par",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "sAZSjZvW3TY",
-    "channel": "T-Series",
-    "videoTitle": "Kholo Kholo (Full Video Song) [8K] | Taare Zameen Par | Aamir Khan | Darsheel Safary",
-    "viewsAtResolve": 557280,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "O Meri Jaan",
-    "film": "Life in a... Metro",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "s641QVbuOfw",
-    "channel": "Sony Music India",
-    "videoTitle": "O Meri Jaan - 4K video | Life in a Metro|Kangna Ranaut, Shilpa Shetty, Sharman|KK|Pritam",
-    "viewsAtResolve": 161716,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Alvida",
-    "film": "Life in a... Metro",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2007,
-    "videoId": "h8YDX_8slxA",
-    "channel": "Sony Music India",
-    "videoTitle": "Alvida - Life in a Metro | @pritam7415 | James | Kangna, Shilpa Shetty, Irrfan Khan | KK | 4K",
-    "viewsAtResolve": 121204,
+    "videoId": "r5jimPyHPII",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Saawariya Full Video - Title Track Ranbir,Sonam Kapoor|Shail Hada|Sanjay Leela Bhansali",
+    "viewsAtResolve": 2741015,
+    "uploads": [
+      "r5jimPyHPII",
+      "36yimX3bk2w"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "ywk4puRqaEY",
-        "title": "Alvida - Lyrical Video | Life in a Metro | Kangana, Shilpa Shetty, Irrfan Khan, Sharman J | James",
+        "videoId": "36yimX3bk2w",
+        "title": "Saawariya (4K Video) | Title Track 💖| Ranbir Kapoor | Sonam Kapoor | Rani Mukerji | Shail Hada",
         "channel": "Sony Music India",
-        "views": 104330,
+        "views": 623556,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Dil Kya Kare",
+    "film": "Salaam-E-Ishq",
+    "isFilm": true,
+    "singers": [
+      "Adnan Sami"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "7252XPCZfjI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dil Kya Kare - Video Song | Adnan Sami | Salaam-E-Ishq | Salman Khan, Priyanka Chopra, Anil Kapoor",
+    "viewsAtResolve": 2691774,
+    "uploads": [
+      "7252XPCZfjI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mehfuz Rakhta",
+    "film": "Apne",
+    "isFilm": true,
+    "singers": [
+      "Himesh Reshammiya"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "APimDTDRjno",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mehfuz Rakhta Lyrical Video Song | Apne | Bobby Deol, Katrina Kaif | Himesh Reshammiya",
+    "viewsAtResolve": 2468502,
+    "uploads": [
+      "APimDTDRjno"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ek Hockey Doongi Rakh Ke",
+    "film": "Chak De! India",
+    "isFilm": true,
+    "singers": [
+      "[[Krishnakumar Kunnath"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "nAnHpG9TUOw",
+    "channel": "YRF",
+    "videoTitle": "Ek Hockey Doongi Rakh Ke | Full Song | Chak De India | Shah Rukh Khan | KK, Salim-Sulaiman, Jaideep",
+    "viewsAtResolve": 2291813,
+    "uploads": [
+      "nAnHpG9TUOw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Maujha hi maujha",
+    "film": "Jab We Met",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "Z_O8rwG9_IU",
+    "channel": "Jiggar Thakkar",
+    "videoTitle": "Maujha hi maujha | Jab we met | Jiggar Thakkar ft. Aastha Shah | Shahid kapoor, Kareena Kapoor Khan",
+    "viewsAtResolve": 2035770,
+    "uploads": [
+      "Z_O8rwG9_IU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": false,
+    "note": "Same song as Mauja Hi Mauja."
+  },
+  {
+    "title": "Soniye Mil Ja",
+    "film": "Aaja Nachle",
+    "isFilm": true,
+    "singers": [
+      "Sukhwinder Singh",
+      "Sunidhi Chauhan",
+      "Madhuri Dixit"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "UhS0EFWn1Bs",
+    "channel": "YRF",
+    "videoTitle": "Soniye Mil Ja Song | Aaja Nachle | Madhuri Dixit | Sukhwinder Singh, Sunidhi Chauhan, Salim-Sulaiman",
+    "viewsAtResolve": 1888050,
+    "uploads": [
+      "UhS0EFWn1Bs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Lets Rock Soniye",
+    "film": "Bhool Bhulaiyaa",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2007,
+    "videoId": "GeiBOC1Wc5U",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Lets Rock Soniye | Bhool Bhulaiyaa | Akshay Kumar,Vidya Balan | Pritam | Tulsi Kumar, Shaan",
+    "viewsAtResolve": 1845302,
+    "uploads": [
+      "GeiBOC1Wc5U",
+      "Dq4ksJE2Mmw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Dq4ksJE2Mmw",
+        "title": "Bhool Bhulaiyaa: Lets Rock Soniye 8K Full Video |Akshay Kumar,Vidya B,Paresh R,Pritam,Tulsi K, Shaan",
+        "channel": "T-Series",
+        "views": 40014,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Chak De! India",
-    "film": "Chak De! India",
+    "title": "Pari",
+    "film": "Saawariya",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kunal Ganjawala"
+    ],
     "composer": null,
     "year": 2007,
-    "videoId": "qNzRegSmiFk",
+    "videoId": "3mD-Of4BJPk",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Pari Full Video - Saawariya|Ranbir Kapoor, Rani Mukerji|Kunal Ganjawala|Sameer Anjaan",
+    "viewsAtResolve": 1652330,
+    "uploads": [
+      "3mD-Of4BJPk",
+      "SYZYqVavKM0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "SYZYqVavKM0",
+        "title": "Pari Best Lyric Video - Saawariya|Ranbir Kapoor|Rani Mukerji|Kunal Ganjawala|Monty Sharma",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 44958,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "MMVg_c67UE8",
+        "title": "Pari Best Audio Song - Saawariya|Ranbir Kapoor,Rani Mukerji|Kunal Ganjawala|Monty Sharma",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 30130,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jaan-E-Jaan",
+    "film": "Saawariya",
+    "isFilm": true,
+    "singers": [
+      "Kunal Ganjawala",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "m-Use4TrNwY",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Jaan-E-Jaan Full Video - Saawariya|Ranbir, Sonam Kapoor|Shreya Ghoshal,Kunal Ganjawala",
+    "viewsAtResolve": 1597620,
+    "uploads": [
+      "m-Use4TrNwY",
+      "jcjdO0FCxxI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "jcjdO0FCxxI",
+        "title": "Jaan-e-Jaan Best Lyric Video - Saawariya|Ranbir Kapoor| Sonam Kapoor|Shreya Ghoshal",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 437187,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "XGbUixyINjs",
+        "title": "Jaan-E-Jaan - Lyrical Audio | Ranbir, Sonam  | Shreya Ghoshal, Kunal G | Saawariya | Hindi Love Song",
+        "channel": "Sony Music India",
+        "views": 42524,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Koi Patthar Se Na Maare",
+    "film": "Aaja Nachle",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "RhWefHi4YMk",
     "channel": "YRF",
-    "videoTitle": "Chak De India | Shah Rukh Khan",
-    "viewsAtResolve": 110467,
+    "videoTitle": "Koi Patthar Se Na Maare Song | Aaja Nachle | Madhuri Dixit | Konkana Sen | Kunal Kapoor",
+    "viewsAtResolve": 1524483,
+    "uploads": [
+      "RhWefHi4YMk"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Heyy Babyy",
+    "film": "Heyy Babyy",
+    "isFilm": true,
+    "singers": [
+      "Neeraj Shridhar",
+      "Pervez Quadri",
+      "Raman Mahadevan"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "yzfemEozlZs",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Heyy Babyy (Title Song) | Akshay Kumar, Fardeen Khan, Riteish Deshmukh",
+    "viewsAtResolve": 1383560,
+    "uploads": [
+      "yzfemEozlZs",
+      "jICUjENfXUI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "jICUjENfXUI",
+        "title": "Heyy Babyy Title Track - Video Song | Shankar-Ehsaan-Loy | Riteish Deshmukh,Akshay Kumar,Vidya Balan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 159720,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bulls Eye",
+    "film": "Apne",
+    "isFilm": true,
+    "singers": [
+      "Shaan",
+      "Earl D'Souza"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "1DBEyfMjLR4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Bulls Eye Lyrical Video Song | Apne | Sunny Deol, Bobby Deol, Katrina Kaif | Himesh Reshammiya",
+    "viewsAtResolve": 835659,
+    "uploads": [
+      "1DBEyfMjLR4",
+      "p6C_U0HW1Zo"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "p6C_U0HW1Zo",
+        "title": "Bulls Eye - Video Song | Himesh Reshammiya | Apne | Shaan | Dharmendra, Sunny Deol, Bobby Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 32022,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hare Ram Hare Ram",
+    "film": "Bhool Bhulaiyaa",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2007,
+    "videoId": "lzc_LYBiyK0",
+    "channel": "1S SAMEER",
+    "videoTitle": "hare Ram hare Ram hare Krishna  hare Ram HD VIDEO Kartik Aryan bhool bhulaiya 2",
+    "viewsAtResolve": 698150,
+    "uploads": [
+      "lzc_LYBiyK0",
+      "SP3_a9lLSJY"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "SP3_a9lLSJY",
+        "title": "Bhool Bhulaiya 2 - 3 Title Track Mix ( Hare Ram Hare Ram Hare Krishna Hare Ram) Kartik Aaryan ||",
+        "channel": "Lyrical Landscapes",
+        "views": 1520,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Not a known official channel (1S SAMEER). Check it."
+  },
+  {
+    "title": "Daras Bina Nahin Chain",
+    "film": "Saawariya",
+    "isFilm": true,
+    "singers": [
+      "[[Richa Sharma (singer)"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "yuNc1o_Hggs",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Daras Bina Nahin Chain Best Song - Saawariya|Ranbir Kapoor,Sonam Kapoor|Richa Sharma",
+    "viewsAtResolve": 318443,
+    "uploads": [
+      "yuNc1o_Hggs",
+      "3VVNv8TviP4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "3VVNv8TviP4",
+        "title": "Daras Bina Nahin Chain | Audio Lyrical | Ranbir Kapoor, Sonam Kapoor | Richa Sharma | Saawariya",
+        "channel": "Sony Music India",
+        "views": 32877,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sawar Gayi",
+    "film": "Saawariya",
+    "isFilm": true,
+    "singers": [
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "TabkyAIJYAU",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Sawar Gayi Best Audio Song - Saawariya|Ranbir Kapoor,Sonam Kapoor|Shreya Ghoshal",
+    "viewsAtResolve": 289557,
+    "uploads": [
+      "TabkyAIJYAU",
+      "nOdT4snQLPQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "nOdT4snQLPQ",
+        "title": "Sawar Gayi - Audio Lyrical | Ranbir, Sonam | Shreya Ghoshal | Monty Sharma | Saawariya",
+        "channel": "Sony Music India",
+        "views": 22784,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Saiyaan Re",
+    "film": "Salaam-E-Ishq",
+    "isFilm": true,
+    "singers": [
+      "Shankar Mahadevan",
+      "Shilpa Rao",
+      "Loy Mendonsa"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "EHZckpgMVyo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Saiyaan Re -Video Song | Shilpa Rao,Shankar Mahadevan |Salaam-E-Ishq |Akshaye Khanna,Priyanka Chopra",
+    "viewsAtResolve": 211742,
+    "uploads": [
+      "EHZckpgMVyo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ek Lo Ek Muft",
+    "film": "Guru",
+    "isFilm": true,
+    "singers": [
+      "Bappi Lahari",
+      "K. S. Chithra"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "x-Bz5vlngX0",
+    "channel": "Sony Music India",
+    "videoTitle": "A.R. Rahman | Ek Lo Ek Muft - Video Lyrical | Aishwarya, Abhishek Bachchan | Bappi Lahiri | Guru",
+    "viewsAtResolve": 94551,
+    "uploads": [
+      "x-Bz5vlngX0",
+      "RTZd5gMp4WE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "RTZd5gMp4WE",
+        "title": "A.R. Rahman - Ek Lo Ek Muft Best Audio Song|Guru|Aishwarya Rai|Abhishek Bachchan|Chithra",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 24132,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ZUwoWSY3J2g",
+        "title": "A.R. Rahman - Ek Lo Ek Muft Best Lyric Video|Guru |Aishwarya Rai|Abhishek Bachchan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 22826,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ya Rabba",
+    "film": "Salaam-E-Ishq",
+    "isFilm": true,
+    "singers": [
+      "Kailash Kher"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "LZLKRy3NzHQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ya Rabba - Video Song | Kailash Kher | Salaam-E-Ishq | Salman Khan, Priyanka Chopra, Anil Kapoor",
+    "viewsAtResolve": 88968,
+    "uploads": [
+      "LZLKRy3NzHQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Rishtey",
+    "film": "Life in a... Metro",
+    "isFilm": true,
+    "singers": [
+      "[[James (musician)"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "VHG5xq3SjZk",
+    "channel": "Sony Music India",
+    "videoTitle": "Rishtey - 4K Music Video | Life in a Metro | James | Band Metro | Shilpa Shetty, Kay Kay Menon",
+    "viewsAtResolve": 46002,
+    "uploads": [
+      "VHG5xq3SjZk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Baazi Laga",
+    "film": "Guru",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Madhushree",
+      "Shweta Mohan",
+      "Bhargavi Pillai"
+    ],
+    "composer": null,
+    "year": 2007,
+    "videoId": "8GfTSh5UaYk",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Baazi Laga - Official Music Video | Guru | Abhishek Bachchan| Aishwarya Rai",
+    "viewsAtResolve": 38255,
+    "uploads": [
+      "8GfTSh5UaYk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   }
 ]

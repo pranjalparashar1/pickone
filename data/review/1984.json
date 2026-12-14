@@ -1,75 +1,5 @@
 [
   {
-    "title": "Mujhe Naulakha Manga De",
-    "film": "Sharaabi",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "filmAliases": [
-      "Sharabi"
-    ],
-    "year": 1984,
-    "videoId": "Ex2Bxf8FwJk",
-    "channel": "MusicBird Studio",
-    "videoTitle": "Mujhe Naulakha Manga De Re O Saiya Deewane - HD | Amitabh Bachan, Jaya Prada | Sharaabi",
-    "viewsAtResolve": 29986430,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "R8Ur7CvXnOE",
-        "title": "Mujhe naulakha manga de re | Dance Video | Sharaabi | saumya sharma",
-        "channel": "Saumya Sharma",
-        "views": 13954517,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "-TGQgUlQ-Ac",
-        "title": "Mujhe Naulakha Manga De Re O Saiya Deewane | Sharaabi (1984) | Amitabh Bachan, Jaya Prada",
-        "channel": "Star M 7",
-        "views": 7814347,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "hNZ65Zg6lpY",
-        "title": "dance video I mujhe naulakha mangwa de re I Sharabi I Amitabh Bachchan, Jaya Prada I by kameshwari",
-        "channel": "kameshwari sahu",
-        "views": 3104023,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "fB_8XX5zeiI",
-        "title": "Mujhe Naulakha Mangawa De Re | Sharaabi | Amitabh Bachchan | Asha Bhosle | Kishore Kumar |Audio Song",
-        "channel": "Saregama Music",
-        "views": 147920,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "fB_8XX5zeiI",
-        "title": "Mujhe Naulakha Mangawa De Re | Sharaabi | Amitabh Bachchan | Asha Bhosle | Kishore Kumar |Audio Song",
-        "channel": "Saregama Music",
-        "views": 147920,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "aZTOtDC-Nho",
-        "title": "💃 Mujhe Naulakha Manga De Re ✨ | Sharaabi (1984) | Asha Bhosle | Amitabh ❤️ Jaya Prada #evergreen",
-        "channel": "Yrtop Gaana 1 ",
-        "views": 123314,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "note": "Not a known official channel (MusicBird Studio). Check it.",
-    "clipStart": 262
-  },
-  {
     "title": "De De Pyar De",
     "film": "Sharaabi",
     "isFilm": true,
@@ -79,19 +9,31 @@
       "Sharabi"
     ],
     "year": 1984,
-    "videoId": "YJGadV1H0i8",
-    "channel": "Saregama Music",
-    "videoTitle": "De De Pyaar De with lyrics | दे दे प्यार दे गाने के बोल | Sharaabi | Amitabh Bachan/Jaya Prada",
-    "viewsAtResolve": 25775248,
+    "videoId": "-v3a9CffY28",
+    "channel": "T-Series",
+    "videoTitle": "Jhoom Sharaabi (Song)– De De Pyaar De 2 | Ajay Devgn, Rakul Preet Singh | Yo Yo Honey Singh | 14 Nov",
+    "viewsAtResolve": 125922776,
+    "uploads": [
+      "-v3a9CffY28",
+      "YJGadV1H0i8"
+    ],
     "source": "index",
     "alternatives": [
       {
         "videoId": "YJGadV1H0i8",
         "title": "De De Pyaar De with lyrics | दे दे प्यार दे गाने के बोल | Sharaabi | Amitabh Bachan/Jaya Prada",
         "channel": "Saregama Music",
-        "views": 25775248,
+        "views": 25775287,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "xLswKM_dwBE",
+        "title": "Dil Apna Kisko De | शराबी पी ले पी के जी | Arzoo Bano | Ishtar Music",
+        "channel": "Ishtar Music",
+        "views": 2357384,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "gE4mWAnZGb4",
@@ -124,97 +66,271 @@
         "views": 704784,
         "embeddable": true,
         "fetchedAt": "2026-12-10"
+      }
+    ],
+    "clipStart": 198,
+    "approved": true
+  },
+  {
+    "title": "Man Kyun Behka",
+    "film": "Utsav",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "tyOAj-4sPdw",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Mann Kyoon Behka Re Behka Aadhi Raat Ko - Utsav | Rekha | Lata Mangeshkar | Asha Bhosle",
+    "viewsAtResolve": 82299834,
+    "uploads": [
+      "tyOAj-4sPdw",
+      "Ak6BGju-4yE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Ak6BGju-4yE",
+        "title": "Man Kyoon Behka Re Behka Aadhi Raat Ko Lyric - Utsav|Rekha|Lata Mangeshkar|Asha Bhosle",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 13135095,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "xnfZteKFm3w",
-        "title": "Jhoom Sharaabi – 8K Video | De De Pyaar De 2 | Ajay Devgn, Rakul Preet Singh | Yo Yo Honey Singh",
-        "channel": "T-Series",
-        "views": 679807,
+        "videoId": "-suIWDUFp14",
+        "title": "Mann Kyoon Behka Re Behka - Audio Lyrical | Rekha | Utsav | Lata Mangeshkar, Asha Bhosle",
+        "channel": "Sony Music India",
+        "views": 2739281,
         "embeddable": true,
-        "fetchedAt": "2026-12-10"
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "bRoHUsrr0Jc",
+        "title": "Man Kyoon Behka Re Behka Aadhi Raat Ko Audio - Utsav|Rekha|Lata Mangeshkar|Asha Bhosle",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1207345,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Picked the original film upload over -v3a9CffY28 (a remake or other song).",
-    "clipStart": 198
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Pyar Ka Tohfa Tera",
+    "title": "Mujhe Naulakha Manga De",
+    "film": "Sharaabi",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "filmAliases": [
+      "Sharabi"
+    ],
+    "year": 1984,
+    "videoId": "Ex2Bxf8FwJk",
+    "channel": "MusicBird Studio",
+    "videoTitle": "Mujhe Naulakha Manga De Re O Saiya Deewane - HD | Amitabh Bachan, Jaya Prada | Sharaabi",
+    "viewsAtResolve": 56701166,
+    "uploads": [
+      "Ex2Bxf8FwJk",
+      "-TGQgUlQ-Ac"
+    ],
+    "alternatives": [
+      {
+        "videoId": "-TGQgUlQ-Ac",
+        "title": "Mujhe Naulakha Manga De Re O Saiya Deewane | Sharaabi (1984) | Amitabh Bachan, Jaya Prada",
+        "channel": "Star M 7",
+        "views": 7814347,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "aZTOtDC-Nho",
+        "title": "💃 Mujhe Naulakha Manga De Re ✨ | Sharaabi (1984) | Asha Bhosle | Amitabh ❤️ Jaya Prada #evergreen",
+        "channel": "Yrtop Gaana 1 ",
+        "views": 123314,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 262,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Tohfa Tohfa",
     "film": "Tohfa",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "alsoSearch": true,
     "year": 1984,
-    "videoId": "sXfwG0tkr8c",
+    "videoId": "nUtczfEwro4",
     "channel": "Bollywood Classics",
-    "videoTitle": "Pyar Ka Tohfa Tera - Hindi Lyrical | Jeetendra, Jaya Prada | Bappi Lahiri Superhit Songs",
-    "viewsAtResolve": 24009200,
+    "videoTitle": "Pyar ka Tohfa Tera - Lyrical | Jeetendra, Jaya Prada | Kishore Kumar & Asha Bhosle | Tohfa (1984)",
+    "viewsAtResolve": 43004415,
+    "uploads": [
+      "nUtczfEwro4",
+      "GNCa8aYF4zw"
+    ],
     "source": "search",
     "alternatives": [
       {
-        "videoId": "nUtczfEwro4",
-        "title": "Pyar ka Tohfa Tera - Lyrical | Jeetendra, Jaya Prada | Kishore Kumar & Asha Bhosle | Tohfa (1984)",
-        "channel": "Bollywood Classics",
-        "views": 22972158,
+        "videoId": "GNCa8aYF4zw",
+        "title": "Tohfa Tohfa Laya Laya | Tohfa (1984) | Jaya Prada |Jeetendra | Asha Bhosle | Superhit Romantic  Song",
+        "channel": "Shemaroo Romantic Songs",
+        "views": 5697452,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "1sQfjhPVxlU",
-        "title": "Arunita और Danish ने बिखेरा सुरों का Magic \"Pyar Ka Tohfa\" गाकर | Indian Idol Season 12",
-        "channel": "SET India",
-        "views": 22416113,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "kuniEyt3Qks",
-        "title": "Vayu - Tohfa | Official Music Video | Vaibhav Pani | Manohar Rao | Love Song 2021",
-        "channel": "Sony Music India",
-        "views": 10493288,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "oljAoKBH9Hc",
-        "title": "Mera Tohfa Too Kar Le Kabool (Dhartiputra)",
-        "channel": "Ishtar Music",
-        "views": 8235565,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "s73oByXq2ww",
-        "title": "hindi video song / pyar ka tohfa tera / sailen tv",
-        "channel": "sailen tv",
-        "views": 6525768,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "EeguXO4hsSA",
-        "title": "Tohfa Tohfa Tohfa (Lyrical Video) | Kishore Kumar | Asha Bhosle | Tohfa",
+        "videoId": "zwRP0I1HdPE",
+        "title": "Tohfa Tohfa Tohfa (Lyric Video) | Kishore Kumar | Asha Bhosle | Jeetendra, Sridevi, Jaya Prada Tohfa",
         "channel": "Universal Music India",
-        "views": 5747086,
+        "views": 141518,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "2KIFM-KEpOk",
+        "title": "Tohfa Tohfa Tohfa (Lyrical Video) | Kishore Kumar, Asha Bhosle | Jeetendra, Sridevi | Tohfa",
+        "channel": "Universal Music India",
+        "views": 137879,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "9WhBlSsgRUY",
+        "title": "Tohfa Tohfa Tohfa (Music Video) Kishore Kumar, Asha Bhosle | Jeetendra, Sridevi | Tohfa",
+        "channel": "UMusicIndiaVEVO",
+        "views": 66387,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "6a73TNlMvKw",
+        "title": "Pyar Ka Tohfa Tera Bana Hai Jeevan Mera | Tohfa (1984) | Jeetendra, Jaya Prada | Superhit Love Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 29353,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "MFCOp9d-D0g",
+        "title": "Tohfa Tohfa🕺🏻  #jitendra #kishorekumar #dancevideo",
+        "channel": "Universal Music India",
+        "views": 22822,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "clipStart": 112
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Holi Aayi Re",
+    "title": "Mujhe Tum Yaad Karna",
     "film": "Mashaal",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1984,
+    "videoId": "7B1rLeBQzh8",
+    "channel": "YRF",
+    "videoTitle": "Mujhe Tum Yaad Karna | Full Song | Mashaal | Anil Kapoor, Rati | Kishore Kumar, Lata Mangeshkar",
+    "viewsAtResolve": 36282608,
+    "uploads": [
+      "7B1rLeBQzh8",
+      "OB3FvRrstgs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "OB3FvRrstgs",
+        "title": "Mujhe Tum Yaad Karna Song | Mashaal | Anil Kapoor | Rati Agnihotri | Kishore Kumar | Lata Mangeshkar",
+        "channel": "YRF",
+        "views": 1636962,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Intaha Ho Gai Intezar Ki",
+    "film": "Sharaabi",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1984,
+    "videoId": "hD0vuSJxzmc",
+    "channel": "Old Hindi Songs",
+    "videoTitle": "Intaha Ho Gai Intezar Ki - Audio | Sharaabi | Amitabh Bachchan, Jaya P, Asha Bhosle, Kishore Kumar",
+    "viewsAtResolve": 25947300,
+    "uploads": [
+      "hD0vuSJxzmc",
+      "Awvq_0H-vdo"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "SwYWKKvQbjI",
+        "title": "Intaha Ho Gai Intezar Ki Lyrical | इन्तेहाँ हो गई | Sharaabi | Amitabh Bachchan | Jaya Prada",
+        "channel": "Asha Bhosle Retro Vibes",
+        "views": 6228861,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "TYU3TJAyBgA",
+        "title": "Intaha Ho Gai Intezar Ki | Trending | Amitabh Bachchan | Asha Bhosle | Kishore Kumar | Sharaabi",
+        "channel": "Old Hindi Songs",
+        "views": 3207558,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "Pf2n4MFgIao",
+        "title": "Intaha Ho Gai Intezar Ki - Audio | Sharaabi | Amitabh Bachchan, Jaya P, Asha Bhosle, Kishore Kumar",
+        "channel": "Old Hindi Songs",
+        "views": 252026,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "5Rp5FpTVwZs",
+        "title": "Intaha Ho Gai Intezar Ki Lyrical | इन्तेहाँ हो गई | Sharaabi | Amitabh Bachchan | Jaya Prada",
+        "channel": "Asha Bhosle Songs",
+        "views": 20264,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "O Holi Aayee",
+    "film": "Mashaal",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Lata Mangeshkar",
+      "Mahendra Kapoor"
+    ],
+    "composer": null,
+    "year": 1984,
     "videoId": "6MNxrueCOCg",
     "channel": "YRF",
     "videoTitle": "Holi Aayi Re | Holi Song | Mashaal | Anil Kapoor, Dilip Kumar, Waheeda | Kishore, Lata | होली Song",
-    "viewsAtResolve": 15117434,
+    "viewsAtResolve": 23876340,
+    "uploads": [
+      "6MNxrueCOCg",
+      "-FiTibhUMpE"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -226,9 +342,9 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 187,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 187
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Manzilen Apni Jagah Hain",
@@ -243,14 +359,112 @@
     "videoId": "0-CZJ-aZGcY",
     "channel": "Saregama Music",
     "videoTitle": "Manzilen Apni Jagah Hai with lyrics |मंजिलिन अपनी जगह है के बोल | Kishore Kumar | Sharaabi | HD Song",
-    "viewsAtResolve": 14751534,
+    "viewsAtResolve": 22127312,
+    "uploads": [
+      "0-CZJ-aZGcY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 60,
+    "approved": true
+  },
+  {
+    "title": "Ghar Ek Mandir",
+    "film": "Ghar Ek Mandir",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1984,
+    "videoId": "7WYTknlnQGw",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Shashi Kapoor & Moushmi Romantic moment (Humming) (HD) - Ghar Ek Mandir Songs - Anuradha Paudwal",
+    "viewsAtResolve": 13654967,
+    "uploads": [
+      "7WYTknlnQGw"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "clipStart": 60
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Inteha Ho Gayi",
+    "title": "Jhoom Jhoom Jhoom Baba",
+    "film": "Kasam Paida Karne Wale Ki",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1984,
+    "videoId": "IFjKnIgd9js",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Jhoom Jhoom Jhoom Baba - Kasam Paida Karne Wale Ki - Mithun Chakraborty - Salma Agha - Smita Patil",
+    "viewsAtResolve": 13435344,
+    "uploads": [
+      "IFjKnIgd9js"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Gori Tere Ang Ang Mein Roop Rang Ke Bhare Hue",
+    "film": "Tohfa",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "DVRwVTCMMj8",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Gori Tere Ang Ang Mein | Tohfa (1984) | Sridevi 💖Jeetendra | Kishore Kumar Hits",
+    "viewsAtResolve": 12325932,
+    "uploads": [
+      "DVRwVTCMMj8",
+      "WAxUvZlt7Ys"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "WAxUvZlt7Ys",
+        "title": "Gori Tere Ang Ang Mein (Lyrical Video) - Kishore Kumar, Asha Bhosle | Jeetendra, Sridevi | Tohfa",
+        "channel": "Universal Music India",
+        "views": 671755,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "l5fhUn5o2Bg",
+        "title": "Gori Tere Ang Ang Mein (Video) Kishore Kumar & Asha Bhosle | Jeetendra, Sridevi | Tohfa",
+        "channel": "Universal Music India",
+        "views": 151956,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "X9qSpDP5umo",
+        "title": "Gori Tere Ang Ang Mein | Sridevi, Jeetendra | Tohfa (1984) | Kishore Kumar & Asha Bhosle | Love Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 147699,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "TCMB3SnJuyw",
+        "title": "Gori Tere Ang Ang Mein (Lyrical Video) - Kishore Kumar, Asha Bhosle | Jeetendra, Sridevi | Tohfa",
+        "channel": "UMusicIndiaVEVO",
+        "views": 2840,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 159,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Inteha Ho Gai",
     "film": "Sharaabi",
     "isFilm": true,
     "singers": [],
@@ -259,12 +473,14 @@
     "videoId": "Awvq_0H-vdo",
     "channel": "Saregama Music",
     "videoTitle": "Inteha Ho Gai with lyrics | इन्तेहाँ हो गई | Sharaabi | Amitabh Bachchan  | Jaya Prada",
-    "viewsAtResolve": 6750050,
+    "viewsAtResolve": 10125075,
+    "uploads": [
+      "Awvq_0H-vdo"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 172
+    "approved": false,
+    "note": "Same song as Intaha Ho Gai Intezar Ki."
   },
   {
     "title": "Zindagi Aa Raha Hoon Main",
@@ -276,7 +492,11 @@
     "videoId": "VuV6T1YAsV0",
     "channel": "YRF",
     "videoTitle": "Zindagi Aa Raha Hoon Main | Full Song | Mashaal | Anil Kapoor | Kishore Kumar, Hridaynath Mangeshkar",
-    "viewsAtResolve": 4325460,
+    "viewsAtResolve": 6767598,
+    "uploads": [
+      "VuV6T1YAsV0",
+      "KXlRUvG4DVs"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -296,25 +516,48 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": true,
-    "clipStart": 84
+    "clipStart": 84,
+    "approved": true
   },
   {
-    "title": "Mann Kyoon Behka Re Behka",
-    "film": "Utsav",
+    "title": "Ek Aankh Maroon To Parda Hat Jaye",
+    "film": "Tohfa",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1984,
-    "videoId": "-suIWDUFp14",
-    "channel": "Sony Music India",
-    "videoTitle": "Mann Kyoon Behka Re Behka - Audio Lyrical | Rekha | Utsav | Lata Mangeshkar, Asha Bhosle",
-    "viewsAtResolve": 2739281,
+    "videoId": "M85NRnIYiDY",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Ek Aankh Maaru To | Tohfa (1984) | Sridevi 💖 Jeetendra | Kishore Kumar & Asha Bhosle Duet",
+    "viewsAtResolve": 4016226,
+    "uploads": [
+      "M85NRnIYiDY",
+      "7tOfMlvacus"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "7tOfMlvacus",
+        "title": "Ek Aankh Maroon To Parda Hat Jaye | Tohfa (1984) | Jeetendra, Sridevi | Popular Romantic Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 29827,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ljqGWTPCs8o",
+        "title": "Ek Aankh Marun Toh (Vertical Lyric Video) | Kishore Kumar, Asha Bhosle | Jeetendra, Sridevi | Tohfa",
+        "channel": "Universal Music India",
+        "views": 22137,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 120
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Bichchoo Lad Gaya",
@@ -326,77 +569,115 @@
     "videoId": "-hWsuLulMhk",
     "channel": "Sony Music India",
     "videoTitle": "Bichchoo Lad Gaya | Inquilaab | Amitabh Bachchan | Sridevi | Kishore Kumar | Asha Bhosle",
-    "viewsAtResolve": 2581461,
+    "viewsAtResolve": 3872202,
+    "uploads": [
+      "-hWsuLulMhk"
+    ],
     "source": "index",
     "alternatives": [],
+    "clipStart": 80,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 80
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Maqsad",
-    "film": "Maqsad",
+    "title": "Kab Se Khada Main Tere Liye",
+    "film": "Ghar Ek Mandir",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1984,
-    "videoId": "Wft0iac9L8U",
-    "channel": "Rajshri",
-    "videoTitle": "राजेश खन्ना ने जितेंद्र की ईमानदारी की परीक्षा ली | Rajesh Khanna | Jeetendra | Jaya Prada | Maqsad",
-    "viewsAtResolve": 1436274,
+    "videoId": "xdPwNIyNVRE",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Kab Se Khada Main Tere Liye (HD) - Ghar Ek Mandir Song - Mithun Chakraborty - Ranjeeta - Romantic",
+    "viewsAtResolve": 3379992,
+    "uploads": [
+      "xdPwNIyNVRE",
+      "njXJdZBk66s"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "tqu7SFtJUbE",
-        "title": "Rajesh Khanna Aur Sridevi Ka Romance | Maqsad | Superhit Bollywood Movie",
-        "channel": "Rajshri",
-        "views": 135654,
+        "videoId": "njXJdZBk66s",
+        "title": "Kab Se Khada Main | Ghar Ek Mandir (1984) | Mithun Chakraborty, Ranjeeta | Kishore Kumar @filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 88302,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "noX6BzXf7cA",
-        "title": "अगर तुम इज्जतदार आदमी हो तो मेरा पीछा छोड़ दोगे | Maqsad | Rajesh Khanna, Jeetendra | Sridevi, Jaya",
-        "channel": "Rajshri",
-        "views": 18723,
+        "videoId": "mz4E_K_RTBw",
+        "title": "Kab Se Khada Main | Ghar Ek Mandir (1984) | Mithun | Ranjeeta | Romantic Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 75440,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "RT3kAbHHO0E",
-        "title": "Rajesh Khanna and Sridevi's Love at First Sight | Maqsad | Old Bollywood Romantic Movie",
-        "channel": "Rajshri",
-        "views": 13024,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "NwwqXt_MsmY",
-        "title": "तुम्हारी इस कुर्बानी के लिए हम तुम्हें सलाम करते हैं | Maqsad | Rajesh Khanna, Jeetendra | Sridevi",
-        "channel": "Rajshri",
-        "views": 10216,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "OBVBOroQU40",
-        "title": "आज का दिन तुम जिंदगी भर याद करोगे | Maqsad | Rajesh Khanna, Jeetendra |Sridevi, Jaya Prada",
-        "channel": "Rajshri",
-        "views": 10099,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "s3xcD4motpM",
-        "title": "ज़मीन पर रहने वाले आसमान के सपने नहीं देखते | Maqsad | Rajesh Khanna, Jeetendra |Sridevi, Jaya Prada",
-        "channel": "Rajshri",
-        "views": 8361,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kasam Paida Karne Wale Ki",
+    "film": "Kasam Paida Karne Wale Ki",
+    "isFilm": true,
+    "singers": [
+      "Vijay Benedict"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "LJWYVj5Aj6A",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Kasam Paida Karne Wale Ki Title Song - Mithun Chakraborty - Bappi Lahiri - Best Hindi Fun Songs",
+    "viewsAtResolve": 3255834,
+    "uploads": [
+      "LJWYVj5Aj6A"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sanjh Dhale",
+    "film": "Utsav",
+    "isFilm": true,
+    "singers": [
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "IlmCmBC400c",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Saanj Dhale Gagan Tale Hum Kitane Ekaki Full Video - Utsav | Shekhar Suman | Rekha | Suresh Wadkar",
+    "viewsAtResolve": 2994947,
+    "uploads": [
+      "IlmCmBC400c",
+      "mJbDy1_NyEo"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mJbDy1_NyEo",
+        "title": "Saanj Dhale Gagan Tale Hum Kitane Ekaki Best Lyric Video - Utsav|Rekha|Suresh Wadkar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 655172,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "hfAsu7bsf30",
+        "title": "Saanj Dhale Gagan Tale Hum Kitane Ekaki Best Audio Video - Utsav|Rekha|Suresh Wadkar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 613492,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Inteha Ho Gayi",
@@ -412,7 +693,11 @@
     "videoId": "gcFu0F1IGvo",
     "channel": "PURVA",
     "videoTitle": "Inteha ho gayi by Purva Mantri | Amitabh Bachchan | Sharaabi | Kishore Kumar | Bappi Lahiri",
-    "viewsAtResolve": 1292906,
+    "viewsAtResolve": 2566338,
+    "uploads": [
+      "gcFu0F1IGvo",
+      "fpf6RTy2CUU"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -449,99 +734,199 @@
       }
     ],
     "approved": false,
-    "note": "Duplicate of a bigger upload of the same song."
+    "note": "Same song as Intaha Ho Gai Intezar Ki."
   },
   {
-    "title": "Gori Tere Ang Ang Mein",
-    "film": "Tohfa",
+    "title": "Maqsad",
+    "film": "Maqsad",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1984,
-    "videoId": "WAxUvZlt7Ys",
-    "channel": "Universal Music India",
-    "videoTitle": "Gori Tere Ang Ang Mein (Lyrical Video) - Kishore Kumar, Asha Bhosle | Jeetendra, Sridevi | Tohfa",
-    "viewsAtResolve": 671750,
+    "videoId": "Wft0iac9L8U",
+    "channel": "Rajshri",
+    "videoTitle": "राजेश खन्ना ने जितेंद्र की ईमानदारी की परीक्षा ली | Rajesh Khanna | Jeetendra | Jaya Prada | Maqsad",
+    "viewsAtResolve": 2357892,
+    "uploads": [
+      "Wft0iac9L8U",
+      "tqu7SFtJUbE"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "l5fhUn5o2Bg",
-        "title": "Gori Tere Ang Ang Mein (Video) Kishore Kumar & Asha Bhosle | Jeetendra, Sridevi | Tohfa",
-        "channel": "Universal Music India",
-        "views": 151956,
+        "videoId": "tqu7SFtJUbE",
+        "title": "Rajesh Khanna Aur Sridevi Ka Romance | Maqsad | Superhit Bollywood Movie",
+        "channel": "Rajshri",
+        "views": 135654,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "RT3kAbHHO0E",
+        "title": "Rajesh Khanna and Sridevi's Love at First Sight | Maqsad | Old Bollywood Romantic Movie",
+        "channel": "Rajshri",
+        "views": 13024,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 159
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Neelam Ke Nabh Chhayee Pukharaji Janki",
+    "film": "Utsav",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1984,
+    "videoId": "vWD3DFXN9Ak",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Neelam Ke Nabh Chhayee Pukharaji Janki Best Video - Utsav|Rekha|Lata Mangeshkar",
+    "viewsAtResolve": 1764504,
+    "uploads": [
+      "vWD3DFXN9Ak",
+      "z_WgBZ-Mdbo"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "z_WgBZ-Mdbo",
+        "title": "Neelam Ke Nabh Chhayee Pukharaji Janki Lyric Video - Utsav|Rekha|Lata Mangeshkar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 63879,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "CRWmvkAFS-Q",
+        "title": "Neelam Ke Nabh Chhayee Pukharaji Janki Best Audio Video - Utsav|Rekha|Lata Mangeshkar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 9216,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "O Devi, O Baby",
+    "film": "Maqsad",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "i5ZrQGwQ_Jk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Devi O Baby Tu Ban Jaa Meri Biwi | Rajesh Khanna❤️Sridevi | Maqsad (1984) | Romantic Song",
+    "viewsAtResolve": 1733831,
+    "uploads": [
+      "i5ZrQGwQ_Jk",
+      "sNJBpi9AtZY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "sNJBpi9AtZY",
+        "title": "Devi O Baby Tu Banja (Music Video) Rajesh Khanna, Sridevi | Kishore Kumar | Maqsad",
+        "channel": "Universal Music India",
+        "views": 6889,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Albela Mausam Kehta Hai Swagatam",
+    "film": "Tohfa",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "wkOcqPMWYXk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Albela Mausam | Tohfa (1984) | Jeetendra 💖 Jaya Prada | Bollywood Family Song",
+    "viewsAtResolve": 1218176,
+    "uploads": [
+      "wkOcqPMWYXk",
+      "PlKMJ1yVtkw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "PlKMJ1yVtkw",
+        "title": "Albela Mausam (From \"Tohfa\") Jeetendra | Lata Mangeshkar | Kishore Kumar | Jaya Prada | Tohfa",
+        "channel": "UMusicIndiaVEVO",
+        "views": 8928,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Milan Maujon Se Maujon Ka",
+    "film": "Tohfa",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "S. P. Balasubrahmanyam"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "J6muJeE3FEg",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "O Milan Maujon Se | Tohfa (1984) | Sridevi 💖 Jeetendra | Bollywood Family Song",
+    "viewsAtResolve": 933857,
+    "uploads": [
+      "J6muJeE3FEg",
+      "rqEDJQIZL3U"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "rqEDJQIZL3U",
+        "title": "O Milan Maujon Se Maujon Ka | Tohfa (1984) | Sridevi, Jeetemdra | Asha Bhosle, S.P. Balasubrahmanyam",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 36056,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Aaj Abhi Yahin",
     "film": "Inquilaab",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1984,
     "videoId": "-imJf18OJGM",
     "channel": "Sony Music India",
     "videoTitle": "Aaj Abhi Yahin | Inquilaab | Amitabh Bachchan | Sridevi | Kishore Kumar | Asha Bhosle",
-    "viewsAtResolve": 584157,
+    "viewsAtResolve": 876236,
+    "uploads": [
+      "-imJf18OJGM"
+    ],
     "source": "index",
     "alternatives": [],
+    "clipStart": 241,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 241
-  },
-  {
-    "title": "Abhimanyu Chakravyuh Mein Fas Gaya Hai Tu",
-    "film": "Inquilaab",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1984,
-    "videoId": "TZgVl0fw3q4",
-    "channel": "Sony Music India",
-    "videoTitle": "Abhimanyu Chakravyuh Mein Fas Gaya Hai Tu | Inquilaab | Amitabh Bachchan | Sridevi | Kishore Kumar",
-    "viewsAtResolve": 540228,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 283
-  },
-  {
-    "title": "12/14",
-    "film": "Saaransh",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1984,
-    "videoId": "npdozfMktDM",
-    "channel": "Rajshri",
-    "videoTitle": "Saaransh - 12/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
-    "viewsAtResolve": 454935,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Lo Main Ban Gaya Thanedar",
-    "film": "Inquilaab",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1984,
-    "videoId": "7VVlRgRYW1c",
-    "channel": "Sony Music India",
-    "videoTitle": "Lo Main Ban Gaya Thanedar | Inquilaab | Amitabh Bachchan | Sridevi | Kishore Kumar",
-    "viewsAtResolve": 378875,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "1/14",
@@ -553,30 +938,18 @@
     "videoId": "BrLvR848PM4",
     "channel": "Rajshri",
     "videoTitle": "Saaransh - 1/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
-    "viewsAtResolve": 333691,
+    "viewsAtResolve": 864036,
+    "uploads": [
+      "BrLvR848PM4",
+      "V5u_iiGRs6A"
+    ],
     "source": "index",
     "alternatives": [
-      {
-        "videoId": "fCz44V-Ncs0",
-        "title": "Saaransh - 3/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
-        "channel": "Rajshri",
-        "views": 254577,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
       {
         "videoId": "V5u_iiGRs6A",
         "title": "Saaransh - 5/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
         "channel": "Rajshri",
         "views": 242333,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "RxDnTRP5pyo",
-        "title": "Saaransh - 4/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
-        "channel": "Rajshri",
-        "views": 208681,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
@@ -589,65 +962,120 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "n392xYRuq5c",
-        "title": "Saaransh - 2/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
-        "channel": "Rajshri",
-        "views": 152787,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
         "videoId": "UFPd-As7xc0",
         "title": "Saaransh - 6/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
         "channel": "Rajshri",
         "views": 143514,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Foot Pathon Ke Hum",
-    "film": "Mashaal",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1984,
-    "videoId": "2MnSoKKC_NI",
-    "channel": "YRF",
-    "videoTitle": "Foot Pathon Ke Hum | Full Song | Mashaal | Anil Kapoor | Suresh Wadkar | Anup Jalota | Hridaynath",
-    "viewsAtResolve": 238166,
-    "source": "index",
-    "alternatives": [
+      },
       {
-        "videoId": "pLFO1QCp_38",
-        "title": "Foot Pathon Ke Hum Song | Mashaal | Anil Kapoor | Suresh Wadkar, Anup Jalota | Hridaynath Mangeshkar",
-        "channel": "YRF",
-        "views": 42223,
+        "videoId": "pcq8bXE-45M",
+        "title": "Saaransh - 11/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
+        "channel": "Rajshri",
+        "views": 130169,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "VDi-H1jUodw",
+        "title": "Saaransh - 7/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
+        "channel": "Rajshri",
+        "views": 123878,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "Tx6rvHZt22c",
+        "title": "Saaransh - 9/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
+        "channel": "Rajshri",
+        "views": 117790,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "13/14",
+    "title": "12/14",
     "film": "Saaransh",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1984,
-    "videoId": "qruNJ_qVo88",
+    "videoId": "npdozfMktDM",
     "channel": "Rajshri",
-    "videoTitle": "Saaransh - 13/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
-    "viewsAtResolve": 187977,
+    "videoTitle": "Saaransh - 12/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
+    "viewsAtResolve": 682403,
+    "uploads": [
+      "npdozfMktDM"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Lo Main Ban Gaya Thanedar",
+    "film": "Inquilaab",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "7VVlRgRYW1c",
+    "channel": "Sony Music India",
+    "videoTitle": "Lo Main Ban Gaya Thanedar | Inquilaab | Amitabh Bachchan | Sridevi | Kishore Kumar",
+    "viewsAtResolve": 568346,
+    "uploads": [
+      "7VVlRgRYW1c"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jeena Bhi Kya Hai Jeena",
+    "film": "Kasam Paida Karne Wale Ki",
+    "isFilm": true,
+    "singers": [
+      "Bappi Lahiri",
+      "Salma Agha"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "RjpEAaB05_o",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Jeena Bhi Kya Hai Jeena - Mithun Chakraborty - Kasam Paida Karne Wale Ki - Hindi Fun Songs",
+    "viewsAtResolve": 500082,
+    "uploads": [
+      "RjpEAaB05_o",
+      "nFlbF0pf7Dk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "nFlbF0pf7Dk",
+        "title": "Jeena Bhi Kya Hai Jeena | Kasam Paida Karne Wale Ki | Mithun Chakraborty | Bappi Lahiri @filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 41503,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "jmMcBMwsH90",
+        "title": "Jeena Bhi Kya Koi Jeena | Kasam Paida Karne Wale Ki | Mithun Chakraborty, Salma Agha | Bappi Lahiri",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 33336,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "14/14",
@@ -659,7 +1087,11 @@
     "videoId": "opS38r4O_Hs",
     "channel": "Rajshri",
     "videoTitle": "Saaransh - 14/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
-    "viewsAtResolve": 171686,
+    "viewsAtResolve": 424929,
+    "uploads": [
+      "opS38r4O_Hs",
+      "1QuN2bpcdCw"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -671,40 +1103,123 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Carvaan Radio Show",
-    "film": "Sharaabi",
+    "title": "Bolo Jai Seeta Ram",
+    "film": "Ghar Ek Mandir",
+    "isFilm": true,
+    "singers": [
+      "Suresh Wadkar",
+      "Shailendra Singh",
+      "Mehboob Chawan"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "EMP8qKeL-so",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Bolo Jai Seeta Ram (HD) - Ghar Ek Mandir Song - Shashi Kapoor - Mithun Chakraborty - Raj Kiran",
+    "viewsAtResolve": 304946,
+    "uploads": [
+      "EMP8qKeL-so"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Gussa Chhod, Dil Na Tod",
+    "film": "Maqsad",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "6k1cfE-LfRU",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Gussa Chhod Dil Na Tod | Jeetendra❤️Jaya Prada | Maqsad (1984) | Romantic Song",
+    "viewsAtResolve": 299487,
+    "uploads": [
+      "6k1cfE-LfRU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "13/14",
+    "film": "Saaransh",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1984,
-    "videoId": "zoMNFG6pp-U",
-    "channel": "Saregama Music",
-    "videoTitle": "Carvaan Classic Radio Show | Sharaabi | Intaha Ho Gai | Amitabh Bachchan | Jaya Prada",
-    "viewsAtResolve": 158244,
+    "videoId": "qruNJ_qVo88",
+    "channel": "Rajshri",
+    "videoTitle": "Saaransh - 13/14 - Bollywood Movie - Anupam Kher, Rohini Hattangadi, Nilu Phule, Soni Razdan",
+    "viewsAtResolve": 281966,
+    "uploads": [
+      "qruNJ_qVo88"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Dance Dance",
+    "title": "Come Closer",
     "film": "Kasam Paida Karne Wale Ki",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Salma Agha"
+    ],
     "composer": null,
     "year": 1984,
     "videoId": "PRUceeHWVAo",
     "channel": "Saregama Music",
     "videoTitle": "Kasam Paida Karnewale Ki | Dance Dance | Come Closer | Mithun Chakraborty | Salma Agha | Smita Patil",
-    "viewsAtResolve": 150691,
+    "viewsAtResolve": 226037,
+    "uploads": [
+      "PRUceeHWVAo"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Laachari Ko, Majboori Ko",
+    "film": "Maqsad",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "hKT_PdWX5vk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Lachari Ko Majboori Ko | Sridevi | Jeetendra | Waheeda Rehman | Dr.Shreeram Lagoo | Maqsad (1984)",
+    "viewsAtResolve": 188957,
+    "uploads": [
+      "hKT_PdWX5vk",
+      "e30viMOATEI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "e30viMOATEI",
+        "title": "Lachari Ko Majboori Ko [II] | Maqsad (1984) | Sridevi | Jeetendra | Bappi Lahiri Hits | Sad Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 34204,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Har Ghadi Dhal Rahi Sham Hai Zindagi",
@@ -716,10 +1231,55 @@
     "videoId": "jVGaDX0Jbjs",
     "channel": "Rajshri",
     "videoTitle": "Har Ghadi Dhal Rahi Sham Hai Zindagi - Anupam Kher & Rohini Hattangadi - Saaransh",
-    "viewsAtResolve": 112239,
+    "viewsAtResolve": 168363,
+    "uploads": [
+      "jVGaDX0Jbjs"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Aa Jao, Naagraja Tum Aa Jao",
+    "film": "Maqsad",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "lznLeiMN-NU",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Aa Jaao Naagraja | Rajesh Khanna | Sridevi | Jeetendra | Jaya Prada | Maqsad (1984)",
+    "viewsAtResolve": 133935,
+    "uploads": [
+      "lznLeiMN-NU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Disco 84, Disco 84",
+    "film": "Inquilaab",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1984,
+    "videoId": "ib1Oxr2XPvI",
+    "channel": "Sony Music India",
+    "videoTitle": "Disco 84 | Inquilaab | Amitabh Bachchan | Sridevi | Kishore Kumar | Laxmikant Pyarelal",
+    "viewsAtResolve": 76037,
+    "uploads": [
+      "ib1Oxr2XPvI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   }
 ]

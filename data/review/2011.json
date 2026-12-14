@@ -1,2179 +1,2867 @@
 [
- {
-  "title": "Chammak Challo",
-  "film": "Ra.One",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "oAVhUAaVCVQ",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical: Chammak Challo | Ra One | ShahRukh Khan | Kareena Kapoor",
-  "viewsAtResolve": 778923268,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "ufHLYw9q7vQ",
-    "title": "Ra One: Chammak Challo 8K Video Song | Shah Rukh Khan | Kareena Kapoor Khan | Vishal-Sheykhar | Akon",
+  {
+    "title": "Chammak Challo",
+    "film": "Ra.One",
+    "isFilm": true,
+    "singers": [
+      "Akon",
+      "Hamsika Iyer",
+      "Blaaze"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "oAVhUAaVCVQ",
     "channel": "T-Series",
-    "views": 60244057,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true,
-  "clipStart": 147
- },
- {
-  "title": "Ishq Sufiyana",
-  "film": "The Dirty Picture",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "5RT6QMKJTjQ",
-  "channel": "T-Series",
-  "videoTitle": "Ishq Sufiyana Lyrical | The Dirty Picture | Emraan Hashmi,Vidya Balan | Vishal - Shekhar",
-  "viewsAtResolve": 711271087,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "zXlSI8tpL2o",
-    "title": "Ishq Sufiyana 8K Video: Emraan Hashmi |Vidya Balan |Vishal - Sheykhar |The Dirty Picture |Kamal Khan",
+    "videoTitle": "Lyrical: Chammak Challo | Ra One | ShahRukh Khan | Kareena Kapoor",
+    "viewsAtResolve": 1259801550,
+    "uploads": [
+      "oAVhUAaVCVQ",
+      "ufHLYw9q7vQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ufHLYw9q7vQ",
+        "title": "Ra One: Chammak Challo 8K Video Song | Shah Rukh Khan | Kareena Kapoor Khan | Vishal-Sheykhar | Akon",
+        "channel": "T-Series",
+        "views": 60244057,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "clipStart": 147,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ishq Sufiyana",
+    "film": "The Dirty Picture",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "5RT6QMKJTjQ",
     "channel": "T-Series",
-    "views": 554946,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true,
-  "clipStart": 55
- },
- {
-  "title": "Kun Faya Kun",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "alsoSearch": true,
-  "year": 2011,
-  "videoId": "T94PHkuydcw",
-  "channel": "T-Series",
-  "videoTitle": "ROCKSTAR: Kun Faya Kun (Full Video Song) | Ranbir Kapoor | A.R. Rahman, Javed Ali, Mohit Chauhan",
-  "viewsAtResolve": 545322338,
-  "source": "search",
-  "alternatives": [
-   {
-    "videoId": "0RDI9CMilhk",
-    "title": "Lyrical : Kun Faya Kun Video Song |  Rockstar | Ranbir Kapoor |  A.R. Rahman",
+    "videoTitle": "Ishq Sufiyana Lyrical | The Dirty Picture | Emraan Hashmi,Vidya Balan | Vishal - Shekhar",
+    "viewsAtResolve": 1071512853,
+    "uploads": [
+      "5RT6QMKJTjQ",
+      "lC_pM7a9wl0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "lC_pM7a9wl0",
+        "title": "Ishq Sufiyana (Male) Video Song | The Dirty Picture | Emraan Hashmi, Vidya Balan | Vishal - Shekhar",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1797965,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "zXlSI8tpL2o",
+        "title": "Ishq Sufiyana 8K Video: Emraan Hashmi |Vidya Balan |Vishal - Sheykhar |The Dirty Picture |Kamal Khan",
+        "channel": "T-Series",
+        "views": 554946,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "clipStart": 55,
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Kun Faya Kun",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2011,
+    "videoId": "T94PHkuydcw",
     "channel": "T-Series",
-    "views": 30156810,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "0RDI9CMilhk",
-    "title": "Lyrical : Kun Faya Kun Video Song |  Rockstar | Ranbir Kapoor |  A.R. Rahman",
+    "videoTitle": "ROCKSTAR: Kun Faya Kun (Full Video Song) | Ranbir Kapoor | A.R. Rahman, Javed Ali, Mohit Chauhan",
+    "viewsAtResolve": 863572565,
+    "uploads": [
+      "T94PHkuydcw",
+      "0RDI9CMilhk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "0RDI9CMilhk",
+        "title": "Lyrical : Kun Faya Kun Video Song |  Rockstar | Ranbir Kapoor |  A.R. Rahman",
+        "channel": "T-Series",
+        "views": 30156810,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "4sx0xCiVpa8",
+        "title": "Kun Faya Kun | Qaafila's Mesmerizing Rendition from Rockstar – A Musical Odyssey",
+        "channel": "Enlightened Studios",
+        "views": 25089584,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "1x4oHntSHyU",
+        "title": "\"Kun Faaya Kun Rockstar\" (Official full video) \"Ranbir Kapoor\"",
+        "channel": "T-Series",
+        "views": 20300940,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "27CBPR7CSks",
+        "title": "ROCKSTAR: Kun Faya Kun Song 8K Full Video | Ranbir Kapoor | A.R. Rahman, Javed Ali, Mohit Chauhan",
+        "channel": "T-Series",
+        "views": 18067614,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "JRtxglJGupY",
+        "title": "Kun Faya Kun Lyrics Video | Rockstar | Ranbir Kapoor | A. R. Rahman | Javed Ali | Mohit Chauhan",
+        "channel": "AZZUAI TUNES",
+        "views": 12256392,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "P4JjQWKJeeE",
+        "title": "When Ranbir zoned out singing Kun Faaya Kun #rockstar",
+        "channel": "In Other Words",
+        "views": 3702289,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "clipStart": 194,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Tinku Jiya",
+    "film": "Yamla Pagla Deewana",
+    "isFilm": true,
+    "singers": [
+      "Mamta Sharma",
+      "Javed Ali"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "94A9SNq6sBA",
     "channel": "T-Series",
-    "views": 30156810,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "4sx0xCiVpa8",
-    "title": "Kun Faya Kun | Qaafila's Mesmerizing Rendition from Rockstar – A Musical Odyssey",
-    "channel": "Enlightened Studios",
-    "views": 25089584,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "1x4oHntSHyU",
-    "title": "\"Kun Faaya Kun Rockstar\" (Official full video) \"Ranbir Kapoor\"",
+    "videoTitle": "Tinku Jiya Full Song | Yamla Pagla Deewana | Dharmendra, Bobby Deol | Anu Malik",
+    "viewsAtResolve": 778091489,
+    "uploads": [
+      "94A9SNq6sBA",
+      "k0FNdxN0pV8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "k0FNdxN0pV8",
+        "title": "Tinku Jiya Lyrical Video | Yamla Pagla Deewana | Dharmendra, Bobby Deol",
+        "channel": "T-Series",
+        "views": 162520727,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "n-F-kSl6tjI",
+        "title": "Tinku Jiya - Video Song | Yamla Pagla Deewana | Mamta Sharma | Javed Ali | Dharmendra | Bobby Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 68062862,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4wsx5I3sFvY",
+        "title": "Tinku Jiya - Video Song | Yamla Pagla Deewana | Mamta Sharma | Javed Ali | Dharmendra | Bobby Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 240171,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Z6Bfpldz_3k",
+        "title": "Tinku Jiya (8K Video Song): Yamla Pagla Deewana | Dharmendra, Bobby Deol | Anu Malik",
+        "channel": "T-Series",
+        "views": 222673,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Teri Meri",
+    "film": "Bodyguard",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2011,
+    "videoId": "tyxswccv-VU",
     "channel": "T-Series",
-    "views": 20300940,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "27CBPR7CSks",
-    "title": "ROCKSTAR: Kun Faya Kun Song 8K Full Video | Ranbir Kapoor | A.R. Rahman, Javed Ali, Mohit Chauhan",
+    "videoTitle": "\"Teri Meri Prem Kahani Bodyguard\" (Video Song) Feat. 'Salman khan'",
+    "viewsAtResolve": 769992408,
+    "uploads": [
+      "tyxswccv-VU",
+      "xkT5KySmGHw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "xkT5KySmGHw",
+        "title": "\"Teri Meri Prem Kahani Bodyguard\" Video Song - Salman Khan | Romantic Melody | Bollywood Music",
+        "channel": "World Lyrics",
+        "views": 76846126,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "3OGtjqDNN3g",
+        "title": "\"Teri Meri Prem Kahani Bodyguard\" Full Song HD | Salman Khan, Kareena Kapoor",
+        "channel": "T-Series",
+        "views": 23349338,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "FHdITSp3uKI",
+        "title": "Teri Meri Prem Kahani Song | Lyrical Video | Bodyguard",
+        "channel": "Shreya Ghoshal Songs Lyrics",
+        "views": 9259007,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "KjFofSnbjGQ",
+        "title": "Teri Meri 8K Full Song | Salman Khan | Kareena K | Bodyguard | Himesh R, Rahat Fateh Ali, Shreya G",
+        "channel": "T-Series",
+        "views": 8320682,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "NzHTM8HkY3c",
+        "title": "Teri Meri Prem Kahani - Bodyguard(2011) Full video song HD - Sub español",
+        "channel": "Lady Diana",
+        "views": 7779327,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "RN_v6CCTIjo",
+        "title": "Teri Meri - Hindi Sad Song (To Make You Cry) -12 \"Bodyguard (2011) *HD*",
+        "channel": "kk700h",
+        "views": 7267871,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "clipStart": 123,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Character Dheela",
+    "film": "Ready",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2011,
+    "videoId": "ruEQPQX90fI",
     "channel": "T-Series",
-    "views": 18067614,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "27CBPR7CSks",
-    "title": "ROCKSTAR: Kun Faya Kun Song 8K Full Video | Ranbir Kapoor | A.R. Rahman, Javed Ali, Mohit Chauhan",
+    "videoTitle": "Character Dheela (Full Song) | Ready I Salman Khan I Zarine Khan | Pritam | Neeraj Shridhar",
+    "viewsAtResolve": 661533399,
+    "uploads": [
+      "ruEQPQX90fI",
+      "inyoP885sdk"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "inyoP885sdk",
+        "title": "Character Dheela With Lyrics | Ready I Salman Khan I Zarine Khan | Pritam",
+        "channel": "T-Series",
+        "views": 165220364,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "cwI-PsOzcBI",
+        "title": "''Character Dheela Hai\" Ready Ft. Salman Khan, Zareen Khan",
+        "channel": "T-Series",
+        "views": 12995969,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "p_0zsIyYs08",
+        "title": "Character Dheela - Video Song | Ready | Pritam | Neeraj Shridhar | Salman Khan, Zarine Khan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 8302523,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "xYGMFRpKih4",
+        "title": "Character Dheela Lyrics - Ready | Pritam, Neeraj Shridhar, Amrita Kak",
+        "channel": "Vibe Bird",
+        "views": 7430984,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "4ORFGjbnzwk",
+        "title": "Character Dheela  Song | Ready 2011 | Salman Khan, Asin",
+        "channel": "T-Series",
+        "views": 418016,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "3hyoubmEI0Q",
+        "title": "Character dheela hai || Viral girl full dance performance || Ready || Salman || Zareen",
+        "channel": "Reel Pros Showcase",
+        "views": 313254,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "clipStart": 151,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Sadi Gali",
+    "film": "Tanu Weds Manu",
+    "isFilm": true,
+    "singers": [
+      "Lehmber Hussainpuri"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "w_HaezV0DqI",
     "channel": "T-Series",
-    "views": 18067614,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true,
-  "clipStart": 194
- },
- {
-  "title": "Teri Meri",
-  "film": "Bodyguard",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "alsoSearch": true,
-  "year": 2011,
-  "videoId": "tyxswccv-VU",
-  "channel": "T-Series",
-  "videoTitle": "\"Teri Meri Prem Kahani Bodyguard\" (Video Song) Feat. 'Salman khan'",
-  "viewsAtResolve": 436214077,
-  "source": "search",
-  "alternatives": [
-   {
-    "videoId": "xkT5KySmGHw",
-    "title": "\"Teri Meri Prem Kahani Bodyguard\" Video Song - Salman Khan | Romantic Melody | Bollywood Music",
-    "channel": "World Lyrics",
-    "views": 76846126,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "3OGtjqDNN3g",
-    "title": "\"Teri Meri Prem Kahani Bodyguard\" Full Song HD | Salman Khan, Kareena Kapoor",
+    "videoTitle": "Sadi Gali Full Song Tanu Weds Manu | Ft. Kangna Ranaut, R Madhavan",
+    "viewsAtResolve": 634649541,
+    "uploads": [
+      "w_HaezV0DqI",
+      "dWT49wzlGqI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "dWT49wzlGqI",
+        "title": "Sadi Gali Lyrical Video Song | Tanu Weds Manu | Ft. Kangna Ranaut, R Madhavan",
+        "channel": "T-Series",
+        "views": 23376244,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "Luc3kkpz23Y",
+        "title": "Sadi Gali - Video Song | Tanu Weds Manu | Lehmber Hussainpuri | Kangana Ranaut, R. Madhavan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1727871,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "FFa9SYQbWnY",
+        "title": "Sadi Gali 8K Full Song | Tanu Weds Manu | Lehmber Hussainpuri | Kangna Ranaut | R. Madhavan",
+        "channel": "T-Series",
+        "views": 888226,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Subha Hone Na De",
+    "film": "Desi Boyz",
+    "isFilm": true,
+    "singers": [
+      "Mika Singh",
+      "[[Bohemia (musician)"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "Y7G-tYRzwYY",
     "channel": "T-Series",
-    "views": 23349338,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "FHdITSp3uKI",
-    "title": "Teri Meri Prem Kahani Song | Lyrical Video | Bodyguard",
-    "channel": "Shreya Ghoshal Songs Lyrics",
-    "views": 9259007,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "KjFofSnbjGQ",
-    "title": "Teri Meri 8K Full Song | Salman Khan | Kareena K | Bodyguard | Himesh R, Rahat Fateh Ali, Shreya G",
+    "videoTitle": "\"Subha Hone Na De Full Song\"| Desi Boyz | Akshay Kumar ,John Abraham | Pritam | Mika Singh, Kumaar",
+    "viewsAtResolve": 573799925,
+    "uploads": [
+      "Y7G-tYRzwYY",
+      "3SLXNc41-Uc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "3SLXNc41-Uc",
+        "title": "Subha Hone Na De 8K Full Video Song | Desi Boyz | Akshay Kumar, John Abraham | Pritam | Mika Singh",
+        "channel": "T-Series",
+        "views": 11296667,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "A5YDZGWxWhU",
+        "title": "Lyrical : \"Subha Hone Na De\" Song | Desi Boyz | Akshay Kumar | John Abraham | Pritam",
+        "channel": "T-Series",
+        "views": 1137688,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "kolWTDNr0tE",
+        "title": "Subha Hone Na De | This Still Goes Hard🔥| Desi Boyz | Akshay Kumar | Deepika Padukone | John Abraham",
+        "channel": "T-Series",
+        "views": 112654,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Saathiya",
+    "film": "Singham",
+    "isFilm": true,
+    "singers": [
+      "Shreya Ghoshal",
+      "[[Ajay–Atul"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "2ibPLYwVM38",
     "channel": "T-Series",
-    "views": 8320682,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "KjFofSnbjGQ",
-    "title": "Teri Meri 8K Full Song | Salman Khan | Kareena K | Bodyguard | Himesh R, Rahat Fateh Ali, Shreya G",
+    "videoTitle": "Lyrical Video: Saathiya | Singham | Ajay Devgan, Kajal Aggarwal",
+    "viewsAtResolve": 439396632,
+    "uploads": [
+      "2ibPLYwVM38",
+      "ScPHwfk6bBM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ScPHwfk6bBM",
+        "title": "Saathiya Full Song 720p BluRay HD Video - Singham (2011)",
+        "channel": "supersheikh17",
+        "views": 7981185,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "lRaQmUHi5bc",
+        "title": "Saathiya 8K Video Song | Singham | Ajay Devgan | Kajal Aggarwal | Shreya Ghoshal | Ajay-Atul",
+        "channel": "T-Series",
+        "views": 774337,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Senorita",
+    "film": "Zindagi Na Milegi Dobara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "filmAliases": [
+      "ZNMD"
+    ],
+    "year": 2011,
+    "videoId": "yDv0WSgXJVg",
     "channel": "T-Series",
-    "views": 8320682,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "NzHTM8HkY3c",
-    "title": "Teri Meri Prem Kahani - Bodyguard(2011) Full video song HD - Sub español",
-    "channel": "Lady Diana",
-    "views": 7779327,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true,
-  "clipStart": 123
- },
- {
-  "title": "Saathiya",
-  "film": "Singham",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "2ibPLYwVM38",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical Video: Saathiya | Singham | Ajay Devgan, Kajal Aggarwal",
-  "viewsAtResolve": 284465811,
-  "source": "index",
-  "alternatives": [],
-  "approved": true,
-  "clipStart": 56
- },
- {
-  "title": "Character Dheela",
-  "film": "Ready",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "alsoSearch": true,
-  "year": 2011,
-  "videoId": "ruEQPQX90fI",
-  "channel": "T-Series",
-  "videoTitle": "Character Dheela (Full Song) | Ready I Salman Khan I Zarine Khan | Pritam | Neeraj Shridhar",
-  "viewsAtResolve": 275392934,
-  "source": "search",
-  "alternatives": [
-   {
-    "videoId": "inyoP885sdk",
-    "title": "Character Dheela With Lyrics | Ready I Salman Khan I Zarine Khan | Pritam",
+    "videoTitle": "\"Senorita Zindagi Na Milegi Dobara\" Full HD Video Song | Farhan Akhtar, Hrithik Roshan, Abhay Deol",
+    "viewsAtResolve": 424927967,
+    "uploads": [
+      "yDv0WSgXJVg",
+      "2Z0Put0teCM"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "2Z0Put0teCM",
+        "title": "Lyrical : Senorita | Zindagi Na Milegi Dobara | Farhan Akhtar, Hrithik Roshan, Abhay Deol",
+        "channel": "T-Series",
+        "views": 94908064,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "PuhOFhmy3BU",
+        "title": "'Senorita' (Official video song) 'Zindagi Na Milegi Dobara'",
+        "channel": "T-Series",
+        "views": 2347462,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "bffJHECcF2w",
+        "title": "Senorita | Zindagi Milegi Na Dobara | Viscosity Dance Academy",
+        "channel": "Swathi Ganesh",
+        "views": 483338,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "M1fVFn545ew",
+        "title": "SENORITA 8K Full Video Song | Hrithik Roshan, Farhan Akhtar, Abhay Deol | Zindagi Na Milegi Dobara",
+        "channel": "T-Series",
+        "views": 406577,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "OqcJgI8rYso",
+        "title": "Senorita : Zindagi Na Milegi Dobara | Senorita Dance Fitness Choreography | RAHUL X SIMRAN",
+        "channel": "FITNESS DANCE With RAHUL",
+        "views": 272075,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "shKNwu6-J4o",
+        "title": "Senorita | Zindagi Na Milegi Dobara | Zee Bangla SAREGAMA Winner !! Rafa",
+        "channel": "Jhankar Video",
+        "views": 83862,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true
+  },
+  {
+    "title": "Isq Risk",
+    "film": "Mere Brother Ki Dulhan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "pHu4PLhuKgQ",
+    "channel": "YRF",
+    "videoTitle": "Isq Risk | Full Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan | Rahat Fateh Ali Khan",
+    "viewsAtResolve": 415813175,
+    "uploads": [
+      "pHu4PLhuKgQ",
+      "mP45oz_IR9Y"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mP45oz_IR9Y",
+        "title": "Isq Risk Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan | Rahat Fateh Ali Khan, Sohail Sen",
+        "channel": "YRF",
+        "views": 3360198,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "clipStart": 113,
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Dhinka Chika",
+    "film": "Ready",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2011,
+    "videoId": "p6D8u6lEDjQ",
     "channel": "T-Series",
-    "views": 165220364,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "inyoP885sdk",
-    "title": "Character Dheela With Lyrics | Ready I Salman Khan I Zarine Khan | Pritam",
+    "videoTitle": "\"Dhinka Chika\" Full Video Song | Ready Feat. Salman Khan, Asin",
+    "viewsAtResolve": 392891307,
+    "uploads": [
+      "p6D8u6lEDjQ",
+      "9Y1V5up6ljw"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "9Y1V5up6ljw",
+        "title": "'Dhinka Chika' (Video Song) Ready Ft. Salman Khan, Asin (Exclusive)",
+        "channel": "T-Series",
+        "views": 21303765,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "7yc_qkAi2J8",
+        "title": "Dhinka Chika - Video Song | Mika Singh, Amrita Kak | Ready | Devi Sri Prasad | Salman Khan, Asin",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2245526,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "BPhXH4gK70w",
+        "title": "LYRICAL: Dhinka Chika | Ready | Salman Khan, Asin |  Bollywood Songs",
+        "channel": "T-Series",
+        "views": 1982223,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "RVeib38iJtk",
+        "title": "Ready: Dhinka Chika 8K Full Video Song | Salman Khan | Asin | Devi Sri Prasad| Mika Singh,Amrita Kak",
+        "channel": "T-Series",
+        "views": 262999,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "QkKd19H39UM",
+        "title": "Full Video Song   Dhinka Chika Ready Feat  Salman Khan, Asin 1080p",
+        "channel": "sudheer komatineni",
+        "views": 252493,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "6Y9XITJIV54",
+        "title": "DHINKA CHIKA LYRICS ON SCREEN ♥ READY 2011 HD HQ",
+        "channel": "spidyzno",
+        "views": 243961,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Do Dhaari Talwaar",
+    "film": "Mere Brother Ki Dulhan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "m66aEQ3Ssdw",
+    "channel": "YRF",
+    "videoTitle": "Do Dhaari Talwaar | Full Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Ali Zafar, Tara",
+    "viewsAtResolve": 306038688,
+    "uploads": [
+      "m66aEQ3Ssdw",
+      "G9OVCCccD5g"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "G9OVCCccD5g",
+        "title": "Do Dhaari Talwaar Song | Mere Brother Ki Dulhan | Imran Khan, Katrina Kaif, Ali | Shahid | Shweta",
+        "channel": "YRF",
+        "views": 2878420,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "clipStart": 145,
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Tum ho",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "gkCKTuR-ECI",
     "channel": "T-Series",
-    "views": 165220364,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "cwI-PsOzcBI",
-    "title": "''Character Dheela Hai\" Ready Ft. Salman Khan, Zareen Khan",
+    "videoTitle": "Rockstar: Tum Ho (Lyrical Video) Song | Ranbir Kapoor | Nargis | A R Rahman, Mohit Chauhan",
+    "viewsAtResolve": 303953667,
+    "uploads": [
+      "gkCKTuR-ECI",
+      "Wa8dQ_5Kmn0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Wa8dQ_5Kmn0",
+        "title": "ROCKSTAR: Tum Ho 8K Video Song | Ranbir Kapoor | Nargis | A.R. Rahman, Mohit Chauhan",
+        "channel": "T-Series",
+        "views": 1270463,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "b-5YDi4IKmc",
+        "title": "ROCKSTAR: Tum Ho (Film Version) 8K Video Song | Ranbir Kapoor | Nargis | A.R. Rahman, Mohit Chauhan",
+        "channel": "T-Series",
+        "views": 513428,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ooh La La",
+    "film": "The Dirty Picture",
+    "isFilm": true,
+    "singers": [
+      "Shreya Ghoshal",
+      "Bappi Lahiri"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "BFMzpC5PNCU",
     "channel": "T-Series",
-    "views": 12995969,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "p_0zsIyYs08",
-    "title": "Character Dheela - Video Song | Ready | Pritam | Neeraj Shridhar | Salman Khan, Zarine Khan",
+    "videoTitle": "Lyrical : Ooh La La Song | The Dirty Picture | Vidya Balan, Naseeruddin Shah, Emraan Hashmi",
+    "viewsAtResolve": 298377590,
+    "uploads": [
+      "BFMzpC5PNCU",
+      "EAQhXzD5jSY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "EAQhXzD5jSY",
+        "title": "Ooh La La - Video Song | The Dirty Picture | Bappi Lahiri,Shreya Ghoshal | Vidya Balan,Naseeruddin S",
+        "channel": "T-Series Bollywood Classics",
+        "views": 3504256,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Phir Se Ud Chala",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "2mWaqsC3U7k",
+    "channel": "T-Series",
+    "videoTitle": "ROCKSTAR: Phir Se Ud Chala (Full Song) | Ranbir Kapoor, Nargis Fakhri | A. R. Rahman, Mohit Chauhan",
+    "viewsAtResolve": 285547373,
+    "uploads": [
+      "2mWaqsC3U7k",
+      "-3gQ6HIkRys"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "-3gQ6HIkRys",
+        "title": "ROCKSTAR: Phir Se Ud Chala (Lyrcial Video) | Ranbir Kapoor | A. R. Rahman | Mohit Chauhan",
+        "channel": "T-Series",
+        "views": 46826176,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "GyZyndDUWFs",
+        "title": "ROCKSTAR: Phir Se Ud Chala 8K Full Song | Ranbir Kapoor, Nargis Fakhri | A. R. Rahman, Mohit Chauhan",
+        "channel": "T-Series",
+        "views": 301266,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "tNhXFVKzjjQ",
+        "title": "Phir Se Ud Chala - Future Garage Flip: Ranbir Kapoor, A.R. Rahman | Rockstar | Irshad Kamil | Miraan",
+        "channel": "T-Series",
+        "views": 76107,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hale Dil",
+    "film": "Murder 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "acdKE2hja7w",
+    "channel": "T-Series",
+    "videoTitle": "Hale Dil Lyrical | Murder 2 | Emran Hashmi | Jacqueline Fernandez | Harshit Saxena",
+    "viewsAtResolve": 274768304,
+    "uploads": [
+      "acdKE2hja7w",
+      "asahn7x2KG4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "asahn7x2KG4",
+        "title": "Murder 2: Hale Dil 8K Full Video Song |Emraan Hashmi |Jacqueline Fernandez |Haale Dil Tujhko Sunata",
+        "channel": "T-Series",
+        "views": 1744704,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "99JIDfT0KVM",
+        "title": "Murder 2: Hale Dil 8K Full Video Song |Emraan Hashmi |Jacqueline Fernandez |Haale Dil Tujhko Sunata",
+        "channel": "T-Series",
+        "views": 39013,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Nadaan Parinde",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "6MgsHSAcI9k",
+    "channel": "T-Series",
+    "videoTitle": "ROCKSTAR: Nadaan Parinde (Lyrical Video) | Ranbir Kapoor | A.R Rahman | Mohit Chauhan, Irshad Kamil",
+    "viewsAtResolve": 221719740,
+    "uploads": [
+      "6MgsHSAcI9k",
+      "wXLFs-PUhV0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "wXLFs-PUhV0",
+        "title": "ROCKSTAR: Nadaan Parinde 8K Full Song | Ranbir Kapoor | A. R. Rahman | Mohit Chauhan, Irshad Kamil",
+        "channel": "T-Series",
+        "views": 3396813,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Dildaara",
+    "film": "Ra.One",
+    "isFilm": true,
+    "singers": [
+      "Shafqat Amanat Ali",
+      "Vishal Dadlani",
+      "Shekhar Ravjiani",
+      "Clinton Cerejo"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "gQ5qVtoLMk4",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical Video: Dildara Song | Ra.One | ShahRukh Khan, Kareena Kapoor",
+    "viewsAtResolve": 194455970,
+    "uploads": [
+      "gQ5qVtoLMk4",
+      "dpwTb9ecLXE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "dpwTb9ecLXE",
+        "title": "Dildara - Stand By Me (Lyrical) | Ra.One | Shah Rukh Khan | Kareena K | Vishal-Sheykhar,Shafqat A",
+        "channel": "T-Series",
+        "views": 4764132,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "ZOCXkiSKdFM",
+        "title": "Dildara - Stand By Me 8K Full Song | Ra.One | Shah Rukh Khan | Kareena K | Vishal-Sheykhar,Shafqat A",
+        "channel": "T-Series",
+        "views": 562166,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sadda Haq",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2011,
+    "videoId": "p9DQINKZxWE",
+    "channel": "T-Series",
+    "videoTitle": "ROCKSTAR: Sadda Haq (Full Video) Song | Ranbir Kapoor | A.R. Rahman | Mohit Chauhan | Irshaad Kamil",
+    "viewsAtResolve": 186933758,
+    "uploads": [
+      "p9DQINKZxWE",
+      "QTQVG5rSMkQ"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "QTQVG5rSMkQ",
+        "title": "Lyrical : Sadda Haq Video Song  | Rockstar | Ranbir Kapoor | Mohit Chauhan | A.R. Rahman",
+        "channel": "T-Series",
+        "views": 11264434,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "n6mraYuSELU",
+        "title": "\"Sadda Haq\" Video Song | Rockstar | \"Ranbir Kapoor\" | Mohit Chauhan | A.R. Rahman",
+        "channel": "T-Series",
+        "views": 4222507,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "S9ukrCqMF5M",
+        "title": "Sadda Haq (HD) Rockstar Full Song | 1080p BluRay",
+        "channel": "LatestMoviezHD",
+        "views": 1327932,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "YUjRi17CHuA",
+        "title": "Sadda Haq Live (HD) @ Rockstar Concert Mumbai- A R Rahman, Ranbir Kapoor-November 2011",
+        "channel": "V srikanth",
+        "views": 934853,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "vi-lXPF9GOY",
+        "title": "ROCKSTAR: Sadda Haq 8K Video Song | Ranbir Kapoor | A.R. Rahman | Mohit Chauhan | Irshaad Kamil",
+        "channel": "T-Series",
+        "views": 603386,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "SYyix5cYeGs",
+        "title": "Rockstar - sadda haq - Full Song",
+        "channel": "tufale ashai",
+        "views": 511469,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Aye Khuda",
+    "film": "Murder 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "HGfc06RZyjQ",
+    "channel": "T-Series",
+    "videoTitle": "Murder 2: Aye Khuda Video With Lyrics | Emraan Hashmi, Jacqueline Fernandez",
+    "viewsAtResolve": 176457543,
+    "uploads": [
+      "HGfc06RZyjQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Humko Pyaar Hua",
+    "film": "Ready",
+    "isFilm": true,
+    "singers": [
+      "[[Krishnakumar Kunnath"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "EB25MOJIHRQ",
+    "channel": "T-Series",
+    "videoTitle": "Humko Pyaar Hua Lyrical Video | Ready Ft. Salman, Asin | Pritam | Tulsi Kumar, KK",
+    "viewsAtResolve": 173061870,
+    "uploads": [
+      "EB25MOJIHRQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pyaar Do Pyaar Lo",
+    "film": "Thank You",
+    "isFilm": true,
+    "singers": [
+      "Mika Singh"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "-VdocEDizbA",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: \"Pyaar Do Pyar Lo\" Video | Thank You | Akshay Kumar, Bobby Deol | Pritam | Mika Singh",
+    "viewsAtResolve": 149789522,
+    "uploads": [
+      "-VdocEDizbA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Phir Mohabbat",
+    "film": "Murder 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "m1rcse8INWk",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical Video :Phir Mohabbat  | Murder 2 | Emraan Hashmi, Jacqueline Fernandez",
+    "viewsAtResolve": 139730526,
+    "uploads": [
+      "m1rcse8INWk",
+      "v71SiUe0KYY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "v71SiUe0KYY",
+        "title": "Phir Mohabbat 8K Video Song | Murder 2 | Emraan Hashmi, Jacqueline F | Mohd Irfan,Arjit,Saim,Mithoon",
+        "channel": "T-Series",
+        "views": 9163069,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Madhubala",
+    "film": "Mere Brother Ki Dulhan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "8ZPhtWRtntU",
+    "channel": "YRF",
+    "videoTitle": "Madhubala | Holi Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Ali Zafar | Shweta Pandit",
+    "viewsAtResolve": 131351456,
+    "uploads": [
+      "8ZPhtWRtntU",
+      "CRvGbsEzBg0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CRvGbsEzBg0",
+        "title": "Madhubala Song | Mere Brother Ki Dulhan | Katrina Kaif | Imran Khan | Ali Zafar | Shweta Pandit",
+        "channel": "YRF",
+        "views": 12580228,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Maula Maula",
+    "film": "Singham",
+    "isFilm": true,
+    "singers": [
+      "Kunal Ganjawala",
+      "[[Richa Sharma (singer)"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "IMlcwOK5CLI",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical Video: \"Maula Maula\" Re | Singham | Ajay Devgan, Kajal Aggarwal | BOLLYWOOD HINDI SONGS",
+    "viewsAtResolve": 103887318,
+    "uploads": [
+      "IMlcwOK5CLI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dhunki",
+    "film": "Mere Brother Ki Dulhan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "WG6qKDoidmg",
+    "channel": "YRF",
+    "videoTitle": "Dhunki | Full Song | Mere Brother Ki Dulhan | Katrina Kaif | Neha Bhasin | Sohail Sen | Irshad Kamil",
+    "viewsAtResolve": 90640643,
+    "uploads": [
+      "WG6qKDoidmg",
+      "VUAtP_tP3_I"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "VUAtP_tP3_I",
+        "title": "Dhunki Song | Mere Brother Ki Dulhan | Katrina Kaif | Neha Bhasin | Sohail Sen | Irshad Kamil",
+        "channel": "YRF",
+        "views": 10296345,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Raftaarein",
+    "film": "Ra.One",
+    "isFilm": true,
+    "singers": [
+      "Vishal Dadlani",
+      "Shekhar Ravjiani",
+      "Jolly Mukherjee"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "4G5ScpHkuLA",
+    "channel": "T-Series",
+    "videoTitle": "\"Raftaarein\" Song With Lyrics | Ra.One | Shahrukh Khan, Kareena Kapoor",
+    "viewsAtResolve": 85181787,
+    "uploads": [
+      "4G5ScpHkuLA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sooraj Ki Bahoon Mein",
+    "film": "Zindagi Na Milegi Dobara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "Isb7WV4d17I",
+    "channel": "T-Series",
+    "videoTitle": "Sooraj Ki Bahoon Mein | Zindagi Na Milegi Dobara | Hrithik Roshan, Katrina Kaif, Farhan Akhtar",
+    "viewsAtResolve": 71301981,
+    "uploads": [
+      "Isb7WV4d17I",
+      "n9ucbj61kew"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "n9ucbj61kew",
+        "title": "Sooraj Ki Baahon Mein 8K Full Song | Zindagi Na Milegi Dobara | Hrithik R,Farhan A,Abhay D,Kartina K",
+        "channel": "T-Series",
+        "views": 144143,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Original Version",
+    "film": "Yamla Pagla Deewana",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "JpH2A7jMfjY",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Main Jat Yamla Pagla Deewana (Original Version) | Mohammed Rafi | Pratigya 1975 Songs | Dharmendra",
+    "viewsAtResolve": 65236001,
+    "uploads": [
+      "JpH2A7jMfjY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": false,
+    "note": "Not a song title."
+  },
+  {
+    "title": "Yun Hi",
+    "film": "Tanu Weds Manu",
+    "isFilm": true,
+    "singers": [
+      "Mohit Chauhan",
+      "Ujjaini Mukherjee"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "iwdPbQwZujY",
+    "channel": "T-Series",
+    "videoTitle": "Tanu Weds Manu: \"Yun Hi\" Lyrical Video | R Madhavan | Kangna Ranaut | Krsna Solo",
+    "viewsAtResolve": 64281297,
+    "uploads": [
+      "iwdPbQwZujY",
+      "dXoKnCqzI8I"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "dXoKnCqzI8I",
+        "title": "Yun Hi - Video Song | Mohit Chauhan | Tanu Weds Manu | Kangana Ranaut, R. Madhavan, Jimmy Shergill",
+        "channel": "T-Series Bollywood Classics",
+        "views": 968644,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mere Brother Ki Dulhan",
+    "film": "Mere Brother Ki Dulhan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "vZ0JF7-d3Lo",
+    "channel": "YRF",
+    "videoTitle": "Mere Brother Ki Dulhan Title Song | Imran Khan, Katrina Kaif | KK | Sohail Sen | Irshad Kamil",
+    "viewsAtResolve": 62255765,
+    "uploads": [
+      "vZ0JF7-d3Lo",
+      "WOPkZVo75BQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "WOPkZVo75BQ",
+        "title": "Mere Brother Ki Dulhan Title Song | Imran Khan | Katrina Kaif | KK | Sohail Sen | Irshad Kamil",
+        "channel": "YRF",
+        "views": 4946918,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "Tm9HdJDmLM4",
+        "title": "Imran Khan talks about his character KUSH - Mere Brother Ki Dulhan",
+        "channel": "YRF",
+        "views": 12398,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Choomantar",
+    "film": "Mere Brother Ki Dulhan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "F_jIFDLu30Y",
+    "channel": "YRF",
+    "videoTitle": "Choomantar | Full Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Benny Dayal, Aditi Singh",
+    "viewsAtResolve": 59384159,
+    "uploads": [
+      "F_jIFDLu30Y",
+      "hoSjh5jOHak"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "hoSjh5jOHak",
+        "title": "Choomantar Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Benny Dayal, Aditi Singh Sharma",
+        "channel": "YRF",
+        "views": 3415624,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Bhaag D.K. Bose",
+    "film": "Delhi Belly",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2011,
+    "videoId": "IQEDu8SPHao",
+    "channel": "RAM SAMPATH",
+    "videoTitle": "BHAAG DK BOSE I DELHI BELLY I RAM SAMPATH",
+    "viewsAtResolve": 50958504,
+    "uploads": [
+      "IQEDu8SPHao",
+      "h_n_1aQjzSc"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "h_n_1aQjzSc",
+        "title": "Delhi Belly - Bhaag DK Bose with lyrics.wmv",
+        "channel": "007hjgib",
+        "views": 5687088,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "wnPOv4Pm-ds",
+        "title": "Unleash the fun with Bhaag D.K. Bose, Aandhi Aayi from Delhi Belly! 🎤#delhibelly",
+        "channel": "Sony Music India",
+        "views": 201437,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "kEHVNDp5IDk",
+        "title": "Bhaag DK Bose - (Extended Version) | Delhi Belly | Ram Sampath | Imran Khan | Viral Cult Song 🏃💨",
+        "channel": "Studio Untold",
+        "views": 81853,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "TCeHW4GhaXs",
+        "title": "Delhi Belly - BHAAG DK BOSE - in English!!!",
+        "channel": "BollywoodCIA",
+        "views": 79257,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "y-qcsPLoKAs",
+        "title": "Bhaag DK Bose: The Controversial Song That Started With a School Joke | Delhi Belly",
+        "channel": "AHPN",
+        "views": 23402,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "EyPCm4zX_n8",
+        "title": "Delhi Belly - Bhaag D.K Bose Aandhi Aayi",
+        "channel": "delhibellyfilm",
+        "views": 16576,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Jo Bhi Main",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "_kOzFMR9Hys",
+    "channel": "T-Series",
+    "videoTitle": "Jo bhi main Lyrical Video | Rockstar | Ranbir Kapoor | A R Rahman",
+    "viewsAtResolve": 39286434,
+    "uploads": [
+      "_kOzFMR9Hys",
+      "yz-he6EgoOc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "yz-he6EgoOc",
+        "title": "ROCKSTAR: Jo Bhi Main 8K Video Song | Ranbir Kapoor | A. R. Rahman | Mohit Chauhan",
+        "channel": "T-Series",
+        "views": 193967,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Charha De Rang",
+    "film": "Yamla Pagla Deewana",
+    "isFilm": true,
+    "singers": [
+      "Ali Pervez Mehdi",
+      "Shweta Pandit",
+      "Mahalakshmi Iyer",
+      "Rahul Seth"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "QFjX3ZdPFhA",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: \"Charha De Rang\" Song | Yamla Pagla Deewana | Dharmender, Sunny, Bobby",
+    "viewsAtResolve": 36518364,
+    "uploads": [
+      "QFjX3ZdPFhA",
+      "4tc93-9475Q"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "4tc93-9475Q",
+        "title": "Charha De Rang - Video Song | Yamla Pagla Deewana | Dharmender, Sunny Deol, Bobby Deol, Nafisa Ali",
+        "channel": "T-Series Bollywood Classics",
+        "views": 469697,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bhare Naina",
+    "film": "Ra.One",
+    "isFilm": true,
+    "singers": [
+      "Nandini Srikar",
+      "Vishal Dadlani",
+      "Shekhar Ravjiani"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "g3P4a0polMY",
+    "channel": "T-Series",
+    "videoTitle": "\"Bhare Naina\" With Lyrics |  Ra One | ShahRukh Khan, Kareena Kapoor",
+    "viewsAtResolve": 35805128,
+    "uploads": [
+      "g3P4a0polMY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Rangrez",
+    "film": "Tanu Weds Manu",
+    "isFilm": true,
+    "singers": [
+      "Krsna Solo"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "taujTZxYL-A",
+    "channel": "T-Series",
+    "videoTitle": "Rangrez Mere Lyrical | Tanu Weds Manu | Krsna Solo | R. Madhavan | Kangana Ranaut",
+    "viewsAtResolve": 30437376,
+    "uploads": [
+      "taujTZxYL-A",
+      "kMPfQu2cKRA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "kMPfQu2cKRA",
+        "title": "Rangrez (Wadali Bros) Video Song | Tanu Weds Manu | Kangana Ranaut, R. Madhavan, Jimmy Shergill",
+        "channel": "T-Series Bollywood Classics",
+        "views": 330854,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Katiya Karun",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "IlVjro3FlXM",
+    "channel": "T-Series",
+    "videoTitle": "Katiya Karoon Lyrical Video | Rockstar | Ranbir Kapoor | Nargis Fakhri | A R Rahman",
+    "viewsAtResolve": 22434792,
+    "uploads": [
+      "IlVjro3FlXM",
+      "mFC6MeftAxc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mFC6MeftAxc",
+        "title": "ROCKSTAR: Katiya Karoon 8K Video Song | Ranbir Kapoor | Nargis Fakhri | A R Rahman | Harshdeep Kaur",
+        "channel": "T-Series",
+        "views": 145938,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ik Junoon",
+    "film": "Zindagi Na Milegi Dobara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "ivUXoV0qLpE",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Ik Junoon (Paint It Red) | Zindagi Na Milegi Dobara | Hrithik, Katrina, Farhan Akhtar",
+    "viewsAtResolve": 21528615,
+    "uploads": [
+      "ivUXoV0qLpE",
+      "UupXsg-OkUE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "UupXsg-OkUE",
+        "title": "Ik Junoon (Paint It Red) 8K Song | Zindagi Na Milegi Dobara | Hrithik R,Katrina K,Farhan A,Abhay D",
+        "channel": "T-Series",
+        "views": 301986,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Shake It Saiyyan",
+    "film": "Rascals",
+    "isFilm": true,
+    "singers": [
+      "Sunidhi Chauhan",
+      "Haji Springer"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "fdF9ucJQxLw",
+    "channel": "Ishtar Music",
+    "videoTitle": "Shake It Saiyyan (HD) Full Video Song | Rascals | Sanjay Dutt, Lisa Haydon |",
+    "viewsAtResolve": 19418813,
+    "uploads": [
+      "fdF9ucJQxLw",
+      "OZm2TFyTaYA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "OZm2TFyTaYA",
+        "title": "Shake it Saiyyan – Hip-Hop Mix Full Video Song | Rascals | Sanjay Dutt & Lisa Hydon |",
+        "channel": "Ishtar Music",
+        "views": 161492,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "Jq4TZa9-Fgs",
+        "title": "Shake It Saiyyan (8K Remastered) | Rascals | Ajay Devgn & Lisa Haydon | Bollywood Party Hit",
+        "channel": "Ishtar Music",
+        "views": 125927,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "CHOqgMvWCMk",
+        "title": "Shake It Saiyyan Lyrical | Rascals Movie Song | Sanjay Dutt | Ajay Devgan | Sunidhi Chauhan",
+        "channel": "Ishtar Music",
+        "views": 46913,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Little Little",
+    "film": "Yamla Pagla Deewana",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "AODjiG8MeSA",
+    "channel": "Saregama Music",
+    "videoTitle": "Little Little |Yamla Pagla Deewana Phir Se| Dharmendra| Sunny| Bobby| Harrdy Sandhu| Kriti Kharbanda",
+    "viewsAtResolve": 18208976,
+    "uploads": [
+      "AODjiG8MeSA",
+      "2t8i518R6Js"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "2t8i518R6Js",
+        "title": "Little Little | Lyrical | Yamla Pagla Deewana Phir Se | Dharmendra | Sunny | Bobby | Harrdy Sandhu",
+        "channel": "Saregama Music",
+        "views": 431995,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "sZbDX7dV0qA",
+        "title": "Little Little | Audio | Yamla Pagla Deewana Phir Se | Dharmendra | Sunny | Bobby | Harrdy Sandhu",
+        "channel": "Saregama Music",
+        "views": 90352,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "I Love You",
+    "film": "Bodyguard",
+    "isFilm": true,
+    "singers": [
+      "Ash King",
+      "Clinton Cerejo"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "UKQ0BuFErq4",
+    "channel": "T-Series",
+    "videoTitle": "LYRICAL : I love You (Song) | Bodyguard | feat. Salman Khan, Kareena Kapoor | Pritam",
+    "viewsAtResolve": 17063178,
+    "uploads": [
+      "UKQ0BuFErq4",
+      "v3F3QIfKAxk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "v3F3QIfKAxk",
+        "title": "I Love You - Video Song | Bodyguard | Pritam | Ash King | Salman Khan, Kareena Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 495048,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "z52kTtHAvSQ",
+        "title": "I Love You 8K Full Song | Salman Khan | Kareena Kapoor Khan | Bodyguard | Pritam | Ash King",
+        "channel": "T-Series",
+        "views": 95385,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Criminal",
+    "film": "Ra.One",
+    "isFilm": true,
+    "singers": [
+      "Akon",
+      "Vishal Dadlani",
+      "Shruti Pathak"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "XtqDTkvMJV8",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical Video: Criminal | Ra.One | ShahRukh Khan | Kareena Kapoor",
+    "viewsAtResolve": 16865430,
+    "uploads": [
+      "XtqDTkvMJV8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Nazarbattu",
+    "film": "Yamla Pagla Deewana",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "Ub3o0nxv6cA",
+    "channel": "Saregama Music",
+    "videoTitle": "Nazarbattu | Yamla Pagla Deewana Phir Se | Bobby Deol | Kriti Kharbanda | Sachet Tandon | 31 August",
+    "viewsAtResolve": 15038460,
+    "uploads": [
+      "Ub3o0nxv6cA",
+      "VZaUN_05hoQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "VZaUN_05hoQ",
+        "title": "Nazarbattu | lyrical | Yamla Pagla Deewana Phir Se | Bobby Deol | Kriti | Sachet Tandon | 31 August",
+        "channel": "Saregama Music",
+        "views": 269460,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "aHM90_sRv-w",
+        "title": "Nazarbattu | Audio | Yamla Pagla Deewana Phir Se | Bobby Deol | Kriti | Sachet Tandon | 31 August",
+        "channel": "Saregama Music",
+        "views": 142648,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Der Lagi Lekin",
+    "film": "Zindagi Na Milegi Dobara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "2apfulo5uqc",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical : 'Der Lagi Lekin' | Zindagi Na Milegi Dobara | Hrithik Roshan, Farhan Akhtar",
+    "viewsAtResolve": 14379318,
+    "uploads": [
+      "2apfulo5uqc",
+      "b5pxCwiLl5w"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "b5pxCwiLl5w",
+        "title": "Der Lagi Lekin 8K Song | Zindagi Na Milegi Dobara | Hrithik Roshan | Farhan Akhtar | Abhay Deol",
+        "channel": "T-Series",
+        "views": 190524,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Razia",
+    "film": "Thank You",
+    "isFilm": true,
+    "singers": [
+      "Master Saleem",
+      "Ritu Pathak"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "i9NO1qg1WMs",
+    "channel": "T-Series",
+    "videoTitle": "\"Razia Gundo Mein Phas Gayi\" (Lyrical) \"Thank You\" Feat. Mallika Sherawat, Akshay Kumar | Pritam",
+    "viewsAtResolve": 13151336,
+    "uploads": [
+      "i9NO1qg1WMs",
+      "su2sx1x0Jnc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "su2sx1x0Jnc",
+        "title": "Razia - Video Song | Pritam | Master Saleem, Ritu Pathak | Thank You |Akshay Kumar, Mallika Sherawat",
+        "channel": "T-Series Bollywood Classics",
+        "views": 214145,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Desi Beat",
+    "film": "Bodyguard",
+    "isFilm": true,
+    "singers": [
+      "Mika Singh",
+      "Amrita Kak"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "VVbrq8hXwkY",
+    "channel": "T-Series",
+    "videoTitle": "Desi Beat Song With Lyrics | Bodyguard | Salman Khan, Kareena Kapoor",
+    "viewsAtResolve": 11117799,
+    "uploads": [
+      "VVbrq8hXwkY",
+      "NTu6k5hUUEY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "NTu6k5hUUEY",
+        "title": "Desi Beat - Video Song | Himesh Reshammiya | Bodyguard | Mika Singh | Salman Khan, Kareena Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1610628,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sheher Mein",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "Igo8_eK7z9g",
+    "channel": "T-Series",
+    "videoTitle": "ROCKSTAR : Sheher Mein Song With LYRICS | Ranbir Kapoor | Nargis Fakhri | A.R. Rahman",
+    "viewsAtResolve": 10176369,
+    "uploads": [
+      "Igo8_eK7z9g"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Meri Ada Bhi",
+    "film": "Ready",
+    "isFilm": true,
+    "singers": [
+      "Rahat Fateh Ali Khan",
+      "Tulsi Kumar"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "FB3rzXGZvj0",
+    "channel": "T-Series",
+    "videoTitle": "Meri Ada Bhi With Lyrics | Ready | Salman Khan, Asin | Rahat Fateh Ali Khan, Tulsi Kumar | Pritam",
+    "viewsAtResolve": 6406320,
+    "uploads": [
+      "FB3rzXGZvj0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hai Ye Maya",
+    "film": "Don 2",
+    "isFilm": true,
+    "singers": [
+      "Usha Uthup"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "6LWoO3UIZSg",
+    "channel": "T-Series",
+    "videoTitle": "Hai Ye Maya Lyrical Video | Don 2 |  Sharukh Khan, Priyanka Chopra",
+    "viewsAtResolve": 5065931,
+    "uploads": [
+      "6LWoO3UIZSg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dil Dhadakne Do",
+    "film": "Zindagi Na Milegi Dobara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "PyTaSNvflM0",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical: Dil Dhadakne Do | Zindagi Na Milegi Dobara | Hrithik Roshan, Farhan Akhtar, Abhay Deol",
+    "viewsAtResolve": 4686048,
+    "uploads": [
+      "PyTaSNvflM0",
+      "NZCiQWiySDs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "NZCiQWiySDs",
+        "title": "Dil Dhadakne Do 8K Song | Zindagi Na Milegi Dobara | Hrithik Roshan | Farhan Ahtar | Abhay Deol",
+        "channel": "T-Series",
+        "views": 156864,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Rabba Main Toh Mar Gaya Oye",
+    "film": "Mausam",
+    "isFilm": true,
+    "singers": [
+      "Shahid Mallya"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "PeEAMUZITpI",
+    "channel": "T-Series",
+    "videoTitle": "Mausam: Rabba Mein Toh Mar Gaya Oye 8K Video Song | Shahid Kapoor | Sonam Kapoor | Pritam",
+    "viewsAtResolve": 4495997,
+    "uploads": [
+      "PeEAMUZITpI",
+      "q0194enMYlE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "q0194enMYlE",
+        "title": "Rabba Mein Toh Mar Gaya Oye - Video Song | Mausam | Shahid Mallya | Pritam | Shahid Kapoor ,Sonam K",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1152708,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Make Some Noise For The Desi Boyz",
+    "film": "Desi Boyz",
+    "isFilm": true,
+    "singers": [
+      "[[Krishnakumar Kunnath"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "sY6nvCkdEKI",
     "channel": "T-Series Bollywood Classics",
-    "views": 8302523,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "xYGMFRpKih4",
-    "title": "Character Dheela Lyrics - Ready | Pritam, Neeraj Shridhar, Amrita Kak",
-    "channel": "Vibe Bird",
-    "views": 7430984,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "Uh7gz6eiJQs",
-    "title": "''Character Dheela\" (Song Promo) Ready Ft. Salman Khan, Zareen Khan",
+    "videoTitle": "Make Some Noise For The Desi Boyz - Video Song | Desi Boyz | Pritam | Akshay Kumar, John Abraham",
+    "viewsAtResolve": 4428666,
+    "uploads": [
+      "sY6nvCkdEKI",
+      "llafC_36E50"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "llafC_36E50",
+        "title": "Make Some Noise For The Desi Boyz 8K Video Song | Desi Boyz | Akshay Kumar | John Abraham | Pritam",
+        "channel": "T-Series",
+        "views": 347609,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Murder 2",
+    "film": "Murder 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "Q6FlRJB6v_8",
+    "channel": "Vishesh Films",
+    "videoTitle": "तुझे पता करना था ना मै कैसे मारता हूँ लड़कियों को ? Emraan Hashmi Catch Psycho Killer | Murder 2",
+    "viewsAtResolve": 4315838,
+    "uploads": [
+      "Q6FlRJB6v_8",
+      "QUF0yyCGx-Q"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "QUF0yyCGx-Q",
+        "title": "Emraan Hashmi को Reshma की तलाश और वो साइको किलर Dheeraj के चंगुल में | Murder 2 Super Compilation",
+        "channel": "Vishesh Films",
+        "views": 62977,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "-su3j3lk-DE",
+        "title": "Main toh kisi bhi aurat ko maar deta hoon! Dheeraj Pandey’s Scary Confession Murder 2 Emraan Hashmi",
+        "channel": "Vishesh Films",
+        "views": 56376,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "YXgjEbUfek4",
+        "title": "Emraan Hashmi's Badass Moment | Murder 2 Clips",
+        "channel": "Vishesh Films",
+        "views": 13169,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "osLGACCBGoY",
+        "title": "Emraan Hashmi as Robinhood | Murder 2 Clips",
+        "channel": "Vishesh Films",
+        "views": 12279,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Tujhko Bhulana",
+    "film": "Murder 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "9jkRdWWOIUU",
     "channel": "T-Series",
-    "views": 1020631,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true,
-  "clipStart": 151
- },
- {
-  "title": "Isq Risk",
-  "film": "Mere Brother Ki Dulhan",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "pHu4PLhuKgQ",
-  "channel": "YRF",
-  "videoTitle": "Isq Risk | Full Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan | Rahat Fateh Ali Khan",
-  "viewsAtResolve": 273565199,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "mP45oz_IR9Y",
-    "title": "Isq Risk Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan | Rahat Fateh Ali Khan, Sohail Sen",
-    "channel": "YRF",
-    "views": 3360198,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true,
-  "clipStart": 113
- },
- {
-  "title": "Dhinka Chika",
-  "film": "Ready",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "alsoSearch": true,
-  "year": 2011,
-  "videoId": "p6D8u6lEDjQ",
-  "channel": "T-Series",
-  "videoTitle": "\"Dhinka Chika\" Full Video Song | Ready Feat. Salman Khan, Asin",
-  "viewsAtResolve": 240540946,
-  "source": "search",
-  "alternatives": [
-   {
-    "videoId": "9Y1V5up6ljw",
-    "title": "'Dhinka Chika' (Video Song) Ready Ft. Salman Khan, Asin (Exclusive)",
+    "videoTitle": "Lyrical Video: Tujhko Bhulana | Murder 2 | Imraan hasmi | Jacqueline Fernandez",
+    "viewsAtResolve": 3849191,
+    "uploads": [
+      "9jkRdWWOIUU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Chamki Jawaani",
+    "film": "Yamla Pagla Deewana",
+    "isFilm": true,
+    "singers": [
+      "Master Saleem",
+      "Mamta Sharma",
+      "Daler Mehndi"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "vncXd0OZKjo",
     "channel": "T-Series",
-    "views": 21303765,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "7yc_qkAi2J8",
-    "title": "Dhinka Chika - Video Song | Mika Singh, Amrita Kak | Ready | Devi Sri Prasad | Salman Khan, Asin",
+    "videoTitle": "Chamki Mast Jawaani (Full Song) Yamla Pagla Deewana | Dharmendra, Bobby Deol, Sunny Deol",
+    "viewsAtResolve": 3654039,
+    "uploads": [
+      "vncXd0OZKjo",
+      "uCPjwXtdxJQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "uCPjwXtdxJQ",
+        "title": "Chamki Jawaani - Video Song | Yamla Pagla Deewana | Dharmender, Sunny Deol, Bobby Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 254078,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Khaabon Ke Parinday",
+    "film": "Zindagi Na Milegi Dobara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "xZAXVM1rSbk",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical : Khaabon Ke Parinday Song | Zindagi Na Milegi Dobara | Hrithik Roshan, Kartina Kaif",
+    "viewsAtResolve": 3487356,
+    "uploads": [
+      "xZAXVM1rSbk",
+      "hTILNvcJFkU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "hTILNvcJFkU",
+        "title": "Khaabon Ke Parinday 8K Full Song | Zindagi Na Milegi Dobara | Hrithik Roshan | Kartina Kaif",
+        "channel": "T-Series",
+        "views": 533858,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Hawaa Hawaa",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "0W1hGx5CChI",
+    "channel": "T-Series",
+    "videoTitle": "HAWAA HAWAA Song With Lyrics | Rockstar | Ranbir Kapoor | Nargis Fakhri | Mohit Chauhan | A R Rahman",
+    "viewsAtResolve": 3327722,
+    "uploads": [
+      "0W1hGx5CChI",
+      "_VOk9hCzouU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "_VOk9hCzouU",
+        "title": "ROCKSTAR: Hawaa Hawaa 8K Full Song | Ranbir Kapoor | Nargis Fakhri | A. R. Rahman | Mohit Chauhan",
+        "channel": "T-Series",
+        "views": 101295,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Parda Nasheen",
+    "film": "Rascals",
+    "isFilm": true,
+    "singers": [
+      "Neeraj Shridhar",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "7LhXeh1x_RA",
+    "channel": "Ishtar Music",
+    "videoTitle": "Pardaah Nasheen (HD) Full Video Song | Rascals | Sanjay Dutt, Ajay Devgan, Kangna Ranaut |",
+    "viewsAtResolve": 3016883,
+    "uploads": [
+      "7LhXeh1x_RA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tik Tuk",
+    "film": "Rascals",
+    "isFilm": true,
+    "singers": [
+      "Daler Mehndi",
+      "Monali Thakur",
+      "Vishal Dadlani"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "mn0Dtf6HrRg",
+    "channel": "Ishtar Music",
+    "videoTitle": "Tik Tuk (HD) Full Video Song | Rascals | Sanjay Dutt, Ajay Devgan, Kangna Ranaut |",
+    "viewsAtResolve": 2846123,
+    "uploads": [
+      "mn0Dtf6HrRg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Volume",
+    "film": "Thank You",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "ONEBmTZJ9xA",
+    "channel": "T-Series",
+    "videoTitle": "''Full Volume\" (Lyrical Video) | Thank You | Sonam Kapoor, Akshay Kumar | Pritam | Neeraj S,Richa S",
+    "viewsAtResolve": 2550312,
+    "uploads": [
+      "ONEBmTZJ9xA",
+      "CSYT9hz-iTY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CSYT9hz-iTY",
+        "title": "Full Volume - Video Song | Pritam | Neeraj Shridhar,Richa Sharma |Thank You |Akshay Kumar,Bobby Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 390913,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Honeymoon Ki Raat",
+    "film": "The Dirty Picture",
+    "isFilm": true,
+    "singers": [
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "4oZWD39OQHQ",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical Video: Honeymoon Ki Raat | The Dirty Picture | Vidya Balan, Naseeruddin Shah Emraan Hashmi",
+    "viewsAtResolve": 2240781,
+    "uploads": [
+      "4oZWD39OQHQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Twinkle Twinkle",
+    "film": "The Dirty Picture",
+    "isFilm": true,
+    "singers": [
+      "Shreya Ghoshal",
+      "Rana Mazumdar"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "ApasWReSpyk",
+    "channel": "T-Series",
+    "videoTitle": "Lyrical Video: Twinkle Twinkle Song | The Dirty Picture | Vidya Balan",
+    "viewsAtResolve": 2170922,
+    "uploads": [
+      "ApasWReSpyk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Emraan Keeps on Romancing with Jacqueline",
+    "film": "Murder 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "oVLwOahJpbY",
+    "channel": "Vishesh Films",
+    "videoTitle": "EMRAAN HASHMI Mode 'ON' 🔥🥵 | Emraan Keeps on Romancing with Jacqueline | Murder 2 Romantic Sequence",
+    "viewsAtResolve": 1841513,
+    "uploads": [
+      "oVLwOahJpbY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Mujhko Pehchaanlo",
+    "film": "Don 2",
+    "isFilm": true,
+    "singers": [
+      "[[KK (singer)"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "Q4Tr7giZaXM",
+    "channel": "T-Series",
+    "videoTitle": "Mujhko Pehchaanlo Lyrical Video | Don 2 | Shaan | Shahrukh Khan, Priyanka Chopra",
+    "viewsAtResolve": 1752657,
+    "uploads": [
+      "Q4Tr7giZaXM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jhak Maar Ke",
+    "film": "Desi Boyz",
+    "isFilm": true,
+    "singers": [
+      "Neeraj Shridhar",
+      "Harshdeep Kaur"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "0Af9bjDFg90",
     "channel": "T-Series Bollywood Classics",
-    "views": 2245526,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "BPhXH4gK70w",
-    "title": "LYRICAL: Dhinka Chika | Ready | Salman Khan, Asin |  Bollywood Songs",
+    "videoTitle": "Jhak Maar Ke - Video Song | Desi Boyz | Pritam | Neeraj Shridhar | Deepika Padukone, John Abraham",
+    "viewsAtResolve": 1420697,
+    "uploads": [
+      "0Af9bjDFg90",
+      "nOBQrMTBlnk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "nOBQrMTBlnk",
+        "title": "Jhak Maar Ke 8K Video Song | Desi Boyz | John Abraham, Deepika Padukone |Pritam|Neeraj S,Harshdeep K",
+        "channel": "T-Series",
+        "views": 289548,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Allah Maaf Kare",
+    "film": "Desi Boyz",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shilpa Rao",
+      "B Praak"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "WtQaaDPqv34",
     "channel": "T-Series",
-    "views": 1982223,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "BPhXH4gK70w",
-    "title": "LYRICAL: Dhinka Chika | Ready | Salman Khan, Asin |  Bollywood Songs",
+    "videoTitle": "Allah Maaf Kare 8K Full Song | Desi Boyz | Akshay Kumar, Chitrangada | Pritam | Sonu Nigam, Shilpa R",
+    "viewsAtResolve": 1394583,
+    "uploads": [
+      "WtQaaDPqv34",
+      "8Ci5QM2UjCg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "8Ci5QM2UjCg",
+        "title": "Allah Maaf Kare - Video Song | Desi Boyz | Sonu Nigam, Shilpa Rao | Akshay Kumar, Chitrangada Singh",
+        "channel": "T-Series Bollywood Classics",
+        "views": 463320,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Right By Your Side",
+    "film": "Ra.One",
+    "isFilm": true,
+    "singers": [
+      "Siddharth Coutto"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "dPdLbsuJ3P8",
     "channel": "T-Series",
-    "views": 1982223,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "RVeib38iJtk",
-    "title": "Ready: Dhinka Chika 8K Full Video Song | Salman Khan | Asin | Devi Sri Prasad| Mika Singh,Amrita Kak",
+    "videoTitle": "Right By Your Side With Lyrics | Ra.One | ShahRukh Khan, Kareena Kapoor",
+    "viewsAtResolve": 1023144,
+    "uploads": [
+      "dPdLbsuJ3P8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dushman Mera",
+    "film": "Don 2",
+    "isFilm": true,
+    "singers": [
+      "Shankar Mahadevan",
+      "Sunitha Sarathy"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "ehMgo984ukA",
     "channel": "T-Series",
-    "views": 262999,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "RVeib38iJtk",
-    "title": "Ready: Dhinka Chika 8K Full Video Song | Salman Khan | Asin | Devi Sri Prasad| Mika Singh,Amrita Kak",
+    "videoTitle": "Dushman Mera Lyrical Video | Don 2 | ShahRukh Khan | Priyanka Chopra",
+    "viewsAtResolve": 843201,
+    "uploads": [
+      "ehMgo984ukA",
+      "DzdawaUwU3c"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "DzdawaUwU3c",
+        "title": "Dushman Mera - Video Song | Don 2 |Sunitha Sarathy,Shankar Mahadevan | Shahrukh Khan,Priyanka Chopra",
+        "channel": "T-Series Bollywood Classics",
+        "views": 213938,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Commitment Se Door",
+    "film": "Murder 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "Y07p2F6BBcI",
+    "channel": "Vishesh Films",
+    "videoTitle": "Commitment Se Door, Jazbaat Se Bhara | Wild Romance of Emraan x Jacqueline | Murder 2 Compilation",
+    "viewsAtResolve": 622914,
+    "uploads": [
+      "Y07p2F6BBcI",
+      "bStupqV-jN0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "bStupqV-jN0",
+        "title": "Commitment Se Door, Jazbaat Se Bhara  Wild Romance of Emraan x Jacqueline  Murder 2 Compilation",
+        "channel": "Vishesh Films",
+        "views": 129421,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Mannu Bhaiya",
+    "film": "Tanu Weds Manu",
+    "isFilm": true,
+    "singers": [
+      "Sunidhi Chauhan",
+      "Ujjaini Mukherjee",
+      "Niladri Kumar"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "dk9i51f_X3M",
     "channel": "T-Series",
-    "views": 262999,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Tum Ho",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "gkCKTuR-ECI",
-  "channel": "T-Series",
-  "videoTitle": "Rockstar: Tum Ho (Lyrical Video) Song | Ranbir Kapoor | Nargis | A R Rahman, Mohit Chauhan",
-  "viewsAtResolve": 201206983,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "Wa8dQ_5Kmn0",
-    "title": "ROCKSTAR: Tum Ho 8K Video Song | Ranbir Kapoor | Nargis | A.R. Rahman, Mohit Chauhan",
-    "channel": "T-Series",
-    "views": 1270463,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "b-5YDi4IKmc",
-    "title": "ROCKSTAR: Tum Ho (Film Version) 8K Video Song | Ranbir Kapoor | Nargis | A.R. Rahman, Mohit Chauhan",
-    "channel": "T-Series",
-    "views": 513428,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Do Dhaari Talwaar",
-  "film": "Mere Brother Ki Dulhan",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "m66aEQ3Ssdw",
-  "channel": "YRF",
-  "videoTitle": "Do Dhaari Talwaar | Full Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Ali Zafar, Tara",
-  "viewsAtResolve": 200887678,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "G9OVCCccD5g",
-    "title": "Do Dhaari Talwaar Song | Mere Brother Ki Dulhan | Imran Khan, Katrina Kaif, Ali | Shahid | Shweta",
+    "videoTitle": "Lyrical: MANU BHAIYA SONG | Tanu Weds Manu | Kangna Ranaut, R Madhavan",
+    "viewsAtResolve": 581684,
+    "uploads": [
+      "dk9i51f_X3M",
+      "lASH8usC88Y"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "lASH8usC88Y",
+        "title": "Manu Bhaiya - Video Song | Sunidhi Chauhan | Tanu Weds Manu | Kangana Ranaut, R. Madhavan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 35896,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sanorita Decode",
+    "film": "Zindagi Na Milegi Dobara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "FV1b6Vw5Zjg",
+    "channel": "Ruchichords",
+    "videoTitle": "Sanorita Decode| Zindagi na milegi dobara| Hrithik Raushan| Farhan Akhtar|Abhay Deol|Ruchichords",
+    "viewsAtResolve": 566876,
+    "uploads": [
+      "FV1b6Vw5Zjg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Launch Event",
+    "film": "Mere Brother Ki Dulhan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "tgcO4FZfmuk",
     "channel": "YRF",
-    "views": 2878420,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true,
-  "clipStart": 145
- },
- {
-  "title": "Ooh La La",
-  "film": "The Dirty Picture",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "BFMzpC5PNCU",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical : Ooh La La Song | The Dirty Picture | Vidya Balan, Naseeruddin Shah, Emraan Hashmi",
-  "viewsAtResolve": 195187166,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "KI8d5VIbEnI",
-    "title": "The All Time Fav😍 \"Ooh La La\" 💃 from The Dirty Picture | Vidya Balan",
+    "videoTitle": "Music Launch Event - Mere Brother Ki Dulhan | Imran Khan | Katrina Kaif",
+    "viewsAtResolve": 511637,
+    "uploads": [
+      "tgcO4FZfmuk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Life Sahi Hai",
+    "film": "Pyaar Ka Punchnama",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "KUBpySO4lZw",
     "channel": "T-Series",
-    "views": 224390,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Senorita",
-  "film": "Zindagi Na Milegi Dobara",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "alsoSearch": true,
-  "filmAliases": [
-   "ZNMD"
-  ],
-  "year": 2011,
-  "videoId": "yDv0WSgXJVg",
-  "channel": "T-Series",
-  "videoTitle": "\"Senorita Zindagi Na Milegi Dobara\" Full HD Video Song | Farhan Akhtar, Hrithik Roshan, Abhay Deol",
-  "viewsAtResolve": 188191598,
-  "source": "search",
-  "alternatives": [
-   {
-    "videoId": "2Z0Put0teCM",
-    "title": "Lyrical : Senorita | Zindagi Na Milegi Dobara | Farhan Akhtar, Hrithik Roshan, Abhay Deol",
+    "videoTitle": "Lyrical:Life Sahi Hai | Pyaar Ka Punchnama | Kartik Aaryan, Divyendu Sharma, Nushrat Bharucha",
+    "viewsAtResolve": 486759,
+    "uploads": [
+      "KUBpySO4lZw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Aa Zara",
+    "film": "Murder 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "kAKV-tm0U_I",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aa Zara - Video Song | Murder 2 | Sunidhi Chauhan | Emraan Hashmi, Jacqueline Fernandez",
+    "viewsAtResolve": 468338,
+    "uploads": [
+      "kAKV-tm0U_I"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Jugni",
+    "film": "Tanu Weds Manu",
+    "isFilm": true,
+    "singers": [
+      "Mika Singh"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "svq0KdOjazU",
     "channel": "T-Series",
-    "views": 94908064,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "2Z0Put0teCM",
-    "title": "Lyrical : Senorita | Zindagi Na Milegi Dobara | Farhan Akhtar, Hrithik Roshan, Abhay Deol",
+    "videoTitle": "Tanu Weds Manu: JUGNI Lyrical Video | Kangana Ranaut |Mika Singh | Krsna Solo",
+    "viewsAtResolve": 458889,
+    "uploads": [
+      "svq0KdOjazU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jiya Mora Ghabraaye",
+    "film": "Ra.One",
+    "isFilm": true,
+    "singers": [
+      "Sukhwinder Singh",
+      "Vishal Dadlani"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "ctPMX5D7B-Q",
     "channel": "T-Series",
-    "views": 94908064,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "PuhOFhmy3BU",
-    "title": "'Senorita' (Official video song) 'Zindagi Na Milegi Dobara'",
+    "videoTitle": "Jiya Mora With Lyrics | Ra.One | ShahRukh Khan, Kareena Kapoor",
+    "viewsAtResolve": 370440,
+    "uploads": [
+      "ctPMX5D7B-Q"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aag Lage Uss Aag Ko",
+    "film": "Mausam",
+    "isFilm": true,
+    "singers": [
+      "Karsan Sargathia"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "AvJz_vdTuX4",
     "channel": "T-Series",
-    "views": 2347462,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "skEX06r9Yn8",
-    "title": "Zindagi Na Milegi Dobara Senorita Lyrics",
-    "channel": "Qadeerrox",
-    "views": 1204675,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "8J6Yns6jtd8",
-    "title": "#hrithikroshan singing ‘Senorita' is the best thing you’ll see today! #znmd #zindaginamilegidobara",
-    "channel": "PINKVILLA",
-    "views": 913514,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "bffJHECcF2w",
-    "title": "Senorita | Zindagi Milegi Na Dobara | Viscosity Dance Academy",
-    "channel": "Swathi Ganesh",
-    "views": 483338,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Hale Dil",
-  "film": "Murder 2",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "acdKE2hja7w",
-  "channel": "T-Series",
-  "videoTitle": "Hale Dil Lyrical | Murder 2 | Emran Hashmi | Jacqueline Fernandez | Harshit Saxena",
-  "viewsAtResolve": 181049957,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "asahn7x2KG4",
-    "title": "Murder 2: Hale Dil 8K Full Video Song |Emraan Hashmi |Jacqueline Fernandez |Haale Dil Tujhko Sunata",
+    "videoTitle": "LYRICAL: \"Aag Lage Uss Aag Ko\" | Mausam | Sonam Kapoor, Shahid Kapoor | Pritam",
+    "viewsAtResolve": 369501,
+    "uploads": [
+      "AvJz_vdTuX4",
+      "9-4RImqiaC0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "9-4RImqiaC0",
+        "title": "Aag Lage Us Aag Ko - Video Song | Mausam | Pritam | Karsan Das Sagathia |Shahid Kapoor, Sonam Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 25598,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Piya",
+    "film": "Tanu Weds Manu",
+    "isFilm": true,
+    "singers": [
+      "Roop Kumar Rathod"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "DljJBGUgEn8",
     "channel": "T-Series",
-    "views": 1744704,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "99JIDfT0KVM",
-    "title": "Murder 2: Hale Dil 8K Full Video Song |Emraan Hashmi |Jacqueline Fernandez |Haale Dil Tujhko Sunata",
-    "channel": "T-Series",
-    "views": 39013,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Tinku Jiya",
-  "film": "Yamla Pagla Deewana",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "k0FNdxN0pV8",
-  "channel": "T-Series",
-  "videoTitle": "Tinku Jiya Lyrical Video | Yamla Pagla Deewana | Dharmendra, Bobby Deol",
-  "viewsAtResolve": 162475998,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "Z6Bfpldz_3k",
-    "title": "Tinku Jiya (8K Video Song): Yamla Pagla Deewana | Dharmendra, Bobby Deol | Anu Malik",
-    "channel": "T-Series",
-    "views": 222673,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Sharabi",
-  "film": "Pyaar Ka Punchnama",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "PqGn1GTmEJs",
-  "channel": "Zee Music Company",
-  "videoTitle": "Sharabi - Pyaar Ka Punchnama 2 | Kartik Aaryan, Omkar Kapoor, Sunny Singh | Sharib Toshi, Raja Hasan",
-  "viewsAtResolve": 151845555,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "CGQ0X3GTP1I",
-    "title": "Sharabi - Lyrical | Pyaar Ka Punchnama 2 | Kartik Aaryan, Omkar K, Sunny S| Sharib Toshi, Raja Hasan",
-    "channel": "Zee Music Company",
-    "views": 33243352,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": false,
-  "note": "Wrong film: Pyaar Ka Punchnama 2 (2015) song."
- },
- {
-  "title": "Nadaan Parinde",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "6MgsHSAcI9k",
-  "channel": "T-Series",
-  "videoTitle": "ROCKSTAR: Nadaan Parinde (Lyrical Video) | Ranbir Kapoor | A.R Rahman | Mohit Chauhan, Irshad Kamil",
-  "viewsAtResolve": 144344510,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "wXLFs-PUhV0",
-    "title": "ROCKSTAR: Nadaan Parinde 8K Full Song | Ranbir Kapoor | A. R. Rahman | Mohit Chauhan, Irshad Kamil",
-    "channel": "T-Series",
-    "views": 3396813,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Dildara",
-  "film": "Ra.One",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "gQ5qVtoLMk4",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical Video: Dildara Song | Ra.One | ShahRukh Khan, Kareena Kapoor",
-  "viewsAtResolve": 124843264,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "dpwTb9ecLXE",
-    "title": "Dildara - Stand By Me (Lyrical) | Ra.One | Shah Rukh Khan | Kareena K | Vishal-Sheykhar,Shafqat A",
-    "channel": "T-Series",
-    "views": 4764132,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "ZOCXkiSKdFM",
-    "title": "Dildara - Stand By Me 8K Full Song | Ra.One | Shah Rukh Khan | Kareena K | Vishal-Sheykhar,Shafqat A",
-    "channel": "T-Series",
-    "views": 562166,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Aye Khuda",
-  "film": "Murder 2",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "HGfc06RZyjQ",
-  "channel": "T-Series",
-  "videoTitle": "Murder 2: Aye Khuda Video With Lyrics | Emraan Hashmi, Jacqueline Fernandez",
-  "viewsAtResolve": 117526614,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Humko Pyaar Hua",
-  "film": "Ready",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "EB25MOJIHRQ",
-  "channel": "T-Series",
-  "videoTitle": "Humko Pyaar Hua Lyrical Video | Ready Ft. Salman, Asin | Pritam | Tulsi Kumar, KK",
-  "viewsAtResolve": 115260285,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Sadda Haq",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "alsoSearch": true,
-  "year": 2011,
-  "videoId": "p9DQINKZxWE",
-  "channel": "T-Series",
-  "videoTitle": "ROCKSTAR: Sadda Haq (Full Video) Song | Ranbir Kapoor | A.R. Rahman | Mohit Chauhan | Irshaad Kamil",
-  "viewsAtResolve": 113336357,
-  "source": "search",
-  "alternatives": [
-   {
-    "videoId": "QTQVG5rSMkQ",
-    "title": "Lyrical : Sadda Haq Video Song  | Rockstar | Ranbir Kapoor | Mohit Chauhan | A.R. Rahman",
-    "channel": "T-Series",
-    "views": 11264434,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "QTQVG5rSMkQ",
-    "title": "Lyrical : Sadda Haq Video Song  | Rockstar | Ranbir Kapoor | Mohit Chauhan | A.R. Rahman",
-    "channel": "T-Series",
-    "views": 11264434,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "n6mraYuSELU",
-    "title": "\"Sadda Haq\" Video Song | Rockstar | \"Ranbir Kapoor\" | Mohit Chauhan | A.R. Rahman",
-    "channel": "T-Series",
-    "views": 4222507,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "S9ukrCqMF5M",
-    "title": "Sadda Haq (HD) Rockstar Full Song | 1080p BluRay",
-    "channel": "LatestMoviezHD",
-    "views": 1327932,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "YUjRi17CHuA",
-    "title": "Sadda Haq Live (HD) @ Rockstar Concert Mumbai- A R Rahman, Ranbir Kapoor-November 2011",
-    "channel": "V srikanth",
-    "views": 934853,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "vi-lXPF9GOY",
-    "title": "ROCKSTAR: Sadda Haq 8K Video Song | Ranbir Kapoor | A.R. Rahman | Mohit Chauhan | Irshaad Kamil",
-    "channel": "T-Series",
-    "views": 603386,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Pyaar Do Pyar Lo",
-  "film": "Thank You",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "-VdocEDizbA",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical: \"Pyaar Do Pyar Lo\" Video | Thank You | Akshay Kumar, Bobby Deol | Pritam | Mika Singh",
-  "viewsAtResolve": 99822364,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Ghani Bawri",
-  "film": "Tanu Weds Manu",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "IcMUB8qY-qo",
-  "channel": "Sony Music India",
-  "videoTitle": "Ghani Bawri - Video Song | Tanu Weds Manu Returns | Kangana Ranaut & R. Madhavan | Jyoti Nooran",
-  "viewsAtResolve": 97741526,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "DobnY5VpbtY",
-    "title": "GHANI BAWRI (Full Video Song) | Tanu Weds Manu Returns | Kangna Ranaut & R. Madhavan | Jyoti Nooran",
-    "channel": "Sony Music India",
-    "views": 18996,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": false,
-  "note": "Wrong film: Tanu Weds Manu Returns (2015) song."
- },
- {
-  "title": "Phir Mohabbat",
-  "film": "Murder 2",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "m1rcse8INWk",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical Video :Phir Mohabbat  | Murder 2 | Emraan Hashmi, Jacqueline Fernandez",
-  "viewsAtResolve": 83940253,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "v71SiUe0KYY",
-    "title": "Phir Mohabbat 8K Video Song | Murder 2 | Emraan Hashmi, Jacqueline F | Mohd Irfan,Arjit,Saim,Mithoon",
-    "channel": "T-Series",
-    "views": 9163069,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Madhubala",
-  "film": "Mere Brother Ki Dulhan",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "8ZPhtWRtntU",
-  "channel": "YRF",
-  "videoTitle": "Madhubala | Holi Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Ali Zafar | Shweta Pandit",
-  "viewsAtResolve": 74954134,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "CRvGbsEzBg0",
-    "title": "Madhubala Song | Mere Brother Ki Dulhan | Katrina Kaif | Imran Khan | Ali Zafar | Shweta Pandit",
+    "videoTitle": "Tanu Weds Manu: Piya (Song) | R. Madhavan | Kangana Ranaut | Roop Kumar Rathod | Krsna Solo",
+    "viewsAtResolve": 289469,
+    "uploads": [
+      "DljJBGUgEn8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Live",
+    "film": "Mere Brother Ki Dulhan",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "leVkUe1S6xQ",
     "channel": "YRF",
-    "views": 12580228,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Maula Maula Re",
-  "film": "Singham",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "IMlcwOK5CLI",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical Video: \"Maula Maula\" Re | Singham | Ajay Devgan, Kajal Aggarwal | BOLLYWOOD HINDI SONGS",
-  "viewsAtResolve": 69132863,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Raftaarein",
-  "film": "Ra.One",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "4G5ScpHkuLA",
-  "channel": "T-Series",
-  "videoTitle": "\"Raftaarein\" Song With Lyrics | Ra.One | Shahrukh Khan, Kareena Kapoor",
-  "viewsAtResolve": 56739672,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Dhunki",
-  "film": "Mere Brother Ki Dulhan",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "WG6qKDoidmg",
-  "channel": "YRF",
-  "videoTitle": "Dhunki | Full Song | Mere Brother Ki Dulhan | Katrina Kaif | Neha Bhasin | Sohail Sen | Irshad Kamil",
-  "viewsAtResolve": 50101726,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "VUAtP_tP3_I",
-    "title": "Dhunki Song | Mere Brother Ki Dulhan | Katrina Kaif | Neha Bhasin | Sohail Sen | Irshad Kamil",
-    "channel": "YRF",
-    "views": 10296345,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Phir Se Ud Chala",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "-3gQ6HIkRys",
-  "channel": "T-Series",
-  "videoTitle": "ROCKSTAR: Phir Se Ud Chala (Lyrcial Video) | Ranbir Kapoor | A. R. Rahman | Mohit Chauhan",
-  "viewsAtResolve": 46811305,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "GyZyndDUWFs",
-    "title": "ROCKSTAR: Phir Se Ud Chala 8K Full Song | Ranbir Kapoor, Nargis Fakhri | A. R. Rahman, Mohit Chauhan",
+    "videoTitle": "Live - Imran Khan | Part 1 | Mere Brother Ki Dulhan",
+    "viewsAtResolve": 286700,
+    "uploads": [
+      "leVkUe1S6xQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Koi Aa Raha Paas Hai",
+    "film": "Pyaar Ka Punchnama",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "WdpnOnA8sog",
     "channel": "T-Series",
-    "views": 301266,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "tNhXFVKzjjQ",
-    "title": "Phir Se Ud Chala - Future Garage Flip: Ranbir Kapoor, A.R. Rahman | Rockstar | Irshad Kamil | Miraan",
+    "videoTitle": "LYRICAL: Koi Aa Raha Paas Hai | Pyaar Ka Punchnama |Kartik Aaryan, Divyendu Sharma,Nushrat Bharucha,",
+    "viewsAtResolve": 246576,
+    "uploads": [
+      "WdpnOnA8sog"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Sajh Dhaj Ke",
+    "film": "Mausam",
+    "isFilm": true,
+    "singers": [
+      "Mika Singh",
+      "Pankaj Kapur"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "8pmYiZtfYIU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Sajh Dhaj Ke - Video Song | Mausam | Pritam | Mika Singh, Pankaj Kapur | Shahid Kapoor, Sonam Kapoor",
+    "viewsAtResolve": 235847,
+    "uploads": [
+      "8pmYiZtfYIU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sau Baar",
+    "film": "Yamla Pagla Deewana",
+    "isFilm": true,
+    "singers": [
+      "Shreya Ghoshal",
+      "Omer Nadeem"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "daLO_GFOmWo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Sau Baar - Video Song | Yamla Pagla Deewana | Omer Nadeem, Shreya Ghoshal | Sunny Deol, Bobby Deol,",
+    "viewsAtResolve": 184728,
+    "uploads": [
+      "daLO_GFOmWo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aur Ho",
+    "film": "Rockstar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2011,
+    "videoId": "RyeD6rS58hs",
     "channel": "T-Series",
-    "views": 76107,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Banno Tera Swagger",
-  "film": "Tanu Weds Manu",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "Oju9kp8tLpY",
-  "channel": "Sony Music India",
-  "videoTitle": "Banno Tera Swagger - Full Video Song | Tanu Weds Manu Returns | Kangana Ranaut | R. Madhavan",
-  "viewsAtResolve": 44998033,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "ry0062JPDzw",
-    "title": "Banno Tera Swagger - Lyrical Video | Kangana Ranaut | R. Madhavan | Tanu Weds Manu Returns",
-    "channel": "Sony Music India",
-    "views": 79450,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Yun Hi",
-  "film": "Tanu Weds Manu",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "iwdPbQwZujY",
-  "channel": "T-Series",
-  "videoTitle": "Tanu Weds Manu: \"Yun Hi\" Lyrical Video | R Madhavan | Kangna Ranaut | Krsna Solo",
-  "viewsAtResolve": 41841577,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Sohail Sen",
-  "film": "Mere Brother Ki Dulhan",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "vZ0JF7-d3Lo",
-  "channel": "YRF",
-  "videoTitle": "Mere Brother Ki Dulhan Title Song | Imran Khan, Katrina Kaif | KK | Sohail Sen | Irshad Kamil",
-  "viewsAtResolve": 36539007,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "WOPkZVo75BQ",
-    "title": "Mere Brother Ki Dulhan Title Song | Imran Khan | Katrina Kaif | KK | Sohail Sen | Irshad Kamil",
-    "channel": "YRF",
-    "views": 4946918,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Choomantar",
-  "film": "Mere Brother Ki Dulhan",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "F_jIFDLu30Y",
-  "channel": "YRF",
-  "videoTitle": "Choomantar | Full Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Benny Dayal, Aditi Singh",
-  "viewsAtResolve": 36136577,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "hoSjh5jOHak",
-    "title": "Choomantar Song | Mere Brother Ki Dulhan | Katrina Kaif, Imran Khan, Benny Dayal, Aditi Singh Sharma",
-    "channel": "YRF",
-    "views": 3415624,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Bhaag D.K. Bose",
-  "film": "Delhi Belly",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "alsoSearch": true,
-  "year": 2011,
-  "videoId": "IQEDu8SPHao",
-  "channel": "RAM SAMPATH",
-  "videoTitle": "BHAAG DK BOSE I DELHI BELLY I RAM SAMPATH",
-  "viewsAtResolve": 28275590,
-  "source": "search",
-  "alternatives": [
-   {
-    "videoId": "h_n_1aQjzSc",
-    "title": "Delhi Belly - Bhaag DK Bose with lyrics.wmv",
-    "channel": "007hjgib",
-    "views": 5687088,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "wnPOv4Pm-ds",
-    "title": "Unleash the fun with Bhaag D.K. Bose, Aandhi Aayi from Delhi Belly! 🎤#delhibelly",
-    "channel": "Sony Music India",
-    "views": 201437,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "wnPOv4Pm-ds",
-    "title": "Unleash the fun with Bhaag D.K. Bose, Aandhi Aayi from Delhi Belly! 🎤#delhibelly",
-    "channel": "Sony Music India",
-    "views": 201437,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "kEHVNDp5IDk",
-    "title": "Bhaag DK Bose - (Extended Version) | Delhi Belly | Ram Sampath | Imran Khan | Viral Cult Song 🏃💨",
-    "channel": "Studio Untold",
-    "views": 81853,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "TCeHW4GhaXs",
-    "title": "Delhi Belly - BHAAG DK BOSE - in English!!!",
-    "channel": "BollywoodCIA",
-    "views": 79257,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "y-qcsPLoKAs",
-    "title": "Bhaag DK Bose: The Controversial Song That Started With a School Joke | Delhi Belly",
-    "channel": "AHPN",
-    "views": 23402,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Jo bhi main",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "_kOzFMR9Hys",
-  "channel": "T-Series",
-  "videoTitle": "Jo bhi main Lyrical Video | Rockstar | Ranbir Kapoor | A R Rahman",
-  "viewsAtResolve": 25965067,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "yz-he6EgoOc",
-    "title": "ROCKSTAR: Jo Bhi Main 8K Video Song | Ranbir Kapoor | A. R. Rahman | Mohit Chauhan",
-    "channel": "T-Series",
-    "views": 193967,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Mat Ja Re",
-  "film": "Tanu Weds Manu",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "vNPn5TFPUxo",
-  "channel": "Sony Music India",
-  "videoTitle": "Mat Ja Re - Sad Version | Kangana Ranaut | R. Madhavan | Ankit Tiwari | Tanu Weds Manu Returns",
-  "viewsAtResolve": 24990546,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "XPbRERiAFhE",
-    "title": "Mat Ja Re (Video Song) | Tanu Weds Manu Returns | Kangana Ranaut, R. Madhavan",
-    "channel": "Sony Music India",
-    "views": 1073229,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "hIdyeCWMEpo",
-    "title": "Mat Ja Re (Full Audio Song) | Tanu Weds Manu Returns | Kangana Ranaut | R. Madhavan",
-    "channel": "Sony Music India",
-    "views": 617120,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "cd3LxkV6lFg",
-    "title": "Mat Ja Re - Sad Version | Lyrical | Kangana R | R. Madhavan | Ankit Tiwari | Tanu Weds Manu Returns",
-    "channel": "Sony Music India",
-    "views": 181824,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Bhare Naina",
-  "film": "Ra.One",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "g3P4a0polMY",
-  "channel": "T-Series",
-  "videoTitle": "\"Bhare Naina\" With Lyrics |  Ra One | ShahRukh Khan, Kareena Kapoor",
-  "viewsAtResolve": 23842704,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Sadi Gali",
-  "film": "Tanu Weds Manu",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "dWT49wzlGqI",
-  "channel": "T-Series",
-  "videoTitle": "Sadi Gali Lyrical Video Song | Tanu Weds Manu | Ft. Kangna Ranaut, R Madhavan",
-  "viewsAtResolve": 23369469,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "FFa9SYQbWnY",
-    "title": "Sadi Gali 8K Full Song | Tanu Weds Manu | Lehmber Hussainpuri | Kangna Ranaut | R. Madhavan",
-    "channel": "T-Series",
-    "views": 888226,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Rangrez Mere",
-  "film": "Tanu Weds Manu",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "taujTZxYL-A",
-  "channel": "T-Series",
-  "videoTitle": "Rangrez Mere Lyrical | Tanu Weds Manu | Krsna Solo | R. Madhavan | Kangana Ranaut",
-  "viewsAtResolve": 19954229,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Katiya Karoon",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "IlVjro3FlXM",
-  "channel": "T-Series",
-  "videoTitle": "Katiya Karoon Lyrical Video | Rockstar | Ranbir Kapoor | Nargis Fakhri | A R Rahman",
-  "viewsAtResolve": 14794118,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "mFC6MeftAxc",
-    "title": "ROCKSTAR: Katiya Karoon 8K Video Song | Ranbir Kapoor | Nargis Fakhri | A R Rahman | Harshdeep Kaur",
-    "channel": "T-Series",
-    "views": 145938,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Ik Junoon",
-  "film": "Zindagi Na Milegi Dobara",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "ivUXoV0qLpE",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical: Ik Junoon (Paint It Red) | Zindagi Na Milegi Dobara | Hrithik, Katrina, Farhan Akhtar",
-  "viewsAtResolve": 14033620,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Shake It Saiyyan",
-  "film": "Rascals",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "fdF9ucJQxLw",
-  "channel": "Ishtar Music",
-  "videoTitle": "Shake It Saiyyan (HD) Full Video Song | Rascals | Sanjay Dutt, Lisa Haydon |",
-  "viewsAtResolve": 12782716,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "OZm2TFyTaYA",
-    "title": "Shake it Saiyyan – Hip-Hop Mix Full Video Song | Rascals | Sanjay Dutt & Lisa Hydon |",
-    "channel": "Ishtar Music",
-    "views": 161492,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "Jq4TZa9-Fgs",
-    "title": "Shake It Saiyyan (8K Remastered) | Rascals | Ajay Devgn & Lisa Haydon | Bollywood Party Hit",
-    "channel": "Ishtar Music",
-    "views": 125927,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "CHOqgMvWCMk",
-    "title": "Shake It Saiyyan Lyrical | Rascals Movie Song | Sanjay Dutt | Ajay Devgan | Sunidhi Chauhan",
-    "channel": "Ishtar Music",
-    "views": 46913,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Little Little",
-  "film": "Yamla Pagla Deewana",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "AODjiG8MeSA",
-  "channel": "Saregama Music",
-  "videoTitle": "Little Little |Yamla Pagla Deewana Phir Se| Dharmendra| Sunny| Bobby| Harrdy Sandhu| Kriti Kharbanda",
-  "viewsAtResolve": 11707045,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "2t8i518R6Js",
-    "title": "Little Little | Lyrical | Yamla Pagla Deewana Phir Se | Dharmendra | Sunny | Bobby | Harrdy Sandhu",
-    "channel": "Saregama Music",
-    "views": 431995,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "sZbDX7dV0qA",
-    "title": "Little Little | Audio | Yamla Pagla Deewana Phir Se | Dharmendra | Sunny | Bobby | Harrdy Sandhu",
-    "channel": "Saregama Music",
-    "views": 90352,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Criminal",
-  "film": "Ra.One",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "XtqDTkvMJV8",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical Video: Criminal | Ra.One | ShahRukh Khan | Kareena Kapoor",
-  "viewsAtResolve": 11232409,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Subha Hone Na De",
-  "film": "Desi Boyz",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "3SLXNc41-Uc",
-  "channel": "T-Series",
-  "videoTitle": "Subha Hone Na De 8K Full Video Song | Desi Boyz | Akshay Kumar, John Abraham | Pritam | Mika Singh",
-  "viewsAtResolve": 11188116,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "A5YDZGWxWhU",
-    "title": "Lyrical : \"Subha Hone Na De\" Song | Desi Boyz | Akshay Kumar | John Abraham | Pritam",
-    "channel": "T-Series",
-    "views": 1137688,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "kolWTDNr0tE",
-    "title": "Subha Hone Na De | This Still Goes Hard🔥| Desi Boyz | Akshay Kumar | Deepika Padukone | John Abraham",
-    "channel": "T-Series",
-    "views": 112654,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "I love You",
-  "film": "Bodyguard",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "UKQ0BuFErq4",
-  "channel": "T-Series",
-  "videoTitle": "LYRICAL : I love You (Song) | Bodyguard | feat. Salman Khan, Kareena Kapoor | Pritam",
-  "viewsAtResolve": 10819200,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "z52kTtHAvSQ",
-    "title": "I Love You 8K Full Song | Salman Khan | Kareena Kapoor Khan | Bodyguard | Pritam | Ash King",
-    "channel": "T-Series",
-    "views": 95385,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Nazarbattu",
-  "film": "Yamla Pagla Deewana",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "Ub3o0nxv6cA",
-  "channel": "Saregama Music",
-  "videoTitle": "Nazarbattu | Yamla Pagla Deewana Phir Se | Bobby Deol | Kriti Kharbanda | Sachet Tandon | 31 August",
-  "viewsAtResolve": 9755792,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "VZaUN_05hoQ",
-    "title": "Nazarbattu | lyrical | Yamla Pagla Deewana Phir Se | Bobby Deol | Kriti | Sachet Tandon | 31 August",
-    "channel": "Saregama Music",
-    "views": 269460,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "aHM90_sRv-w",
-    "title": "Nazarbattu | Audio | Yamla Pagla Deewana Phir Se | Bobby Deol | Kriti | Sachet Tandon | 31 August",
-    "channel": "Saregama Music",
-    "views": 142648,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Der Lagi Lekin",
-  "film": "Zindagi Na Milegi Dobara",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "2apfulo5uqc",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical : 'Der Lagi Lekin' | Zindagi Na Milegi Dobara | Hrithik Roshan, Farhan Akhtar",
-  "viewsAtResolve": 9392562,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "b5pxCwiLl5w",
-    "title": "Der Lagi Lekin 8K Song | Zindagi Na Milegi Dobara | Hrithik Roshan | Farhan Akhtar | Abhay Deol",
-    "channel": "T-Series",
-    "views": 190524,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Rab Rakha",
-  "film": "Love Breakups Zindagi",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "nkMxYTPjYao",
-  "channel": "T-Series",
-  "videoTitle": "Rab Rakha Lyrical Video | Love Breakups Zindagi |Zayed Khan, Dia Mirza | Sonu Nigam | Shreya Ghoshal",
-  "viewsAtResolve": 9126830,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Razia Gundo Mein Phas Gayi",
-  "film": "Thank You",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "i9NO1qg1WMs",
-  "channel": "T-Series",
-  "videoTitle": "\"Razia Gundo Mein Phas Gayi\" (Lyrical) \"Thank You\" Feat. Mallika Sherawat, Akshay Kumar | Pritam",
-  "viewsAtResolve": 8540470,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Banno",
-  "film": "Tanu Weds Manu",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "2PqKrsS4Fuw",
-  "channel": "Sony Music India",
-  "videoTitle": "Banno | Video Song | Tanu Weds Manu Returns | Kangana Ranaut, R. Madhavan",
-  "viewsAtResolve": 8398423,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "UpHtkZ9K5R0",
-    "title": "Banno (Full Song with Lyrics) | Tanu Weds Manu Returns | Kangana Ranaut",
-    "channel": "Sony Music India",
-    "views": 3332636,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "Ely4l-WeOIE",
-    "title": "Banno (Full Song with Lyrics) | Tanu Weds Manu Returns | Kangana Ranaut",
-    "channel": "Sony Music India",
-    "views": 1923787,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Sheher Mein",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "Igo8_eK7z9g",
-  "channel": "T-Series",
-  "videoTitle": "ROCKSTAR : Sheher Mein Song With LYRICS | Ranbir Kapoor | Nargis Fakhri | A.R. Rahman",
-  "viewsAtResolve": 6779713,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Move On",
-  "film": "Tanu Weds Manu",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "JOvkJZ6tnjc",
-  "channel": "Sony Music India",
-  "videoTitle": "Move On (Official Video Song) | Tanu Weds Manu Returns | Kangana Ranaut & R Madhavan",
-  "viewsAtResolve": 6033384,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "ToGrrx9RI6s",
-    "title": "Move On (Full Song with Lyrics) | Tanu Weds Manu Returns | Kangana Ranaut & R. Madhavan",
-    "channel": "Sony Music India",
-    "views": 408648,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "WmCKaHCLqyw",
-    "title": "Move On - Lyrical Video | Sunidhi Chauhan | Kangana Ranaut | R. Madhavan | Tanu Weds Manu Returns",
-    "channel": "Sony Music India",
-    "views": 24195,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Desi Beat",
-  "film": "Bodyguard",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "VVbrq8hXwkY",
-  "channel": "T-Series",
-  "videoTitle": "Desi Beat Song With Lyrics | Bodyguard | Salman Khan, Kareena Kapoor",
-  "viewsAtResolve": 5798390,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Meri Ada Bhi",
-  "film": "Ready",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "FB3rzXGZvj0",
-  "channel": "T-Series",
-  "videoTitle": "Meri Ada Bhi With Lyrics | Ready | Salman Khan, Asin | Rahat Fateh Ali Khan, Tulsi Kumar | Pritam",
-  "viewsAtResolve": 4261686,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Hai Ye Maya",
-  "film": "Don 2",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "6LWoO3UIZSg",
-  "channel": "T-Series",
-  "videoTitle": "Hai Ye Maya Lyrical Video | Don 2 |  Sharukh Khan, Priyanka Chopra",
-  "viewsAtResolve": 3375406,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Dil Dhadakne Do",
-  "film": "Zindagi Na Milegi Dobara",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "PyTaSNvflM0",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical: Dil Dhadakne Do | Zindagi Na Milegi Dobara | Hrithik Roshan, Farhan Akhtar, Abhay Deol",
-  "viewsAtResolve": 2965086,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "NZCiQWiySDs",
-    "title": "Dil Dhadakne Do 8K Song | Zindagi Na Milegi Dobara | Hrithik Roshan | Farhan Ahtar | Abhay Deol",
-    "channel": "T-Series",
-    "views": 156864,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Tunu Tunu",
-  "film": "Yamla Pagla Deewana",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "VnvCnuQ-81A",
-  "channel": "Saregama Music",
-  "videoTitle": "Tunu Tunu | Yamla Pagla Deewana Phir Se | Dharmendra | Sunny | Bobby | Kriti | Alamgir | Jyotica",
-  "viewsAtResolve": 2567326,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "D4_J47K4mOg",
-    "title": "Tunu Tunu | Lyrical | Yamla Pagla Deewana Phir Se | Dharmendra | Sunny | Bobby | Alamgir | Jyotica",
-    "channel": "Saregama Music",
-    "views": 71934,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "51TNvUPuHYM",
-    "title": "Tunu Tunu | Audio | Yamla Pagla Deewana Phir Se | Dharmendra | Sunny| Bobby| Kriti |Alamgir |Jyotica",
-    "channel": "Saregama Music",
-    "views": 33669,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Tujhko Bhulana",
-  "film": "Murder 2",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "9jkRdWWOIUU",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical Video: Tujhko Bhulana | Murder 2 | Imraan hasmi | Jacqueline Fernandez",
-  "viewsAtResolve": 2564782,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Chamki Mast Jawaani",
-  "film": "Yamla Pagla Deewana",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "vncXd0OZKjo",
-  "channel": "T-Series",
-  "videoTitle": "Chamki Mast Jawaani (Full Song) Yamla Pagla Deewana | Dharmendra, Bobby Deol, Sunny Deol",
-  "viewsAtResolve": 2181223,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Hawaa Hawaa",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "0W1hGx5CChI",
-  "channel": "T-Series",
-  "videoTitle": "HAWAA HAWAA Song With Lyrics | Rockstar | Ranbir Kapoor | Nargis Fakhri | Mohit Chauhan | A R Rahman",
-  "viewsAtResolve": 2115321,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "_VOk9hCzouU",
-    "title": "ROCKSTAR: Hawaa Hawaa 8K Full Song | Ranbir Kapoor | Nargis Fakhri | A. R. Rahman | Mohit Chauhan",
-    "channel": "T-Series",
-    "views": 101295,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Pardaah Nasheen",
-  "film": "Rascals",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "7LhXeh1x_RA",
-  "channel": "Ishtar Music",
-  "videoTitle": "Pardaah Nasheen (HD) Full Video Song | Rascals | Sanjay Dutt, Ajay Devgan, Kangna Ranaut |",
-  "viewsAtResolve": 2010870,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Tik Tuk",
-  "film": "Rascals",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "mn0Dtf6HrRg",
-  "channel": "Ishtar Music",
-  "videoTitle": "Tik Tuk (HD) Full Video Song | Rascals | Sanjay Dutt, Ajay Devgan, Kangna Ranaut |",
-  "viewsAtResolve": 1896818,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Rabba Mein Toh Mar Gaya Oye",
-  "film": "Mausam",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "PeEAMUZITpI",
-  "channel": "T-Series",
-  "videoTitle": "Mausam: Rabba Mein Toh Mar Gaya Oye 8K Video Song | Shahid Kapoor | Sonam Kapoor | Pritam",
-  "viewsAtResolve": 1829217,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Khaabon Ke Parinday",
-  "film": "Zindagi Na Milegi Dobara",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "xZAXVM1rSbk",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical : Khaabon Ke Parinday Song | Zindagi Na Milegi Dobara | Hrithik Roshan, Kartina Kaif",
-  "viewsAtResolve": 1789836,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "hTILNvcJFkU",
-    "title": "Khaabon Ke Parinday 8K Full Song | Zindagi Na Milegi Dobara | Hrithik Roshan | Kartina Kaif",
-    "channel": "T-Series",
-    "views": 533858,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Honeymoon Ki Raat",
-  "film": "The Dirty Picture",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "4oZWD39OQHQ",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical Video: Honeymoon Ki Raat | The Dirty Picture | Vidya Balan, Naseeruddin Shah Emraan Hashmi",
-  "viewsAtResolve": 1492918,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Twinkle Twinkle",
-  "film": "The Dirty Picture",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "ApasWReSpyk",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical Video: Twinkle Twinkle Song | The Dirty Picture | Vidya Balan",
-  "viewsAtResolve": 1446929,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Volume",
-  "film": "Thank You",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "ONEBmTZJ9xA",
-  "channel": "T-Series",
-  "videoTitle": "''Full Volume\" (Lyrical Video) | Thank You | Sonam Kapoor, Akshay Kumar | Pritam | Neeraj S,Richa S",
-  "viewsAtResolve": 1306785,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Pratigya",
-  "film": "Yamla Pagla Deewana",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "yX6jeO8YTvc",
-  "channel": "Saregama Music",
-  "videoTitle": "Main Jat Yamla Pagla Diwana with lyrics| मैं जट्ट यमला पागल दीवाना गाने के बोल |Pratigya| Dharmendra",
-  "viewsAtResolve": 1233573,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Mujhko Pehchaanlo",
-  "film": "Don 2",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "Q4Tr7giZaXM",
-  "channel": "T-Series",
-  "videoTitle": "Mujhko Pehchaanlo Lyrical Video | Don 2 | Shaan | Shahrukh Khan, Priyanka Chopra",
-  "viewsAtResolve": 1167061,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Saathiya",
-  "film": "Singham",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "lRaQmUHi5bc",
-  "channel": "T-Series",
-  "videoTitle": "Saathiya 8K Video Song | Singham | Ajay Devgan | Kajal Aggarwal | Shreya Ghoshal | Ajay-Atul",
-  "viewsAtResolve": 774337,
-  "source": "index",
-  "alternatives": [],
-  "approved": false,
-  "note": "Duplicate of Saathiya."
- },
- {
-  "title": "Right By Your Side",
-  "film": "Ra.One",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "dPdLbsuJ3P8",
-  "channel": "T-Series",
-  "videoTitle": "Right By Your Side With Lyrics | Ra.One | ShahRukh Khan, Kareena Kapoor",
-  "viewsAtResolve": 681765,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Dream Girl",
-  "film": "Yamla Pagla Deewana",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "dCmARbEeGKo",
-  "channel": "Saregama Music",
-  "videoTitle": "Dharmendra and Hema Malini Songs | Dream Girl | Main Jat Yamla Pagla Diwana | Old Is Gold",
-  "viewsAtResolve": 499703,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Allah Maaf Kare",
-  "film": "Desi Boyz",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "WtQaaDPqv34",
-  "channel": "T-Series",
-  "videoTitle": "Allah Maaf Kare 8K Full Song | Desi Boyz | Akshay Kumar, Chitrangada | Pritam | Sonu Nigam, Shilpa R",
-  "viewsAtResolve": 458447,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Rozaana",
-  "film": "Love Breakups Zindagi",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "wc928J9DHHk",
-  "channel": "T-Series",
-  "videoTitle": "Rozaana Lyrical Video | Love Breakups Zindagi (Full Video) | Zayed Khan, Dia Mirza",
-  "viewsAtResolve": 385463,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Dushman Mera",
-  "film": "Don 2",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "ehMgo984ukA",
-  "channel": "T-Series",
-  "videoTitle": "Dushman Mera Lyrical Video | Don 2 | ShahRukh Khan | Priyanka Chopra",
-  "viewsAtResolve": 348134,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Mat Aazma Re",
-  "film": "Desi Boyz",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "llafC_36E50",
-  "channel": "T-Series",
-  "videoTitle": "Make Some Noise For The Desi Boyz 8K Video Song | Desi Boyz | Akshay Kumar | John Abraham | Pritam",
-  "viewsAtResolve": 345658,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Launch Event",
-  "film": "Mere Brother Ki Dulhan",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "tgcO4FZfmuk",
-  "channel": "YRF",
-  "videoTitle": "Music Launch Event - Mere Brother Ki Dulhan | Imran Khan | Katrina Kaif",
-  "viewsAtResolve": 341091,
-  "source": "index",
-  "alternatives": [],
-  "approved": false,
-  "note": "Not a song upload / unclear title."
- },
- {
-  "title": "Life Sahi Hai",
-  "film": "Pyaar Ka Punchnama",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "KUBpySO4lZw",
-  "channel": "T-Series",
-  "videoTitle": "Lyrical:Life Sahi Hai | Pyaar Ka Punchnama | Kartik Aaryan, Divyendu Sharma, Nushrat Bharucha",
-  "viewsAtResolve": 324415,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Exclusive Interview",
-  "film": "Singham",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "ZpWoM0iXa00",
-  "channel": "T-Series",
-  "videoTitle": "Exclusive Interview:  Ajay Devgn, Parmish Verma, Sonam Bajwa | Singham | 9th August",
-  "viewsAtResolve": 323164,
-  "source": "index",
-  "alternatives": [],
-  "approved": false,
-  "note": "Not a song upload / unclear title."
- },
- {
-  "title": "Jhak Maar Ke",
-  "film": "Desi Boyz",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "nOBQrMTBlnk",
-  "channel": "T-Series",
-  "videoTitle": "Jhak Maar Ke 8K Video Song | Desi Boyz | John Abraham, Deepika Padukone |Pritam|Neeraj S,Harshdeep K",
-  "viewsAtResolve": 288664,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Jiya Mora",
-  "film": "Ra.One",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "ctPMX5D7B-Q",
-  "channel": "T-Series",
-  "videoTitle": "Jiya Mora With Lyrics | Ra.One | ShahRukh Khan, Kareena Kapoor",
-  "viewsAtResolve": 246936,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "May Se Meena Se-Remixed",
-  "film": "Love Breakups Zindagi",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "WxFg7s9h1xw",
-  "channel": "Ishtar Music",
-  "videoTitle": "Love Breakups Zindagi : May Se Meena Se-Remixed Full Audio Song | Zayed Khan, Diya Mirza |",
-  "viewsAtResolve": 229616,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Aag Lage Uss Aag Ko",
-  "film": "Mausam",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "AvJz_vdTuX4",
-  "channel": "T-Series",
-  "videoTitle": "LYRICAL: \"Aag Lage Uss Aag Ko\" | Mausam | Sonam Kapoor, Shahid Kapoor | Pritam",
-  "viewsAtResolve": 220685,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "14 Years of Iconic",
-  "film": "Bodyguard",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "ONYvfk9F5Sw",
-  "channel": "T-Series",
-  "videoTitle": "14 Years of Iconic - BODYGUARD😍🔥 | Salman Khan | Kareena Kapoor Khan",
-  "viewsAtResolve": 196628,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Live",
-  "film": "Mere Brother Ki Dulhan",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "leVkUe1S6xQ",
-  "channel": "YRF",
-  "videoTitle": "Live - Imran Khan | Part 1 | Mere Brother Ki Dulhan",
-  "viewsAtResolve": 191130,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Koi Aa Raha Paas Hai",
-  "film": "Pyaar Ka Punchnama",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "WdpnOnA8sog",
-  "channel": "T-Series",
-  "videoTitle": "LYRICAL: Koi Aa Raha Paas Hai | Pyaar Ka Punchnama |Kartik Aaryan, Divyendu Sharma,Nushrat Bharucha,",
-  "viewsAtResolve": 164368,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Cine",
-  "film": "Ready",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "WD5WZYpXc7k",
-  "channel": "T-Series",
-  "videoTitle": "Cine Audio: Ready (Ep 08) Ready For Action | Salman Khan, Asin | Anees Bazmee | Comedy Audio Movie",
-  "viewsAtResolve": 155669,
-  "source": "index",
-  "alternatives": [
-   {
-    "videoId": "otCmQlrGpTQ",
-    "title": "Cine Audio: Ready (Ep 01) Prem Ki Duniya | Salman Khan, Asin | Anees Bazmee | Comedy Audio Movie",
-    "channel": "T-Series",
-    "views": 15414,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "aM_vlb5TomE",
-    "title": "Cine Audio: Ready (Ep 07) Modi Ka Khel | Salman Khan, Asin | Anees Bazmee | Comedy Audio Movie",
-    "channel": "T-Series",
-    "views": 13703,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "xd3zFDB0XEU",
-    "title": "Cine Audio: Ready (Ep 06) Mama Ka Chakkar | Salman Khan, Asin | Anees Bazmee | Comedy Audio Movie",
-    "channel": "T-Series",
-    "views": 13005,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "zxAOmbxmqko",
-    "title": "Cine Audio: Ready (Ep 04) Pooja Ka Chakkar | Salman Khan, Asin | Anees Bazmee | Comedy Audio Movie",
-    "channel": "T-Series",
-    "views": 11144,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "Qga4-E1JqmE",
-    "title": "Cine Audio: Ready (Ep 02)  Prem Ki Dulhaniya | Salman Khan, Asin | Anees Bazmee | Comedy Audio Movie",
-    "channel": "T-Series",
-    "views": 10029,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   },
-   {
-    "videoId": "trVoWEhHK5Q",
-    "title": "Cine Audio: Ready (Ep 05) Gunda Khandaan | Salman Khan, Asin | Anees Bazmee | Comedy Audio Movie",
-    "channel": "T-Series",
-    "views": 9903,
-    "embeddable": true,
-    "fetchedAt": "2026-12-10"
-   }
-  ],
-  "approved": true
- },
- {
-  "title": "Heeriye",
-  "film": "Pyaar Ka Punchnama",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "GXs_t8k3Vf4",
-  "channel": "Zee Music Company",
-  "videoTitle": "Heeriye | Pyaar Ka Punchnama 2 | Kartik Aaryan & Nushrratt Bharuccha | Mohit Chauhan | Lyrical",
-  "viewsAtResolve": 124066,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- },
- {
-  "title": "Aur Ho",
-  "film": "Rockstar",
-  "isFilm": true,
-  "singers": [],
-  "composer": null,
-  "year": 2011,
-  "videoId": "RyeD6rS58hs",
-  "channel": "T-Series",
-  "videoTitle": "ROCKSTAR: Aur Ho 8K Full Song | Ranbir Kapoor | Nargis Fakhri | A. R. Rahman | Mohit Chauhan",
-  "viewsAtResolve": 117802,
-  "source": "index",
-  "alternatives": [],
-  "approved": true
- }
+    "videoTitle": "ROCKSTAR: Aur Ho 8K Full Song | Ranbir Kapoor | Nargis Fakhri | A. R. Rahman | Mohit Chauhan",
+    "viewsAtResolve": 177341,
+    "uploads": [
+      "RyeD6rS58hs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pyaar Mein",
+    "film": "Thank You",
+    "isFilm": true,
+    "singers": [
+      "Neeraj Shridhar",
+      "Javed Ali"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "-gsKWaf_cu0",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pyaar Mein - Video Song | Pritam | Neeraj Shridhar, Javed Ali | Thank You |Akshay Kumar,Sonam Kapoor",
+    "viewsAtResolve": 121065,
+    "uploads": [
+      "-gsKWaf_cu0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ik Tu Hi Tu Hi",
+    "film": "Mausam",
+    "isFilm": true,
+    "singers": [
+      "Hans Raj Hans",
+      "Ustad Sultan Khan"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "mAU3NCnDDrU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ik Tu Hi Tu Hi - Video Song | Pritam | Hans Raj Hans | Mausam | Shahid Kapoor, Sonam Kapoor",
+    "viewsAtResolve": 44787,
+    "uploads": [
+      "mAU3NCnDDrU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Poore Se Zara Sa Kam Hai",
+    "film": "Mausam",
+    "isFilm": true,
+    "singers": [
+      "[[Rashid Khan (musician)"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "Cyuadq_JKXs",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Poore Se Zara Sa Kam Hain - Video Song | Mausam | Pritam | Rashid Khan | Shahid Kapoor, Sonam Kapoor",
+    "viewsAtResolve": 32928,
+    "uploads": [
+      "Cyuadq_JKXs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Love Love Love",
+    "film": "Love Breakups Zindagi",
+    "isFilm": true,
+    "singers": [
+      "Benny Dayal",
+      "Shraddha Pandit"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "Ai8OMTwu2QI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Love Love Love - Video Song | Love Breakups Zindagi | Salim-Sulaiman | Zayed Khan, Diya Mirza",
+    "viewsAtResolve": 31695,
+    "uploads": [
+      "Ai8OMTwu2QI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mallo Malli",
+    "film": "Mausam",
+    "isFilm": true,
+    "singers": [
+      "Tochi Raina"
+    ],
+    "composer": null,
+    "year": 2011,
+    "videoId": "3MQXDkjksIU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mallo Malli - Video Song | Pritam | Tochi Raina | Mausam | Shahid Kapoor, Sonam Kapoor",
+    "viewsAtResolve": 21860,
+    "uploads": [
+      "3MQXDkjksIU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  }
 ]

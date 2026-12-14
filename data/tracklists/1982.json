@@ -1,0 +1,663 @@
+{
+ "Disco Dancer": {
+  "page": "Disco Dancer",
+  "tracks": [
+   {
+    "title": "Ae Oh Aa",
+    "singers": [
+     "Kishore Kumar"
+    ]
+   },
+   {
+    "title": "Jimmy Jimmy Aaja",
+    "singers": [
+     "Parvati Khan"
+    ]
+   },
+   {
+    "title": "I Am A Disco Dancer",
+    "singers": [
+     "Vijay Benedict"
+    ]
+   },
+   {
+    "title": "Koi Yahan Nache Nache",
+    "singers": [
+     "Bappi Lahiri",
+     "Usha Uthup"
+    ]
+   },
+   {
+    "title": "Yaad Aa Raha Hai",
+    "singers": [
+     "Bappi Lahiri"
+    ]
+   },
+   {
+    "title": "Krishna Dharti Pe Aaja",
+    "singers": [
+     "Nandu Bhende"
+    ]
+   },
+   {
+    "title": "Goron Ki Na Kalon Ki",
+    "singers": [
+     "Suresh Wadkar",
+     "Usha Mangeshkar"
+    ]
+   },
+   {
+    "title": "Goron Ki Na Kalon (Sad)",
+    "singers": [
+     "Suresh Wadkar"
+    ]
+   }
+  ]
+ },
+ "Nikaah": {
+  "page": "Nikaah (film)",
+  "tracks": [
+   {
+    "title": "Beete Hue Lamhon Ki Kasak Sath Toh Hogi -",
+    "singers": [
+     "Mahendra Kapoor"
+    ]
+   },
+   {
+    "title": "Chehra Chhupa Liya Hai Kisine Hijab Me",
+    "singers": [
+     "Mahendra Kapoor",
+     "Salma Agha",
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Chupke Chupke Raat Din",
+    "singers": [
+     "[[Ghulam Ali (Ghazal singer)"
+    ]
+   },
+   {
+    "title": "Dil Ke Armaan Aansuon Me Bah Gaye",
+    "singers": [
+     "Salma Agha"
+    ]
+   },
+   {
+    "title": "Dil Ki Ye Aarzoo Thi Koi Dilruba Mile",
+    "singers": [
+     "Mahendra Kapoor",
+     "Salma Agha"
+    ]
+   },
+   {
+    "title": "Faza Bhi Hai Jawaan Jawaan",
+    "singers": [
+     "Salma Agha"
+    ]
+   },
+   {
+    "title": "Faza Bhi Hai Jawaan Jawaan",
+    "singers": [
+     "Salma Agha"
+    ]
+   }
+  ]
+ },
+ "Vidhaata": {
+  "page": "Vidhaata",
+  "tracks": [
+   {
+    "title": "Saat Saheliyan Khadi Khadi Fariyad Sunayen Ghadi Ghadi",
+    "singers": [
+     "Kishore Kumar",
+     "Hemlata",
+     "Kanchan",
+     "Padmini Kolhapure",
+     "Shivangi Kolhapure",
+     "Anuradha Paudwal",
+     "Sadhana Sargam",
+     "Alka Yagnik"
+    ]
+   },
+   {
+    "title": "Hathon Ki Chand Lakeeron Ka",
+    "singers": [
+     "Anwar",
+     "Suresh Wadkar"
+    ]
+   },
+   {
+    "title": "O Saathi Aa",
+    "singers": [
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Udi Baba",
+    "singers": [
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Pyar Ka Imtihan",
+    "singers": [
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "}",
+    "singers": []
+   }
+  ]
+ },
+ "Prem Rog": {
+  "page": "Prem Rog",
+  "tracks": [
+   {
+    "title": "Bhanware Ne Khilaaya Phool",
+    "singers": [
+     "Lata Mangeshkar",
+     "Suresh Wadkar"
+    ]
+   },
+   {
+    "title": "Main Hoon Prem Rogi",
+    "singers": [
+     "Suresh Wadkar"
+    ]
+   },
+   {
+    "title": "Meri Kismat Mein Tu Nahi Shayad",
+    "singers": [
+     "Lata Mangeshkar",
+     "Suresh Wadkar"
+    ]
+   },
+   {
+    "title": "Mohabbat Hai Kya Cheez",
+    "singers": [
+     "Lata Mangeshkar",
+     "Suresh Wadkar"
+    ]
+   },
+   {
+    "title": "Yeh Pyaar Tha Ya Kuch Aur Tha",
+    "singers": [
+     "Sudha Malhotra",
+     "Anwar"
+    ]
+   },
+   {
+    "title": "Yeh Galiyan Yeh Chaubara",
+    "singers": [
+     "Lata Mangeshkar"
+    ]
+   }
+  ]
+ },
+ "Desh Premee": {
+  "page": "Desh Premee",
+  "tracks": [
+   {
+    "title": "Khatoon Ki Khidmat Mein",
+    "singers": [
+     "Kishore Kumar"
+    ]
+   },
+   {
+    "title": "Ja, Jaldi Bhag Ja, Nahin Baba Nahin",
+    "singers": [
+     "Kishore Kumar",
+     "Amit Kumar"
+    ]
+   },
+   {
+    "title": "Mere Desh Premiyon",
+    "singers": [
+     "Mohammed Rafi"
+    ]
+   },
+   {
+    "title": "Jao Ji Jao",
+    "singers": [
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "O Bekhabar Bedardi",
+    "singers": [
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Gore Nahin Hum Kale Sahi",
+    "singers": [
+     "Asha Bhosle",
+     "Laxmikant"
+    ]
+   },
+   {
+    "title": "}",
+    "singers": []
+   }
+  ]
+ },
+ "Dharam Kanta": {
+  "page": "Dharam Kanta",
+  "tracks": [
+   {
+    "title": "Teri Meri Hai Nazar Qatil Ki",
+    "singers": [
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Ghunghroo Toot Gaye",
+    "singers": [
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Yeh Gotedaar Lahenga Nikloon Jab Daalke",
+    "singers": [
+     "Mohammed Rafi",
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Tera Naam Liya, Dil Thaam Liya",
+    "singers": [
+     "Mohammed Rafi",
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Duniya Chhute, Yaar Na Chhute\" (Duet)",
+    "singers": [
+     "Mohammed Rafi",
+     "Bhupinder Singh"
+    ]
+   },
+   {
+    "title": "Duniya Chhute, Yaar Na Chhute\" (Solo)",
+    "singers": [
+     "Bhupinder Singh"
+    ]
+   },
+   {
+    "title": "}",
+    "singers": []
+   }
+  ]
+ },
+ "Khud-Daar": {
+  "page": "Khud-Daar",
+  "tracks": [
+   {
+    "title": "Disco '82",
+    "singers": [
+     "Kishore Kumar",
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Hat Ja Bajoo Nahin To Uda Doonga",
+    "singers": [
+     "Kishore Kumar",
+     "Saiyyed Ul Hasan"
+    ]
+   },
+   {
+    "title": "Angrezi Main Kehte Hain Ki I Love You",
+    "singers": [
+     "Kishore Kumar",
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Maa Ka Pyar",
+    "singers": [
+     "Kishore Kumar"
+    ]
+   },
+   {
+    "title": "Oonche Neeche Raaste",
+    "singers": [
+     "Kishore Kumar",
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Mach Gaya Shor",
+    "singers": [
+     "Kishore Kumar",
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Oonche Neeche Raaste\" (sad)",
+    "singers": [
+     "Amit Kumar"
+    ]
+   }
+  ]
+ },
+ "Namak Halaal": {
+  "page": "Namak Halaal",
+  "tracks": [
+   {
+    "title": "Jawani Jan-E-Man",
+    "singers": [
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Pag Ghungroo Bandh",
+    "singers": [
+     "Kishore Kumar",
+     "Pandit Satyanarayan Mishra"
+    ]
+   },
+   {
+    "title": "Aaj Rapat Jaayen To",
+    "singers": [
+     "Kishore Kumar",
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Raat Baaqi Baat Baaqi",
+    "singers": [
+     "Asha Bhosle",
+     "Bappi Lahiri"
+    ]
+   },
+   {
+    "title": "Thodi Si Jo Pee Lee Hai",
+    "singers": [
+     "Kishore Kumar"
+    ]
+   }
+  ]
+ },
+ "Badle Ki Aag": {
+  "page": "Badle Ki Aag",
+  "tracks": [
+   {
+    "title": "Main Jis Mehfil Mein Jaata Hoon",
+    "singers": [
+     "Kishore Kumar",
+     "Suresh Wadkar",
+     "Mahendra Kapoor"
+    ]
+   },
+   {
+    "title": "Tum Saamne Ho",
+    "singers": [
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Jawaani Mein Aate Hai",
+    "singers": [
+     "Amit Kumar",
+     "Suresh Wadkar",
+     "Alka Yagnik",
+     "Anuradha Paudwal"
+    ]
+   },
+   {
+    "title": "Yaar Mera Chikna Ghada",
+    "singers": [
+     "Asha Bhosle",
+     "Suresh Wadkar",
+     "Sushma Shrestha"
+    ]
+   },
+   {
+    "title": "Main Bewafa Nahin",
+    "singers": [
+     "Asha Bhosle",
+     "Mahendra Kapoor"
+    ]
+   },
+   {
+    "title": "Teri Mehfil Mein Hi Tujhko Woh Tamasha Dikhaungi",
+    "singers": [
+     "Asha Bhosle"
+    ]
+   }
+  ]
+ },
+ "Farz Aur Kanoon": {
+  "page": "Farz Aur Kanoon",
+  "tracks": [
+   {
+    "title": "Naujawan",
+    "singers": [
+     "Kishore Kumar",
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Mere Ghar Ka",
+    "singers": [
+     "Kishore Kumar",
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Jab Tak Pyar",
+    "singers": [
+     "Asha Bhosle",
+     "Shabbir Kumar"
+    ]
+   },
+   {
+    "title": "Dil Ko Zara Sambhalo",
+    "singers": [
+     "Asha Bhosle",
+     "Shabbir Kumar",
+     "Suresh Wadkar"
+    ]
+   },
+   {
+    "title": "}",
+    "singers": []
+   }
+  ]
+ },
+ "Satte Pe Satta": {
+  "page": "Satte Pe Satta",
+  "tracks": [
+   {
+    "title": "Dilbar Mere",
+    "singers": [
+     "Kishore Kumar",
+     "Annette Pinto"
+    ]
+   },
+   {
+    "title": "Dukki Pe Dukki Ho",
+    "singers": [
+     "Kishore Kumar",
+     "Asha Bhosle",
+     "Bhupinder Singh",
+     "Sapan Chakraborty",
+     "Rahul Dev Burman"
+    ]
+   },
+   {
+    "title": "Jhuka Ke Sar Ko Puchho",
+    "singers": [
+     "Kishore Kumar",
+     "Asha Bhosle",
+     "Sapan Chakraborty"
+    ]
+   },
+   {
+    "title": "Pariyon Ka Mela Hain",
+    "singers": [
+     "Kishore Kumar"
+    ]
+   },
+   {
+    "title": "Pyar Hamen Kis Mod Pe",
+    "singers": [
+     "Kishore Kumar",
+     "Bhupinder Singh",
+     "Rahul Dev Burman",
+     "Sapan Chakraborty",
+     "Gulshan Bawra"
+    ]
+   },
+   {
+    "title": "Zindagi Milke Bitayenge",
+    "singers": [
+     "Kishore Kumar",
+     "Bhupinder Singh",
+     "Sapan Chakraborty",
+     "Rahul Dev Burman"
+    ]
+   },
+   {
+    "title": "Mausam Mastana",
+    "singers": [
+     "Asha Bhosle",
+     "Dilraj Kaur",
+     "Annette Pinto",
+     "Chorus"
+    ]
+   },
+   {
+    "title": "Zindagi Milke Bitayenge (Sad)",
+    "singers": [
+     "Kishore Kumar"
+    ]
+   },
+   {
+    "title": "}",
+    "singers": []
+   }
+  ]
+ },
+ "Shakti": {
+  "page": "Shakti (1982 film)",
+  "tracks": [
+   {
+    "title": "Jane Kaise Kab Kahan",
+    "singers": [
+     "Kishore Kumar",
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Hamne Sanam Ko Khat Likha",
+    "singers": [
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Ae Aasman Bata",
+    "singers": [
+     "Mahendra Kapoor"
+    ]
+   },
+   {
+    "title": "Mangi Thi Ek",
+    "singers": [
+     "Mahendra Kapoor }"
+    ]
+   }
+  ]
+ },
+ "Bazaar": {
+  "page": "Bazaar (1982 film)",
+  "tracks": [
+   {
+    "title": "Dekh Lo Aaj Humko Jee Bharke",
+    "singers": [
+     "Jagjit Kaur"
+    ]
+   },
+   {
+    "title": "Dikhayee Diye Yun",
+    "singers": [
+     "Lata Mangeshkar"
+    ]
+   },
+   {
+    "title": "Karoge Yaad To Har Baat",
+    "singers": [
+     "[[Bhupinder Singh (musician)"
+    ]
+   },
+   {
+    "title": "Phir Chiddi Raat",
+    "singers": [
+     "Lata Mangeshkar",
+     "Talat Aziz"
+    ]
+   },
+   {
+    "title": "Chale Aao Saiyan",
+    "singers": [
+     "Pamela Chopra"
+    ]
+   }
+  ]
+ },
+ "Sanam Teri Kasam": {
+  "page": "Sanam Teri Kasam (1982 film)",
+  "tracks": [
+   {
+    "title": "Sundari Sundari Unakku",
+    "singers": []
+   },
+   {
+    "title": "Melavey Melavey",
+    "singers": []
+   },
+   {
+    "title": "Idhu Kadhal Nenjin",
+    "singers": []
+   },
+   {
+    "title": "Raja Eppovum Raja",
+    "singers": []
+   },
+   {
+    "title": "Kodi Minnal",
+    "singers": []
+   }
+  ]
+ },
+ "Angoor": {
+  "page": "Angoor (1982 film)",
+  "tracks": [
+   {
+    "title": "Hothon Pe Beeti Baat",
+    "singers": [
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Roz Roz Daali Daali",
+    "singers": [
+     "Asha Bhosle"
+    ]
+   },
+   {
+    "title": "Preetam Aan Milo",
+    "singers": [
+     "Sapan Chakraborty"
+    ]
+   },
+   {
+    "title": "}",
+    "singers": []
+   }
+  ]
+ }
+}

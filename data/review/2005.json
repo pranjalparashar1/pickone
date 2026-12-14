@@ -1,46 +1,5 @@
 [
   {
-    "title": "Kajra Re",
-    "film": "Bunty Aur Babli",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "4dsFQFCvVGU",
-    "channel": "YRF",
-    "videoTitle": "Kajra Re | Full Song | Bunty Aur Babli | Aishwarya, Abhishek, Amitabh Bachchan | Shankar-Ehsaan-Loy",
-    "viewsAtResolve": 692452853,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "plUxChXs3w8",
-        "title": "Kajra Re Song | Bunty Aur Babli | Aishwarya, Abhishek, Amitabh Bachchan | Shankar-Ehsaan-Loy, Gulzar",
-        "channel": "YRF",
-        "views": 104396448,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "2SylN15JoiI",
-        "title": "Song Promo | Kajra Re | Bunty Aur Babli | Amitabh Bachchan | Abhishek Bachchan | Aishwarya Rai",
-        "channel": "YRF",
-        "views": 599323,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "dKNQOWvgfZk",
-        "title": "Saxophone Version | Kajra Re | Bunty Aur Babli | Shyamraj | Shankar, Ehsaan, Loy | Gulzar",
-        "channel": "YRF",
-        "views": 216862,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "clipStart": 364
-  },
-  {
     "title": "Aashiq Banaya Aapne",
     "film": "Aashiq Banaya Aapne",
     "isFilm": true,
@@ -54,72 +13,188 @@
     "videoId": "0bAVd9jJE2Q",
     "channel": "T-Series",
     "videoTitle": "Aashiq Banaya Aapne Full Song | Himesh Reshammiya,Shreya Ghoshal | Emraan Hashmi, Tanushree",
-    "viewsAtResolve": 692114219,
-    "source": "search",
+    "viewsAtResolve": 1227005424,
+    "uploads": [
+      "0bAVd9jJE2Q",
+      "19E65tOn3tI"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "v_L-bAB1kUA",
-        "title": "Dilnashin Dilnashin Lyrical Video Song | Aashiq Banaya Aapne | K.K |Himesh|Emraan H,Tanushree,Sonu S",
+        "videoId": "19E65tOn3tI",
+        "title": "Aashiq Banaya Aapne Title Track - Video Song | Himesh Reshammiya | Shreya Ghoshal | Emraan,Tanushree",
         "channel": "T-Series Bollywood Classics",
-        "views": 535546740,
+        "views": 125527101,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "zNMGiMg75zg",
-        "title": "LYRICS: Aashiq Banaya Aapne Song | Hate Story IV | Urvashi Rautela | Himesh Reshammiya | Neha Kakkar",
-        "channel": "T-Series",
-        "views": 356083447,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "zNMGiMg75zg",
-        "title": "LYRICS: Aashiq Banaya Aapne Song | Hate Story IV | Urvashi Rautela | Himesh Reshammiya | Neha Kakkar",
-        "channel": "T-Series",
-        "views": 356083447,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "jx0qbW_YTCs",
-        "title": "Aap Ki Kashish Full Song Lyrics | Aashiq Banaya Aapne | Emraan Hashmi, Tanushree | Himesh Reshammiya",
-        "channel": "T-Series",
-        "views": 249809848,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "G1rulK-BePQ",
-        "title": "Mar Jaawan Mit Jaawan Lyrical Video Song | Aashiq Banaya Aapne | Himesh Reshammiya |Emraan,Tanushree",
+        "videoId": "gAhTcWevZ3M",
+        "title": "\"Aashiq Banaya Aapne Title Song\" Lyrical Video | Himesh Reshammiya |Shreya Ghoshal |Emraan,Tanushree",
         "channel": "T-Series Bollywood Classics",
-        "views": 132919182,
+        "views": 69035642,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "obUOnAh25Ws",
-        "title": "Aashiq Banaya Aapne |Hate Story IV| Urvashi Rautela |Himesh Reshammiya Neha Kakkar Tanishk B Manoj M",
+        "videoId": "4mauxBeB9bA",
+        "title": "Aashiq Banaya Aapne (Trending Version) 8K | Himesh Reshammiya,Shreya G | Emraan Hashmi, Tanushree",
         "channel": "T-Series",
-        "views": 97283734,
+        "views": 11327188,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "UCAVuqJDZqE",
+        "title": "Aashiq Banaya Aapne 8K Full Song | Himesh Reshammiya,Shreya Ghoshal | Emraan Hashmi, Tanushree",
+        "channel": "T-Series",
+        "views": 3907062,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 27,
+    "approved": true
+  },
+  {
+    "title": "Kajra Re",
+    "film": "Bunty Aur Babli",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "4dsFQFCvVGU",
+    "channel": "YRF",
+    "videoTitle": "Kajra Re | Full Song | Bunty Aur Babli | Aishwarya, Abhishek, Amitabh Bachchan | Shankar-Ehsaan-Loy",
+    "viewsAtResolve": 1195908618,
+    "uploads": [
+      "4dsFQFCvVGU",
+      "plUxChXs3w8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "plUxChXs3w8",
+        "title": "Kajra Re Song | Bunty Aur Babli | Aishwarya, Abhishek, Amitabh Bachchan | Shankar-Ehsaan-Loy, Gulzar",
+        "channel": "YRF",
+        "views": 104396448,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "DovUEruZ2q4",
+        "title": "Kajra Re | Full Song | Bunty Aur Babli | Aishwarya, Abhishek, Amitabh Bachchan | Shankar-Ehsaan-Loy",
+        "channel": "YRF Music",
+        "views": 81006496,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "30yEOaVseWQ",
+        "title": "Let the eyes do the talking 👀 Kajra Re Kajra Re Tere Kare Kare Naina | Bunty Aur Babli | #YRFShorts",
+        "channel": "YRF Music",
+        "views": 499675,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "dKNQOWvgfZk",
+        "title": "Saxophone Version | Kajra Re | Bunty Aur Babli | Shyamraj | Shankar, Ehsaan, Loy | Gulzar",
+        "channel": "YRF",
+        "views": 216862,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "VI2c79JmkX4",
+        "title": "Kajra Re Trending Version | Bunty Aur Babli | Aishwarya, Abhishek, Amitabh | Shankar-Ehsaan-Loy",
+        "channel": "YRF Music",
+        "views": 50651,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 364,
+    "approved": true
+  },
+  {
+    "title": "Sajan Tumse Pyar",
+    "film": "Maine Pyaar Kyun Kiya?",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "jSkBtDg-8lg",
+    "channel": "T-Series",
+    "videoTitle": "Full Video: Sajan Tumse Pyar | Maine Pyaar Kyun Kiya | Salmaan Khan, Sushmita Sen",
+    "viewsAtResolve": 1128848639,
+    "uploads": [
+      "jSkBtDg-8lg",
+      "M5QjaZ7XgF0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "M5QjaZ7XgF0",
+        "title": "Lyrical Video: Sajan Tumse Pyar | Maine Pyaar Kyun Kiya | Udit N, Alka | Salmaan Khan, Sushmita Sen",
+        "channel": "T-Series Bollywood Classics",
+        "views": 283389669,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "clipStart": 27
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dilnashin Dilnashin",
+    "film": "Aashiq Banaya Aapne",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "v_L-bAB1kUA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dilnashin Dilnashin Lyrical Video Song | Aashiq Banaya Aapne | K.K |Himesh|Emraan H,Tanushree,Sonu S",
+    "viewsAtResolve": 823421630,
+    "uploads": [
+      "v_L-bAB1kUA",
+      "hEmxzJlkfsk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "hEmxzJlkfsk",
+        "title": "Dilnashin Dilnashin - Video Song | Aashiq Banaya Aapne | K.K |Himesh|Emraan H,Tanushree,Sonu S",
+        "channel": "T-Series Bollywood Classics",
+        "views": 13401013,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Ek Dilruba Hai",
     "film": "Bewafaa",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "-UgrS_B53Yc",
     "channel": "Tips Official",
     "videoTitle": "Ek Dilruba Hai | Bewafaa | Akshay Kumar, Kareena Kapoor | Udit Narayan |Mera Dil Jis Dil Pe Fida Hai",
-    "viewsAtResolve": 397421078,
+    "viewsAtResolve": 607140006,
+    "uploads": [
+      "-UgrS_B53Yc",
+      "IUXFmx07Y1g"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -131,21 +206,27 @@
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 252,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 252
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Teri Yaad Yaad Yaad",
+    "title": "Teri Yaad... Yaad... Yaad",
     "film": "Bewafaa",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Ghulam Ali"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "EwAxJbaUZtc",
     "channel": "Tips Official",
     "videoTitle": "Teri Yaad Yaad Yaad | Bewafaa | Anil Kapoor | Kareena Kapoor | Ghulam Ali | Nadeem Shravan",
-    "viewsAtResolve": 367440514,
+    "viewsAtResolve": 561168366,
+    "uploads": [
+      "EwAxJbaUZtc",
+      "RPjpFjv7zBU"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -173,9 +254,66 @@
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 331,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 331
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aap Ki Kashish",
+    "film": "Aashiq Banaya Aapne",
+    "isFilm": true,
+    "singers": [
+      "Himesh Reshammiya",
+      "Krishna Beura",
+      "Ahir"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "jx0qbW_YTCs",
+    "channel": "T-Series",
+    "videoTitle": "Aap Ki Kashish Full Song Lyrics | Aashiq Banaya Aapne | Emraan Hashmi, Tanushree | Himesh Reshammiya",
+    "viewsAtResolve": 476179062,
+    "uploads": [
+      "jx0qbW_YTCs",
+      "2drBOxrFl4s"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "2drBOxrFl4s",
+        "title": "Aap Ki Kashish - Full Video Song |Aashiq Banaya Aapne | Himesh Reshammiya | Emraan Hashmi,Tanushree",
+        "channel": "T-Series Bollywood Classics",
+        "views": 67642860,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ruqcMNt2cQw",
+        "title": "Aap Ki Kashish Lyrical Video | Aashiq Banaya Aapne | Himesh Reshammiya | Emraan Hashmi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 41362417,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "hIDmrWqFg_k",
+        "title": "Aap Ki Kashish 8K Full Song | Aashiq Banaya Aapne | Emraan Hashmi, Tanushree | Himesh Reshammiya",
+        "channel": "T-Series",
+        "views": 2744988,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "po_UQW3zOtc",
+        "title": "Aap Ki Kashish - Full Video Song |Aashiq Banaya Aapne | Himesh Reshammiya | Emraan Hashmi,Tanushree",
+        "channel": "Bollywood Motionpin",
+        "views": 41937,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Aadat",
@@ -188,8 +326,12 @@
     "videoId": "e5LShHAE03A",
     "channel": "Vishesh Films",
     "videoTitle": "Aadat (Juda Hoke Bhi) | Atif Aslam | Kunal Khemu | Kalyug | Sayeed Q | Emraan Hashmi",
-    "viewsAtResolve": 224005268,
-    "source": "search",
+    "viewsAtResolve": 415535925,
+    "uploads": [
+      "e5LShHAE03A",
+      "DLN4yfKYTqE"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "DLN4yfKYTqE",
@@ -240,9 +382,27 @@
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 223,
+    "approved": true
+  },
+  {
+    "title": "Laga Laga Re",
+    "film": "Maine Pyaar Kyun Kiya?",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "9xUBSYneTw0",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Laga Laga Re Lyrical Video Song | Maine Pyaar Kyun Kiya | Alka Yagnik|Kamal Khan |Salmaan, Sushmita",
+    "viewsAtResolve": 318473510,
+    "uploads": [
+      "9xUBSYneTw0"
+    ],
+    "source": "index",
+    "alternatives": [],
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it.",
-    "clipStart": 223
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Woh Lamhe",
@@ -255,8 +415,12 @@
     "videoId": "FLKxnL7KwHw",
     "channel": "Vishesh Films",
     "videoTitle": "Emraan Hashmi - Woh Lamhe Woh Baatein (Lyric Video) Zeher | Atif Aslam",
-    "viewsAtResolve": 136298567,
-    "source": "search",
+    "viewsAtResolve": 263035284,
+    "uploads": [
+      "FLKxnL7KwHw",
+      "1DBhic8SSKs"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "1DBhic8SSKs",
@@ -283,14 +447,6 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "mX0_1yejIQI",
-        "title": "Woh Lamhe Woh Baatein - Lyrical Video | Emraan Hashmi | Atif Aslam | Shamita Shetty | Zeher",
-        "channel": "Sony Music India",
-        "views": 4223786,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
         "videoId": "KZqVgAvb4hQ",
         "title": "Emraan Hashmi - Woh Lamhe Woh Baatein (Lyric Video) Zeher | Atif Aslam",
         "channel": "cinematic_addy_",
@@ -305,10 +461,18 @@
         "views": 727059,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "TM8GYM5Zh9U",
+        "title": "Woh Lamhe Woh Baatein | Lyrics | Zeher | Emraan Hashmi | Shamita Shetty | Atif Aslam |",
+        "channel": "Lyrics Life",
+        "views": 520702,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it."
+    "note": "Matched to the Wikipedia track list."
   },
   {
     "title": "Just Chill",
@@ -324,7 +488,11 @@
     "videoId": "w5iA5LIwF2A",
     "channel": "T-Series",
     "videoTitle": "Just Chill Full HD Video Song | Maine Pyaar Kyun Kiya | Salmaan Khan | Katreena Kaif",
-    "viewsAtResolve": 124317572,
+    "viewsAtResolve": 238625544,
+    "uploads": [
+      "w5iA5LIwF2A",
+      "hdzPbvBBB9g"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -376,73 +544,192 @@
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 124,
     "approved": true,
-    "clipStart": 124
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Ishq Di Galli",
-    "film": "No Entry",
+    "title": "Barsaat Ke Din Aaye",
+    "film": "Barsaat",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2005,
-    "videoId": "ypSSrlyi5RQ",
-    "channel": "Tips Official",
-    "videoTitle": "Ishq Di Galli Vich - No Entry | Salman Khan, Anil Kapoor & Bipasha | Sonu Nigam, Alisha | Anu Malik",
-    "viewsAtResolve": 107654474,
+    "videoId": "u7E4lLBnWMo",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Barsaat Ke Din Aaye | Barsaat (2005) | Bobby Deol | Priyanka Chopra | Rain Song | Filmigaane",
+    "viewsAtResolve": 223678809,
+    "uploads": [
+      "u7E4lLBnWMo",
+      "Ca3hxXI84ao"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "D5evBppPneE",
-        "title": "Ishq Di Gali Vich No Entry X Dhating Naach | Party Hit Songs | Sonu Nigam, Alisha Chinai|Neha Kakkar",
-        "channel": "Tips Official",
-        "views": 14421760,
+        "videoId": "Ca3hxXI84ao",
+        "title": "बरसात के दिन आए | बॉबी देओल | प्रियंका चोपड़ा | कुमार सानू | अल्का | Barsaat - HD Lyrical | Hit Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 6437439,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "2213KlMMilU",
-        "title": "Ishq Di Galli Vich No Entry - Lyrical  | Salman Khan, Bipasha Basu  | Sonu Nigam, Alisha Chinai",
-        "channel": "Tips Official",
-        "views": 10280976,
+        "videoId": "qQnfqUq81fo",
+        "title": "Barsaat Ke Din Aaye | Barsaat | Bobby Deol, Priyanka Chopra | Alka Yagnik | Romantic Rain Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 3163915,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "mGdRVy5Poc0",
-        "title": "Ishq Di Galli Wich No Entry - Video Song | No Entry | Salman, Bipasha & Anil Kapoor | Sonu Nigam",
-        "channel": "Tips Official",
-        "views": 7385638,
+        "videoId": "8-eJLPAnpqM",
+        "title": "बरसात के दिन आये | Barsaat Ke Din Aaye | Bobby Deol, Priyanka Chopra | Barsaat (2005) | Alka Yagnik",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 2077141,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "80fwvGcqU2k",
-        "title": "Ishq Di Gali Vich No Entry | Salman Khan, Bipasha Basu | Hindi Item Song | Party Song| @tipsofficial",
-        "channel": "Tips Official",
-        "views": 1233855,
+        "videoId": "x5skK2MWyn8",
+        "title": "Barsaat Ke Din Aaye (4K Video) | Barsaat (2005)| Bobby Deol | Priyanka Chopra | Kumar Sanu Hit Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 122203,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "f3MlHzLvinE",
-        "title": "Life update: Ishq di gali vich No Entry 🤪#21YearsofNoEntry #NoEntry",
-        "channel": "Tips Official",
-        "views": 377017,
+        "videoId": "Wy-I9NnxeQU",
+        "title": "Barsaat Ke Din Aaye - Barsaat (2005) | Priyanka Chopra, Bobby Deol | Kumar-Alka | Hindi Love Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 64887,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "yd_2SarIfg0",
-        "title": "Ishq Kameena X Chamma Chamma X Ishq Di Galli Vich No Entry | Bollywood Item Songs",
-        "channel": "Tips Official",
-        "views": 160214,
+        "videoId": "hE3Ya8leNyg",
+        "title": "Barsaat Ke Din Aaye HD Video Song | Barsaat | Bobby Deol, Priyanka Chopra | Alka Yagnik Hit Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 49721,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "clipStart": 167
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aaja Aaja",
+    "film": "Barsaat",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "w9Ty3AcgSb4",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Aaja Aaja | Barsaat (2005) | Bobby Deol | Priyanka Chopra | Dandia Song | Alka Yagnik | Filmigaane",
+    "viewsAtResolve": 206002790,
+    "uploads": [
+      "w9Ty3AcgSb4",
+      "Q79vAKVxFI8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Q79vAKVxFI8",
+        "title": "Dandiya Song - Aaja Aaja | Barsaat (2005) | Priyanka Chopra | Bobby Deol | Navratri Special",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 692262,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Zcs4qW6Ingw",
+        "title": "Aaja Aaja Piya Ab To Aaja | Priyanka Chopra | Bobby Deol | Barsaat - HD Lyrical",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 489975,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "1rTzCQ98Qjs",
+        "title": "Barsaat Movie Song (2005) | Aaja Aaja Piya Ab To Aaja | Alka Yagnik | Priyanka Chopra, Bobby Deol",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 164586,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "7YjqXr-tlBc",
+        "title": "Dandiya Song - Priyanka Chopra | Aaja Aaja Piya | Barsaat",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 124467,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Kg7pzh-fqFo",
+        "title": "Aaja Aaja Piya HD Video Song | Barsaat (2005)| Bobby Deol,Priyanka Chopra,Bipasha Basu | Alka Yagnik",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 86250,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "7NBTi9iHK_A",
+        "title": "Aaja Aaja Piya (4K Video) | Barsaat (2005) | Bobby Deol, Priyanka Chopra, Bipasha Basu | Alka Yagnik",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 72932,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mar Jaawan Mit Jaawan",
+    "film": "Aashiq Banaya Aapne",
+    "isFilm": true,
+    "singers": [
+      "Abhijeet Sawant",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "G1rulK-BePQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mar Jaawan Mit Jaawan Lyrical Video Song | Aashiq Banaya Aapne | Himesh Reshammiya |Emraan,Tanushree",
+    "viewsAtResolve": 204851642,
+    "uploads": [
+      "G1rulK-BePQ",
+      "RRXyD89Mqyc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "RRXyD89Mqyc",
+        "title": "Mar Jaawan Mit Jaawan - Video Song | Aashiq Banaya Aapne | Himesh Reshammiya |Emraan,Tanushree Dutta",
+        "channel": "T-Series Bollywood Classics",
+        "views": 3648579,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "VEn1-Ji8rw8",
+        "title": "Mar Jawan (Dhol Mix) Video Song | Aashiq Banaya Aapne | Himesh Reshammiya | Emraan, Tanushree Dutta",
+        "channel": "T-Series Bollywood Classics",
+        "views": 133522,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Jiya Dhadak Dhadak",
@@ -455,8 +742,12 @@
     "videoId": "iasxMdSu7Jo",
     "channel": "Vishesh Films",
     "videoTitle": "Jiya Dhadak Dhadak Jaye | Kalyug | Rahat Fateh Ali Khan | Emraan Hashmi | Kunal Khemu | Smilie S",
-    "viewsAtResolve": 95035357,
-    "source": "search",
+    "viewsAtResolve": 188211771,
+    "uploads": [
+      "iasxMdSu7Jo",
+      "PTvZFiqeEno"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "PTvZFiqeEno",
@@ -507,9 +798,69 @@
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 33,
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it.",
-    "clipStart": 33
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "My Dil Goes Mmmm",
+    "film": "Salaam Namaste",
+    "isFilm": true,
+    "singers": [
+      "[[Shaan (singer)"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "fV4x7OCqFLA",
+    "channel": "YRF",
+    "videoTitle": "My Dil Goes Mmmm | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Shaan, Gayatri Iyer",
+    "viewsAtResolve": 162000017,
+    "uploads": [
+      "fV4x7OCqFLA",
+      "BEypRpnQBDQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "BEypRpnQBDQ",
+        "title": "My Dil Goes Mmmm Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Shaan, Gayatri Iyer",
+        "channel": "YRF",
+        "views": 26645963,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ishq Di Galli",
+    "film": "No Entry",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "ypSSrlyi5RQ",
+    "channel": "Tips Official",
+    "videoTitle": "Ishq Di Galli Vich - No Entry | Salman Khan, Anil Kapoor & Bipasha | Sonu Nigam, Alisha | Anu Malik",
+    "viewsAtResolve": 161767899,
+    "uploads": [
+      "ypSSrlyi5RQ",
+      "yd_2SarIfg0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "yd_2SarIfg0",
+        "title": "Ishq Kameena X Chamma Chamma X Ishq Di Galli Vich No Entry | Bollywood Item Songs",
+        "channel": "Tips Official",
+        "views": 160214,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 167,
+    "approved": true
   },
   {
     "title": "Dus Bahane",
@@ -522,9 +873,21 @@
     "videoId": "qE3DfF66DNA",
     "channel": "T-Series",
     "videoTitle": "Dus Bahane Karke Le Gaye Dil | Dus | Zayed K, Abhishek B | K K, Shaan | Vishal Dadlani, Shekhar",
-    "viewsAtResolve": 94853339,
+    "viewsAtResolve": 149961530,
+    "uploads": [
+      "qE3DfF66DNA",
+      "64qzsIwtvhY"
+    ],
     "source": "search",
     "alternatives": [
+      {
+        "videoId": "64qzsIwtvhY",
+        "title": "\"Dus Bahane Karke Le Gaye Dil\" Lyrical Video | Dus | Sanjay Dutt, Abhishek Bacchan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5066271,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "kfDDz7Ge_go",
         "title": "Dus Bahane Video Song | Baaghi 3 | Tiger Shroff | Disha Patani | Shraddha Kapoor",
@@ -564,30 +927,28 @@
         "views": 18041,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "EpvLjAGbe2Q",
-        "title": "🔥 DUS BAHANE | दस बहाने ❤️ | Romantic Bollywood Dance Song | Hindi Love Song",
-        "channel": "# 🎵 AMIT SUTAR MUSIC 🎵",
-        "views": 216,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true,
-    "clipStart": 72
+    "clipStart": 72,
+    "approved": true
   },
   {
-    "title": "Ishq Chupta Nahin Chupane Se",
+    "title": "Ishq Chupta Nahin",
     "film": "Bewafaa",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Abhijeet Bhattacharya"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "Z1I4KLiX-h0",
     "channel": "Tips Official",
     "videoTitle": "Ishq Chupta Nahin Chupane Se |  Bewafaa | Akshay Kumar, Kareena Kapoor | Abhijeet | Hindi Love Song",
-    "viewsAtResolve": 91418503,
+    "viewsAtResolve": 138270743,
+    "uploads": [
+      "Z1I4KLiX-h0",
+      "a2k33hYn7Rc"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -608,171 +969,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Pyaar Ka Anjaam Kisne Socha",
-    "film": "Bewafaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "I8bPnPJS4Ew",
-    "channel": "Tips Official",
-    "videoTitle": "Pyaar Ka Anjaam Kisne Socha | Bewafaa | Akshay Kumar, Kareena Kapoor | Kumar Sanu, Alka Yagnik",
-    "viewsAtResolve": 83538285,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "p8396oPbJFk",
-        "title": "Pyaar Ka Anjaam | Bewafaa | Akshay Kumar, Kareena | Kumar Sanu, Alka Yagnik, Sapna | Hindi Hits",
-        "channel": "Tips Official",
-        "views": 5564775,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "_pCWAUYIpNo",
-        "title": "Pyaar Ka Anjaam Lyrical | Bewafaa | Akshay, Kareena & Sushmita | Kumar Sanu | Alka Yagnik",
-        "channel": "Tips Official",
-        "views": 5356205,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "My Dil Goes Mmmm",
-    "film": "Salaam Namaste",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "fV4x7OCqFLA",
-    "channel": "YRF",
-    "videoTitle": "My Dil Goes Mmmm | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Shaan, Gayatri Iyer",
-    "viewsAtResolve": 81288115,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "BEypRpnQBDQ",
-        "title": "My Dil Goes Mmmm Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Shaan, Gayatri Iyer",
-        "channel": "YRF",
-        "views": 26645963,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "OnLNZY-ngoM",
-        "title": "My Dil Goes Mmmm | Song Promo | Salaam Namaste | Saif Ali Khan | Preity Zinta | Shaan | Gayatri Iyer",
-        "channel": "YRF",
-        "views": 163112,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Piyu Bole",
-    "film": "Parineeta",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "ZAkr0KFFLLs",
-    "channel": "Zee Music Company",
-    "videoTitle": "Piyu Bole | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal",
-    "viewsAtResolve": 68844466,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "PGPVZT3Blvs",
-        "title": "Piyu Bole | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal | Lyrical",
-        "channel": "Zee Music Company",
-        "views": 15253968,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "SY2CrFA6hAc",
-        "title": "Piyu Bole 8K Video | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam, Shreya Ghoshal, Shantanu",
-        "channel": "Zee Music Company",
-        "views": 193135,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Ek Bewafaa Hai",
-    "film": "Bewafaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "aQWMuqnAvnk",
-    "channel": "Tips Official",
-    "videoTitle": "Ek Bewafaa Hai - Video Song | Bewafaa | Akshay Kumar & Kareena Kapoor | Sonu Nigam",
-    "viewsAtResolve": 60921122,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "szDJBz2jPiI",
-        "title": "Ek Bewafaa Hai - Lyrical | Bewafaa | Akshay Kumar, Kareena Kapoor | Sonu Nigam | Dard Bhare Gane",
-        "channel": "Tips Official",
-        "views": 1488574,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "pF_Wa0bRuGM",
-        "title": "Ek Bewafaa Hai - 8K | Bewafaa | Akshay Kumar, Kareena Kapoor | Sonu Nigam | Dard Bhare Gane",
-        "channel": "Tips Official",
-        "views": 210394,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chori Chori Dil Le Gaya",
-    "film": "Garam Masala",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "NF2lV4Yxf-0",
-    "channel": "Ishtar Music",
-    "videoTitle": "Chori Chori Dil Le Gaya Full Video | Garam Masala|Akshay Kumar, John Abraham | Pritam| Romantic Song",
-    "viewsAtResolve": 55526247,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "_gIdUWBuayc",
-        "title": "Chori Chori Dil Le Gaya | Garam Masala | Akshay Kumar, John Abraham | Akshay × John = Full On Masti",
-        "channel": "Ishtar Music",
-        "views": 28992,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "OjwrX2zNEQQ",
-        "title": "Chori Chori Dil Le GayaLover Wale Expressions… Too Cute to Handle 💕🔥| Garam Masala | Akshay Kumar",
-        "channel": "Ishtar Music",
-        "views": 26725,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Agar Tum Mil Jao",
@@ -785,17 +982,13 @@
     "videoId": "Xp2uzv9uSn8",
     "channel": "miyawasser",
     "videoTitle": "Agar tum mil jao (Zeher) - Shreya Ghoshal",
-    "viewsAtResolve": 53741675,
+    "viewsAtResolve": 133756620,
+    "uploads": [
+      "Xp2uzv9uSn8",
+      "2E2WA8_teMY"
+    ],
     "source": "search",
     "alternatives": [
-      {
-        "videoId": "lc7bganZ9xk",
-        "title": "Agar Tum Mil Jao (LYRICS) - Shreya Goshal | Emraan Hashmi | Zamana Chhod Denge Hum | ZEHER",
-        "channel": "AKS Music4U",
-        "views": 36898905,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
       {
         "videoId": "2E2WA8_teMY",
         "title": "Agar Tum Mil Jao (Video) Emraan Hashmi, Udita Goswami | Zeher | Shreya Ghoshal | Bollywood Love Song",
@@ -835,22 +1028,152 @@
         "views": 3221692,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "QosnKggU-rY",
+        "title": "Agar Tum Mil Jao - Zeher (2005) - (HQ) - (Official Video Song)",
+        "channel": "Sikkao Khote",
+        "views": 1379935,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
     "note": "Not a known official channel (miyawasser). Check it."
   },
   {
+    "title": "Pyaar Ka Anjaam",
+    "film": "Bewafaa",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik",
+      "Sapna Mukherjee"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "I8bPnPJS4Ew",
+    "channel": "Tips Official",
+    "videoTitle": "Pyaar Ka Anjaam Kisne Socha | Bewafaa | Akshay Kumar, Kareena Kapoor | Kumar Sanu, Alka Yagnik",
+    "viewsAtResolve": 133680786,
+    "uploads": [
+      "I8bPnPJS4Ew",
+      "p8396oPbJFk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "p8396oPbJFk",
+        "title": "Pyaar Ka Anjaam | Bewafaa | Akshay Kumar, Kareena | Kumar Sanu, Alka Yagnik, Sapna | Hindi Hits",
+        "channel": "Tips Official",
+        "views": 5564775,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "_pCWAUYIpNo",
+        "title": "Pyaar Ka Anjaam Lyrical | Bewafaa | Akshay, Kareena & Sushmita | Kumar Sanu | Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 5356205,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Piyu Bole",
+    "film": "Parineeta",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "ZAkr0KFFLLs",
+    "channel": "Zee Music Company",
+    "videoTitle": "Piyu Bole | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal",
+    "viewsAtResolve": 126187268,
+    "uploads": [
+      "ZAkr0KFFLLs",
+      "PGPVZT3Blvs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "PGPVZT3Blvs",
+        "title": "Piyu Bole | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal | Lyrical",
+        "channel": "Zee Music Company",
+        "views": 15253968,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "SY2CrFA6hAc",
+        "title": "Piyu Bole 8K Video | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam, Shreya Ghoshal, Shantanu",
+        "channel": "Zee Music Company",
+        "views": 193135,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true
+  },
+  {
+    "title": "Ek Bewafaa Hai",
+    "film": "Bewafaa",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "aQWMuqnAvnk",
+    "channel": "Tips Official",
+    "videoTitle": "Ek Bewafaa Hai - Video Song | Bewafaa | Akshay Kumar & Kareena Kapoor | Sonu Nigam",
+    "viewsAtResolve": 93642878,
+    "uploads": [
+      "aQWMuqnAvnk",
+      "szDJBz2jPiI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "szDJBz2jPiI",
+        "title": "Ek Bewafaa Hai - Lyrical | Bewafaa | Akshay Kumar, Kareena Kapoor | Sonu Nigam | Dard Bhare Gane",
+        "channel": "Tips Official",
+        "views": 1488574,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "pF_Wa0bRuGM",
+        "title": "Ek Bewafaa Hai - 8K | Bewafaa | Akshay Kumar, Kareena Kapoor | Sonu Nigam | Dard Bhare Gane",
+        "channel": "Tips Official",
+        "views": 210394,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
     "title": "Kaise Piya Se",
     "film": "Bewafaa",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "CzfqKPFylyU",
     "channel": "Tips Official",
     "videoTitle": "Kaise Piya Se - Video Song | Bewafaa | Kareena Kapoor | Lata Mangeshkar | Nadeem - Shravan",
-    "viewsAtResolve": 52696781,
+    "viewsAtResolve": 86447949,
+    "uploads": [
+      "CzfqKPFylyU",
+      "fjW4P54jf2Y"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -863,19 +1186,73 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chori Chori",
+    "film": "Garam Masala",
+    "isFilm": true,
+    "singers": [
+      "Sukhwinder Singh",
+      "Hema Sardesai"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "NF2lV4Yxf-0",
+    "channel": "Ishtar Music",
+    "videoTitle": "Chori Chori Dil Le Gaya Full Video | Garam Masala|Akshay Kumar, John Abraham | Pritam| Romantic Song",
+    "viewsAtResolve": 85082982,
+    "uploads": [
+      "NF2lV4Yxf-0",
+      "VFxtl1SsGjM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "VFxtl1SsGjM",
+        "title": "Chori Chori  -Punjabi Mix (Garam Masala) | Akshay Kumar John Abraham | Pritam | Sukhwinder Singh",
+        "channel": "Ishtar Music",
+        "views": 1172250,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "_gIdUWBuayc",
+        "title": "Chori Chori Dil Le Gaya | Garam Masala | Akshay Kumar, John Abraham | Akshay × John = Full On Masti",
+        "channel": "Ishtar Music",
+        "views": 28992,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "OjwrX2zNEQQ",
+        "title": "Chori Chori Dil Le GayaLover Wale Expressions… Too Cute to Handle 💕🔥| Garam Masala | Akshay Kumar",
+        "channel": "Ishtar Music",
+        "views": 26725,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Falak Dekhun",
     "film": "Garam Masala",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sonu Nigam"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "9HVos5MX3XM",
     "channel": "Ishtar Music",
     "videoTitle": "Falak Dekhun Full Video Song : Garam Masala | Akshay Kumar, John Abraham | Pritam | Mayur Puri",
-    "viewsAtResolve": 43333749,
+    "viewsAtResolve": 80616386,
+    "uploads": [
+      "9HVos5MX3XM",
+      "hElL99rxNHA"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -893,221 +1270,36 @@
         "views": 2228651,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "wCLaJjl57JA",
-        "title": "Falak Dekhun 8K Ultra HD Song | Movie Garam Masala | Akshay Kumar John Abraham | Pritam | Sonu Nigam",
-        "channel": "Ishtar Music",
-        "views": 101,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Maine Dil Se Kaha",
-    "film": "Rog",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "V1OXK49Dh78",
-    "channel": "Saregama Music",
-    "videoTitle": "Maine Dil Se Kaha with lyrics | मैंने दिल से कहा के बोल | K.K. | Rog | M M Kreem",
-    "viewsAtResolve": 38426661,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "pSpnF-li-OE",
-        "title": "Maine Dil Se Kaha - K.K. - Rog [2005]",
-        "channel": "Saregama Music",
-        "views": 672938,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Ada",
-    "film": "Garam Masala",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "vtN5JrIe5YQ",
-    "channel": "Ishtar Music",
-    "videoTitle": "Ada Full Video Song : Garam Masala | Akshay Kumar, John Abraham | Pritam | Sameer",
-    "viewsAtResolve": 36355958,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "Y-A7_zNZ6go",
-        "title": "Ada Full Video Song | Garam Masala | Akshay Kumar, John Abraham | Sonu Nigam",
-        "channel": "Venus Movies",
-        "views": 3023849,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "VhITVNs5yKE",
-        "title": "Adaa (4K) | Garam Masala | Akshay Kumar, John Abraham | Rimi Sen, Neha Dhupia | Bad Boys Party Songs",
-        "channel": "Ishtar Music",
-        "views": 1999570,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tu Jahaan",
-    "film": "Salaam Namaste",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "wW_ZjNUwe0M",
-    "channel": "YRF",
-    "videoTitle": "Tu Jahaan | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Sonu Nigam, Mahalaxmi Iyer",
-    "viewsAtResolve": 33479689,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "fcaqD09goZk",
-        "title": "Tu Jahaan Song | Salaam Namaste | Saif Ali Khan, Preity Zinta, Sonu Nigam, Mahalaxmi, Vishal-Shekhar",
-        "channel": "YRF",
-        "views": 3611736,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Just Love Me",
-    "film": "No Entry",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "1AoLlOGvSu4",
-    "channel": "Tips Official",
-    "videoTitle": "Just Love Me - Main Akela Video Song | No Entry | Salman Khan | Sonu Nigam | Anu Malik",
-    "viewsAtResolve": 29007352,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "dd8AMD7CFv4",
-        "title": "Just Love Me Full Song Video - No Entry | Salman Khan | Sonu Nigam, Anu Malik",
-        "channel": "Tips Official",
-        "views": 3171658,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Nach Baliye",
-    "film": "Bunty Aur Babli",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "OLEFphZ5Pm0",
-    "channel": "YRF",
-    "videoTitle": "Nach Baliye Song | Bunty Aur Babli | Abhishek Bachchan, Rani Mukerji | Shankar-Ehsaan-Loy | Gulzar",
-    "viewsAtResolve": 28314862,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "2OHplyaqh5U",
-        "title": "Nach Baliye Song | Bunty Aur Babli | Abhishek Bachchan | Rani Mukerji | Shankar-Ehsaan-Loy | Gulzar",
-        "channel": "YRF",
-        "views": 4422577,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jawaani Le Doobi",
-    "film": "Kyaa Kool Hai Hum",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "_d3bMvcF4w0",
-    "channel": "Zee Music Company",
-    "videoTitle": "Jawaani Le Doobi - Kyaa Kool Hain Hum 3 | Tusshar Kapoor - Aftab Shivdasani - Gauhar Khan",
-    "viewsAtResolve": 26555436,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "u6fBvTVJqoM",
-        "title": "Jawaani Le Doobi - Full Video| Kyaa Kool Hain Hum 3 | Tusshar Kapoor, Aftab Shivdasani, Gauahar Khan",
-        "channel": "Zee Music Company",
-        "views": 13425148,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "5ps0VDqdsHo",
-        "title": "Jawaani Le Doobi Full Song - Kyaa Kool Hain Hum 3 | Tusshar Kapoor - Aftab Shivdasani - Gauahar Khan",
-        "channel": "Zee Music Company",
-        "views": 4698424,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "SWfXXD_5QYI",
-        "title": "Jawaani Le Doobi - Making | Kyaa Kool Hain Hum 3 | Tusshar Kapoor - Aftab Shivdasani - Gauahar Khan",
-        "channel": "Zee Music Company",
-        "views": 169480,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kiss Me Baby",
-    "film": "Garam Masala",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "YB0Mq0WDNzE",
-    "channel": "Ishtar Music",
-    "videoTitle": "Kiss Me Baby Full Video Song : Garam Masala | Akshay Kumar, John Abraham | Pritam | Party Song",
-    "viewsAtResolve": 23969611,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Humko Sirf Tumse Pyar Hai",
+    "title": "Humko Sirf Tumse Pyaar Hai",
     "film": "Barsaat",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2005,
-    "videoId": "Uk6CB2o2eY0",
-    "channel": "Tips Official",
-    "videoTitle": "Humko Sirf Tumse Pyar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik|90's Hits",
-    "viewsAtResolve": 23106703,
+    "videoId": "0YowVGUqc2Y",
+    "channel": "Music Beats",
+    "videoTitle": "Humko Sirf Tumse Pyaar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik | Sameer",
+    "viewsAtResolve": 80342063,
+    "uploads": [
+      "0YowVGUqc2Y",
+      "Uk6CB2o2eY0"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "Uk6CB2o2eY0",
+        "title": "Humko Sirf Tumse Pyar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik|90's Hits",
+        "channel": "Tips Official",
+        "views": 23146323,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
       {
         "videoId": "XORxoZS8FtA",
         "title": "Humko Sirf Tumse Pyaar Hai Lyrical - Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik",
@@ -1142,7 +1334,248 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Jawaani Le Doobi",
+    "film": "Kyaa Kool Hai Hum",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "_d3bMvcF4w0",
+    "channel": "Zee Music Company",
+    "videoTitle": "Jawaani Le Doobi - Kyaa Kool Hain Hum 3 | Tusshar Kapoor - Aftab Shivdasani - Gauhar Khan",
+    "viewsAtResolve": 59974740,
+    "uploads": [
+      "_d3bMvcF4w0",
+      "u6fBvTVJqoM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "u6fBvTVJqoM",
+        "title": "Jawaani Le Doobi - Full Video| Kyaa Kool Hain Hum 3 | Tusshar Kapoor, Aftab Shivdasani, Gauahar Khan",
+        "channel": "Zee Music Company",
+        "views": 13425148,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "5ps0VDqdsHo",
+        "title": "Jawaani Le Doobi Full Song - Kyaa Kool Hain Hum 3 | Tusshar Kapoor - Aftab Shivdasani - Gauahar Khan",
+        "channel": "Zee Music Company",
+        "views": 4698424,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Ada",
+    "film": "Garam Masala",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "vtN5JrIe5YQ",
+    "channel": "Ishtar Music",
+    "videoTitle": "Ada Full Video Song : Garam Masala | Akshay Kumar, John Abraham | Pritam | Sameer",
+    "viewsAtResolve": 59110874,
+    "uploads": [
+      "vtN5JrIe5YQ",
+      "Y-A7_zNZ6go"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Y-A7_zNZ6go",
+        "title": "Ada Full Video Song | Garam Masala | Akshay Kumar, John Abraham | Sonu Nigam",
+        "channel": "Venus Movies",
+        "views": 3023849,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "VhITVNs5yKE",
+        "title": "Adaa (4K) | Garam Masala | Akshay Kumar, John Abraham | Rimi Sen, Neha Dhupia | Bad Boys Party Songs",
+        "channel": "Ishtar Music",
+        "views": 1999570,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Maine Dil Se Kaha",
+    "film": "Rog",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "V1OXK49Dh78",
+    "channel": "Saregama Music",
+    "videoTitle": "Maine Dil Se Kaha with lyrics | मैंने दिल से कहा के बोल | K.K. | Rog | M M Kreem",
+    "viewsAtResolve": 58721694,
+    "uploads": [
+      "V1OXK49Dh78",
+      "pSpnF-li-OE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "pSpnF-li-OE",
+        "title": "Maine Dil Se Kaha - K.K. - Rog [2005]",
+        "channel": "Saregama Music",
+        "views": 672938,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true
+  },
+  {
+    "title": "Kehta Hai Kabootar",
+    "film": "Bewafaa",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Shaan"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "dLDWuusSRtM",
+    "channel": "Tips Official",
+    "videoTitle": "Kehta Hai Kabootar - Bewafaa | Akshay, Anil, Kareena, Shamita & Manoj | Shaan & Asha Bhosle",
+    "viewsAtResolve": 55914854,
+    "uploads": [
+      "dLDWuusSRtM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tu Jahan",
+    "film": "Salaam Namaste",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Mahalakshmi Iyer"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "wW_ZjNUwe0M",
+    "channel": "YRF",
+    "videoTitle": "Tu Jahaan | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Sonu Nigam, Mahalaxmi Iyer",
+    "viewsAtResolve": 55669401,
+    "uploads": [
+      "wW_ZjNUwe0M",
+      "fcaqD09goZk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "fcaqD09goZk",
+        "title": "Tu Jahaan Song | Salaam Namaste | Saif Ali Khan, Preity Zinta, Sonu Nigam, Mahalaxmi, Vishal-Shekhar",
+        "channel": "YRF",
+        "views": 3611736,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Zamana Chhod Denge Hum",
+    "film": "Zeher",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "lc7bganZ9xk",
+    "channel": "AKS Music4U",
+    "videoTitle": "Agar Tum Mil Jao (LYRICS) - Shreya Goshal | Emraan Hashmi | Zamana Chhod Denge Hum | ZEHER",
+    "viewsAtResolve": 55348358,
+    "uploads": [
+      "lc7bganZ9xk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Nach Baliye",
+    "film": "Bunty Aur Babli",
+    "isFilm": true,
+    "singers": [
+      "Shankar Mahadevan",
+      "Sowmya Raoh",
+      "Loy Mendonsa"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "OLEFphZ5Pm0",
+    "channel": "YRF",
+    "videoTitle": "Nach Baliye Song | Bunty Aur Babli | Abhishek Bachchan, Rani Mukerji | Shankar-Ehsaan-Loy | Gulzar",
+    "viewsAtResolve": 49156883,
+    "uploads": [
+      "OLEFphZ5Pm0",
+      "2OHplyaqh5U"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "2OHplyaqh5U",
+        "title": "Nach Baliye Song | Bunty Aur Babli | Abhishek Bachchan | Rani Mukerji | Shankar-Ehsaan-Loy | Gulzar",
+        "channel": "YRF",
+        "views": 4422577,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Just Love Me / Main Akela",
+    "film": "No Entry",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "1AoLlOGvSu4",
+    "channel": "Tips Official",
+    "videoTitle": "Just Love Me - Main Akela Video Song | No Entry | Salman Khan | Sonu Nigam | Anu Malik",
+    "viewsAtResolve": 48289710,
+    "uploads": [
+      "1AoLlOGvSu4",
+      "dd8AMD7CFv4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "dd8AMD7CFv4",
+        "title": "Just Love Me Full Song Video - No Entry | Salman Khan | Sonu Nigam, Anu Malik",
+        "channel": "Tips Official",
+        "views": 3171658,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Nahin Yeh Ho Nahin Sakta",
@@ -1154,7 +1587,11 @@
     "videoId": "RjJxWRFfG3s",
     "channel": "Tips Official",
     "videoTitle": "Nahin Yeh Ho Nahin Sakta -Lyrical | Bobby Deol, Twinkle Khanna | Kumar Sanu, Sadhana Sargam| Barsaat",
-    "viewsAtResolve": 21032116,
+    "viewsAtResolve": 48057738,
+    "uploads": [
+      "RjJxWRFfG3s",
+      "NNxf_AKuL0M"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1191,7 +1628,212 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Kiss Me Baby",
+    "film": "Garam Masala",
+    "isFilm": true,
+    "singers": [
+      "Adnan Sami"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "YB0Mq0WDNzE",
+    "channel": "Ishtar Music",
+    "videoTitle": "Kiss Me Baby Full Video Song : Garam Masala | Akshay Kumar, John Abraham | Pritam | Party Song",
+    "viewsAtResolve": 35988746,
+    "uploads": [
+      "YB0Mq0WDNzE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chori Chori Ladi Akhiyaan",
+    "film": "Barsaat",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik",
+      "Sapna Awasthi",
+      "Indi"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "Adq-QW9KyaI",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Chori Chori Ladi Ankhiyan | Barsaat (2005) | Bobby Deol | Priyanka Chopra | Sapna Awasthi | Indi'",
+    "viewsAtResolve": 35548238,
+    "uploads": [
+      "Adq-QW9KyaI",
+      "Loma5lvFSd8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Loma5lvFSd8",
+        "title": "चोरी चोरी लड़ी अँखियाँ | बॉबी देओल | प्रियंका | अलका | उदित | Barsaat - HD Lyrical | Hit Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 5919970,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "JOMM1kbqto8",
+        "title": "Chori Chori Ladi Ankhiyan (4K video) | Barsaat (2005) | Bobby Deol | Priyanka Chopra | Alka Yagnik",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 507967,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "VBJU4_oxIDI",
+        "title": "Chori Chori Ladi Ankhiyan | Barsaat (2005) | Bobby Deol, Priyanka Chopra | Alka Yagnik @filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 28371,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Laga Prem Rog",
+    "film": "Maine Pyaar Kyun Kiya?",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik",
+      "Kamaal Khan"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "CQN2UQ5trmY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Laga Prem Rog - Video Song | Maine Pyaar Kyun Kiya | Alka Yagnik,Kamaal K | Salman Khan,Sushmita Sen",
+    "viewsAtResolve": 34945100,
+    "uploads": [
+      "CQN2UQ5trmY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Khoobsurat",
+    "film": "Rog",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "4Z7KD7Djhkk",
+    "channel": "Saregama Music",
+    "videoTitle": "Khoobsurat - M.M. Kreem - Rog [2005]",
+    "viewsAtResolve": 32686743,
+    "uploads": [
+      "4Z7KD7Djhkk",
+      "laYP9_svcJs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "laYP9_svcJs",
+        "title": "Khoobsurat with lyrics | Irrfan Khan | Rog | M.M Kreem | Udit Narayan | Ilene Hamann",
+        "channel": "Saregama Music",
+        "views": 8246076,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Salaam Namaste",
+    "film": "Salaam Namaste",
+    "isFilm": true,
+    "singers": [
+      "Kunal Ganjawala",
+      "Vasundhara Das"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "nFKteKPVU5E",
+    "channel": "YRF",
+    "videoTitle": "Salaam Namaste Full Song | Saif Ali Khan, Preity Zinta | Kunal Ganjawala, Vasundhara, Vishal-Shekhar",
+    "viewsAtResolve": 32039181,
+    "uploads": [
+      "nFKteKPVU5E",
+      "PDLuRKGqS04"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "PDLuRKGqS04",
+        "title": "Salaam Namaste Song | Saif Ali Khan, Preity Zinta | Kunal Ganjawala, Vasundhara Das | Vishal-Shekhar",
+        "channel": "YRF",
+        "views": 7647572,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "D2Q3zawQP0k",
+        "title": "Salaam Namaste First Impression | Premiere | Review | Saif Ali Khan, Preity Zinta, Siddharth Anand",
+        "channel": "YRF",
+        "views": 149020,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dhadak Dhadak",
+    "film": "Bunty Aur Babli",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Sunidhi Chauhan",
+      "Nihira Joshi"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "Db4Gj-vm97Y",
+    "channel": "YRF",
+    "videoTitle": "Dhadak Dhadak Song | Bunty Aur Babli | Abhishek, Rani | Shankar-Ehsaan-Loy, Gulzar | Udit, Sunidhi",
+    "viewsAtResolve": 31283967,
+    "uploads": [
+      "Db4Gj-vm97Y",
+      "H3apUfr29YQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "H3apUfr29YQ",
+        "title": "Dhadak Dhadak Song | Bunty Aur Babli | Abhishek, Rani | Shankar-Ehsaan-Loy, Gulzar | Udit, Sunidhi",
+        "channel": "YRF",
+        "views": 2352410,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "JrhZKKvVq30",
+        "title": "Dhadak Dhadak || BUNTY AUR BABLI - 2005 || Udit Narayan, Sunidhi Chauhan, Nihira Joshi.",
+        "channel": "MUSIC TOKRI",
+        "views": 12660,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Dil Paagal Deewana Hai",
@@ -1203,7 +1845,11 @@
     "videoId": "f-lBXIF1m4Y",
     "channel": "Tips Official",
     "videoTitle": "Dil Paagal Deewana Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu | 90s Hits Hindi Songs",
-    "viewsAtResolve": 20203517,
+    "viewsAtResolve": 30784721,
+    "uploads": [
+      "f-lBXIF1m4Y",
+      "k0SN3PTbXlo"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1216,32 +1862,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hui Main Parineeta",
-    "film": "Parineeta",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "Mlmj3ZVMOso",
-    "channel": "Zee Music Company",
-    "videoTitle": "Hui Main Parineeta | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal",
-    "viewsAtResolve": 16892777,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "bcMPQTG6M3g",
-        "title": "Hui Main Parineeta 8K | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal",
-        "channel": "Zee Music Company",
-        "views": 49539,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Chup Chup Ke",
@@ -1253,7 +1874,11 @@
     "videoId": "0MIr2VrA62Y",
     "channel": "YRF",
     "videoTitle": "Chup Chup Ke Song | Bunty Aur Babli, Abhishek Bachchan, Rani Mukerji, Shankar-Ehsaan-Loy, Sonu Nigam",
-    "viewsAtResolve": 15697619,
+    "viewsAtResolve": 27166374,
+    "uploads": [
+      "0MIr2VrA62Y",
+      "xVJh4q1k51g"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1261,14 +1886,6 @@
         "title": "Chup Chup Ke Song | Bunty Aur Babli, Abhishek Bachchan, Rani Mukerji, Shankar-Ehsaan-Loy, Sonu Nigam",
         "channel": "YRF",
         "views": 2387321,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "u-AbslUC3PE",
-        "title": "Song Promo | Chup Chup Ke (Female) | Bunty Aur Babli | Abhishek Bachchan | Rani Mukerji",
-        "channel": "YRF",
-        "views": 217447,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
@@ -1284,16 +1901,103 @@
     "approved": true
   },
   {
+    "title": "No Entry / Ishq Ki Galli Vich",
+    "film": "No Entry",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Alisha Chinoy"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "2213KlMMilU",
+    "channel": "Tips Official",
+    "videoTitle": "Ishq Di Galli Vich No Entry - Lyrical  | Salman Khan, Bipasha Basu  | Sonu Nigam, Alisha Chinai",
+    "viewsAtResolve": 26499921,
+    "uploads": [
+      "2213KlMMilU",
+      "mGdRVy5Poc0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mGdRVy5Poc0",
+        "title": "Ishq Di Galli Wich No Entry - Video Song | No Entry | Salman, Bipasha & Anil Kapoor | Sonu Nigam",
+        "channel": "Tips Official",
+        "views": 7385638,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "80fwvGcqU2k",
+        "title": "Ishq Di Gali Vich No Entry | Salman Khan, Bipasha Basu | Hindi Item Song | Party Song| @tipsofficial",
+        "channel": "Tips Official",
+        "views": 1233855,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "CVSkG5KYcik",
+        "title": "Ishq Di Gali Vich No Entry - 8K | Salnam Khan, Bipasha Basu, Anil Kapoor  | Party Song | Dance Song",
+        "channel": "Tips Official",
+        "views": 156437,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hui Main Parineeta",
+    "film": "Parineeta",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "Mlmj3ZVMOso",
+    "channel": "Zee Music Company",
+    "videoTitle": "Hui Main Parineeta | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal",
+    "viewsAtResolve": 25429742,
+    "uploads": [
+      "Mlmj3ZVMOso",
+      "bcMPQTG6M3g"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "bcMPQTG6M3g",
+        "title": "Hui Main Parineeta 8K | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal",
+        "channel": "Zee Music Company",
+        "views": 49539,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
     "title": "Kasto Mazza",
     "film": "Parineeta",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "deTVgOf2cWs",
     "channel": "Zee Music Company",
     "videoTitle": "Kasto Mazza | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal",
-    "viewsAtResolve": 14243731,
+    "viewsAtResolve": 21640002,
+    "uploads": [
+      "deTVgOf2cWs",
+      "h2-VqtbEIRQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1306,197 +2010,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Love Tujhe Love Main",
-    "film": "Barsaat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "wrlhJlCqXjs",
-    "channel": "Tips Official",
-    "videoTitle": "Love Tujhe Love Main | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik | 90's Hits",
-    "viewsAtResolve": 14070615,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "orO6sp5hjlM",
-        "title": "Love Tujhe Love Main Karta Hoon - 8K | Barsaat | Bobby Deol, Twinkle | Kumar Sanu, Alka Yagnik",
-        "channel": "Tips Official",
-        "views": 295205,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kunal Ganjawala",
-    "film": "Salaam Namaste",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "nFKteKPVU5E",
-    "channel": "YRF",
-    "videoTitle": "Salaam Namaste Full Song | Saif Ali Khan, Preity Zinta | Kunal Ganjawala, Vasundhara, Vishal-Shekhar",
-    "viewsAtResolve": 13699524,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "PDLuRKGqS04",
-        "title": "Salaam Namaste Song | Saif Ali Khan, Preity Zinta | Kunal Ganjawala, Vasundhara Das | Vishal-Shekhar",
-        "channel": "YRF",
-        "views": 7647572,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Khoobsurat",
-    "film": "Rog",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "4Z7KD7Djhkk",
-    "channel": "Saregama Music",
-    "videoTitle": "Khoobsurat - M.M. Kreem - Rog [2005]",
-    "viewsAtResolve": 13540004,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "laYP9_svcJs",
-        "title": "Khoobsurat with lyrics | Irrfan Khan | Rog | M.M Kreem | Udit Narayan | Ilene Hamann",
-        "channel": "Saregama Music",
-        "views": 8246076,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kaisi Paheli Zindagani",
-    "film": "Parineeta",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "-6Y8hMyEoV8",
-    "channel": "Zee Music Company",
-    "videoTitle": "Kaisi Paheli Zindagani | Parineeta | Rekha & Sanjay Dutt | Sunidhi Chauhan",
-    "viewsAtResolve": 11784046,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "kBhYUDPxPC4",
-        "title": "Kaisi Paheli Zindagani 8k Video | Parineeta | Rekha & Sanjay Dutt | Sunidhi Chauhan",
-        "channel": "Zee Music Company",
-        "views": 106936,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Trending Version",
-    "film": "Aashiq Banaya Aapne",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "4mauxBeB9bA",
-    "channel": "T-Series",
-    "videoTitle": "Aashiq Banaya Aapne (Trending Version) 8K | Himesh Reshammiya,Shreya G | Emraan Hashmi, Tanushree",
-    "viewsAtResolve": 11031382,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Whats Goin' On",
-    "film": "Salaam Namaste",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "lsMCNDtgGhE",
-    "channel": "YRF",
-    "videoTitle": "Whats Goin' On | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Kunal Ganjawala, Sunidhi",
-    "viewsAtResolve": 10074870,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "snNlRCO-8S8",
-        "title": "Whats Goin' On Song | Salaam Namaste | Saif Ali Khan, Preity Zinta, Kunal Ganjawala, Sunidhi Chauhan",
-        "channel": "YRF",
-        "views": 884501,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "i8Y76wOY0Rg",
-        "title": "Whats Goin' On | Song Promo | Salaam Namaste | Saif Ali Khan, Preity Zinta, Kunal Ganjawala, Sunidhi",
-        "channel": "YRF",
-        "views": 196354,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Pyaar Ki Raahein",
-    "film": "Bewafaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "72BGkQ4bEUA",
-    "channel": "Tips Official",
-    "videoTitle": "Pyaar Ki Raahein (Sad Version) - Video Song | Bewafaa | Akshay Kumar & Kareena Kapoor",
-    "viewsAtResolve": 9772682,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ishq Mein Ek Pal",
-    "film": "Barsaat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "anBW3ee49nY",
-    "channel": "Tips Official",
-    "videoTitle": "Ishq Mein Ek Pal | Barsaat | Bobby Deol, Twinkle Khanna | Sonu Nigam, Kavita Krishnamurthy",
-    "viewsAtResolve": 9153259,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "uwZT7rxWx1Y",
-        "title": "Ishq Mein Ek Pal Ki Bhi Judai |Barsaat| Bobby Deol, Twinkle Khanna, Sonu Nigam, Kavita Krishnamurthy",
-        "channel": "Tips Official",
-        "views": 414981,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Garam Masala",
@@ -1508,7 +2022,11 @@
     "videoId": "LpDldkoc050",
     "channel": "Venus Movies",
     "videoTitle": "Akshay Kumar lies about his parents to his Girlfriend (Garam Masala)",
-    "viewsAtResolve": 8288935,
+    "viewsAtResolve": 19635438,
+    "uploads": [
+      "LpDldkoc050",
+      "wPtAQYwe8ew"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1561,76 +2079,371 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Ek Haseen Ladki Se",
-    "film": "Barsaat",
+    "title": "Deedar De",
+    "film": "Dus",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2005,
-    "videoId": "ctGWZirUMAo",
-    "channel": "Tips Official",
-    "videoTitle": "Ek Haseen Ladki Se | Barsaat | Bobby Deol, Twinkle Khanna | Sonu Nigam, Alka Yagnik | 90's Hits",
-    "viewsAtResolve": 7347296,
+    "videoId": "aM0-71Wk60w",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical Video: Deedar De | Dus | Sunidhi Chauhan | Sanjay Dutt, Abhishek Bachan, Shilpa Shetty",
+    "viewsAtResolve": 19218221,
+    "uploads": [
+      "aM0-71Wk60w",
+      "sqAl7q6Ncxc"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "8IBfN78kVOg",
-        "title": "Ek Haseen Ladki Se | Barsaat | Bobby Deol, Twinkle Khanna | Sonu Nigam, Alka Yagnik | 90's Hits",
-        "channel": "Tips Official",
-        "views": 672535,
+        "videoId": "sqAl7q6Ncxc",
+        "title": "Deedar De (Nikhil Mix): Sanjay Dutt, Sunil Shetty, Abhishek Bachchan | Sunidhi Chauhan, K.K | Dus",
+        "channel": "T-Series Bollywood Classics",
+        "views": 171459,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Oh Boy",
+    "film": "Kyaa Kool Hai Hum",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "pgpR_we26-A",
+    "channel": "Zee Music Company",
+    "videoTitle": "Oh Boy - Kyaa Kool Hain Hum 3 | Tusshar | Aftab | Mandana Karimi | Shivi",
+    "viewsAtResolve": 18758990,
+    "uploads": [
+      "pgpR_we26-A",
+      "mu3mgDHYmMc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mu3mgDHYmMc",
+        "title": "Oh Boy FULL VIDEO | Kyaa Kool Hain Hum 3 | Tusshar | Aftab | Mandana Karimi | Shivi",
+        "channel": "Zee Music Company",
+        "views": 5026630,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "27t9X7FOXYU",
+        "title": "Oh Boy - Full Audio | Kyaa Kool Hain Hum 3 | Tusshar | Aftab | Mandana Karimi | Shivi",
+        "channel": "Zee Music Company",
+        "views": 427382,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Kaisi Paheli Zindagani",
+    "film": "Parineeta",
+    "isFilm": true,
+    "singers": [
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "-6Y8hMyEoV8",
+    "channel": "Zee Music Company",
+    "videoTitle": "Kaisi Paheli Zindagani | Parineeta | Rekha & Sanjay Dutt | Sunidhi Chauhan",
+    "viewsAtResolve": 17848043,
+    "uploads": [
+      "-6Y8hMyEoV8",
+      "kBhYUDPxPC4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "kBhYUDPxPC4",
+        "title": "Kaisi Paheli Zindagani 8k Video | Parineeta | Rekha & Sanjay Dutt | Sunidhi Chauhan",
+        "channel": "Zee Music Company",
+        "views": 106936,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Pritam",
-    "film": "Garam Masala",
+    "title": "Dil Paagal Hai",
+    "film": "No Entry",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik",
+      "KK"
+    ],
     "composer": null,
     "year": 2005,
-    "videoId": "wkyXNpjdhW8",
-    "channel": "Ishtar Music",
-    "videoTitle": "Falak Dekhun -Garam Masala |Akshay Kumar, John Abraham | Pritam |Mayur Puri | Udit Narayan",
-    "viewsAtResolve": 4680934,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Teri Adao Pe Marta Hoon",
-    "film": "Barsaat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "qpAlE8ZqEGM",
+    "videoId": "JP2qKJ-ZZbY",
     "channel": "Tips Official",
-    "videoTitle": "Teri Adao Pe Marta Hoon - Video Song | Barsaat | Bobby Deol & Twinkle Khanna | Kumar S & Alka Y",
-    "viewsAtResolve": 4444207,
+    "videoTitle": "Dil Paagal Hai Full Song Video- No Entry | Kumar Sanu, K.K. & Alka Yagnik | Salman Khan Hits",
+    "viewsAtResolve": 16780316,
+    "uploads": [
+      "JP2qKJ-ZZbY",
+      "6pxIMuqvcCg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "6pxIMuqvcCg",
+        "title": "Dil Paagal Hai - No Entry | Anil Kapoor, Bipasha Basu, Celina Jaitly, Lara Dutta & Fardeen Khan",
+        "channel": "Tips Official",
+        "views": 553269,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Whats Goin' On",
+    "film": "Salaam Namaste",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "lsMCNDtgGhE",
+    "channel": "YRF",
+    "videoTitle": "Whats Goin' On | Full Song | Salaam Namaste | Saif Ali Khan, Preity Zinta | Kunal Ganjawala, Sunidhi",
+    "viewsAtResolve": 16448774,
+    "uploads": [
+      "lsMCNDtgGhE",
+      "snNlRCO-8S8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "snNlRCO-8S8",
+        "title": "Whats Goin' On Song | Salaam Namaste | Saif Ali Khan, Preity Zinta, Kunal Ganjawala, Sunidhi Chauhan",
+        "channel": "YRF",
+        "views": 884501,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Pyaar Ki Raahein",
+    "film": "Bewafaa",
+    "isFilm": true,
+    "singers": [
+      "Shaan"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "72BGkQ4bEUA",
+    "channel": "Tips Official",
+    "videoTitle": "Pyaar Ki Raahein (Sad Version) - Video Song | Bewafaa | Akshay Kumar & Kareena Kapoor",
+    "viewsAtResolve": 14662115,
+    "uploads": [
+      "72BGkQ4bEUA"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Vari Vari",
+    "film": "Mangal Pandey: The Rising",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy",
+      "Reena Bhardwaj"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "3Rx6EZsNma0",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Main Vari Vari | Mangal Pandey: The Rising (2005) Song| Rani Mukherjee | Kavita Krishnamurthy |Dance",
+    "viewsAtResolve": 10288722,
+    "uploads": [
+      "3Rx6EZsNma0",
+      "XyjzVNMN2Sk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "XyjzVNMN2Sk",
+        "title": "Main Vari Vari - Lyrical | Rani Mukherjee | Kavita K | AR Rahman | Mangal Pandey: The Rising (2005)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 136472,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mangal Mangal",
+    "film": "Mangal Pandey: The Rising",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2005,
+    "videoId": "il29hi7Jryk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Mangal Mangal | Mangal Pandey: The Rising (2005) Song | Aamir Khan | A R Rahman | Kailash Kher",
+    "viewsAtResolve": 9159977,
+    "uploads": [
+      "il29hi7Jryk",
+      "h6Tgn47LfFo"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "h6Tgn47LfFo",
+        "title": "Mangal Mangal Ho With Lyrics | Mangal Pandey - The Rising (2005) | Aamir Khan | Kailash Kher Special",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 307701,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "oVE0ijFgLoo",
+        "title": "Mangal Mangal (Part ||) | Mangal Pandey - The Rising (2005) | Aamir Khan | A.R.Rahman Hits",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 209972,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Ishq Mein",
+    "film": "No Entry",
+    "isFilm": true,
+    "singers": [
+      "[[KK (singer)"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "kTZW4eU3o7s",
+    "channel": "Tips Official",
+    "videoTitle": "Ishq Mein Full Song Video - No Entry | Fardeen Khan & Celina Jaitley | KK, Alisha Chinai & Anu Malik",
+    "viewsAtResolve": 8830235,
+    "uploads": [
+      "kTZW4eU3o7s",
+      "Jyu_BuieEYA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Jyu_BuieEYA",
+        "title": "Ishq Mein Song Video - No Entry | Fardeen Khan, Celina Jaitly | KK, Alisha Chinai",
+        "channel": "Tips Official",
+        "views": 1523025,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Say Na Say Na",
+    "film": "Bluffmaster!",
+    "isFilm": true,
+    "singers": [
+      "Aneela Mirza",
+      "Robert Uhlmann",
+      "[[Arash (entertainer)"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "FGGc7wnKMYc",
+    "channel": "Saregama Music",
+    "videoTitle": "Say Na Say Na with Lyrics | Bluffmaster | Priyanka Chopra | Abhishek Bachchan",
+    "viewsAtResolve": 8527178,
+    "uploads": [
+      "FGGc7wnKMYc",
+      "R8Uo9ckcdag"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "R8Uo9ckcdag",
+        "title": "Say Na Say Na | Lyrical Video | BluffMaster | Abhishek Bachchan | Priyanka Chopra | 2000s Hindi Song",
+        "channel": "Saregama Music",
+        "views": 1432389,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kahan Ho Tum",
+    "film": "No Entry",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Udit Narayan"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "ug82c7oD5DU",
+    "channel": "Tips Official",
+    "videoTitle": "Kahan Ho Tum Full Song Video - No Entry | Anil, Bipasha, Fardeen | Udit Narayan & Kumar Sanu",
+    "viewsAtResolve": 7796057,
+    "uploads": [
+      "ug82c7oD5DU",
+      "b7nWm0N6PrM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "b7nWm0N6PrM",
+        "title": "Kahan Ho Tum - No Entry | Anil Kapoor & Fardeen Khan | Udit Narayan & Kumar Sanu | Anu Malik",
+        "channel": "Tips Official",
+        "views": 2013724,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Soona Man Ka Aangan",
     "film": "Parineeta",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "eTnrzEuVz-0",
     "channel": "Zee Music Company",
     "videoTitle": "Soona Man Ka Aangan | Parineeta | Saif Ali Khan & Vidya Balan | Sonu Nigam & Shreya Ghoshal",
-    "viewsAtResolve": 4382314,
+    "viewsAtResolve": 7073342,
+    "uploads": [
+      "eTnrzEuVz-0",
+      "AZYGXqt1vGI"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1651,151 +2464,45 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Ishq Mein",
-    "film": "No Entry",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "kTZW4eU3o7s",
-    "channel": "Tips Official",
-    "videoTitle": "Ishq Mein Full Song Video - No Entry | Fardeen Khan & Celina Jaitley | KK, Alisha Chinai & Anu Malik",
-    "viewsAtResolve": 4359375,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "Jyu_BuieEYA",
-        "title": "Ishq Mein Song Video - No Entry | Fardeen Khan, Celina Jaitly | KK, Alisha Chinai",
-        "channel": "Tips Official",
-        "views": 1523025,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Say Na Say Na",
-    "film": "Bluffmaster!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "FGGc7wnKMYc",
-    "channel": "Saregama Music",
-    "videoTitle": "Say Na Say Na with Lyrics | Bluffmaster | Priyanka Chopra | Abhishek Bachchan",
-    "viewsAtResolve": 4249480,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "R8Uo9ckcdag",
-        "title": "Say Na Say Na | Lyrical Video | BluffMaster | Abhishek Bachchan | Priyanka Chopra | 2000s Hindi Song",
-        "channel": "Saregama Music",
-        "views": 1432389,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Shreya Ghoshal",
-    "film": "Aashiq Banaya Aapne",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "UCAVuqJDZqE",
-    "channel": "T-Series",
-    "videoTitle": "Aashiq Banaya Aapne 8K Full Song | Himesh Reshammiya,Shreya Ghoshal | Emraan Hashmi, Tanushree",
-    "viewsAtResolve": 3907062,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Dil Samander",
+    "title": "Mayur Puri",
     "film": "Garam Masala",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2005,
-    "videoId": "DxLkulmnbps",
+    "videoId": "wkyXNpjdhW8",
     "channel": "Ishtar Music",
-    "videoTitle": "Dil Samander Full Video Song : Garam Masala | Akshay Kumar, John Abraham | Pritam | Sameer",
-    "viewsAtResolve": 3439416,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "bqtf-6PUOkk",
-        "title": "Dil Samander - Garam Masala ( 8K video Song) | Akshay Kumar, John Abraham | KK, Sunidhi Chauhan",
-        "channel": "Ishtar Music",
-        "views": 137008,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "videoTitle": "Falak Dekhun -Garam Masala |Akshay Kumar, John Abraham | Pritam |Mayur Puri | Udit Narayan",
+    "viewsAtResolve": 7025444,
+    "uploads": [
+      "wkyXNpjdhW8"
     ],
+    "source": "index",
+    "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Saif Ali Khan",
-    "film": "Bunty Aur Babli",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "qmXbi6AkCuo",
-    "channel": "YRF",
-    "videoTitle": "Bunty Aur Babli 2 | Saif Ali Khan, Rani Mukerji, Siddhant Chaturvedi, Sharvari",
-    "viewsAtResolve": 3253028,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "COU4vM_QQ2c",
-        "title": "Bunty Aur Babli 2 vs Muhavare | Saif Ali Khan | Rani Mukerji | Siddhant Chaturvedi | Sharvari",
-        "channel": "YRF",
-        "views": 93171,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "EsuEemahU1c",
-        "title": "World of Bunty Aur Babli 2 | Saif Ali Khan | Rani Mukerji | Siddhant Chaturvedi | Sharvari",
-        "channel": "YRF",
-        "views": 63804,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "1xNQyar21H8",
-        "title": "Bunty Aur Babli 2 vs Slangs | Saif Ali Khan | Rani Mukerji | Siddhant Chaturvedi | Sharvari",
-        "channel": "YRF",
-        "views": 63408,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Raat Hamari Toh",
     "film": "Parineeta",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "K. S. Chithra",
+      "Swanand Kirkire"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "LSUGomran74",
     "channel": "Zee Music Company",
     "videoTitle": "Raat Hamari Toh | Parineeta | Saif Ali Khan & Vidya Balan | K.S. Chitra & Swanand Kirkire",
-    "viewsAtResolve": 2852590,
+    "viewsAtResolve": 4900517,
+    "uploads": [
+      "LSUGomran74",
+      "RYSaWMcjSx8"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1824,103 +2531,213 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Aap Ki Kashish 8K",
-    "film": "Aashiq Banaya Aapne",
+    "title": "Rasiya",
+    "film": "Mangal Pandey: The Rising",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Richa Sharma (singer)"
+    ],
     "composer": null,
     "year": 2005,
-    "videoId": "hIDmrWqFg_k",
-    "channel": "T-Series",
-    "videoTitle": "Aap Ki Kashish 8K Full Song | Aashiq Banaya Aapne | Emraan Hashmi, Tanushree | Himesh Reshammiya",
-    "viewsAtResolve": 2742541,
+    "videoId": "F3w9I3cygEE",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Rasiya | Mangal Pandey: The Rising (2005) Song| Aamir Khan | Rani Mukherjee | Amisha Patel  Romantic",
+    "viewsAtResolve": 4367160,
+    "uploads": [
+      "F3w9I3cygEE"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Why Why",
+    "title": "Saajan Saajan Saajan",
+    "film": "Barsaat",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik",
+      "Kailash Kher",
+      "Priyanka Chopra"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "XlV3hSQnBD0",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Saajan Saajan (4K Video) | Barsaat (2005) | Bipasha Basu, Priyanka Chopra | Alka Yagnik Hit Song",
+    "viewsAtResolve": 3888021,
+    "uploads": [
+      "XlV3hSQnBD0",
+      "Y688-VpDW9M"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Y688-VpDW9M",
+        "title": "Saajan Saajan Saajan...Teri Dulhan Sajaoongi | Barsaat | Alka Yagnik | Priyanka Chopra, Bipasha Basu",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 65929,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Why Why / Dil Chura Ke",
     "film": "No Entry",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Alisha Chinoy"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "8X95oAZ3Kqw",
     "channel": "Tips Official",
     "videoTitle": "Why Why - Dil Chura Ke Full Song Video - No Entry | Bipasha Basu, Anil Kapoor | Alisha, Anu Malik",
-    "viewsAtResolve": 2314670,
+    "viewsAtResolve": 3473138,
+    "uploads": [
+      "8X95oAZ3Kqw"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Shankar-Ehsaan-Loy",
+    "title": "Bunty Aur Babli",
     "film": "Bunty Aur Babli",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sukhwinder Singh",
+      "Jaspinder Narula"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "UuIplXLce0w",
     "channel": "YRF",
     "videoTitle": "Bunty Aur Babli Title Song | Abhishek Bachchan, Rani | Shankar-Ehsaan-Loy | Sukhwinder | Jaspinder",
-    "viewsAtResolve": 2023273,
+    "viewsAtResolve": 3416475,
+    "uploads": [
+      "UuIplXLce0w",
+      "cKEKcpU8sHo"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "cKEKcpU8sHo",
+        "title": "B n B | Full Song | Bunty Aur Babli | Amitabh Bachchan | Blaaze | Shankar-Ehsaan-Loy | Gulzar",
+        "channel": "YRF",
+        "views": 252878,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Kahan Ho Tum",
-    "film": "No Entry",
+    "title": "Do Me A Favour",
+    "film": "Waqt: The Race Against Time",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2005,
-    "videoId": "b7nWm0N6PrM",
-    "channel": "Tips Official",
-    "videoTitle": "Kahan Ho Tum - No Entry | Anil Kapoor & Fardeen Khan | Udit Narayan & Kumar Sanu | Anu Malik",
-    "viewsAtResolve": 2013580,
+    "videoId": "G4CXbkM11UY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Do Me A Favour (Lets Play Holi) Waqt | Udit Narayan, Alka Yagnik | Amitabh B,Akshay K,Priyanka C",
+    "viewsAtResolve": 3081470,
+    "uploads": [
+      "G4CXbkM11UY",
+      "aE_FRF3PRD8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "aE_FRF3PRD8",
+        "title": "Do Me A Favour Lets Play Holi 8K Song | Waqt | Akshay Kumar | Priyanka Chopra | Anu Malik, Sunidhi",
+        "channel": "T-Series",
+        "views": 435384,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Dheere Jalna",
+    "film": "Paheli",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "vpTqUne_g6E",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "\"Dheere Jalna\" Lyrical Video | Paheli | Shahrukh Khan, Rani Mukherjee",
+    "viewsAtResolve": 3021768,
+    "uploads": [
+      "vpTqUne_g6E"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Benny Dayal & Shivranjani Singh",
+    "title": "Kya Kool Hain Hum",
     "film": "Kyaa Kool Hai Hum",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Anu Malik",
+      "[[KK (singer)"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "5eHLssrgM_8",
     "channel": "Zee Music Company",
     "videoTitle": "Kyaa Kool Hain Hum -Title Track | Tusshar Kapoor & Aftab Shivdasani |Benny Dayal & Shivranjani Singh",
-    "viewsAtResolve": 1786641,
+    "viewsAtResolve": 2845409,
+    "uploads": [
+      "5eHLssrgM_8",
+      "bbjLfq34Roo"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "bbjLfq34Roo",
+        "title": "Kyaa Kool Hain Hum 3 Title Track - Full Audio | Tusshar Kapoor, Aftab Shivdasani & Mandana Karimi",
+        "channel": "Zee Music Company",
+        "views": 110267,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "lbafsaT6To4",
+        "title": "\"Kyaa Kool Hain Hum Title Song\" Lyrical Video | Anu Malik | Ritesh Deshmukh, Tusshar Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 61748,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "BkrA4o3dNgE",
+        "title": "Kyaa Kool Hain Hum - Title Track | Tusshar K & Aftab S | Benny D & Shivranjani S | Full Audio",
+        "channel": "Zee Music Company",
+        "views": 32594,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Oh Boy",
-    "film": "Kyaa Kool Hai Hum",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "L7rli0l6T8A",
-    "channel": "Zee Music Company",
-    "videoTitle": "Oh Boy - Making | Kyaa Kool Hain Hum 3 | Tusshar Kapoor - Aftab Shivdasani - Mandana Karimi",
-    "viewsAtResolve": 1529744,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Mera Dil Jis Dil Pe Fida Hai",
@@ -1932,59 +2749,14 @@
     "videoId": "kvsBRPpSPQ0",
     "channel": "Tips Official",
     "videoTitle": "Mera Dil Jis Dil Pe Fida Hai | Bewafaa | Udit Narayan | Akshay Kumar, Kareena Kapoor | Hindi Hits",
-    "viewsAtResolve": 1516001,
+    "viewsAtResolve": 2278683,
+    "uploads": [
+      "kvsBRPpSPQ0"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Right Here Right Now",
-    "film": "Bluffmaster!",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "cwDWMhd4ofk",
-    "channel": "Saregama Music",
-    "videoTitle": "Right Here Right Now - Lyrical | BluffMaster | Abhishek Bachchan | Sunidhi Chauhan | 2000s Songs",
-    "viewsAtResolve": 1276223,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Outtakes",
-    "film": "Salaam Namaste",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "LS8Izrv5foU",
-    "channel": "YRF",
-    "videoTitle": "Outtakes | Salaam Namaste | Saif Ali Khan, Preity Zinta, Arshad Warsi | Siddharth Anand",
-    "viewsAtResolve": 1255372,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chori Chori -Punjabi Mix",
-    "film": "Garam Masala",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "VFxtl1SsGjM",
-    "channel": "Ishtar Music",
-    "videoTitle": "Chori Chori  -Punjabi Mix (Garam Masala) | Akshay Kumar John Abraham | Pritam | Sukhwinder Singh",
-    "viewsAtResolve": 1171843,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "House Party",
@@ -1996,7 +2768,11 @@
     "videoId": "2f_vSHheiW0",
     "channel": "Zee Music Company",
     "videoTitle": "House Party - FULL VIDEO | Kyaa Kool Hain Hum 3 | Tusshar Kapoor & Aftab Shivdasani",
-    "viewsAtResolve": 1130897,
+    "viewsAtResolve": 2178140,
+    "uploads": [
+      "2f_vSHheiW0",
+      "JCCrWhGdpfw"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2014,142 +2790,402 @@
         "views": 232295,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      },
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Right Here Right Now",
+    "film": "Bluffmaster!",
+    "isFilm": true,
+    "singers": [
+      "Abhishek Bachchan",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "cwDWMhd4ofk",
+    "channel": "Saregama Music",
+    "videoTitle": "Right Here Right Now - Lyrical | BluffMaster | Abhishek Bachchan | Sunidhi Chauhan | 2000s Songs",
+    "viewsAtResolve": 1943928,
+    "uploads": [
+      "cwDWMhd4ofk",
+      "FkAT-3u6cas"
+    ],
+    "source": "index",
+    "alternatives": [
       {
-        "videoId": "hQTpI_4YcPE",
-        "title": "House Party - Making | Kyaa Kool Hain Hum 3 | Tusshar Kapoor & Aftab Shivdasani",
-        "channel": "Zee Music Company",
-        "views": 145187,
+        "videoId": "FkAT-3u6cas",
+        "title": "Carvaan Classic Radio Show | Bluffmaster |Right Here Right Now | Abhishek Bachchan | Priyanka Chopra",
+        "channel": "Saregama Music",
+        "views": 14777,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Karma Strikes",
-    "film": "Waqt: The Race Against Time",
+    "title": "Outtakes",
+    "film": "Salaam Namaste",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2005,
-    "videoId": "12R5ssrarEI",
-    "channel": "Zee Music Company",
-    "videoTitle": "Waqt | Karma Strikes | Amit Kumar Mishra, Yuvradnyee, Puja S | Benny Dayal | Akshay Vairagi",
-    "viewsAtResolve": 630943,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dil Paagal Hai",
-    "film": "No Entry",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "6pxIMuqvcCg",
-    "channel": "Tips Official",
-    "videoTitle": "Dil Paagal Hai - No Entry | Anil Kapoor, Bipasha Basu, Celina Jaitly, Lara Dutta & Fardeen Khan",
-    "viewsAtResolve": 553233,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dil Chura Ke",
-    "film": "No Entry",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "PoH2iEVa5do",
-    "channel": "Tips Official",
-    "videoTitle": "Dil Chura Ke - No Entry | Bipasha Basu & Anil Kapoor | Alisha Chinai | Anu Malik",
-    "viewsAtResolve": 543205,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Conversations with Bunty and Babli",
-    "film": "Bunty Aur Babli",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "CXSS2QODZuY",
+    "videoId": "LS8Izrv5foU",
     "channel": "YRF",
-    "videoTitle": "Conversations with Bunty and Babli | Bunty Aur Babli 2 | Saif Ali Khan, Rani Mukerji",
-    "viewsAtResolve": 525359,
+    "videoTitle": "Outtakes | Salaam Namaste | Saif Ali Khan, Preity Zinta, Arshad Warsi | Siddharth Anand",
+    "viewsAtResolve": 1883214,
+    "uploads": [
+      "LS8Izrv5foU"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Do Me A Favour Lets Play Holi 8K",
+    "title": "Subah Hogi",
     "film": "Waqt: The Race Against Time",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2005,
-    "videoId": "aE_FRF3PRD8",
-    "channel": "T-Series",
-    "videoTitle": "Do Me A Favour Lets Play Holi 8K Song | Waqt | Akshay Kumar | Priyanka Chopra | Anu Malik, Sunidhi",
-    "viewsAtResolve": 435252,
+    "videoId": "eXm7qX6dtXo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Subah Hogee Lyrical Video | Waqt - The Race Against Time | Akshay Kumar, Priyanka Chopra",
+    "viewsAtResolve": 1219740,
+    "uploads": [
+      "eXm7qX6dtXo"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Hot Hot Kalyug Ki Laila",
+    "title": "Apne Jahanke",
+    "film": "Waqt: The Race Against Time",
+    "isFilm": true,
+    "singers": [
+      "Adnan Sami",
+      "Sonu Nigam"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "JnEunjWA9uM",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Apne Jahanke Lyrical Video Song | Waqt - The Race Against Time | Akshaye Kumar, Amitabh Bachchan",
+    "viewsAtResolve": 947064,
+    "uploads": [
+      "JnEunjWA9uM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Holi Re",
+    "film": "Mangal Pandey: The Rising",
+    "isFilm": true,
+    "singers": [
+      "Aamir Khan",
+      "Udit Narayan",
+      "Madhushree",
+      "[[Chinmayi Sripada"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "kzjQnaStWV0",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Holi Re | Mangal Pandey: The Rising (2005) Song| Aamir Khan | Rani Mukherjee |A R Rahman | Holi Song",
+    "viewsAtResolve": 921855,
+    "uploads": [
+      "kzjQnaStWV0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Laaga Re Jal Laaga",
+    "film": "Paheli",
+    "isFilm": true,
+    "singers": [
+      "M. M. Keeravani",
+      "Sonu Nigam",
+      "Shruti Sadolikar"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "uINnoKx1Mfs",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "\"Laaga Re Jal Laaga\" Lyrical Video Song | Paheli | Gulzar | Rani Mukherjee, Shahrukh Khan",
+    "viewsAtResolve": 882516,
+    "uploads": [
+      "uINnoKx1Mfs",
+      "-nkOh2Rf6vg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "-nkOh2Rf6vg",
+        "title": "Laaga Re Jal Laaga - Video Song | Sonu Nigam, M.M. Kareem | Paheli | Shahrukh Khan, Rani Mukherjee",
+        "channel": "T-Series Bollywood Classics",
+        "views": 15781,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pyaar Aaya",
+    "film": "Barsaat",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "lWhBOjEDrnI",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Pyaar Aaya Aur Zyada | Barsaat (2005) | Bobby Deol | Bipasha Basu | Filmigaane | Ghazal Song",
+    "viewsAtResolve": 753722,
+    "uploads": [
+      "lWhBOjEDrnI",
+      "Rdtw2vt2Tpk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Rdtw2vt2Tpk",
+        "title": "Pyaar Aaya Aur Zyada (4K Video) | Barsaat (2005) | Bobby Deol | Bipasha Basu | Best Roamntic Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 64769,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "3R5V_BTy_fc",
+        "title": "Pyaar Aaya Aur Jyada - Barsaat Movie Song | Bobby Deol, Bipasha Basu | Alka Yagnik & Sonu Nigam Hits",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 13564,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jaane Ja Jaane Ja",
+    "film": "Zeher",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "SGG-9kOAZPg",
+    "channel": "Vishesh Films",
+    "videoTitle": "Jaane Jaa (Zeher) - Emraan Hashmi | Lyric Video",
+    "viewsAtResolve": 712233,
+    "uploads": [
+      "SGG-9kOAZPg",
+      "0HF9x9pbc5Q"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "0HF9x9pbc5Q",
+        "title": "Jaane Ja Jane Ja (Official Video) Emraan Hashmi, Shamita Shetty | Zeher Movie |Shreya Ghoshal",
+        "channel": "Vishesh Films",
+        "views": 224545,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aye Bekhabar",
+    "film": "Zeher",
+    "isFilm": true,
+    "singers": [
+      "[[KK (singer)"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "4ckm7AEcDpw",
+    "channel": "Vishesh Films",
+    "videoTitle": "Aye Bekhabar (Zeher) - Emraan Hashmi | K.K.",
+    "viewsAtResolve": 686754,
+    "uploads": [
+      "4ckm7AEcDpw",
+      "RnZzShs0yPM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "RnZzShs0yPM",
+        "title": "Emraan Hashmi & KK - Aye Bekhabar (Zeher Movie) | Lyric Video | Shamita Shetty",
+        "channel": "Vishesh Films",
+        "views": 54411,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chham Se",
+    "film": "Dus",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "[[Shaan (singer)"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "5AZ56ikeZ30",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "\"Chamm Se Wo Aa Jaye\" Lyrical Video | Dus | Abhishek Bacchan, Sanjay Dutt, Shilpa Shetty",
+    "viewsAtResolve": 664928,
+    "uploads": [
+      "5AZ56ikeZ30"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Toot Gaya",
+    "film": "Waqt: The Race Against Time",
+    "isFilm": true,
+    "singers": [
+      "Kailash Kher"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "qs9gpIUEU0w",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Toot Gayaa Lyrical Video Song | Waqt - The Race Against Time |Amitabh Bachchan,Akshay Kumar,Priyanka",
+    "viewsAtResolve": 664920,
+    "uploads": [
+      "qs9gpIUEU0w"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Khaali Hai",
+    "film": "Paheli",
+    "isFilm": true,
+    "singers": [
+      "[[Hariharan (singer)"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "QcjKyQ8jHSg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Khaali Hai Tere Bina Lyrical Video Song | Paheli | Hariharan Ft. Rani Mukherjee, Shahrukh Khan",
+    "viewsAtResolve": 508769,
+    "uploads": [
+      "QcjKyQ8jHSg",
+      "iTjbrKCgljw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "iTjbrKCgljw",
+        "title": "Khali Hai Tere Bina - Video Song | Hariharan, Bela Shende | Paheli | Shahrukh Khan, Rani Mukherjee",
+        "channel": "T-Series Bollywood Classics",
+        "views": 8510,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dillagi Mein Jo Beet Jaaye",
+    "film": "Aashiq Banaya Aapne",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "[[Shaan (singer)"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "o19uX-mAxgE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dillagi Main Jo Beet Jaye - Video Song |Aashiq Banaya Aapne | Himesh R | Emraan H, Tanushree, Sonu S",
+    "viewsAtResolve": 475224,
+    "uploads": [
+      "o19uX-mAxgE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hot Hot / Kalyug Ki Laila",
     "film": "No Entry",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sunidhi Chauhan",
+      "Alisha Chinoy",
+      "Vasundhara Das"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "P8HjFGkoEOs",
     "channel": "Tips Official",
     "videoTitle": "Hot Hot Kalyug Ki Laila - No Entry | Bipasa Basu, Lara Dutta, Esha Deol & Celina Jaitly",
-    "viewsAtResolve": 263035,
+    "viewsAtResolve": 394724,
+    "uploads": [
+      "P8HjFGkoEOs"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Blaaze",
-    "film": "Bunty Aur Babli",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2005,
-    "videoId": "cKEKcpU8sHo",
-    "channel": "YRF",
-    "videoTitle": "B n B | Full Song | Bunty Aur Babli | Amitabh Bachchan | Blaaze | Shankar-Ehsaan-Loy | Gulzar",
-    "viewsAtResolve": 252729,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Dhinak Dhinak Dha",
     "film": "Parineeta",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Rita Ganguly"
+    ],
     "composer": null,
     "year": 2005,
     "videoId": "kNDpqd2cv8E",
     "channel": "Zee Music Company",
     "videoTitle": "Dhinak Dhinak Dha | Parineeta | Saif Ali Khan & Dia Mirza | Rita Ganguly",
-    "viewsAtResolve": 183448,
+    "viewsAtResolve": 346055,
+    "uploads": [
+      "kNDpqd2cv8E",
+      "YgaEkETOeFE"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2162,70 +3198,162 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "8K",
-    "film": "No Entry",
+    "title": "Phir Raat Kati",
+    "film": "Paheli",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sunidhi Chauhan",
+      "Sukhwinder Singh"
+    ],
     "composer": null,
     "year": 2005,
-    "videoId": "CVSkG5KYcik",
-    "channel": "Tips Official",
-    "videoTitle": "Ishq Di Gali Vich No Entry - 8K | Salnam Khan, Bipasha Basu, Anil Kapoor  | Party Song | Dance Song",
-    "viewsAtResolve": 155188,
+    "videoId": "nzlPKWzRh_4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Phir Raat Kati Lyrical Video Song | Paheli | Shahrukh Khan, Rani Mukherjee",
+    "viewsAtResolve": 287510,
+    "uploads": [
+      "nzlPKWzRh_4",
+      "Cd87016Yna8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Cd87016Yna8",
+        "title": "Phir Raat Kati -Video Song | Sukhwinder Singh,Sunidhi Chauhan | Paheli |Shahrukh Khan,Rani Mukherjee",
+        "channel": "T-Series Bollywood Classics",
+        "views": 26219,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kangna Re",
+    "film": "Paheli",
+    "isFilm": true,
+    "singers": [
+      "Shreya Ghoshal",
+      "Madhushree",
+      "Bela Shende",
+      "Kalapini Komkali",
+      "Sonu Nigam"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "OQAtwXZWTdA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Kangna Re - Video Song | Paheli | Sonu Nigam, Shreya Ghoshal | Shahrukh Khan, Rani Mukherjee",
+    "viewsAtResolve": 228416,
+    "uploads": [
+      "OQAtwXZWTdA"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Humko Padhayi Se Kya Lena",
+    "title": "Takey Takey",
+    "film": "Mangal Pandey: The Rising",
+    "isFilm": true,
+    "singers": [
+      "Sukhwinder Singh",
+      "Kailash Kher",
+      "Kartick Das Baul"
+    ],
+    "composer": null,
+    "year": 2005,
+    "videoId": "CK5B4IQbU4w",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Takey Takey | Mangal Pandey: The Rising (2005) Song | Aamir Khan | A R Rahman | Sukhwinder Singh",
+    "viewsAtResolve": 87882,
+    "uploads": [
+      "CK5B4IQbU4w",
+      "mIkklpHLOUs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mIkklpHLOUs",
+        "title": "Takey Takey | Mangal Pandey - The Rising (2005) | Aamir Khan | Sukhwinder Singh | Kailash Kher",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 9731,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Maine Tumse Pyaar Bahut Kiya",
     "film": "Barsaat",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2005,
-    "videoId": "knW7a3QPdww",
-    "channel": "Tips Official",
-    "videoTitle": "Humko Padhayi Se Kya Lena - Lyrical | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu | 90s Song",
-    "viewsAtResolve": 154879,
+    "videoId": "jxxn_sgzg-0",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Maine Tumse Pyaar Bahut Kiya (Sad) | Barsaat (2005) | Bobby Deol, Priyanka | Alka Yagnik #SadSong",
+    "viewsAtResolve": 59696,
+    "uploads": [
+      "jxxn_sgzg-0"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Premiere",
-    "film": "Salaam Namaste",
+    "title": "Thi Meri Dastan",
+    "film": "Kalyug",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Anuradha Paudwal",
+      "Amit Sana"
+    ],
     "composer": null,
     "year": 2005,
-    "videoId": "D2Q3zawQP0k",
-    "channel": "YRF",
-    "videoTitle": "Salaam Namaste First Impression | Premiere | Review | Saif Ali Khan, Preity Zinta, Siddharth Anand",
-    "viewsAtResolve": 149009,
+    "videoId": "KKkpe42D3zk",
+    "channel": "Vishesh Films",
+    "videoTitle": "Thi Meri Dastan (Official Video) Kalyug | Emraan Hashmi, Amrita Singh",
+    "viewsAtResolve": 48792,
+    "uploads": [
+      "KKkpe42D3zk"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Aftab Shivdasani & Mandana Karimi",
-    "film": "Kyaa Kool Hai Hum",
+    "title": "Minnat Kare",
+    "film": "Paheli",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shreya Ghoshal",
+      "Madhushree",
+      "Bela Shende"
+    ],
     "composer": null,
     "year": 2005,
-    "videoId": "bbjLfq34Roo",
-    "channel": "Zee Music Company",
-    "videoTitle": "Kyaa Kool Hain Hum 3 Title Track - Full Audio | Tusshar Kapoor, Aftab Shivdasani & Mandana Karimi",
-    "viewsAtResolve": 110250,
+    "videoId": "6oDh4H7uILc",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Minnat Kare - Video Song | Shreya Ghoshal, Bela Shende | Paheli | Shahrukh Khan, Rani Mukherjee",
+    "viewsAtResolve": 48095,
+    "uploads": [
+      "6oDh4H7uILc"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   }
 ]

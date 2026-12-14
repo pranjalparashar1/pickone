@@ -1,73 +1,5 @@
 [
   {
-    "title": "Main Yahaan Hoon",
-    "film": "Veer-Zaara",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "filmAliases": [
-      "Veer Zaara"
-    ],
-    "year": 2004,
-    "videoId": "m6Y8xEfyXTs",
-    "channel": "YRF",
-    "videoTitle": "Main Yahaan Hoon | Full Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Madan Mohan, Udit Narayan",
-    "viewsAtResolve": 671377458,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "_eWOXgrQW9g",
-        "title": "Lyrical: Main Yahaan Hoon Song with Lyrics | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Javed Akhtar",
-        "channel": "YRF",
-        "views": 82831910,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "uvhMWv33iss",
-        "title": "Why are we blushing? ☺️ | Main Yahaan Hoon | Veer-Zaara | Shah Rukh Khan | Preity Zinta",
-        "channel": "YRF",
-        "views": 5407538,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "6B1I56Q4swE",
-        "title": "Main Yahaan Hoon Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Madan Mohan, Udit Narayan",
-        "channel": "YRF",
-        "views": 2756474,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "tqzk4q2LI14",
-        "title": "Violin Version | Main Yahaan Hoon | Veer-Zaara | Manas Kumar | Late Madan Mohan | Javed Akhtar",
-        "channel": "YRF",
-        "views": 1122009,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "1pNOAFv_p7s",
-        "title": "Song Promo | Main Yahaan Hoon | Veer-Zaara | Shah Rukh Khan | Preity Zinta",
-        "channel": "YRF",
-        "views": 491745,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "cxR-aKWfuZg",
-        "title": "You and them before the ⏰ goes off | Main Yahaan Hoon | Veer-Zaara | Shah Rukh Khan | Preity Zinta",
-        "channel": "YRF",
-        "views": 50478,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "clipStart": 121
-  },
-  {
     "title": "Lal Dupatta",
     "film": "Mujhse Shaadi Karogi",
     "isFilm": true,
@@ -78,8 +10,12 @@
     "videoId": "1jjDs69WWUQ",
     "channel": "T-Series",
     "videoTitle": "Lal Dupatta Full Song | Mujhse Shaadi Karogi | Salman Khan,Priyanka Chopra |Alka Yagnik,Udit Narayan",
-    "viewsAtResolve": 630760364,
-    "source": "search",
+    "viewsAtResolve": 1302500237,
+    "uploads": [
+      "1jjDs69WWUQ",
+      "H55ANpAFr0I"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "H55ANpAFr0I",
@@ -106,14 +42,6 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "LoQEh-DOcsM",
-        "title": "Lal Dupatta 8K Full Song |Mujhse Shaadi Karogi |Salman Khan,Priyanka Chopra|Alka Yagnik,Udit Narayan",
-        "channel": "T-Series",
-        "views": 17077161,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
         "videoId": "0ovAeXdoILI",
         "title": "Lal Dupatta (Lyrics) | Mujhse Shaadi Karogi | Salman Khan, Priyanka Chopra |Alka Yagnik,Udit Narayan",
         "channel": "T-Series",
@@ -122,16 +50,171 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "0ovAeXdoILI",
-        "title": "Lal Dupatta (Lyrics) | Mujhse Shaadi Karogi | Salman Khan, Priyanka Chopra |Alka Yagnik,Udit Narayan",
+        "videoId": "EbgmLnqWWb4",
+        "title": "Lal Dupatta -Video Song | Mujhse Shaadi Karogi | Udit Narayan, Alka Yagnik | Salman K, Priyanka C",
+        "channel": "T-Series Bollywood Classics",
+        "views": 4204573,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "A2MSekS7Rdw",
+        "title": "Laal Dupatta (( Love Song )) Mujhse Shadi Karogi | Alka Yagnik, Udit Narayan | 90's Hits Songs",
+        "channel": "Old Melody",
+        "views": 3403267,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 35,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Main Yahaan Hoon",
+    "film": "Veer-Zaara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "filmAliases": [
+      "Veer Zaara"
+    ],
+    "year": 2004,
+    "videoId": "m6Y8xEfyXTs",
+    "channel": "YRF",
+    "videoTitle": "Main Yahaan Hoon | Full Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Madan Mohan, Udit Narayan",
+    "viewsAtResolve": 1132835213,
+    "uploads": [
+      "m6Y8xEfyXTs",
+      "_eWOXgrQW9g"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "_eWOXgrQW9g",
+        "title": "Lyrical: Main Yahaan Hoon Song with Lyrics | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Javed Akhtar",
+        "channel": "YRF",
+        "views": 82831910,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "TjTPS9VAgu8",
+        "title": "Lyrical: Main Yahaan Hoon Song with Lyrics | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Javed Akhtar",
+        "channel": "YRF Music",
+        "views": 6758405,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "uvhMWv33iss",
+        "title": "Why are we blushing? ☺️ | Main Yahaan Hoon | Veer-Zaara | Shah Rukh Khan | Preity Zinta",
+        "channel": "YRF",
+        "views": 5407538,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "6B1I56Q4swE",
+        "title": "Main Yahaan Hoon Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Madan Mohan, Udit Narayan",
+        "channel": "YRF",
+        "views": 2756474,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "atU_OXnwL6U",
+        "title": "Main Yahaan Hoon Song | Veer-Zaara | Shah Rukh Khan | Preity Zinta | Udit Narayan",
+        "channel": "YRF Music",
+        "views": 1163349,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "tqzk4q2LI14",
+        "title": "Violin Version | Main Yahaan Hoon | Veer-Zaara | Manas Kumar | Late Madan Mohan | Javed Akhtar",
+        "channel": "YRF",
+        "views": 1122009,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 121,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Mujhse Shaadi Karogi",
+    "film": "Mujhse Shaadi Karogi",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Sonu Nigam",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "n7MjuaR7ZlI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical Video : Mujhse Shaadi Karogi Title Track |Sonu, Sunidhi, Udit |Salman K,Akshay K,Priyanka C",
+    "viewsAtResolve": 892301346,
+    "uploads": [
+      "n7MjuaR7ZlI",
+      "ta2EmAGi08s"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ta2EmAGi08s",
+        "title": "Mujhse Shaadi Karogi | Dulhan Hum Le Jayenge | Salman Khan, Karisma Kapoor | Alka Yagnik | 90s",
+        "channel": "Tips Official",
+        "views": 138351172,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "GoLgkx0p-Xs",
+        "title": "Mujhse Shadi Karogi 8K Full Song | Salman Khan | Akshay Kumar | Priyanka | Sonu N, Sunidhi, Udit N",
         "channel": "T-Series",
-        "views": 15743514,
+        "views": 10954102,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "7KmHGZ-jUBg",
+        "title": "Mujhse Shaadi Karogi Lyrical - Dulhan Hum Le Jayenge | Salman Khan, Karisma | Alka Yagnik, Kumar",
+        "channel": "Tips Official",
+        "views": 9528166,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "9oUbeNX_coQ",
+        "title": "Mujhse Shaadi Karogi | Dulhan Hum Le Jaayenge | Salman Khan, Karishma, Alka Yagnik, Kumar Sanu",
+        "channel": "Tips Official",
+        "views": 1197247,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "xU2wIrfbu0U",
+        "title": "Mujhse Shaadi Karogi Title Track -Video Song | Sonu,Udit,Sunidhi | Salman Khan,Akshay Kumar,Priyanka",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1040103,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4yhVUXJZ9fg",
+        "title": "Mujhse Shaadi Karogi Lyrical | Dulhan Hum Le Jaayenge |Salman Khan, Karishma,Alka Yagnik, Kumar Sanu",
+        "channel": "Tips Official",
+        "views": 283148,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "clipStart": 35
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Dhoom Machale",
@@ -143,14 +226,26 @@
     "videoId": "2uUmHTgT65I",
     "channel": "YRF",
     "videoTitle": "Dhoom Machale Song | DHOOM, Esha Deol, John Abraham, Abhishek, Uday, Sunidhi Chauhan, Pritam, Sameer",
-    "viewsAtResolve": 447736317,
+    "viewsAtResolve": 738990746,
+    "uploads": [
+      "2uUmHTgT65I",
+      "MBW3Jo9yoxo"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "GUBa1wRxQko",
-        "title": "Dhoom Machale Dhoom | DHOOM:3 | Katrina Kaif | Aditi Singh Sharma | Pritam | Sameer Anjaan",
+        "videoId": "MBW3Jo9yoxo",
+        "title": "Dhoom Machale - Extended Version | DHOOM | Esha, John, Abhishek, Uday | Sunidhi, Pritam | Sameer",
+        "channel": "YRF Music",
+        "views": 44570703,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "zS6AabpPaf4",
+        "title": "Dhoom Dhoom Song | Dhoom | Tata Young | Abhishek Bachchan | Uday | John | Pritam | Asif ali baig",
         "channel": "YRF",
-        "views": 120257795,
+        "views": 6295784,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
@@ -163,12 +258,12 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "Jgti8DD1DM0",
-        "title": "Lyrical | Dhoom Machale Dhoom | Song with Lyrics | DHOOM:3 | Katrina Kaif | Pritam | Sameer Anjaan",
-        "channel": "YRF",
-        "views": 1506840,
+        "videoId": "6B8i2pJiNFY",
+        "title": "Dhoom Machale Dhoom 💣 💃 #dhoom #eshadeol #udaychopra #20YearsOfDhoom",
+        "channel": "YRF Music",
+        "views": 1406836,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "JAPCqsGErgc",
@@ -179,24 +274,57 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "3DzqMQycH_Y",
-        "title": "Song Promo:6 | Dhoom Machale Dhoom | DHOOM:3 | Katrina Kaif",
+        "videoId": "n6OSYsHeEwI",
+        "title": "Dhoom Machale Dhoom 💣 💃 #dhoom #eshadeol #udaychopra #dance #yrfshorts",
         "channel": "YRF",
-        "views": 361212,
+        "views": 120579,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 120,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Rab Kare",
+    "film": "Mujhse Shaadi Karogi",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "BukHiHrbFpA",
+    "channel": "T-Series",
+    "videoTitle": "Rabb Kare Tujhko Bhi Full Video | Mujhse Shaadi Karogi | Salman Khan,Priyanka Chopra | Alka Y,Udit N",
+    "viewsAtResolve": 734575574,
+    "uploads": [
+      "BukHiHrbFpA",
+      "Onw2C7e2BN8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Onw2C7e2BN8",
+        "title": "Rab Kare Tujhko Bhi 8K | Mujhse Shaadi Karogi | Salman Khan,Priyanka Chopra | Alka Y, Udit N",
+        "channel": "T-Series",
+        "views": 2239765,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "vzxHUxwoRps",
-        "title": "Song Launch Event: Dhoom Machale Dhoom | DHOOM:3 | Part 2 | Aamir Khan | Katrina Kaif",
-        "channel": "YRF",
-        "views": 309826,
+        "videoId": "DlHCIaa93Zs",
+        "title": "Rabb Kare Tujhko Bhi (Full Song Lyrics): Salman Khan | Priyanka Chopra | Mujhse Shaadi Karogi",
+        "channel": "T-Series",
+        "views": 1251376,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "clipStart": 120
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Do Pal",
@@ -211,7 +339,11 @@
     "videoId": "HPsxxBhv9kc",
     "channel": "YRF",
     "videoTitle": "Do Pal Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Madan Mohan | Lata Mangeshkar, Sonu Nigam",
-    "viewsAtResolve": 344476516,
+    "viewsAtResolve": 576402806,
+    "uploads": [
+      "HPsxxBhv9kc",
+      "aqB5mHuZN6Y"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -247,55 +379,48 @@
         "fetchedAt": "2026-12-09"
       },
       {
+        "videoId": "__iWEwRYbL0",
+        "title": "Lyrical: Do Pal Song with Lyrics | Veer-Zaara | Shah Rukh Khan | Preity Zinta | Javed Akhtar",
+        "channel": "YRF Music",
+        "views": 3189144,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "0dq7hR_j_Qg",
         "title": "Flute Version: Do Pal | Veer-Zaara | Late Madan Mohan | Javed Akhtar | Vijay Tambe",
         "channel": "YRF",
         "views": 800342,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "5qzSwIHeqdA",
-        "title": "Do Pal Song | Part 1 | Veer-Zaara | Shah Rukh Khan | Preity Zinta | Lata Mangeshkar | Sonu Nigam",
-        "channel": "YRF",
-        "views": 399089,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 99,
     "approved": true,
-    "clipStart": 99
+    "note": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Main Hoon Na",
+    "title": "Tumse Milke Dilka Jo Haal",
     "film": "Main Hoon Na",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sonu Nigam",
+      "Altaf Sabri",
+      "Hashim Sabri",
+      "Ravi Khote"
+    ],
     "composer": null,
-    "alsoSearch": true,
     "year": 2004,
     "videoId": "mXkbWKr5ovU",
     "channel": "T-Series",
     "videoTitle": "Tumse Milke Dilka Jo Haal [Full Song] | Main Hoon Na | Shahrukh Khan",
-    "viewsAtResolve": 299070541,
-    "source": "search",
+    "viewsAtResolve": 572451063,
+    "uploads": [
+      "mXkbWKr5ovU",
+      "d_zaA4Dyc3Y"
+    ],
+    "source": "index",
     "alternatives": [
-      {
-        "videoId": "84TjXsRHf6Q",
-        "title": "Tumhe Jo Maine Dekha Lyrical Video | Main Hoon Na |Abhijeet,Shreya Ghosal|Shahrukh Khan,Sushmita Sen",
-        "channel": "T-Series Bollywood Classics",
-        "views": 120793720,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "YlPcaiNIiUY",
-        "title": "Gori Gori [Full Song] Main Hoon Na | Shahrukh Khan | Farah Khan | T-series",
-        "channel": "T-Series",
-        "views": 93241548,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
       {
         "videoId": "d_zaA4Dyc3Y",
         "title": "Tumse Milke Dil ka Jo Haal Kiya Kare - Shahrukh Khan ,Sushmita Sen | Main Hoon Na | 90s Songs",
@@ -305,44 +430,125 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "0L0QinW_A70",
-        "title": "Main Hoon Na Title Track Lyrical Video | Sonu Nigam, Shreya Ghosal | Shahrukh Khan, Sushmita Sen",
-        "channel": "T-Series Bollywood Classics",
-        "views": 61922024,
+        "videoId": "HwxTacrawNI",
+        "title": "Tumse Milke Dil ka Jo Haal Kiya Kare | Shahrukh Khan, Sushmita Sen | Main Hoon Na - Hindi Hits",
+        "channel": "bskeepsmiling",
+        "views": 363298,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "lmPfioaW1Tw",
-        "title": "Chale Jaise Hawayein [Full Song] Main Hoon Na",
-        "channel": "T-Series",
-        "views": 61733308,
+        "videoId": "q4phOVTAXMQ",
+        "title": "Tumse Milke Dil ka Jo Haal Kiya Kare - Shahrukh Khan ,Sushmita Sen | Main Hoon Na | 90s Songs",
+        "channel": "Forevmasti",
+        "views": 225507,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "RAKisl-L3CQ",
-        "title": "Tumhe Jo Maine Dekha [Full Song] Main Hoon Na |Shah Rukh Khan|Sushmita S|Abhijeet,Shreya G|Anu Malik",
-        "channel": "T-Series",
-        "views": 45744137,
+        "videoId": "RQHpnVm5OyE",
+        "title": "Tumse Milke Dil ka Jo Haal Kiya Kare - Shahrukh Khan ,Sushmita Sen | Main Hoon Na | 90s Songs",
+        "channel": "Bollywood Gustakhiyan",
+        "views": 30348,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "9xBrCGJCANk",
+        "title": "Tumse Milke Dil ka Jo Haal Kiya Kare - Shahrukh Khan ,Sushmita Sen | Main Hoon Na | 90s Songs",
+        "channel": "Bollywood Topings",
+        "views": 15852,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "FK-qOe_1Bqo",
+        "title": "Tumse Milke Dil ka Jo Haal Kiya Kare - Shahrukh Khan ,Sushmita Sen | Main Hoon Na | 90s Songs",
+        "channel": "Bollywood Gustakhiyan",
+        "views": 12505,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": false,
-    "note": "Duplicate: this upload is Tumse Milke Dil Ka, moved there."
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hum Tum",
+    "film": "Hum Tum",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik",
+      "Babul Supriyo"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "GKKNjvuqJdQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical Video: Aaj Hum Tum O Sanam | Saathi | Anuradha Paudwal, Jolly Mukherjee | Varsha U, Mohsin K",
+    "viewsAtResolve": 539348396,
+    "uploads": [
+      "GKKNjvuqJdQ",
+      "94XJ_F4Z71g"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "94XJ_F4Z71g",
+        "title": "Hum Tum Song | Saif Ali Khan, Rani Mukerji | Alka Yagnik, Babul Supriyo | Jatin-Lalit, Prasoon Joshi",
+        "channel": "YRF",
+        "views": 78172991,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ZNhgUzBHCfI",
+        "title": "Aaj Hum Tum O Sanam -Video Song |Anuradha Paudwal,Jolly Mukherjee | Aditya Pancholi,Varsha, Mohsin K",
+        "channel": "T-Series Bollywood Classics",
+        "views": 4156691,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "lBOw83BQ5vQ",
+        "title": "Hum Tum Ek Kamre Mein | Rocky Aur Rani Kii Prem Kahaani | Ranveer | Alia | Pritam | Jonita |Shashwat",
+        "channel": "Saregama Music",
+        "views": 3179652,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "6cgAh7WPD5Q",
+        "title": "Hum Tum Song | Saif Ali Khan, Rani Mukerji | Alka Yagnik, Babul Supriyo, Jatin-Lalit, Prasoon Joshi",
+        "channel": "YRF",
+        "views": 1784178,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Aisa Des Hai Mera",
     "film": "Veer-Zaara",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar",
+      "Udit Narayan",
+      "Gurdas Maan",
+      "Pritha Mazumdar"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "wDheWYmNEhQ",
     "channel": "YRF",
     "videoTitle": "Aisa Des Hai Mera Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Lata Mangeshkar, Udit Narayan",
-    "viewsAtResolve": 284313941,
+    "viewsAtResolve": 428879811,
+    "uploads": [
+      "wDheWYmNEhQ",
+      "263DRNfWk8E"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -352,23 +558,219 @@
         "views": 1515352,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "U48Z7tAe8Q8",
+        "title": "Aisa Des Hai Mera Song | Veer-Zaara | Shah Rukh Khan | Preity Zinta",
+        "channel": "YRF Music",
+        "views": 1285387,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "-mT7lmViQvQ",
+        "title": "Lyrical: Aisa Des Hai Mera Song with Lyrics | Veer-Zaara | Shah Rukh Khan | Javed Akhtar",
+        "channel": "YRF Music",
+        "views": 629263,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 334,
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tere Liye",
+    "film": "Veer-Zaara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "filmAliases": [
+      "Veer Zaara"
+    ],
+    "year": 2004,
+    "videoId": "jo6iAkSoraY",
+    "channel": "YRF",
+    "videoTitle": "Tere Liye Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Lata Mangeshkar, Roop Kumar, Madan Mohan",
+    "viewsAtResolve": 375239159,
+    "uploads": [
+      "jo6iAkSoraY",
+      "mYB0ZbtCi5U"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mYB0ZbtCi5U",
+        "title": "Tere liye | Song with Lyrics | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Javed Akhtar, Madan Mohan",
+        "channel": "YRF",
+        "views": 93173019,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "nOZ3M1O0Wbg",
+        "title": "Audio | Tere Liye | Full Song | Veer-Zaara | Lata Mangeshkar, Roop Kumar, Madan Mohan, Javed Akhtar",
+        "channel": "YRF",
+        "views": 59578516,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "rWfxbAl82PE",
+        "title": "Tere liye | Song with Lyrics | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Javed Akhtar, Madan Mohan",
+        "channel": "YRF Music",
+        "views": 47003635,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "A1ldcn_WTR8",
+        "title": "Banda Tere Liye | Happy Patel - Khatarnak Jasoos | Vir D, Mithila P | Ash K, Ajay J, Parth P, MxRZI",
+        "channel": "Zee Music Company",
+        "views": 27182769,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "Q9GdOXtbr44",
+        "title": "Tere Liye Song | Veer-Zaara |Shah Rukh Khan, Preity Zinta| Lata Mangeshkar, Roop Kumar, Madan Mohan",
+        "channel": "YRF",
+        "views": 20486492,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "qap7-yciy04",
+        "title": "Tere Liye Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Lata Mangeshkar, Roop Kumar, Madan Mohan",
+        "channel": "YRF Music",
+        "views": 5687856,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 246,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Dil De Diya Hai",
+    "film": "Masti",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2004,
+    "videoId": "vRh1bnbZt4M",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dil De Diya Hai Lyrical Video | Masti | Anand Raj Anand | Vivek Oberoi,Amrita,Ritesh Deshmukh,Genila",
+    "viewsAtResolve": 349664160,
+    "uploads": [
+      "vRh1bnbZt4M",
+      "-pcdVkpsb9c"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "-pcdVkpsb9c",
+        "title": "Dil De Diya Hai - Video Song | Masti | Anand Raj Anand | Vivek Oberoi,Amrita,Ritesh Deshmukh,Genila",
+        "channel": "T-Series Bollywood Classics",
+        "views": 35596263,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 334
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Kaho Na Kaho",
+    "film": "Murder",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2004,
+    "videoId": "S-z6vyR89Ig",
+    "channel": "Vishesh Films",
+    "videoTitle": "Kaho Na Kaho (Official Video) Murder | Emraan Hashmi | Mallika Sherawat",
+    "viewsAtResolve": 338339658,
+    "uploads": [
+      "S-z6vyR89Ig",
+      "Owv1GBWXkwY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Owv1GBWXkwY",
+        "title": "Kaho Na Kaho (Lyric Video) Emraan Hashmi | Mallika Sherawat | Murder Movie Songs",
+        "channel": "Vishesh Films",
+        "views": 67554449,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "ujtwJ2z7QrY",
+        "title": "Kaho Na Kaho - 8K/4K Music Video | Emraan Hashmi, Mallika Sherawat | Amir Jamal | Anu Malik | Murder",
+        "channel": "Sony Music India",
+        "views": 31822293,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "FBbtmHT3D8Q",
+        "title": "Kaho Na Kaho (Lyrics) - Amir Jamal | Murder |",
+        "channel": "D-Muze India",
+        "views": 4181344,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "nipYh60yC8k",
+        "title": "Kaho Na Kaho   Murder 2004  HD    Full Song HD   Emraan Hashmi & Mallika Sherawat",
+        "channel": "rising star",
+        "views": 3524679,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "YFlHhJuSOz8",
+        "title": "Kaho Na Kaho - Emraan Hashmi | Murder Songs",
+        "channel": "Universal Music India",
+        "views": 2024523,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "6K50JaUSP-U",
+        "title": "Emraan Hashmi & Mallika Sherawat - Murder | Kaho Na Kaho @visheshfilms",
+        "channel": "Vishesh Films",
+        "views": 1878168,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 143,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
   },
   {
     "title": "Woh Tassavur Ka Aalam",
     "film": "Aitraaz",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "Uxo1FWm4zK4",
     "channel": "Tips Official",
     "videoTitle": "Woh Tassavur Ka Aalam | Kareena Kapoor | Akshay Kumar | Udit Narayan | Alka Yagnik | Aitraaz Movie",
-    "viewsAtResolve": 214920509,
+    "viewsAtResolve": 330643910,
+    "uploads": [
+      "Uxo1FWm4zK4",
+      "uTwrAM75DTs"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -389,19 +791,26 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Bheed Mein Tanhaai Mein",
+    "title": "Bheed Mein",
     "film": "Tumsa Nahin Dekha",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "2zVujkj8pBg",
     "channel": "Saregama Music",
     "videoTitle": "Bheed Mein Tanhaai Mein - Audio | Tumsa Nahin Dekha, Emraan Hashmi, Dia M, Udit Narayan, Shreya G",
-    "viewsAtResolve": 190646020,
+    "viewsAtResolve": 326240682,
+    "uploads": [
+      "2zVujkj8pBg",
+      "Eu9LPo0gqeQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -445,156 +854,76 @@
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 126,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 126
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Kaho Na Kaho",
-    "film": "Murder",
+    "title": "Tumhe Jo Maine Dekha",
+    "film": "Main Hoon Na",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2004,
-    "videoId": "S-z6vyR89Ig",
-    "channel": "Vishesh Films",
-    "videoTitle": "Kaho Na Kaho (Official Video) Murder | Emraan Hashmi | Mallika Sherawat",
-    "viewsAtResolve": 157775425,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "Owv1GBWXkwY",
-        "title": "Kaho Na Kaho (Lyric Video) Emraan Hashmi | Mallika Sherawat | Murder Movie Songs",
-        "channel": "Vishesh Films",
-        "views": 67554449,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ujtwJ2z7QrY",
-        "title": "Kaho Na Kaho - 8K/4K Music Video | Emraan Hashmi, Mallika Sherawat | Amir Jamal | Anu Malik | Murder",
-        "channel": "Sony Music India",
-        "views": 31822293,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ujtwJ2z7QrY",
-        "title": "Kaho Na Kaho - 8K/4K Music Video | Emraan Hashmi, Mallika Sherawat | Amir Jamal | Anu Malik | Murder",
-        "channel": "Sony Music India",
-        "views": 31822293,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "FBbtmHT3D8Q",
-        "title": "Kaho Na Kaho (Lyrics) - Amir Jamal | Murder |",
-        "channel": "D-Muze India",
-        "views": 4181344,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "nipYh60yC8k",
-        "title": "Kaho Na Kaho   Murder 2004  HD    Full Song HD   Emraan Hashmi & Mallika Sherawat",
-        "channel": "rising star",
-        "views": 3524679,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "YFlHhJuSOz8",
-        "title": "Kaho Na Kaho - Emraan Hashmi | Murder Songs",
-        "channel": "Universal Music India",
-        "views": 2024523,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "singers": [
+      "Abhijeet Bhattacharya",
+      "Shreya Ghoshal"
     ],
-    "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it.",
-    "clipStart": 143
-  },
-  {
-    "title": "Tere Liye",
-    "film": "Veer-Zaara",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
-    "filmAliases": [
-      "Veer Zaara"
-    ],
     "year": 2004,
-    "videoId": "jo6iAkSoraY",
-    "channel": "YRF",
-    "videoTitle": "Tere Liye Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Lata Mangeshkar, Roop Kumar, Madan Mohan",
-    "viewsAtResolve": 156873777,
+    "videoId": "84TjXsRHf6Q",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tumhe Jo Maine Dekha Lyrical Video | Main Hoon Na |Abhijeet,Shreya Ghosal|Shahrukh Khan,Sushmita Sen",
+    "viewsAtResolve": 249806786,
+    "uploads": [
+      "84TjXsRHf6Q",
+      "RAKisl-L3CQ"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "mYB0ZbtCi5U",
-        "title": "Tere liye | Song with Lyrics | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Javed Akhtar, Madan Mohan",
-        "channel": "YRF",
-        "views": 93173019,
+        "videoId": "RAKisl-L3CQ",
+        "title": "Tumhe Jo Maine Dekha [Full Song] Main Hoon Na |Shah Rukh Khan|Sushmita S|Abhijeet,Shreya G|Anu Malik",
+        "channel": "T-Series",
+        "views": 45744137,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "nOZ3M1O0Wbg",
-        "title": "Audio | Tere Liye | Full Song | Veer-Zaara | Lata Mangeshkar, Roop Kumar, Madan Mohan, Javed Akhtar",
-        "channel": "YRF",
-        "views": 59578516,
+        "videoId": "7EKuuS6Bsjg",
+        "title": "Tumhe Jo Maine Dekha - Video Song | Main Hoon Na |Abhijeet,Shreya Ghosal|Shah Rukh Khan,Sushmita Sen",
+        "channel": "T-Series Bollywood Classics",
+        "views": 4618671,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "A1ldcn_WTR8",
-        "title": "Banda Tere Liye | Happy Patel - Khatarnak Jasoos | Vir D, Mithila P | Ash K, Ajay J, Parth P, MxRZI",
-        "channel": "Zee Music Company",
-        "views": 27182769,
+        "videoId": "g6K-ldk6p_w",
+        "title": "Tumhe Jo Maine Dekha 8K Full Song | Shah Rukh Khan | Main Hoon Na |Abhijeet,Shreya Ghoshal,Anu Malik",
+        "channel": "T-Series",
+        "views": 3285628,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "Q9GdOXtbr44",
-        "title": "Tere Liye Song | Veer-Zaara |Shah Rukh Khan, Preity Zinta| Lata Mangeshkar, Roop Kumar, Madan Mohan",
-        "channel": "YRF",
-        "views": 20486492,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "Bum7lkAJ4eI",
-        "title": "This reunion has our whole heart ❤️ | Tere Liye | Veer-Zaara | Shah Rukh Khan | Preity Zinta",
-        "channel": "YRF",
-        "views": 4021479,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "KQXiMfRQBaA",
-        "title": "Flute Version: Tere Liye | Veer-Zaara | Late Madan Mohan | Javed Akhtar | Vijay Tambe",
-        "channel": "YRF",
-        "views": 1420237,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "clipStart": 246
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Dil Mere Naa Aur Intezaar",
+    "title": "Dil Mere Naa",
     "film": "Fida",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "pvWwiif9GNg",
     "channel": "Tips Official",
     "videoTitle": "Dil Mere Naa Aur Intezaar | Fida |Shahid Kapoor, Kareena Kapoor,Udit Narayan, Alka Yagnik, Anu Malik",
-    "viewsAtResolve": 141339702,
+    "viewsAtResolve": 216329463,
+    "uploads": [
+      "pvWwiif9GNg",
+      "2aEKkXv07KU"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -615,62 +944,83 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Dulhan Hum Le Jayenge",
-    "film": "Mujhse Shaadi Karogi",
+    "title": "Yeh Hum Aa Gaye Hain Kahaan",
+    "film": "Veer-Zaara",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar",
+      "Udit Narayan"
+    ],
     "composer": null,
     "year": 2004,
-    "videoId": "ta2EmAGi08s",
-    "channel": "Tips Official",
-    "videoTitle": "Mujhse Shaadi Karogi | Dulhan Hum Le Jayenge | Salman Khan, Karisma Kapoor | Alka Yagnik | 90s",
-    "viewsAtResolve": 138255358,
+    "videoId": "ZmZOT9IbaaM",
+    "channel": "YRF",
+    "videoTitle": "Yeh Hum Aa Gaye Hain Kahaan | Song with Lyrics | Veer Zaara | Shah Rukh Khan, Preity | Javed Akhtar",
+    "viewsAtResolve": 211072385,
+    "uploads": [
+      "ZmZOT9IbaaM",
+      "xQ-34j4jKes"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "7KmHGZ-jUBg",
-        "title": "Mujhse Shaadi Karogi Lyrical - Dulhan Hum Le Jayenge | Salman Khan, Karisma | Alka Yagnik, Kumar",
-        "channel": "Tips Official",
-        "views": 9528166,
+        "videoId": "xQ-34j4jKes",
+        "title": "Yeh Hum Aa Gaye Hain Kahaan Song | Veer-Zaara, Shah Rukh Khan, Preity Zinta, Lata Mangeshkar, Udit N",
+        "channel": "YRF",
+        "views": 46857686,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "9oUbeNX_coQ",
-        "title": "Mujhse Shaadi Karogi | Dulhan Hum Le Jaayenge | Salman Khan, Karishma, Alka Yagnik, Kumar Sanu",
-        "channel": "Tips Official",
-        "views": 1197247,
+        "videoId": "tvNW5bsGgvE",
+        "title": "Yeh Hum Aa Gaye Hain Kahaan - Full Song (with Dialogues) | Veer-Zaara | Shah Rukh Khan | Preity",
+        "channel": "YRF Music",
+        "views": 1867569,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "4yhVUXJZ9fg",
-        "title": "Mujhse Shaadi Karogi Lyrical | Dulhan Hum Le Jaayenge |Salman Khan, Karishma,Alka Yagnik, Kumar Sanu",
-        "channel": "Tips Official",
-        "views": 283148,
+        "videoId": "GjaP7C0Yg4Q",
+        "title": "Yeh Hum Aa Gaye Hain Kahaan - Full Song | Veer-Zaara | Shah Rukh Khan | Preity Zinta | Lata | Udit",
+        "channel": "YRF Music",
+        "views": 1317534,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": false,
-    "note": "Wrong film: Mujhse Shaadi Karogi song from Dulhan Hum Le Jayenge (2000)."
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Ladki Kyon",
     "film": "Hum Tum",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Shaan (singer)"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "6WLugDJYXmM",
     "channel": "YRF",
     "videoTitle": "Ladki Kyon | Full Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Alka Yagnik, Shaan | Jatin-Lalit",
-    "viewsAtResolve": 123092400,
+    "viewsAtResolve": 191532072,
+    "uploads": [
+      "6WLugDJYXmM",
+      "Z38qvFsJKW0"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "Z38qvFsJKW0",
+        "title": "Lyrical | Ladki Kyon Song with Lyrics | Hum Tum | Saif, Rani | Jatin-Lalit | Prasoon Joshi",
+        "channel": "YRF",
+        "views": 4507933,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "Rg16MnwpYzY",
         "title": "Ladki Kyon Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Alka, Shaan | Jatin-Lalit | Prasoon Joshi",
@@ -681,69 +1031,26 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dilbara",
-    "film": "Dhoom",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "q0loWjfX0d8",
-    "channel": "YRF",
-    "videoTitle": "Dilbara | Full Song | Dhoom | Abhishek Bachchan, Uday, Esha | Abhijeet, Sowmya | Pritam, Sameer",
-    "viewsAtResolve": 116578597,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "3ndMxzFd2go",
-        "title": "Dilbara Song | Dhoom | Abhishek Bachchan | Uday Chopra | Esha | Abhijeet | Sowmya | Pritam | Sameer",
-        "channel": "YRF",
-        "views": 2469073,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Talatum Talatum",
-    "film": "Aitraaz",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "GB3t1vwPnn0",
-    "channel": "Tips Official",
-    "videoTitle": "Talatum Talatum | Kareena | Priyanka | Akshay Kumar | Udit N | Alka Y | Aitraaz Movie | Popular Song",
-    "viewsAtResolve": 113785012,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "jGp2a_8o7xQ",
-        "title": "Talatum Talatum | Akshay Kumar | Kareena Kapoor | Priyanka Chopra | Udit N, Alka Y | Aitraaz Movie",
-        "channel": "Tips Official",
-        "views": 2664309,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Woh Humse Khafa Hain",
     "film": "Tumsa Nahin Dekha",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "E8A5357genE",
     "channel": "Saregama Music",
     "videoTitle": "Woh Humse Khafa Hain | Video Song | Tumsa Nahin Dekha A Love Story | Emraan Hashmi | Dia Mirza",
-    "viewsAtResolve": 113226470,
+    "viewsAtResolve": 180775845,
+    "uploads": [
+      "E8A5357genE",
+      "XvdtIQZ5PbM"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -764,69 +1071,271 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Touch Me",
+    "title": "Dilbara",
     "film": "Dhoom",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "TWcSSDtSz0o",
-    "channel": "YRF",
-    "videoTitle": "Touch Me | Full Song | Dhoom:2 | Abhishek Bachchan | Bipasha Basu | Uday Chopra | KK | Alisha Chinai",
-    "viewsAtResolve": 102318233,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "2M888Ua53-k",
-        "title": "Touch Me Song | Dhoom:2 | Abhishek Bachchan | Uday Chopra | Bipasha Basu | KK | Alisha Chinai",
-        "channel": "YRF",
-        "views": 9156649,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "singers": [
+      "[[Abhijeet Bhattacharya"
     ],
-    "approved": false,
-    "note": "Wrong film: Touch Me is from Dhoom 2 (2006)."
-  },
-  {
-    "title": "Yeh Hum Aa Gaye Hain Kahaan",
-    "film": "Veer-Zaara",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
     "year": 2004,
-    "videoId": "ZmZOT9IbaaM",
+    "videoId": "q0loWjfX0d8",
     "channel": "YRF",
-    "videoTitle": "Yeh Hum Aa Gaye Hain Kahaan | Song with Lyrics | Veer Zaara | Shah Rukh Khan, Preity | Javed Akhtar",
-    "viewsAtResolve": 93717252,
+    "videoTitle": "Dilbara | Full Song | Dhoom | Abhishek Bachchan, Uday, Esha | Abhijeet, Sowmya | Pritam, Sameer",
+    "viewsAtResolve": 178742876,
+    "uploads": [
+      "q0loWjfX0d8",
+      "3ndMxzFd2go"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "xQ-34j4jKes",
-        "title": "Yeh Hum Aa Gaye Hain Kahaan Song | Veer-Zaara, Shah Rukh Khan, Preity Zinta, Lata Mangeshkar, Udit N",
+        "videoId": "3ndMxzFd2go",
+        "title": "Dilbara Song | Dhoom | Abhishek Bachchan | Uday Chopra | Esha | Abhijeet | Sowmya | Pritam | Sameer",
         "channel": "YRF",
-        "views": 46857686,
+        "views": 2469073,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Talatum Talatum",
+    "film": "Aitraaz",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik",
+      "Jayesh Gandhi",
+      "Udit Narayan"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "GB3t1vwPnn0",
+    "channel": "Tips Official",
+    "videoTitle": "Talatum Talatum | Kareena | Priyanka | Akshay Kumar | Udit N | Alka Y | Aitraaz Movie | Popular Song",
+    "viewsAtResolve": 174795504,
+    "uploads": [
+      "GB3t1vwPnn0",
+      "jGp2a_8o7xQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "jGp2a_8o7xQ",
+        "title": "Talatum Talatum | Akshay Kumar | Kareena Kapoor | Priyanka Chopra | Udit N, Alka Y | Aitraaz Movie",
+        "channel": "Tips Official",
+        "views": 2664309,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "FdhH3eXeKSM",
+        "title": "Talatum Talatum - Lyrical | Aitraaz | Akshay, Priyanka, Kareena|Udit Narayan, Alka Yagink|Hindi Song",
+        "channel": "Tips Official",
+        "views": 1850193,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Hoon Na",
+    "film": "Main Hoon Na",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2004,
+    "videoId": "0L0QinW_A70",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Main Hoon Na Title Track Lyrical Video | Sonu Nigam, Shreya Ghosal | Shahrukh Khan, Sushmita Sen",
+    "viewsAtResolve": 156953081,
+    "uploads": [
+      "0L0QinW_A70",
+      "DIJW7rWPkSw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "DIJW7rWPkSw",
+        "title": "Main Hoon Na Title Song Full Video | Main Hoon Na | Shahrukh Khan, Zayed Khan",
+        "channel": "T-Series",
+        "views": 42713363,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "Op_UWVBWj3c",
+        "title": "Kiska Hai Ye Tumko Intezar Main Hoon Na - Shahrukh Khan | Sonu Nigam | 90s Hits Hindi Songs",
+        "channel": "AKS Music Studios",
+        "views": 33434150,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "n2miyEkagdc",
+        "title": "Kiska Hai Ye Tumko Intezar Main Hoon Na 4k Video | Sonu Nigam | Shahrukh Khan, Zayed Khan,Amrita Rao",
+        "channel": "Dany Music",
+        "views": 7424967,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "MqGVFL24_8E",
+        "title": "Main Hoon Na 8K Full Song | Shah Rukh Khan | Sonu Nigam | Shreya Ghoshal | Anu Malik | Javed Akhtar",
+        "channel": "T-Series",
+        "views": 1384663,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "3EdkFFCIkSw",
+        "title": "Main Hoon Na Title Track - Video Song | Sonu Nigam, Shreya Ghoshal | Shahrukh Khan, Sushmita Sen",
+        "channel": "T-Series Bollywood Classics",
+        "views": 578436,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "5NORIrSgCpA",
+        "title": "Main Hoon Na (Sad) Video Song | Abhijeet | Anu Malik |Shahrukh Khan,Susmit Sen,Zayed Khan,Amrita Rao",
+        "channel": "T-Series Bollywood Classics",
+        "views": 366273,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true
+  },
+  {
+    "title": "Dil Dooba",
+    "film": "Khakee",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "SAiyopkF22M",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dil Dooba Lyrical Video Song | Khakee | Sonu Nigam, Shreya Ghoshal | Aishwarya Rai, Akshaye Kumar",
+    "viewsAtResolve": 155308526,
+    "uploads": [
+      "SAiyopkF22M"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yun Hi Chala Chal",
+    "film": "Swades",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Kailash Kher",
+      "[[Hariharan (singer)"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "eEeX2QMlSlo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Yun Hi Chala Chal Lyrical Video | Swades | A.R. Rahman | Javed Akhtar | Udit Narayan | Shahrukh Khan",
+    "viewsAtResolve": 149199837,
+    "uploads": [
+      "eEeX2QMlSlo",
+      "JbNlkYQG5XI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "JbNlkYQG5XI",
+        "title": "Yun Hi Chala Chal | 4K | Swades | 2004",
+        "channel": "Hindi “Hindimuzik07” muzik07",
+        "views": 401544,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Gori Gori",
+    "film": "Main Hoon Na",
+    "isFilm": true,
+    "singers": [
+      "Sunidhi Chauhan",
+      "Shreya Ghoshal",
+      "[[Krishnakumar Kunnath"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "YlPcaiNIiUY",
+    "channel": "T-Series",
+    "videoTitle": "Gori Gori [Full Song] Main Hoon Na | Shahrukh Khan | Farah Khan | T-series",
+    "viewsAtResolve": 148723817,
+    "uploads": [
+      "YlPcaiNIiUY",
+      "I_w6wM4gZIg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "I_w6wM4gZIg",
+        "title": "Gori Gori Lyrical Video | Main Hoon Na | Shahrukh Khan, Sushmita Sen, Suniel Shetty",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5907663,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "-o9JQTqS7aY",
+        "title": "Gori Gori Gori Gori - Video Song | Main Hoon Na | K.K., Shreya Ghoshal | Shahrukh Khan, Sushmita Sen",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2502629,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "TpzLOkwevCc",
+        "title": "Gori Gori 8K Full Song | Shah Rukh Khan | Main Hoon Na | Zayed Khan, Sushmita Sen, Amrita Rao",
+        "channel": "T-Series",
+        "views": 806275,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Yeh Dhuan Dhuan",
     "film": "Tumsa Nahin Dekha",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Roop Kumar Rathod",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "eHoXzIO9hNk",
     "channel": "Saregama Music",
     "videoTitle": "Yeh Dhuan Dhuan |Video Song | Tumsa Nahi Dekha| Emraan Hashmi, Dia Mirza| Shreya Ghoshal, Roop Kumar",
-    "viewsAtResolve": 84143956,
+    "viewsAtResolve": 134078969,
+    "uploads": [
+      "eHoXzIO9hNk",
+      "hkDwN2ROt58"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -847,99 +1356,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Shikdum",
-    "film": "Dhoom",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "7jhSVtC6Axs",
-    "channel": "YRF",
-    "videoTitle": "Shikdum | Full Song | Dhoom | Abhishek Bachchan | Rimi Sen | Shaan, Shreya Ghoshal | Pritam | Sameer",
-    "viewsAtResolve": 83939710,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "4B_haornRjM",
-        "title": "Shikdum Song | Dhoom | Abhishek Bachchan | Rimi Sen | Shaan | Shreya Ghoshal | Pritam | Sameer",
-        "channel": "YRF",
-        "views": 3530611,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tumse Milke Dil Ka",
-    "film": "Main Hoon Na",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2004,
-    "videoId": "mXkbWKr5ovU",
-    "channel": "T-Series",
-    "videoTitle": "Tumse Milke Dilka Jo Haal [Full Song] | Main Hoon Na",
-    "viewsAtResolve": 299070541,
-    "source": "manual",
-    "alternatives": [
-      {
-        "videoId": "70kwKk0An3c",
-        "title": "Tumse Milke Dil Ka 8K Full Song | Shah Rukh Khan | Main Hoon Na | Zayed Khan,Sushmita Sen,Amrita Rao",
-        "channel": "T-Series",
-        "views": 4145051,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "70kwKk0An3c",
-        "title": "Tumse Milke Dil Ka 8K Full Song | Shah Rukh Khan | Main Hoon Na | Zayed Khan,Sushmita Sen,Amrita Rao",
-        "channel": "T-Series",
-        "views": 4145051,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "HwxTacrawNI",
-        "title": "Tumse Milke Dil ka Jo Haal Kiya Kare | Shahrukh Khan, Sushmita Sen | Main Hoon Na - Hindi Hits",
-        "channel": "bskeepsmiling",
-        "views": 363298,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "fQRaXEJnHCI",
-        "title": "Sonu Nigam Live in Melbourne | Tumse Milke Dil Ka | Main Hoon Na",
-        "channel": "Melbourne Music Diaries",
-        "views": 249197,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "q4phOVTAXMQ",
-        "title": "Tumse Milke Dil ka Jo Haal Kiya Kare - Shahrukh Khan ,Sushmita Sen | Main Hoon Na | 90s Songs",
-        "channel": "Forevmasti",
-        "views": 225507,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "euqMSdjT2mg",
-        "title": "Tumse Milke Dil Ka - Video Song | Main Hoon Na | Sonu Nigam | Anu Malik | Shahrukh Khan,Sushmita Sen",
-        "channel": "Bollywood Houseer",
-        "views": 96598,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Not a known official channel (AKS Music Studios). Check it.",
-    "clipStart": 34
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Aao Naa",
@@ -951,7 +1368,11 @@
     "videoId": "b4iOwqZCmv4",
     "channel": "Tips Official",
     "videoTitle": "Aao Naa | Aishwariya Rai | Vivek Oberoi | Sadhana Sargam | Udit Narayan | Kyun Ho Gaya Na Songs",
-    "viewsAtResolve": 81159921,
+    "viewsAtResolve": 133195298,
+    "uploads": [
+      "b4iOwqZCmv4",
+      "_TDmRLOqWws"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -969,47 +1390,90 @@
         "views": 362215,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Prasoon Joshi",
-    "film": "Hum Tum",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "94XJ_F4Z71g",
-    "channel": "YRF",
-    "videoTitle": "Hum Tum Song | Saif Ali Khan, Rani Mukerji | Alka Yagnik, Babul Supriyo | Jatin-Lalit, Prasoon Joshi",
-    "viewsAtResolve": 78111394,
-    "source": "index",
-    "alternatives": [
+      },
       {
-        "videoId": "6cgAh7WPD5Q",
-        "title": "Hum Tum Song | Saif Ali Khan, Rani Mukerji | Alka Yagnik, Babul Supriyo, Jatin-Lalit, Prasoon Joshi",
-        "channel": "YRF",
-        "views": 1784178,
+        "videoId": "Fru7b4kG-Bo",
+        "title": "Aao Naa | Kyun Ho Gaya Na | Aishwariya Rai, Vivek | Sadhana Sargam | Udit Narayan | Love Song",
+        "channel": "Tips Official",
+        "views": 205414,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Wada Raha",
+    "film": "Khakee",
+    "isFilm": true,
+    "singers": [
+      "Arnab Chakrabarty",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "nRV6GFucUdc",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Wada Raha Pyar Se Pyar Ka Lyrical Video | Khakee |Shreya Ghoshal|Akshay Kumar,Aishwarya Rai Bachchan",
+    "viewsAtResolve": 131950655,
+    "uploads": [
+      "nRV6GFucUdc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Shikdum",
+    "film": "Dhoom",
+    "isFilm": true,
+    "singers": [
+      "[[Shaan (singer)"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "7jhSVtC6Axs",
+    "channel": "YRF",
+    "videoTitle": "Shikdum | Full Song | Dhoom | Abhishek Bachchan | Rimi Sen | Shaan, Shreya Ghoshal | Pritam | Sameer",
+    "viewsAtResolve": 131294810,
+    "uploads": [
+      "7jhSVtC6Axs",
+      "4B_haornRjM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "4B_haornRjM",
+        "title": "Shikdum Song | Dhoom | Abhishek Bachchan | Rimi Sen | Shaan | Shreya Ghoshal | Pritam | Sameer",
+        "channel": "YRF",
+        "views": 3530611,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Maine Soch Liya",
     "film": "Tumsa Nahin Dekha",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "fyOo_TvRY-M",
     "channel": "Saregama Music",
     "videoTitle": "Maine Soch Liya | Video Song | Tumsa Nahin Dekha A Love Story | Emraan Hashmi | Dia Mirza",
-    "viewsAtResolve": 75096316,
+    "viewsAtResolve": 126978056,
+    "uploads": [
+      "fyOo_TvRY-M",
+      "GzuSNAAWaGE"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1022,48 +1486,47 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Aaya Tere Dar Par",
-    "film": "Veer-Zaara",
+    "title": "Jeene Ke Hain Chaar Din",
+    "film": "Mujhse Shaadi Karogi",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sonu Nigam",
+      "Sunidhi Chauhan"
+    ],
     "composer": null,
     "year": 2004,
-    "videoId": "D_ShYllfh9I",
-    "channel": "YRF",
-    "videoTitle": "Aaya Tere Dar Par | Full Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Madan Mohan, Javed Akhtar",
-    "viewsAtResolve": 60849757,
+    "videoId": "xyngwCXoMdI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical Video:Jeene Ke Hain Chaar Din |Mujhse Shaadi Karogi|Sonu N,Sunidhi C| Salman,Akshay,Priyanka",
+    "viewsAtResolve": 120908651,
+    "uploads": [
+      "xyngwCXoMdI",
+      "IYhnjNbHWVM"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "mrIhT8EISlI",
-        "title": "Lyrical: Aaya Tere Dar Par Song with Lyrics | Veer Zaara, Shah Rukh Khan, Preity Zinta, Javed Akhtar",
-        "channel": "YRF",
-        "views": 13443116,
+        "videoId": "IYhnjNbHWVM",
+        "title": "Jeene Ke Hain Chaar Din 8K Video | Salman Khan | Priyanka | Mujhse Shaadi Karogi | Sonu N, Sunidhi C",
+        "channel": "T-Series",
+        "views": 1376300,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "uARktUC_4fc",
-        "title": "Aaya Tere Dar Par Song | Part 1 | Veer-Zaara | Shah Rukh Khan | Preity Zinta | Madan Mohan",
-        "channel": "YRF",
-        "views": 5867406,
+        "videoId": "2Mkkp7Gw43s",
+        "title": "Jeene Ke Hain Chaar Din - Video Song | Mujhse Shaadi Karogi | Sonu N, Sunidhi C | Salman, Priyanka",
+        "channel": "T-Series Bollywood Classics",
+        "views": 773271,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "n3JJe9CjDIg",
-        "title": "Aaya Tere Dar Par Song | Part 2 | Veer-Zaara | Shah Rukh Khan | Preity Zinta | Madan Mohan",
-        "channel": "YRF",
-        "views": 3664888,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Gela Gela Gela",
@@ -1075,7 +1538,11 @@
     "videoId": "kbkFmB5-KpQ",
     "channel": "Tips Official",
     "videoTitle": "Gela Gela Gela | Akshay Kumar | Kareena Kapoor | Adnan Sami | Sunidhi Chauhan | Aitraaz | Hit Song",
-    "viewsAtResolve": 56783668,
+    "viewsAtResolve": 118733021,
+    "uploads": [
+      "kbkFmB5-KpQ",
+      "nybYcskmqZ8"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1106,49 +1573,235 @@
     "approved": true
   },
   {
-    "title": "Hum To Bhai Jaise Hain",
-    "film": "Veer-Zaara",
+    "title": "Lakshya",
+    "film": "Lakshya",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shankar Mahadevan"
+    ],
     "composer": null,
     "year": 2004,
-    "videoId": "c_L5nSf91zs",
-    "channel": "YRF",
-    "videoTitle": "Hum To Bhai Jaise Hain Song | Veer-Zaara | Preity Zinta, Kirron, Divya, Lata Mangeshkar, Madan Mohan",
-    "viewsAtResolve": 51649614,
+    "videoId": "8DMF0U6xV78",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Lakshya Full Video - Title Track | Hrithik Roshan | Shankar Ehsaan Loy | Javed Akhtar",
+    "viewsAtResolve": 116171219,
+    "uploads": [
+      "8DMF0U6xV78",
+      "u3h1DvwH6yM"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "mgmXDJ2dONU",
-        "title": "Hum To Bhai Jaise Hain Song | Veer-Zaara | Preity Zinta, Kirron, Divya, Lata Mangeshkar, Madan Mohan",
+        "videoId": "u3h1DvwH6yM",
+        "title": "Lakshya - Title Track | Hrithik Roshan | Shankar Ehsaan Loy | Javed Akhtar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 11570404,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aaya Tere Dar Par",
+    "film": "Veer-Zaara",
+    "isFilm": true,
+    "singers": [
+      "Ahmed Hussain",
+      "Mohammad Hussain",
+      "Mohd. Vakil",
+      "Javed Hussain"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "D_ShYllfh9I",
+    "channel": "YRF",
+    "videoTitle": "Aaya Tere Dar Par | Full Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Madan Mohan, Javed Akhtar",
+    "viewsAtResolve": 111622611,
+    "uploads": [
+      "D_ShYllfh9I",
+      "mrIhT8EISlI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mrIhT8EISlI",
+        "title": "Lyrical: Aaya Tere Dar Par Song with Lyrics | Veer Zaara, Shah Rukh Khan, Preity Zinta, Javed Akhtar",
         "channel": "YRF",
-        "views": 2156618,
+        "views": 13443116,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "RHxR4n2MaPQ",
-        "title": "Lyrical: Hum To Bhai Jaise Hain Full Song with Lyrics | Veer-Zaara | Preity Zinta | Javed Akhtar",
+        "videoId": "uARktUC_4fc",
+        "title": "Aaya Tere Dar Par Song | Part 1 | Veer-Zaara | Shah Rukh Khan | Preity Zinta | Madan Mohan",
         "channel": "YRF",
-        "views": 726428,
+        "views": 5867406,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "n3JJe9CjDIg",
+        "title": "Aaya Tere Dar Par Song | Part 2 | Veer-Zaara | Shah Rukh Khan | Preity Zinta | Madan Mohan",
+        "channel": "YRF",
+        "views": 3664888,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kandhon Se Milte Hain Kandhe",
+    "film": "Lakshya",
+    "isFilm": true,
+    "singers": [
+      "Kunal Ganjawala",
+      "Sonu Nigam",
+      "Roop Kumar Rathod",
+      "Kumar Sanu",
+      "Hariharan",
+      "Shankar Mahadevan"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "s_-tthrE0Hg",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Kandhon Se Milte Hain Kandhe Full Video - Lakshya | Hrithik Roshan | Sonu Nigam, Hariharan",
+    "viewsAtResolve": 105059199,
+    "uploads": [
+      "s_-tthrE0Hg",
+      "FGjQIHVUECk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "FGjQIHVUECk",
+        "title": "Kandhon Se Milte Hain Kandhe  - 4K Music Video | Lakshya | Hrithik | Sonu Nigam | Hariharan",
+        "channel": "Sony Music India",
+        "views": 6580764,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "zXfPZ3IqXZQ",
+        "title": "Kandhon Se Milte Hain Kandhe - Lyrical Video | Lakshya | Hrithik Roshan | Shankar Ehsaan Loy",
+        "channel": "Sony Music India",
+        "views": 796982,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "2NcSrakPRN0",
+        "title": "Kandhon Se Milte Hain Kandhe Best Audio Song - Lakshya|Hrithik Roshan|Preity Zinta",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 534226,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aaja Soniye",
+    "film": "Mujhse Shaadi Karogi",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "6guVR237u4c",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aaja Soniye Lyrical Video | Mujhse Shaadi Karogi |Alka Yagnik,Sonu Nigam|Salman Khan,Priyanka Chopra",
+    "viewsAtResolve": 99262518,
+    "uploads": [
+      "6guVR237u4c",
+      "OlJgITiRnLM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "OlJgITiRnLM",
+        "title": "Aaja Soniye - Video Song | Sonu Nigam, Alka Yagnik | Mujhse Shaadi Karogi | Salman Khan, Priyanka C",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1796743,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Gu72KI4bj1Y",
+        "title": "Aaja Soniye 8K Video | Salman Khan | Akshay Kumar | Priyanka | Mujhse Shaadi Karogi | Sonu N, Alka Y",
+        "channel": "T-Series",
+        "views": 500842,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chale Jaise Hawaien",
+    "film": "Main Hoon Na",
+    "isFilm": true,
+    "singers": [
+      "Vasundhara Das",
+      "K.K."
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "UJ-MT8ZnUxY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Chale Jaise Hawaien Lyrical Video | Main Hoon Na | K K, Vasundhara Das | Shah Rukh Khan,Sushmita Sen",
+    "viewsAtResolve": 89194283,
+    "uploads": [
+      "UJ-MT8ZnUxY",
+      "RBX_29oGqec"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "RBX_29oGqec",
+        "title": "Chale Jaise Hawaien - Video Song | Main Hoon Na | K.K., Vasundhara Das | Shahrukh Khan, Sushmita Sen",
+        "channel": "T-Series Bollywood Classics",
+        "views": 3018582,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "tBuvxvrKWZo",
+        "title": "Chale Jaise Hawaien 8K Full Song | Amrita Rao | Shah Rukh Khan | Main Hoon Na | Zayed Khan",
+        "channel": "T-Series",
+        "views": 735416,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Mujhe Tumse Mohabbat Hai",
     "film": "Tumsa Nahin Dekha",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Shaan (singer)"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "05svF0xEfTw",
     "channel": "Saregama Music",
     "videoTitle": "Mujhe Tumse Mohabbat Hai | Lyrical Video | Tumsa Nahin Dekha A Love Story | Dia Mirza |Emraan Hashmi",
-    "viewsAtResolve": 49064473,
+    "viewsAtResolve": 82939421,
+    "uploads": [
+      "05svF0xEfTw",
+      "IWshQwwxceI"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1169,19 +1822,65 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hum To Bhai Jaise Hain",
+    "film": "Veer-Zaara",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "c_L5nSf91zs",
+    "channel": "YRF",
+    "videoTitle": "Hum To Bhai Jaise Hain Song | Veer-Zaara | Preity Zinta, Kirron, Divya, Lata Mangeshkar, Madan Mohan",
+    "viewsAtResolve": 80750570,
+    "uploads": [
+      "c_L5nSf91zs",
+      "mgmXDJ2dONU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mgmXDJ2dONU",
+        "title": "Hum To Bhai Jaise Hain Song | Veer-Zaara | Preity Zinta, Kirron, Divya, Lata Mangeshkar, Madan Mohan",
+        "channel": "YRF",
+        "views": 2156618,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "RHxR4n2MaPQ",
+        "title": "Lyrical: Hum To Bhai Jaise Hain Full Song with Lyrics | Veer-Zaara | Preity Zinta | Javed Akhtar",
+        "channel": "YRF",
+        "views": 726428,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Salaame",
     "film": "Dhoom",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kunal Ganjawala",
+      "Vasundhara Das"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "0Vk8zZNDpbo",
     "channel": "YRF",
     "videoTitle": "Salaame | Full Song | Dhoom | Abhishek Bachchan | Uday Chopra | Esha | Rimi | Kunal | Vasundhara",
-    "viewsAtResolve": 48891308,
+    "viewsAtResolve": 77067839,
+    "uploads": [
+      "0Vk8zZNDpbo",
+      "wy5INJCLDxE"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1194,7 +1893,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Bheege Hont Tere",
@@ -1207,14 +1906,34 @@
     "videoId": "ojUTswFMjyM",
     "channel": "Vishesh Films",
     "videoTitle": "Bheege Honth Tere (Video Song) - Murder Movie | Emraan Hashmi | Mallika Sherawat",
-    "viewsAtResolve": 38009512,
-    "source": "search",
+    "viewsAtResolve": 71119739,
+    "uploads": [
+      "ojUTswFMjyM",
+      "R5cPZz9ZOWY"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "R5cPZz9ZOWY",
         "title": "Bheegey Hont (Murder) Emraan Hashmi, Mallika Sherawat | Bheege Honth Tere Pyaasa Dil Mera | Lyrical",
         "channel": "Vishesh Films",
         "views": 9337857,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "XkDSrnDB6Tc",
+        "title": "Bheege Hoth Tere Pyasa Dil Mera LYRICS   Murder   Kunal Ganjawala   Emraan Hashmi,Mallika Sherawat 1",
+        "channel": "Nostalgia waves ",
+        "views": 4665526,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "MgSMJGmIy2E",
+        "title": "Bheege Hoth Tere Pyasa Dil Mera | Murder | Kunal Ganjawala | Emraan Hashmi | Mallika Sherawat",
+        "channel": "MISH Vibe MuSiC",
+        "views": 2254496,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
@@ -1241,38 +1960,98 @@
         "views": 53701,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Yeh Tara Woh Tara",
+    "film": "Swades",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2004,
+    "videoId": "4tiVPuLbbHg",
+    "channel": "T-Series",
+    "videoTitle": "Full Video: YEH JO DES HAI TERA | Swades | A.R. Rahman | Shahrukh Khan,",
+    "viewsAtResolve": 61720550,
+    "uploads": [
+      "4tiVPuLbbHg",
+      "9UzvpM3IwwY"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "9UzvpM3IwwY",
+        "title": "Yeh Tara Woh Tara [Full Song] | Swades | Shahrukh Khan",
+        "channel": "T-Series",
+        "views": 11058456,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "jv5njFyavgc",
-        "title": "Bheege Hont Tere Full Video Song 4k 60fps | Murder 2004 | Emraan Hashmi | Mallika Sharawat",
-        "channel": "4k 60 FPS Songs",
-        "views": 34659,
+        "videoId": "i7hVzQTCF-o",
+        "title": "Yeh Jo Des Hai Tera - Full Video Song | Swades | A.R. Rahman | Javed Akhtar | Shah Rukh Khan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 8202498,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "RqSz7iRZOyc",
-        "title": "Bheege Hont Tere      Murder   Anu Malik     High Quality   Song",
-        "channel": "HIGH QUALITY SONGS",
-        "views": 27347,
+        "videoId": "3Kzd0eeLi0o",
+        "title": "Yeh Tara Woh Tara Lyrical Video Song | Swades | Shahrukh Khan | A.R. Rahman",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1109308,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "u6_MFaCWjUA",
+        "title": "Yeh Tara Woh Tara - Video Song | A.R. Rahman | Udit Narayan | Swades | Shahrukh Khan, Gayatri Joshi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 190723,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "ZNzJ4Q0c8g8",
+        "title": "Yeh Jo Des Hai Tera (Breakbeat Flip) | A.R. Rahman | Shah Rukh Khan | Javed Akhtar | Miraan | Swades",
+        "channel": "T-Series",
+        "views": 34633,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "K3GfnzJqVB8",
+        "title": "Ye Tara Wo Tara - Is It Just A Song? | Swades@20,  Javed Akhtar| @ARRahman | Rahman Music Sheets 175",
+        "channel": "O2india",
+        "views": 25061,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it."
+    "note": "Matched to the Wikipedia track list."
   },
   {
     "title": "Dhanak Ka Rang",
     "film": "Tumsa Nahin Dekha",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "hYKY4oLbs2Q",
     "channel": "Saregama Music",
     "videoTitle": "Dhanak Ka Rang | Video Song |Tumsa Nahin Dekha A Love Story| Emraan Hashmi & Dia | Shreya Ghoshal",
-    "viewsAtResolve": 31390943,
+    "viewsAtResolve": 55249601,
+    "uploads": [
+      "hYKY4oLbs2Q",
+      "mfqlLWiU-2k"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1293,19 +2072,27 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Lodi",
     "film": "Veer-Zaara",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar",
+      "Gurdas Maan",
+      "Udit Narayan"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "BQE3BPCeuQU",
     "channel": "YRF",
     "videoTitle": "Lodi Full Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Amitabh B, Hema | Lohri Song | लोहड़ी गीत",
-    "viewsAtResolve": 28912924,
+    "viewsAtResolve": 46163120,
+    "uploads": [
+      "BQE3BPCeuQU",
+      "ZZeE-E7j2Jo"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1326,134 +2113,26 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Yeh Dil Tumpe Aa Gaya",
-    "film": "Aitraaz",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "9JWqBl4-4k0",
-    "channel": "Tips Official",
-    "videoTitle": "Yeh Dil Tumpe Aa Gaya | Priyanka Chopra | Akshay Kumar | KK | Alisha Chinai | Aitraaz | Popular Song",
-    "viewsAtResolve": 22384442,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chak De",
-    "film": "Hum Tum",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "k7c2YGsW2vs",
-    "channel": "YRF",
-    "videoTitle": "Chak De Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Sonu Nigam, Sadhana Sargam | Jatin-Lalit",
-    "viewsAtResolve": 20189718,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "hjPgYt6cgTc",
-        "title": "Lyrical | Chak De Song with Lyrics | Hum Tum | Saif Ali Khan | Rani Mukerji | Prasoon Joshi",
-        "channel": "YRF",
-        "views": 918234,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "RIr0caJToSM",
-        "title": "Chak De Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Sonu Nigam, Sadhana Sargam | Jatin-Lalit",
-        "channel": "YRF",
-        "views": 488027,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "My Name Is Ali",
-    "film": "Dhoom",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "nChQqMR-zko",
-    "channel": "YRF",
-    "videoTitle": "My Name Is Ali | Full Song | Dhoom:2 | Uday Chopra | Bipasha Basu | Sonu Nigam | Pritam | Sameer",
-    "viewsAtResolve": 20140904,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "ZleNxpDXV5U",
-        "title": "My Name Is Ali Song | Dhoom:2 | Uday Chopra | Bipasha Basu | Sonu Nigam | Pritam | Sameer",
-        "channel": "YRF",
-        "views": 1677270,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aankhen Bandh Karke",
-    "film": "Aitraaz",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "h8Ub3H9Dmus",
-    "channel": "Tips Official",
-    "videoTitle": "Aankhen Bandh Karke | Aitraaz | Akshay Kumar, Kareena Kapoor | Udit Narayan, Alka Yagnik |Hindi Hits",
-    "viewsAtResolve": 17327417,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "3c2eApRVEXk",
-        "title": "Aankhe Band Karke Jo Ek Chehra Nazar Aaya | Aitraaz |Akshay Kumar, Kareena,Alka Yagnik, Udit Narayan",
-        "channel": "Tips Official",
-        "views": 7720220,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Rafta Rafta",
-    "film": "Hulchul",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "RyO9F6mAi0Y",
-    "channel": "Ishtar Music",
-    "videoTitle": "Rafta Rafta (HD) Full Video Song | Hulchul | Akshaye Khanna, Kareena Kapoor | Ishtar Music  🎶",
-    "viewsAtResolve": 16442514,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Nazar Nazar",
     "film": "Fida",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Sapna Mukherjee"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "2j-8MxtW5TA",
     "channel": "Tips Official",
     "videoTitle": "Nazar Nazar - Video Song | Fida | Shahid Kapoor & Kareena Kapoor | Udit N & Sapna | Anu Malik",
-    "viewsAtResolve": 15298391,
+    "viewsAtResolve": 40755659,
+    "uploads": [
+      "2j-8MxtW5TA",
+      "-2HQVLMmffU"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1474,19 +2153,338 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aankhen Bandh Karke",
+    "film": "Aitraaz",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "h8Ub3H9Dmus",
+    "channel": "Tips Official",
+    "videoTitle": "Aankhen Bandh Karke | Aitraaz | Akshay Kumar, Kareena Kapoor | Udit Narayan, Alka Yagnik |Hindi Hits",
+    "viewsAtResolve": 37609937,
+    "uploads": [
+      "h8Ub3H9Dmus",
+      "3c2eApRVEXk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "3c2eApRVEXk",
+        "title": "Aankhe Band Karke Jo Ek Chehra Nazar Aaya | Aitraaz |Akshay Kumar, Kareena,Alka Yagnik, Udit Narayan",
+        "channel": "Tips Official",
+        "views": 7720220,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yeh Dil Tumpe Aa Gaya",
+    "film": "Aitraaz",
+    "isFilm": true,
+    "singers": [
+      "[[KK (singer)"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "9JWqBl4-4k0",
+    "channel": "Tips Official",
+    "videoTitle": "Yeh Dil Tumpe Aa Gaya | Priyanka Chopra | Akshay Kumar | KK | Alisha Chinai | Aitraaz | Popular Song",
+    "viewsAtResolve": 33582834,
+    "uploads": [
+      "9JWqBl4-4k0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chak De",
+    "film": "Hum Tum",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "k7c2YGsW2vs",
+    "channel": "YRF",
+    "videoTitle": "Chak De Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Sonu Nigam, Sadhana Sargam | Jatin-Lalit",
+    "viewsAtResolve": 31683246,
+    "uploads": [
+      "k7c2YGsW2vs",
+      "hjPgYt6cgTc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "hjPgYt6cgTc",
+        "title": "Lyrical | Chak De Song with Lyrics | Hum Tum | Saif Ali Khan | Rani Mukerji | Prasoon Joshi",
+        "channel": "YRF",
+        "views": 918234,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "RIr0caJToSM",
+        "title": "Chak De Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Sonu Nigam, Sadhana Sargam | Jatin-Lalit",
+        "channel": "YRF",
+        "views": 488027,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Aisa Kyun Hoon",
+    "film": "Lakshya",
+    "isFilm": true,
+    "singers": [
+      "[[Shaan (singer)"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "gWn4Csu3Kc8",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Main Aisa Kyun Hoon Full Video - Lakshya|Hrithik Roshan, Preity Zinta|Shaan|Javed Akhtar",
+    "viewsAtResolve": 30612242,
+    "uploads": [
+      "gWn4Csu3Kc8",
+      "DEgheUgcCao"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "DEgheUgcCao",
+        "title": "Main Aisa Kyon Hoon Best Audio Song - Lakshya|Hrithik Roshan|Preity Zinta|Shaan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 927985,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "9WTBx0G1WwU",
+        "title": "Main Aisa Kyun Hoon (Lyrical Video) Hrithik Roshan | Preity Zinta | Shaan | Javed Akhtar | Lakshya",
+        "channel": "Sony Music India",
+        "views": 130258,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "xlqzthUZbGw",
+        "title": "Farhan Akhtar - Main Aisa Kyun Hoon | Audio Lyrical | Hrithik Roshan | Lakshya | Shankar Ehsaan Loy",
+        "channel": "Sony Music India",
+        "views": 13134,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Agar Main Kahoon",
+    "film": "Lakshya",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "30tnmyzgRSI",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Agar Main Kahoon Full Video - Lakshya|Hrithik Roshan, Preity|Udit Narayan,Alka Yagnik",
+    "viewsAtResolve": 29546997,
+    "uploads": [
+      "30tnmyzgRSI",
+      "VvqllhUy0tk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "VvqllhUy0tk",
+        "title": "Agar Main Kahoon Best Song - Lakshya|Hrithik,Preity Zinta| Alka Yagnik|Udit Narayan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 898599,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "V9Ak6hXUK_s",
+        "title": "Agar Main Kahoon (Lyrical Video) - Hrithik, Preity | Udit Narayan & Alka Yagnik | Lakshya",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 259674,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tumse Milke Dil Ka",
+    "film": "Main Hoon Na",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "year": 2004,
+    "videoId": "rIujePFpuCU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tumse Milke Dil Ka - Video Song | Main Hoon Na | Sonu Nigam | Anu Malik | Shahrukh Khan,Sushmita Sen",
+    "viewsAtResolve": 28044506,
+    "uploads": [
+      "rIujePFpuCU",
+      "70kwKk0An3c"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "70kwKk0An3c",
+        "title": "Tumse Milke Dil Ka 8K Full Song | Shah Rukh Khan | Main Hoon Na | Zayed Khan,Sushmita Sen,Amrita Rao",
+        "channel": "T-Series",
+        "views": 4145051,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "fQRaXEJnHCI",
+        "title": "Sonu Nigam Live in Melbourne | Tumse Milke Dil Ka | Main Hoon Na",
+        "channel": "Melbourne Music Diaries",
+        "views": 249197,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "euqMSdjT2mg",
+        "title": "Tumse Milke Dil Ka - Video Song | Main Hoon Na | Sonu Nigam | Anu Malik | Shahrukh Khan,Sushmita Sen",
+        "channel": "Bollywood Houseer",
+        "views": 96598,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "ZjQ1TsBkBwE",
+        "title": "Tumse milke Dil ka | Main hoon na |Shahrukh khan | Bollywood Dance Workout | Fitness Dance | SRK",
+        "channel": "SHASHANK Dance",
+        "views": 10966,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "MDQdjR-xKqA",
+        "title": "Tumse Milke Dil Ka - Video Song | Main Hoon Na | Sonu Nigam | Anu Malik | Shahrukh Khan,Sushmita Sen",
+        "channel": " Bollywood Pointers",
+        "views": 8518,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 34,
+    "approved": true
+  },
+  {
+    "title": "Kyon Hawa",
+    "film": "Veer-Zaara",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Sonu Nigam",
+      "Yash Chopra"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "rIx3YkMmX9Y",
+    "channel": "YRF",
+    "videoTitle": "Kyon Hawa Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Yash Chopra, Lata Mangeshkar, Sonu Nigam",
+    "viewsAtResolve": 24984150,
+    "uploads": [
+      "rIx3YkMmX9Y",
+      "Vw8Q7n_dWL4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Vw8Q7n_dWL4",
+        "title": "Kyon Hawa Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Yash Chopra, Lata Mangeshkar, Sonu Nigam",
+        "channel": "YRF",
+        "views": 3178266,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "yGBhRCbSMqQ",
+        "title": "Lyrical: Kyon Hawa Song with Lyrics | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Javed Akhtar",
+        "channel": "YRF",
+        "views": 1532721,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "b5Zt_mcn7bU",
+        "title": "Lyrical: Kyon Hawa Song with Lyrics | Veer-Zaara | Shah Rukh Khan | Javed Akhtar",
+        "channel": "YRF Music",
+        "views": 471381,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Rafta Rafta",
+    "film": "Hulchul",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Sujatha Mohan"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "RyO9F6mAi0Y",
+    "channel": "Ishtar Music",
+    "videoTitle": "Rafta Rafta (HD) Full Video Song | Hulchul | Akshaye Khanna, Kareena Kapoor | Ishtar Music  🎶",
+    "viewsAtResolve": 24698760,
+    "uploads": [
+      "RyO9F6mAi0Y"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Gore Gore",
     "film": "Hum Tum",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "I6lsonkZ_0I",
     "channel": "YRF",
     "videoTitle": "Gore Gore Song | Hum Tum | Saif Ali Khan | Rani Mukerji | Alka Yagnik | Jatin-Lalit | Prasoon Joshi",
-    "viewsAtResolve": 14524111,
+    "viewsAtResolve": 22911129,
+    "uploads": [
+      "I6lsonkZ_0I",
+      "DtdDY8nxd7Y"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1507,68 +2505,88 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Kyon Hawa",
-    "film": "Veer-Zaara",
+    "title": "I Want to Make Love to You",
+    "film": "Aitraaz",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "rIx3YkMmX9Y",
-    "channel": "YRF",
-    "videoTitle": "Kyon Hawa Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Yash Chopra, Lata Mangeshkar, Sonu Nigam",
-    "viewsAtResolve": 13471063,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "Vw8Q7n_dWL4",
-        "title": "Kyon Hawa Song | Veer-Zaara | Shah Rukh Khan, Preity Zinta, Yash Chopra, Lata Mangeshkar, Sonu Nigam",
-        "channel": "YRF",
-        "views": 3178266,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "yGBhRCbSMqQ",
-        "title": "Lyrical: Kyon Hawa Song with Lyrics | Veer-Zaara | Shah Rukh Khan, Preity Zinta | Javed Akhtar",
-        "channel": "YRF",
-        "views": 1532721,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "singers": [
+      "Sunidhi Chauhan"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Maine Jisko Chaha",
-    "film": "Fida",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
     "year": 2004,
-    "videoId": "QPzU4e5glMk",
+    "videoId": "BF67RrYHBmI",
     "channel": "Tips Official",
-    "videoTitle": "Maine Jisko Chaha Lyrical - Fida | Kareena Kapoor Khan, Fardeen Khan | Alisha Chinai, Sonu Nigam",
-    "viewsAtResolve": 13023421,
+    "videoTitle": "I Want To Make Love To You | Teri Chahaton Ke Jal Se | Akshay K | Priyanka C | Sunidhi C | Aitraaz",
+    "viewsAtResolve": 22417542,
+    "uploads": [
+      "BF67RrYHBmI"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kitni Baatein",
+    "film": "Lakshya",
+    "isFilm": true,
+    "singers": [
+      "[[Hariharan (singer)"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "xcRhNy-6iok",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Kitni Baatein Full Video - Lakshya|Hrithik, Preity|Hariharan|Sadhana Sargam",
+    "viewsAtResolve": 21561672,
+    "uploads": [
+      "xcRhNy-6iok",
+      "m-yU17KlXts"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "m-yU17KlXts",
+        "title": "Kitni Baatein - Lyrical Video | Hrithik Roshan | Preity Zinta | Lakshya | Shankar Ehsaan Loy",
+        "channel": "Sony Music India",
+        "views": 3203698,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ZRZD7mXDCVU",
+        "title": "Kitni Baatein Best Audio Song - Lakshya|Hrithik Roshan|Preity Zinta|Hariharan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1056757,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Aaja Ve Mahi",
     "film": "Fida",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik",
+      "Shahid Kapoor",
+      "Kareena Kapoor"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "RQNSmDi9Jyc",
     "channel": "Tips Official",
     "videoTitle": "Aaja Ve Mahi Full Video -  Fida | Shahid Kapoor & Kareena | Alka Yagnik, Udit Narayan",
-    "viewsAtResolve": 12226287,
+    "viewsAtResolve": 19561160,
+    "uploads": [
+      "RQNSmDi9Jyc",
+      "VpirPyVyuw8"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1589,104 +2607,67 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Yeh Tara Woh Tara",
-    "film": "Swades",
+    "title": "Maine Jisko Chaaha",
+    "film": "Fida",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "year": 2004,
-    "videoId": "9UzvpM3IwwY",
-    "channel": "T-Series",
-    "videoTitle": "Yeh Tara Woh Tara [Full Song] | Swades | Shahrukh Khan",
-    "viewsAtResolve": 11053642,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "3Kzd0eeLi0o",
-        "title": "Yeh Tara Woh Tara Lyrical Video Song | Swades | Shahrukh Khan | A.R. Rahman",
-        "channel": "T-Series Bollywood Classics",
-        "views": 1109308,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "u6_MFaCWjUA",
-        "title": "Yeh Tara Woh Tara - Video Song | A.R. Rahman | Udit Narayan | Swades | Shahrukh Khan, Gayatri Joshi",
-        "channel": "T-Series Bollywood Classics",
-        "views": 190723,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "K3GfnzJqVB8",
-        "title": "Ye Tara Wo Tara - Is It Just A Song? | Swades@20,  Javed Akhtar| @ARRahman | Rahman Music Sheets 175",
-        "channel": "O2india",
-        "views": 25061,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "2gPXw-QRpdc",
-        "title": "Yeh Tara Wo Tara | 4K | Swades | 2004",
-        "channel": "Hindi “Hindimuzik07” muzik07",
-        "views": 14175,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "wVCO6AMqlNA",
-        "title": "Yeh Tara Woh Tara -sub en español (Swades)",
-        "channel": "ElhyOk",
-        "views": 11181,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "NVOElnXkuQQ",
-        "title": "Yeh Tara Woh Tara |  Swades ( 2004 )",
-        "channel": "Y mp3 SerieS",
-        "views": 10523,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "singers": [
+      "Sonu Nigam",
+      "Alisha Chinai"
     ],
-    "approved": true
+    "composer": null,
+    "year": 2004,
+    "videoId": "QPzU4e5glMk",
+    "channel": "Tips Official",
+    "videoTitle": "Maine Jisko Chaha Lyrical - Fida | Kareena Kapoor Khan, Fardeen Khan | Alisha Chinai, Sonu Nigam",
+    "viewsAtResolve": 19545470,
+    "uploads": [
+      "QPzU4e5glMk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Sunidhi",
-    "film": "Mujhse Shaadi Karogi",
+    "title": "Chase Action",
+    "film": "Main Hoon Na",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2004,
-    "videoId": "GoLgkx0p-Xs",
-    "channel": "T-Series",
-    "videoTitle": "Mujhse Shadi Karogi 8K Full Song | Salman Khan | Akshay Kumar | Priyanka | Sonu N, Sunidhi, Udit N",
-    "viewsAtResolve": 10888591,
+    "videoId": "Tszx_jLDr_8",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Chase Action | Main Hoon Na | Shah Rukh Khan, Amrita Rao, Zayed Khan",
+    "viewsAtResolve": 13077093,
+    "uploads": [
+      "Tszx_jLDr_8"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Overture",
-    "film": "Dhoom",
+    "title": "Major Ram saves Miss Chandni",
+    "film": "Main Hoon Na",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2004,
-    "videoId": "qBf-oHyJWgA",
-    "channel": "YRF",
-    "videoTitle": "Dhoom:3 | Overture | Jackie Shroff | Aamir Khan | Abhishek Bachchan | Uday Chopra | Katrina Kaif",
-    "viewsAtResolve": 6110310,
+    "videoId": "G70JYFdIAGE",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Major Ram saves Miss Chandni | Movie Clip | Main Hoon Na | Shah Rukh Khan, Sushmita Sen",
+    "viewsAtResolve": 12011019,
+    "uploads": [
+      "G70JYFdIAGE"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Jai",
@@ -1698,7 +2679,11 @@
     "videoId": "CXGs4-_IRN8",
     "channel": "YRF",
     "videoTitle": "Jai - Ali Series (1/10) | Dhoom | Abhishek Bachchan | Uday Chopra",
-    "viewsAtResolve": 5298033,
+    "viewsAtResolve": 10453545,
+    "uploads": [
+      "CXGs4-_IRN8",
+      "FNOTYUoO_vw"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1751,112 +2736,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dil Laga Na",
-    "film": "Dhoom",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "wwkVzp52b1c",
-    "channel": "YRF",
-    "videoTitle": "Dil Laga Na Song | Dhoom:2 | Hrithik Roshan, Aishwarya Rai, Abhishek Bachchan, Uday, Bipasha, Pritam",
-    "viewsAtResolve": 5006380,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Hum Tum",
-    "film": "Hum Tum",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "dRQeXuJdino",
-    "channel": "YRF",
-    "videoTitle": "Lyrical: U-n-I (Mere Dil Vich Hum Tum) Song with Lyrics | Hum Tum | Saif Ali Khan | Rani Mukerji",
-    "viewsAtResolve": 4441673,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Back 2 Back",
-    "film": "Veer-Zaara",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "iJ2W3jBb6x0",
-    "channel": "YRF",
-    "videoTitle": "Back 2 Back Songs: Veer-Zaara | Shah Rukh Khan, Preity Zinta, Madan Mohan, Javed Akhtar, Yash Chopra",
-    "viewsAtResolve": 3739776,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tumhe Jo Maine Dekha 8K",
-    "film": "Main Hoon Na",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "g6K-ldk6p_w",
-    "channel": "T-Series",
-    "videoTitle": "Tumhe Jo Maine Dekha 8K Full Song | Shah Rukh Khan | Main Hoon Na |Abhijeet,Shreya Ghoshal,Anu Malik",
-    "viewsAtResolve": 3252037,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kitni Baatein",
-    "film": "Lakshya",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "m-yU17KlXts",
-    "channel": "Sony Music India",
-    "videoTitle": "Kitni Baatein - Lyrical Video | Hrithik Roshan | Preity Zinta | Lakshya | Shankar Ehsaan Loy",
-    "viewsAtResolve": 3192295,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Premier",
-    "film": "Veer-Zaara",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "0jmfb0CPkaQ",
-    "channel": "YRF",
-    "videoTitle": "Veer-Zaara | Premier | Part 1 | Shah Rukh Khan, Preity Zinta, Rani Mukerji | Yash Chopra",
-    "viewsAtResolve": 3178883,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "-sYWf3TnpkY",
-        "title": "Veer-Zaara | Premier | Part 2 | Shah Rukh Khan, Preity Zinta, Rani Mukerji | Yash Chopra",
-        "channel": "YRF",
-        "views": 839479,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Hulchul",
@@ -1868,7 +2748,11 @@
     "videoId": "O1tOD4PKq88",
     "channel": "Venus Movies",
     "videoTitle": "Akshaye Khanna and Arshad Warsi goes to Gangapur to meet Farah (Hulchul)",
-    "viewsAtResolve": 2956017,
+    "viewsAtResolve": 7369493,
+    "uploads": [
+      "O1tOD4PKq88",
+      "jscPYXUtWG0"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1921,23 +2805,217 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Lut Gayee",
+    "title": "U'n'I",
+    "film": "Hum Tum",
+    "isFilm": true,
+    "singers": [
+      "Juggy D",
+      "Veronica Mehta"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "dRQeXuJdino",
+    "channel": "YRF",
+    "videoTitle": "Lyrical: U-n-I (Mere Dil Vich Hum Tum) Song with Lyrics | Hum Tum | Saif Ali Khan | Rani Mukerji",
+    "viewsAtResolve": 7094417,
+    "uploads": [
+      "dRQeXuJdino",
+      "iELLSW46b_s"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "iELLSW46b_s",
+        "title": "U-n-I (Mere Dil Vich Hum Tum) Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Veronica Mehta, Juggy D",
+        "channel": "YRF",
+        "views": 282339,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Premier",
+    "film": "Veer-Zaara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2004,
+    "videoId": "0jmfb0CPkaQ",
+    "channel": "YRF",
+    "videoTitle": "Veer-Zaara | Premier | Part 1 | Shah Rukh Khan, Preity Zinta, Rani Mukerji | Yash Chopra",
+    "viewsAtResolve": 6030933,
+    "uploads": [
+      "0jmfb0CPkaQ",
+      "-sYWf3TnpkY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "-sYWf3TnpkY",
+        "title": "Veer-Zaara | Premier | Part 2 | Shah Rukh Khan, Preity Zinta, Rani Mukerji | Yash Chopra",
+        "channel": "YRF",
+        "views": 839479,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Back 2 Back",
+    "film": "Veer-Zaara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2004,
+    "videoId": "iJ2W3jBb6x0",
+    "channel": "YRF",
+    "videoTitle": "Back 2 Back Songs: Veer-Zaara | Shah Rukh Khan, Preity Zinta, Madan Mohan, Javed Akhtar, Yash Chopra",
+    "viewsAtResolve": 5609898,
+    "uploads": [
+      "iJ2W3jBb6x0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Bando Pe Apne Ae Daata",
     "film": "Hulchul",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2004,
-    "videoId": "ovCRLWe4MeQ",
-    "channel": "Ishtar Music",
-    "videoTitle": "Lut Gayee (HD) Full Video Song | Hulchul | Akshaye Khanna, Kareena Kapoor |",
-    "viewsAtResolve": 2822100,
+    "videoId": "wPglz13IRH8",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Bando Pe Apne Ae Daata | Sonu Nigam, Sadhana Sargam | Hulchul 1995 Songs | Vinod Khanna",
+    "viewsAtResolve": 4268864,
+    "uploads": [
+      "wPglz13IRH8"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Lut Gayee",
+    "film": "Hulchul",
+    "isFilm": true,
+    "singers": [
+      "Gayatri",
+      "Sayonara Philip",
+      "Poornima"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "ovCRLWe4MeQ",
+    "channel": "Ishtar Music",
+    "videoTitle": "Lut Gayee (HD) Full Video Song | Hulchul | Akshaye Khanna, Kareena Kapoor |",
+    "viewsAtResolve": 4235255,
+    "uploads": [
+      "ovCRLWe4MeQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bindiya Chamakne Lagi",
+    "film": "Dil Ne Jise Apna Kahaa",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "4O7T_mWRmxo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Bindiya Chamakne Lagi Lyrical Video Song | Dil Ne Jise Apna Kaha | Salman Khan, Bhoomika Chawla",
+    "viewsAtResolve": 4178529,
+    "uploads": [
+      "4O7T_mWRmxo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Zindagi Iss Tarah",
+    "film": "Murder",
+    "isFilm": true,
+    "singers": [
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "4vV_xO_vMA4",
+    "channel": "Vishesh Films",
+    "videoTitle": "Zindagi Iss Tarah (Video) Emraan Hashmi | Mallika Sherawat | Murder Movie | Anuradha Paudwal",
+    "viewsAtResolve": 3703422,
+    "uploads": [
+      "4vV_xO_vMA4",
+      "aAYspFyvS2k"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "aAYspFyvS2k",
+        "title": "Zindagi Iss Tarah (Video) Emraan Hashmi | Mallika Sherawat | Murder Movie | Sonu Nigam",
+        "channel": "Vishesh Films",
+        "views": 344698,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4aVvvt-a1po",
+        "title": "Zindagi Iss Tarah (Lyric Video) Emraan Hashmi | Mallika Sherawat | Murder Movie | Anuradha Paudwal",
+        "channel": "Vishesh Films",
+        "views": 110160,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ABSFa2NPhcI",
+        "title": "Zindagi Iss Tarah (Music Video) Emraan Hashmi & Mallika Sherawat | Murder | Sonu Nigam | Lyrical",
+        "channel": "Vishesh Films",
+        "views": 37241,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "First Meeting",
+    "film": "Veer-Zaara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2004,
+    "videoId": "opoU4l6Ru7U",
+    "channel": "YRF",
+    "videoTitle": "First Meeting | Veer-Zaara | Hum Tum | Shah Rukh Khan | Preity Zinta | Saif Ali Khan | Rani Mukerji",
+    "viewsAtResolve": 3488436,
+    "uploads": [
+      "opoU4l6Ru7U"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Same upload (opoU4l6Ru7U) as: First Meeting. One match is wrong."
   },
   {
     "title": "First Meeting",
@@ -1949,11 +3027,14 @@
     "videoId": "opoU4l6Ru7U",
     "channel": "YRF",
     "videoTitle": "First Meeting | Veer-Zaara | Hum Tum | Shah Rukh Khan | Preity Zinta | Saif Ali Khan | Rani Mukerji",
-    "viewsAtResolve": 2323694,
+    "viewsAtResolve": 3488436,
+    "uploads": [
+      "opoU4l6Ru7U"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": false,
+    "note": "Duplicate of First Meeting (same upload)."
   },
   {
     "title": "Jackie Shroff",
@@ -1965,84 +3046,45 @@
     "videoId": "EnsIMtG0Puk",
     "channel": "Venus Movies",
     "videoTitle": "Jackie Shroff, Paresh Rawal, Arbaaz Khan comes to Akshaye Khanna's Hostel (Hulchul)",
-    "viewsAtResolve": 2261402,
+    "viewsAtResolve": 3392124,
+    "uploads": [
+      "EnsIMtG0Puk"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Rab Kare Tujhko Bhi 8K",
-    "film": "Mujhse Shaadi Karogi",
+    "title": "Dil Ko Hazar Bar",
+    "film": "Murder",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Alisha Chinai"
+    ],
     "composer": null,
     "year": 2004,
-    "videoId": "Onw2C7e2BN8",
-    "channel": "T-Series",
-    "videoTitle": "Rab Kare Tujhko Bhi 8K | Mujhse Shaadi Karogi | Salman Khan,Priyanka Chopra | Alka Y, Udit N",
-    "viewsAtResolve": 2233871,
+    "videoId": "H0kQMGRJu08",
+    "channel": "Vishesh Films",
+    "videoTitle": "Dil Ko Hazar Bar - Emraan Hashmi | Mallika Sherawat | Murder Movie | Official Video",
+    "viewsAtResolve": 2992596,
+    "uploads": [
+      "H0kQMGRJu08",
+      "tpnWUJi5V6Q"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "DlHCIaa93Zs",
-        "title": "Rabb Kare Tujhko Bhi (Full Song Lyrics): Salman Khan | Priyanka Chopra | Mujhse Shaadi Karogi",
-        "channel": "T-Series",
-        "views": 1251376,
+        "videoId": "tpnWUJi5V6Q",
+        "title": "Dil Ko Hazar Bar - Emraan Hashmi | Mallika Sherawat | Murder Movie | Official Lyric Video",
+        "channel": "Vishesh Films",
+        "views": 62527,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ishq Main",
-    "film": "Hulchul",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "EAlyip5RA-E",
-    "channel": "Ishtar Music",
-    "videoTitle": "Ishq Main (HD) Full Video Song | Hulchul | Akshaye Khanna, Kareena Kapoor |",
-    "viewsAtResolve": 2077167,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Shreya Ghoshal",
-    "film": "Main Hoon Na",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "MqGVFL24_8E",
-    "channel": "T-Series",
-    "videoTitle": "Main Hoon Na 8K Full Song | Shah Rukh Khan | Sonu Nigam | Shreya Ghoshal | Anu Malik | Javed Akhtar",
-    "viewsAtResolve": 1384663,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Jeene Ke Hain Chaar Din 8K",
-    "film": "Mujhse Shaadi Karogi",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "IYhnjNbHWVM",
-    "channel": "T-Series",
-    "videoTitle": "Jeene Ke Hain Chaar Din 8K Video | Salman Khan | Priyanka | Mujhse Shaadi Karogi | Sonu N, Sunidhi C",
-    "viewsAtResolve": 1354628,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Pyaar Mein Sau Uljhane",
@@ -2054,7 +3096,11 @@
     "videoId": "Bme4ck1j6B8",
     "channel": "Tips Official",
     "videoTitle": "Pyaar Mein Sau Uljhane | Aishwarya Rai | Vivek Oberoi | Kyun Ho Gaya Na | Shankar Mahadevan",
-    "viewsAtResolve": 1219150,
+    "viewsAtResolve": 2304644,
+    "uploads": [
+      "Bme4ck1j6B8",
+      "vScNvZtPCms"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2067,55 +3113,29 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Gori Gori 8K",
-    "film": "Main Hoon Na",
+    "title": "Dil Ne Jise Apna Kaha",
+    "film": "Dil Ne Jise Apna Kahaa",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sujata Trivedi",
+      "Kamaal Khan"
+    ],
     "composer": null,
     "year": 2004,
-    "videoId": "TpzLOkwevCc",
-    "channel": "T-Series",
-    "videoTitle": "Gori Gori 8K Full Song | Shah Rukh Khan | Main Hoon Na | Zayed Khan, Sushmita Sen, Amrita Rao",
-    "viewsAtResolve": 795263,
+    "videoId": "XAw6eAdmJeY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dil Ne Jise Apna Kahaa Title Track Lyrical Video | A.R. Rahman | Salman Khan, Bhumika Chawla",
+    "viewsAtResolve": 2007764,
+    "uploads": [
+      "XAw6eAdmJeY"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Kandhon Se Milte Hain Kandhe",
-    "film": "Lakshya",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "zXfPZ3IqXZQ",
-    "channel": "Sony Music India",
-    "videoTitle": "Kandhon Se Milte Hain Kandhe - Lyrical Video | Lakshya | Hrithik Roshan | Shankar Ehsaan Loy",
-    "viewsAtResolve": 795022,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chale Jaise Hawaien 8K",
-    "film": "Main Hoon Na",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "tBuvxvrKWZo",
-    "channel": "T-Series",
-    "videoTitle": "Chale Jaise Hawaien 8K Full Song | Amrita Rao | Shah Rukh Khan | Main Hoon Na | Zayed Khan",
-    "viewsAtResolve": 728741,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Dheere Dheere",
@@ -2127,7 +3147,11 @@
     "videoId": "U4MUaN2Qo3s",
     "channel": "Tips Official",
     "videoTitle": "Dheere Dheere Full Video - Kyun Ho Gaya Na |  Aishwarya Rai & Vivek Oberoi | Shankar Mahadevan",
-    "viewsAtResolve": 704979,
+    "viewsAtResolve": 1812327,
+    "uploads": [
+      "U4MUaN2Qo3s",
+      "rhx2PXzmwxA"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2140,23 +3164,7 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Short Version",
-    "film": "Hulchul",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "qgJ-HlGnv28",
-    "channel": "Venus Movies",
-    "videoTitle": "Hulchul | Short Version | Akshaye Khanna | Kareena Kapoor | Paresh Rawal |Jackie Shroff",
-    "viewsAtResolve": 565915,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "No No",
@@ -2168,7 +3176,11 @@
     "videoId": "-70roxvx4jk",
     "channel": "Tips Official",
     "videoTitle": "No No | Kunal Ganjawala | Shankar Mahadevan | Kyun Ho Gaya Na | Aishwarya Rai | Vivek Oberoi",
-    "viewsAtResolve": 512495,
+    "viewsAtResolve": 1159098,
+    "uploads": [
+      "-70roxvx4jk",
+      "gR_rlAE2AlQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2181,23 +3193,102 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Aaja Soniye 8K",
-    "film": "Mujhse Shaadi Karogi",
+    "title": "Pal Pal Hai Bhaari",
+    "film": "Swades",
+    "isFilm": true,
+    "singers": [
+      "Madhushree",
+      "Vijay Prakash"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "Fp6jdYU7hiA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pal Pal Hai Bhaari - Video Song | A.R. Rahman | Javed Akhtar | Swades | Shahrukh Khan, Gayatri Joshi",
+    "viewsAtResolve": 940061,
+    "uploads": [
+      "Fp6jdYU7hiA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chori Chori Chora Chori",
+    "film": "Masti",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2004,
-    "videoId": "Gu72KI4bj1Y",
-    "channel": "T-Series",
-    "videoTitle": "Aaja Soniye 8K Video | Salman Khan | Akshay Kumar | Priyanka | Mujhse Shaadi Karogi | Sonu N, Alka Y",
-    "viewsAtResolve": 496043,
+    "videoId": "vpZOTLDwEjI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical: Chori Chori Chora Chori (On The Roof) Masti | Shaan, Sneha Pant | Vivek Oberoi, Lara Dutta",
+    "viewsAtResolve": 895775,
+    "uploads": [
+      "vpZOTLDwEjI",
+      "G3_ETMx2UJA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "G3_ETMx2UJA",
+        "title": "Chori Chori Chora Chori - Video Song | Masti | Shaan, Sneha Pant | Vivek Oberoi, Lara Dutta",
+        "channel": "T-Series Bollywood Classics",
+        "views": 48344,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Humein Tumse Hua Hai Pyaar",
+    "film": "Ab Tumhare Hawale Watan Saathiyo",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "IdMV5I81wXg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Hamein Tumse Hua Hai Pyar - Video | Ab Tumhare Hawale Watan Sathiyo| Akshay Kumar,Divya Khosla Kumar",
+    "viewsAtResolve": 871748,
+    "uploads": [
+      "IdMV5I81wXg"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dekho Na",
+    "film": "Swades",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik",
+      "Udit Narayan"
+    ],
+    "composer": null,
+    "year": 2004,
+    "videoId": "aYm91X8ZTGw",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dekho Na -Video Song | Udit Narayan,Alka Yagnik | A.R. Rahman | Swades | Shahrukh Khan,Gayatri Joshi",
+    "viewsAtResolve": 663096,
+    "uploads": [
+      "aYm91X8ZTGw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Main Hoon",
@@ -2209,59 +3300,89 @@
     "videoId": "QaZsoaoW2s4",
     "channel": "Tips Official",
     "videoTitle": "Main Hoon | Aishwarya Rai | Vivek Oberoi | Shaan | Sunidhi Chauhan | Kyun Ho Gaya Na | Hindi Song",
-    "viewsAtResolve": 325379,
+    "viewsAtResolve": 488508,
+    "uploads": [
+      "QaZsoaoW2s4"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Aaj Kaho Sanam Jitna",
     "film": "Fida",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "5-96K1EGjkM",
     "channel": "Tips Official",
     "videoTitle": "Aaj Kaho Sanam Jitna Full Video - Fida | Shahid Kapoor, Kareena Kapoor | Alka Yagnik, Kumar Sanu",
-    "viewsAtResolve": 310922,
+    "viewsAtResolve": 466767,
+    "uploads": [
+      "5-96K1EGjkM"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Movies",
-    "film": "Ab Tumhare Hawale Watan Saathiyo",
+    "title": "Chain Khuli Ki Main Khuli",
+    "film": "Masti",
     "isFilm": true,
     "singers": [],
+    "composer": null,
+    "year": 2004,
+    "videoId": "Mh5XT7A-NFU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Chain Khuli Ki Main Khuli Lyrical Video Song | Masti |Vivek Oberoi,Ritesh Deshmukh,Aftabh Shivdasani",
+    "viewsAtResolve": 461198,
+    "uploads": [
+      "Mh5XT7A-NFU",
+      "yDQPzEu6FFk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "yDQPzEu6FFk",
+        "title": "Chain Khuli Ki Main Khuli - Video Song | Masti |Vivek Oberoi,Ritesh Deshmukh,Aftabh Shivdasani",
+        "channel": "T-Series Bollywood Classics",
+        "views": 46585,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Ab Tumhare Hawale Watan Sathiyo",
+    "film": "Ab Tumhare Hawale Watan Saathiyo",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik",
+      "Kailash Kher",
+      "Sonu Nigam"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "Jyqx6mh6wA0",
     "channel": "Venus Movies",
     "videoTitle": "Ab Tumhare Hawale Watan Saathiyo | Hindi Movies 2026 | Amitabh Bachchan | Akshay Kumar | Bobby Deol",
-    "viewsAtResolve": 282783,
+    "viewsAtResolve": 424578,
+    "uploads": [
+      "Jyqx6mh6wA0"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Veronica Mehta",
-    "film": "Hum Tum",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "iELLSW46b_s",
-    "channel": "YRF",
-    "videoTitle": "U-n-I (Mere Dil Vich Hum Tum) Song | Hum Tum | Saif Ali Khan, Rani Mukerji | Veronica Mehta, Juggy D",
-    "viewsAtResolve": 282296,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Baat Samjha Karo",
@@ -2273,122 +3394,97 @@
     "videoId": "T1LCPbzDSA0",
     "channel": "Tips Official",
     "videoTitle": "Baat Samjha Karo - Kyun Ho Gaya Na - Full Song - Amitabh, Vivek, Aishwarya & Sunil Shetty",
-    "viewsAtResolve": 276104,
+    "viewsAtResolve": 414185,
+    "uploads": [
+      "T1LCPbzDSA0"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Dekho Zara Dekho",
     "film": "Hulchul",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Kunal Ganjawala"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "ZOs_eauTHk0",
     "channel": "Ishtar Music",
     "videoTitle": "Dekho Zara Dekho (HD) Full Video Song | Hulchul | Akshaye Khanna, Kareena Kapoor, Arshad Warshi |",
-    "viewsAtResolve": 264468,
+    "viewsAtResolve": 397106,
+    "uploads": [
+      "ZOs_eauTHk0"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Amrish Puri Ne Apne Beton Ko Jaruri Kaam Se Bulaya",
-    "film": "Hulchul",
+    "title": "Saanwariya Saanwariya",
+    "film": "Swades",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2004,
-    "videoId": "Qkr7X3_C2X4",
-    "channel": "Venus Movies",
-    "videoTitle": "Amrish Puri Ne Apne Beton Ko Jaruri Kaam Se Bulaya | Akshaye Khanna,Arbaaz Khan, Jackie | Hulchul",
-    "viewsAtResolve": 159572,
+    "videoId": "h5TqVfuSAzg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Saanwariya Saanwariya -Video Song | A.R. Rahman | Alka Yagnik | Swades | Shahrukh Khan,Gayatri Joshi",
+    "viewsAtResolve": 254061,
+    "uploads": [
+      "h5TqVfuSAzg"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
     "title": "Nazar Aa Raha Hai",
     "film": "Aitraaz",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2004,
     "videoId": "cPT5E2q6ptM",
     "channel": "Tips Official",
     "videoTitle": "Nazar Aa Raha Hai | Aitraaz | Akshay Kumar, Kareena Kapoor| Udit Narayn, Alka Yagnik,Hindi Love Song",
-    "viewsAtResolve": 156939,
+    "viewsAtResolve": 236054,
+    "uploads": [
+      "cPT5E2q6ptM"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list."
   },
   {
-    "title": "Promo",
-    "film": "Hum Tum",
+    "title": "Ek Kunwara Phir Gaya Mara",
+    "film": "Masti",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2004,
-    "videoId": "QcVxdIokIH0",
-    "channel": "YRF",
-    "videoTitle": "Song Promo | Hum Tum Title Song | Saif Ali Khan | Rani Mukerji",
-    "viewsAtResolve": 151185,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Sad Version 8K",
-    "film": "Main Hoon Na",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "XSOGelmNoRA",
-    "channel": "T-Series",
-    "videoTitle": "Main Hoon Na - Sad Version 8K Full Song | Shah Rukh Khan | Abhijeet | Anu Malik | Javed Akhtar",
-    "viewsAtResolve": 140893,
+    "videoId": "zQRTH_tNigM",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ek Kunwara Phir Gaya Mara - Video Song | Masti | Udit Narayan,Abhijeet | Vivek,Aftab,Ritesh Deshmukh",
+    "viewsAtResolve": 182615,
+    "uploads": [
+      "zQRTH_tNigM"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Main Aisa Kyun Hoon",
-    "film": "Lakshya",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "9WTBx0G1WwU",
-    "channel": "Sony Music India",
-    "videoTitle": "Main Aisa Kyun Hoon (Lyrical Video) Hrithik Roshan | Preity Zinta | Shaan | Javed Akhtar | Lakshya",
-    "viewsAtResolve": 129652,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ye Fizaein 8K",
-    "film": "Main Hoon Na",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2004,
-    "videoId": "RV_viC5oaw8",
-    "channel": "T-Series",
-    "videoTitle": "Ye Fizaein 8K Full Song | Shah Rukh Khan | Main Hoon Na | Zayed Khan, Sushmita Sen, Amrita Rao",
-    "viewsAtResolve": 110718,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   }
 ]
