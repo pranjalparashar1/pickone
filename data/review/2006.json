@@ -773,7 +773,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 26
   },
   {
     "title": "Dil Laga Na",
@@ -862,7 +863,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 158
   },
   {
     "title": "Mujhko Yaad Sataye Teri",
@@ -884,7 +886,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 67
   },
   {
     "title": "Tu Hi Meri Shab Hai",
@@ -932,7 +935,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 60
   },
   {
     "title": "Milan Abhi Aadha Adhura Hai",
@@ -997,7 +1001,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 172
   },
   {
     "title": "Luka Chuppi",
@@ -1112,7 +1117,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 80
   },
   {
     "title": "Ya Ali",
@@ -1183,7 +1189,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 145
   },
   {
     "title": "Koi Tumsa Nahin",
@@ -1445,7 +1452,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 34
   },
   {
     "title": "Chori Chori Chupke Chupke",
@@ -1559,7 +1567,8 @@
     "alternatives": [],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 58
   },
   {
     "title": "Soniye",
@@ -1927,7 +1936,8 @@
     ],
     "approved": true,
     "note": "Not a known official channel (Excel Movies). Check it.",
-    "resolveNote": "Not a known official channel (Excel Movies). Check it."
+    "resolveNote": "Not a known official channel (Excel Movies). Check it.",
+    "clipStart": 237
   },
   {
     "title": "Mausam Hai Bada Qatil",

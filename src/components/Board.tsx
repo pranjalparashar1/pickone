@@ -23,6 +23,8 @@ interface Props {
   avatars?: number[]
   /** Answer phase: the ranking has landed, so losing cards step back. */
   settled?: boolean
+  /** Answer phase: only the winner shows, playing, with its title held back. */
+  hush?: boolean
   /** Flip the newest card in (reveal phase only). */
   animateLast?: boolean
 }
@@ -30,12 +32,12 @@ interface Props {
 export const songKey = (year: number, i: number) => `${year}:${i}`
 
 export function Board(p: Props) {
-  const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, avatars, animateLast, settled } = p
+  const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, avatars, animateLast, settled, hush } = p
   const total = songs.reduce((a, s) => a + s.views, 0) || 1
   const mode = result ? 'answer' : onSelect ? 'pick' : 'reveal'
   return (
     <ol
-      className={'board ' + mode + (settled ? ' settled' : '')}
+      className={'board ' + mode + (settled ? ' settled' : '') + (hush ? ' hush' : '')}
       aria-label={`Songs of ${year}`}
       // phones lay cards out two per row: count the rows that carry a picker tag, so CSS can size the playing card to fit
       style={result ? ({ '--tagrows': new Set(order.flatMap((songIdx, slot) => (result.picks.includes(songIdx) ? [slot >> 1] : []))).size } as React.CSSProperties) : undefined}
@@ -76,7 +78,7 @@ export function Board(p: Props) {
             <button
               className="art"
               data-art={key}
-              aria-label={`${label}: ${s.title}`}
+              aria-label={win && hush ? label : `${label}: ${s.title}`}
               title={label}
               onClick={(e) => {
                 e.stopPropagation()
@@ -105,8 +107,13 @@ export function Board(p: Props) {
               {result && <span className="rank">{slot + 1}</span>}
             </button>
             <div className="plaster">
-              <div className="txt">
-                <span className="title" title={s.title}>
+              {win && (
+                <span className="hush-eq" aria-hidden>
+                  <Eq />
+                </span>
+              )}
+              <div className="txt" aria-hidden={win && hush ? true : undefined}>
+                <span className="title" title={win && hush ? undefined : s.title}>
                   {s.title}
                 </span>
                 {result ? (

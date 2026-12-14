@@ -743,7 +743,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 189
   },
   {
     "title": "Jiya Dhadak Dhadak",
@@ -847,7 +848,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 285
   },
   {
     "title": "Ishq Di Galli",
@@ -988,7 +990,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 163
   },
   {
     "title": "Agar Tum Mil Jao",
@@ -1101,7 +1104,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 125
   },
   {
     "title": "Piyu Bole",
@@ -1138,7 +1142,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 133
   },
   {
     "title": "Ek Bewafaa Hai",
@@ -1259,7 +1264,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 140
   },
   {
     "title": "Falak Dekhun",
@@ -1299,7 +1305,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 96
   },
   {
     "title": "Humko Sirf Tumse Pyaar Hai",
@@ -1437,7 +1444,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 143
   },
   {
     "title": "Maine Dil Se Kaha",

@@ -810,7 +810,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 143
   },
   {
     "title": "Daiya Daiya Daiya Re",
@@ -1008,7 +1009,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 104
   },
   {
     "title": "Dil Ka Rishta",
@@ -1080,7 +1082,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 291
   },
   {
     "title": "Aishwariya Rai",
@@ -1422,7 +1425,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 161
   },
   {
     "title": "Rabba Ishq Na Hove",
@@ -1673,7 +1677,8 @@
     ],
     "approved": false,
     "note": "Named after another film. Check it.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 48
   },
   {
     "title": "Tune Saath Jo Mera Chhoda",
@@ -1738,7 +1743,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 123
   },
   {
     "title": "Kitna Pagal Dil Hai",
@@ -1827,7 +1833,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 60
   },
   {
     "title": "Odhni",
@@ -1969,7 +1976,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 150
   },
   {
     "title": "Aitbaar Nahi Karna",

@@ -625,7 +625,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 82
   },
   {
     "title": "Ishq Samundar",
@@ -707,7 +708,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 171
   },
   {
     "title": "Aapke Pyaar Mein",
@@ -746,7 +748,8 @@
     ],
     "approved": true,
     "note": "Not a known official channel (90's Hits). Check it.",
-    "resolveNote": "Not a known official channel (90's Hits). Check it."
+    "resolveNote": "Not a known official channel (90's Hits). Check it.",
+    "clipStart": 130
   },
   {
     "title": "Zindagi Ko Bina Pyaar",
@@ -858,7 +861,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 60
   },
   {
     "title": "Mujhse Dosti Karoge!",
@@ -892,7 +896,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 60
   },
   {
     "title": "Kaho Naa Pyaar Hai",
@@ -1003,7 +1008,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 115
   },
   {
     "title": "I Am In Love",
@@ -1151,7 +1157,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 27
   },
   {
     "title": "Dil Hai Tumhaara",
@@ -1242,7 +1249,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 170
   },
   {
     "title": "Sajana Tere Pyar Mein",
@@ -1412,7 +1420,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 136
   },
   {
     "title": "O Humdum Soniyo Re",
@@ -1444,7 +1453,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 22
   },
   {
     "title": "Mubarak Mubarak",

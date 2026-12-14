@@ -848,7 +848,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 21
   },
   {
     "title": "Chamma Chamma",
@@ -894,7 +895,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 239
   },
   {
     "title": "Chal Pyar Karegi",
@@ -943,7 +945,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 160
   },
   {
     "title": "Chaiyya Chaiyya",
@@ -1020,7 +1023,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 210
   },
   {
     "title": "Sapne Mein",
@@ -1091,7 +1095,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 137
   },
   {
     "title": "Deewana Main Chala",
@@ -1202,7 +1207,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 169
   },
   {
     "title": "Pehli Pehli Baar Jab",
@@ -1242,7 +1248,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 100
   },
   {
     "title": "Kya Kehna",
@@ -1295,7 +1302,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 47
   },
   {
     "title": "Tere Naina Mere Naino Ki",
@@ -1512,7 +1520,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 154
   },
   {
     "title": "Mere Mehboob Mere Sanam",

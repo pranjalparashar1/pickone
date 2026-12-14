@@ -29,8 +29,13 @@ export interface RoundResult {
   winners: number[]
 }
 
+/** classic = the year's top 10 songs; cult = ten cult classics of the year (none from its top 10). */
+export type Mode = 'classic' | 'cult'
+
 export interface GameState {
   version: 1
+  /** Absent in games saved before v2: classic. */
+  mode?: Mode
   dataVersion: string
   players: string[]
   /** Cat avatar (index into CATS) per player; absent in solo games and pre-v1.5 saves. */

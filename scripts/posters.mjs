@@ -1,11 +1,11 @@
-// Finds a poster for every film in data/songs.json from English Wikipedia's
+// Finds a poster for every film in data/songs.json and data/cult/songs.json from English Wikipedia's
 // page image (the infobox poster) and writes data/posters.json:
 //   { "<film>|<year>": "<thumbnail url>" }
 // Songs without a poster fall back to their YouTube thumbnail in the app.
 // Run: node scripts/posters.mjs   (needs en.wikipedia.org; no API key)
 import { readFileSync, writeFileSync } from 'node:fs'
 
-const songs = JSON.parse(readFileSync('data/songs.json', 'utf8'))
+const songs = ['data/songs.json', 'data/cult/songs.json'].flatMap((f) => JSON.parse(readFileSync(f, 'utf8')))
 const out = {}
 try {
   Object.assign(out, JSON.parse(readFileSync('data/posters.json', 'utf8')))

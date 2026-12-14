@@ -1,0 +1,24 @@
+{
+ "about": "Cult classic picks per year: pranjal's final picks (artifact 'Final cult classic picks', submitted 2026-12-14). Video ids of each song's main upload. A pick must not be in that year's classic top 10.",
+ "swaps": ["2011: Phir Mohabbat main upload NRHIBKNNzAk (166M) replaces the 84M lyric video (PR 34).", "2004: Dil De Diya Hai (Masti, vRh1bnbZt4M) became 2004's #10 after the data v2 fix, so Tere Liye (Veer-Zaara) replaces it (pranjal chose it)."],
+ "years": {
+  "1997": ["ttm2ZJ7wHTU", "NZ4kiUyIDd4", "eQPEtbTbzVM", "vDolreuYdhA", "2rt8UxyAlpE", "N3hZrxG75yM", "N3QzaUwml5w", "hOiR2N70bwg", "RLFfZJV_gZU", "avDVy7eycng"],
+  "1998": ["m6H2QuYjpPs", "M-2nlaOQQSQ", "aMcBxxAARBM", "wjmoMhMZqWs", "QeItWvGFoqQ", "UzXc_gJOC1Y", "ISu2NXgSE4M", "KbXBxdmz_OY", "zGbMOXFIYko", "DVZgafohV8g"],
+  "1999": ["PiqQAGTcrA0", "ltiVnd5dJCI", "XaPnZTljQbI", "i978MtcO33A", "sg69y8jetTk", "RFEKXonWRAI", "hZuwe72Rtcc", "beKqqU9kpKw", "UMYvW7qDcFg", "7k5gM4ClRRo"],
+  "2000": ["wuqfOlHmBdQ", "ta2EmAGi08s", "z4H1eXbnkKw", "e0iSwwgFDc0", "L1yeukkQTOg", "-LESbtPT8uw", "I-m4cX22UlQ", "aGbPyM6lzBs", "1cWR8QVhJLE", "LtlZv_hd9fg"],
+  "2001": ["2qBWL5Fplu0", "BB9IDUIryUA", "yKWnCagRWbA", "75mx2r5EC9k", "zz5KauCbjPI", "0JCLpa-r4Lg", "a71xD6RyOok", "ZkwaiIGoyT4", "yr4tT3OqOuo", "hdHf9eKJPQ0"],
+  "2002": ["fPgBPqdR7-c", "EdRYy38C_gE", "L6bSHDaDLyc", "eL_t7TKIsng", "iZ5UItyEpGE", "weqnfSgDQeo", "eMA6GHTQ4WA", "EqmKS9A8QBk", "JLXfTmF9DSI", "_9geEbZIAJM"],
+  "2003": ["526hvVlBP1U", "C5yA0REgx1Q", "0pehqPZuB8A", "Rcu2AAjdTjE", "s7qOjXlW7d4", "FyOwgSvKnKU", "70QpN7DvaK4", "F5KtNSMRAfM", "gTSL0Rv0am4", "jNci4WzxX94"],
+  "2004": ["jo6iAkSoraY", "S-z6vyR89Ig", "pvWwiif9GNg", "6WLugDJYXmM", "q0loWjfX0d8", "GB3t1vwPnn0", "SAiyopkF22M", "eEeX2QMlSlo", "eHoXzIO9hNk", "7jhSVtC6Axs"],
+  "2005": ["G1rulK-BePQ", "iasxMdSu7Jo", "qE3DfF66DNA", "Z1I4KLiX-h0", "I8bPnPJS4Ew", "fV4x7OCqFLA", "ZAkr0KFFLLs", "NF2lV4Yxf-0", "9HVos5MX3XM", "vtN5JrIe5YQ"],
+  "2006": ["drlfr5Rtb1o", "3f8tFtcuIkI", "mWBvudKcByg", "bv5j1CUTVGM", "O8fIwHfZz2E", "pmHnlBqjpm0", "XLJCtZK0x5M", "WGXmDsOwW4k", "9FPAdxhYZIc", "eH_oARs8j9Q"],
+  "2007": ["0J0HZrDvbjY", "dovWTFlRIWs", "asw-wTDzGUQ", "PaDaoNnOQaM", "h5-Kq9k3zeo", "4BjGoXdpk2o", "dBUxfFoQpuo", "xM_GfQvb36U", "bnqLzCsffwY", "pOK08cRwE6c"],
+  "2008": ["sSFM_hCFgko", "LRAqXObBJrY", "jDErhADhhmg", "kCQ6zaHDXj4", "ZOEmagVFe1o", "HIbzXaBdwZw", "GKyMgyNsRKI", "YhUAM0oNWB0", "-m9IGI5EgyM", "0AqZzax9_Og"],
+  "2009": ["IImcBEHuDRI", "jq69R33z4hU", "ewvddSUEONQ", "KgmeL_xuB0I", "7PzwOiW8-n0", "JUtTtwlWrck", "bNBZbIeWy4U", "8VUwd8PsXto", "r3ODNiwVYJo", "AKF2whlGnr4"],
+  "2010": ["FDzYegv8JHE", "pElk1ShPrcE", "N_T7_MAs2jI", "F9Aha2-uTso", "AtnB0DbuFFU", "2jyj1XQv5mQ", "ZHsKQ_R0ZqI", "fAzO3s7Dgnw", "l4EuF-mR-KY", "aHEbLVElUwY"],
+  "2011": ["m66aEQ3Ssdw", "gkCKTuR-ECI", "BFMzpC5PNCU", "yDv0WSgXJVg", "acdKE2hja7w", "NRHIBKNNzAk", "6MgsHSAcI9k", "p9DQINKZxWE", "-VdocEDizbA", "WG6qKDoidmg"],
+  "2012": ["3O6eYd8pUM8", "0KozfDYK1EU", "fqjXS7X9_5s", "oWKgpB2zpgw", "sONw3dihCRs", "T4tedh_11hg", "PkhfKq9m0Uo", "3PqxT1VqyNc", "7QF7z76ehyo", "VmH8tELQ3aE"],
+  "2013": ["w9Qo6p4XsXE", "vK5E_aeBGYA", "EkxOXF9J77w", "fdubeMFwuGs", "jmpUP1MaQ9Q", "Ax0G_P2dSBw", "p_dtI2bLWhY", "sIooFGRBZJY", "yWeVII7qF3A", "vvLBXO94EfA"],
+  "2014": ["9vkcYxbGdTE", "2I3NgxDAiqE", "rW9_-dVCmrM", "YAOIbHBEvi0", "1gqBb4Y7LJA", "iMmKHLFZn10", "FvVXaDOuaV0", "fXRvluHnjxE", "K8KAbu45-kE", "H880uwEm9Dg"]
+ }
+}

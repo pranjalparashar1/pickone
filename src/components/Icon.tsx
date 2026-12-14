@@ -1,10 +1,20 @@
 /** Stroke/fill icons drawn on a 24px grid, so they sit at the exact centre of any button. */
-type Name = 'minus' | 'plus' | 'play' | 'pause' | 'volume' | 'mute' | 'home' | 'chevron' | 'check'
+type Name = 'minus' | 'plus' | 'play' | 'pause' | 'volume' | 'mute' | 'home' | 'chevron' | 'check' | 'star' | 'disc'
 
 export function Icon({ name, size = 20 }: { name: Name; size?: number }) {
   return (
     <svg className="icon" width={size} height={size} viewBox="0 0 24 24" aria-hidden focusable="false">
-      {name === 'check' ? (
+      {name === 'star' ? (
+        // classic: the year's hits
+        <path d="M12 3.6l2.5 5.2 5.7.8-4.1 4 1 5.7L12 16.6l-5.1 2.7 1-5.7-4.1-4 5.7-.8z" fill="currentColor" stroke="currentColor" strokeWidth="1.2" strokeLinejoin="round" />
+      ) : name === 'disc' ? (
+        // cult classic: a record off the shelf
+        <>
+          <circle cx="12" cy="12" r="8.5" stroke="currentColor" strokeWidth="2" fill="none" />
+          <circle cx="12" cy="12" r="2.6" fill="currentColor" />
+          <path d="M12 6.2a5.8 5.8 0 0 1 5.8 5.8" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" fill="none" opacity="0.6" />
+        </>
+      ) : name === 'check' ? (
         <path d="M5.5 12.5l4.2 4.2 8.8-9.2" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       ) : name === 'chevron' ? (
         <path d="M6.5 9.5 12 15l5.5-5.5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" fill="none" />

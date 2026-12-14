@@ -1,17 +1,20 @@
 import { useEffect, useRef, useState } from 'react'
-import { years } from '../data'
-import { loadPlayers, savePlayers } from '../storage'
+import { modes, yearsFor } from '../data'
+import { catHintSeen, loadPlayers, markCatHintSeen, savePlayers } from '../storage'
 import { CATS, Cat, catColor } from './Cat'
-import type { GameState } from '../types'
+import type { GameState, Mode } from '../types'
 import { Icon } from './Icon'
+import { MODES } from '../modes'
 
 export const MAX_PLAYERS = 8
 
 interface Props {
+  mode: Mode
+  onMode: (m: Mode) => void
   saved: GameState | null
   onResume: () => void
   onDiscard: () => void
-  onStart: (players: string[], avatars: number[] | null, startYear: number) => void
+  onStart: (players: string[], avatars: number[] | null, startYear: number, mode: Mode) => void
 }
 
 /** Default cats: each player gets the first cat nobody else has (repeats only past four players). */
@@ -25,13 +28,32 @@ function fillCats(n: number, prev: number[]): number[] {
   return out
 }
 
-export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
+export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Props) {
+  const years = yearsFor(mode)
   const [init] = useState(loadPlayers)
   // Names start blank (placeholders say Player 1, 2, ...): no name carries over from an earlier game.
   const [names, setNames] = useState<string[]>(() => Array(Math.max(1, Math.min(MAX_PLAYERS, init.count))).fill(''))
   const [cats, setCats] = useState<number[]>(() => fillCats(names.length, init.avatars))
   const [choosing, setChoosing] = useState<number | null>(null)
   const [startYear, setStartYear] = useState(years[0] ?? 1980)
+  // Cult classic covers fewer years: a start year outside the mode's range moves to its nearest end.
+  const start = years.length ? Math.min(Math.max(startYear, years[0]), years[years.length - 1]) : startYear
+  // Mode tooltip: shows on hover or keyboard focus, and for a few seconds after a tap (phones have no hover).
+  const [tip, setTip] = useState<Mode | null>(null)
+  const tipTimer = useRef(0)
+  const showTip = (m: Mode | null, ms = 0) => {
+    window.clearTimeout(tipTimer.current)
+    setTip(m)
+    if (m && ms) tipTimer.current = window.setTimeout(() => setTip(null), ms)
+  }
+  useEffect(() => () => window.clearTimeout(tipTimer.current), [])
+  // "Pick a color!" bubble beside the first cat: the first time the game goes multiplayer, until a cat is chosen.
+  const [catHint, setCatHint] = useState(() => !catHintSeen() && init.count > 1)
+  useEffect(() => {
+    if (!catHint) return
+    const t = window.setTimeout(() => setCatHint(false), 6000)
+    return () => window.clearTimeout(t)
+  }, [catHint])
   // The year grid opens in a popup over the start screen, so the screen itself never grows or scrolls.
   const [yearsOpen, setYearsOpen] = useState(false)
   const yearDlg = useRef<HTMLDialogElement>(null)
@@ -63,6 +85,8 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
 
   const setCount = (c: number) => {
     const n = Math.max(1, Math.min(MAX_PLAYERS, c))
+    if (names.length === 1 && n > 1 && !catHintSeen()) setCatHint(true)
+    if (n === 1) setCatHint(false)
     setNames((prev) => Array.from({ length: n }, (_, i) => prev[i] ?? ''))
     setCats((prev) => fillCats(n, prev.slice(0, n)))
     setChoosing(null)
@@ -114,7 +138,8 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
           onStart(
             names.map((n, i) => n.trim() || `Player ${i + 1}`),
             solo ? null : cats,
-            startYear,
+            start,
+            mode,
           )
         }}
       >
@@ -139,15 +164,24 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
                 <div className="player-row">
                   <button
                     type="button"
-                    className="cat-btn"
+                    className={'cat-btn' + (i === 0 && catHint ? ' hinting' : '')}
                     style={{ '--cat': catColor(cats[i]) } as React.CSSProperties}
                     aria-label={`Choose a cat for player ${i + 1}`}
                     aria-expanded={choosing === i}
                     title="Choose a cat"
-                    onClick={() => setChoosing(choosing === i ? null : i)}
+                    onClick={() => {
+                      setChoosing(choosing === i ? null : i)
+                      setCatHint(false)
+                      markCatHintSeen()
+                    }}
                   >
                     <Cat cat={cats[i]} size={40} />
                   </button>
+                  {i === 0 && catHint && (
+                    <span className="cat-hint" role="status">
+                      Pick a color!
+                    </span>
+                  )}
                   {/* Not called a "name" anywhere the browser looks (label, name, id), and autocomplete off:
                       Chrome read "Name of player 1" as a person's full-name field and offered saved addresses. */}
                   <input
@@ -164,7 +198,7 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
                     placeholder={`Player ${i + 1}`}
                     value={n}
                     maxLength={16}
-                    onFocus={() => setChoosing(null)}
+                    onFocus={() => (setChoosing(null), setCatHint(false))}
                     onChange={(e) => setNames((prev) => prev.map((p, j) => (j === i ? e.target.value : p)))}
                   />
                 </div>
@@ -195,6 +229,38 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
           </ul>
         )}
 
+        {modes.length > 1 && (
+          <div className="field mode-field">
+            <div className="modes" role="radiogroup" aria-label="Game mode" onPointerLeave={(e) => e.pointerType === 'mouse' && showTip(null)}>
+              {modes.map((m) => (
+                <button
+                  type="button"
+                  key={m}
+                  role="radio"
+                  aria-checked={mode === m}
+                  aria-describedby={`tip-${m}`}
+                  className={'mode-btn mode-' + m + (mode === m ? ' on' : '')}
+                  onPointerEnter={(e) => e.pointerType === 'mouse' && showTip(m)}
+                  onFocus={(e) => e.currentTarget.matches(':focus-visible') && showTip(m)}
+                  onBlur={() => showTip(null)}
+                  onClick={() => {
+                    onMode(m)
+                    showTip(m, 4500)
+                  }}
+                >
+                  <Icon name={m === 'cult' ? 'disc' : 'star'} size={18} />
+                  {MODES[m].name}
+                </button>
+              ))}
+              {modes.map((m) => (
+                <span key={m} id={`tip-${m}`} role="tooltip" className={'mode-tip tip-' + m + (tip === m ? ' show' : '')}>
+                  {MODES[m].tip}
+                </span>
+              ))}
+            </div>
+          </div>
+        )}
+
         <div className="field">
           <span className="label">Start year</span>
           <button
@@ -203,10 +269,10 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
             aria-expanded={yearsOpen}
             aria-controls="year-grid"
             aria-haspopup="dialog"
-            aria-label={`Start year ${startYear}`}
+            aria-label={`Start year ${start}`}
             onClick={() => setYearsOpen(!yearsOpen)}
           >
-            {startYear}
+            {start}
             <Icon name="chevron" size={18} />
           </button>
         </div>
@@ -232,8 +298,8 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
                 type="button"
                 key={y}
                 role="radio"
-                aria-checked={y === startYear}
-                className={'year-chip' + (y === startYear ? ' on' : '')}
+                aria-checked={y === start}
+                className={'year-chip' + (y === start ? ' on' : '')}
                 // first year sits in its own column so every row starts on a round year
                 style={i === 0 ? ({ '--c5': (y % 5) + 1 } as React.CSSProperties) : undefined}
                 onClick={() => {
