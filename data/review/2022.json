@@ -66,7 +66,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Apna Bana Le",
@@ -131,7 +132,8 @@
     ],
     "clipStart": 42,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tere Hawaale",
@@ -203,7 +205,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Manike",
@@ -274,7 +277,8 @@
     ],
     "clipStart": 76,
     "approved": true,
-    "note": "Matched to the Wikipedia track list."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Bhool Bhulaiyaa",
@@ -348,7 +352,8 @@
     ],
     "clipStart": 79,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Deva Deva",
@@ -418,7 +423,8 @@
     ],
     "clipStart": 111,
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Dil",
@@ -481,7 +487,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Dholida",
@@ -546,7 +553,8 @@
     ],
     "clipStart": 28,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Shaamat",
@@ -615,7 +623,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Thumkeshwari",
@@ -649,7 +658,8 @@
     ],
     "clipStart": 149,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Galliyan Returns",
@@ -718,7 +728,8 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Rangisari",
@@ -792,7 +803,8 @@
     ],
     "clipStart": 76,
     "approved": true,
-    "note": "Matched to the Wikipedia track list."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Meri Jaan",
@@ -822,7 +834,8 @@
     ],
     "clipStart": 55,
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Fitoor",
@@ -846,7 +859,8 @@
     "alternatives": [],
     "clipStart": 142,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "The Punjaabban Song",
@@ -921,7 +935,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Dance Ka Bhoot",
@@ -982,7 +997,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Meri Jaan – Telugu",
@@ -1021,7 +1037,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "De Taali",
@@ -1070,7 +1087,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jab Saiyaan",
@@ -1125,7 +1143,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Ami Je Tomar Tandav",
@@ -1188,7 +1207,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jungle Mein Kaand",
@@ -1222,7 +1242,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Nain Ta Heere",
@@ -1294,7 +1315,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Rasiya",
@@ -1347,7 +1369,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Jhume Re Gori",
@@ -1397,7 +1420,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Ji Huzoor",
@@ -1419,7 +1443,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Hum Nashe Mein Toh Nahin",
@@ -1467,7 +1492,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Shikayat",
@@ -1514,7 +1540,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Alcoholia",
@@ -1570,7 +1597,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Sun Zara",
@@ -1617,7 +1645,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Phir Na Aisi Raat Aayegi",
@@ -1656,7 +1685,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Mere Dholna",
@@ -1719,7 +1749,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jai Shree Ram",
@@ -1758,7 +1789,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Dil De Diya",
@@ -1805,7 +1837,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Bande",
@@ -1852,7 +1885,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Kahani",
@@ -1907,7 +1941,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Haaniya Ve",
@@ -1954,7 +1989,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tur Kalleyan",
@@ -2011,7 +2047,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Duppata",
@@ -2059,7 +2096,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Main Ki Karaan?",
@@ -2099,7 +2137,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "DaFa Kar",
@@ -2144,7 +2183,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Jalwanuma",
@@ -2189,7 +2229,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Naa Tere Bin",
@@ -2236,7 +2277,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Baaki Sab Theek",
@@ -2268,7 +2310,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Miss Hairan",
@@ -2313,7 +2356,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Aashiqui",
@@ -2361,7 +2405,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Kesariya 8K",
@@ -2380,7 +2425,8 @@
     "source": "index",
     "alternatives": [],
     "approved": false,
-    "note": "Not a song title."
+    "note": "Not a song title.",
+    "resolveNote": null
   },
   {
     "title": "Jaise Savan",
@@ -2428,7 +2474,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Sanjay Leela Bhansali",
@@ -2457,7 +2504,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Shiva",
@@ -2526,7 +2574,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Kaale Naina",
@@ -2549,7 +2598,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Rok Leyy",
@@ -2588,7 +2638,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Dev Theme",
@@ -2633,7 +2684,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Muskurahat",
@@ -2664,7 +2716,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Hunkara",
@@ -2686,7 +2739,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Introducing Isha",
@@ -2705,7 +2759,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Oo Saahiba",
@@ -2752,7 +2807,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Nach Punjaban",
@@ -2825,7 +2881,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Umang Agarwal hrithikians). Check it."
+    "note": "Not a known official channel (Umang Agarwal hrithikians). Check it.",
+    "resolveNote": "Not a known official channel (Umang Agarwal hrithikians). Check it."
   },
   {
     "title": "Rehnuma",
@@ -2870,7 +2927,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Bhushan K",
@@ -2889,7 +2947,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Thank God",
@@ -2937,7 +2996,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Kisi Ki Muskurahaton Pe",
@@ -2956,7 +3016,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Anees B",
@@ -2985,7 +3046,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Jugjugg Jeeyo",
@@ -3056,7 +3118,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Whatte Fun",
@@ -3079,7 +3142,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Laal Singh Chaddha",
@@ -3098,7 +3162,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Gangu Bai",
@@ -3127,7 +3192,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Pushkar & Gayatri",
@@ -3164,7 +3230,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Om Namah Shivaay",
@@ -3195,7 +3262,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "The Other Kapur Show",
@@ -3214,7 +3282,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Advait",
@@ -3233,7 +3302,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Yaara",
@@ -3280,7 +3350,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tum Jo Gaye",
@@ -3311,7 +3382,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Mauka Parast",
@@ -3348,7 +3420,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Introduction with Ruhaan and Reet",
@@ -3367,7 +3440,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "The Revenge of the Spirit",
@@ -3386,7 +3460,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Entering the Bhool Bhulaiyaa",
@@ -3405,7 +3480,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Manjulika's Story",
@@ -3424,7 +3500,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "The Horror Begins",
@@ -3443,7 +3520,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "The Ghost Strikes",
@@ -3462,7 +3540,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Meeting Monjulika",
@@ -3481,6 +3560,7 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   }
 ]

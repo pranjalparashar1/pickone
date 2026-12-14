@@ -45,7 +45,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Hui Aankh Nam",
@@ -76,7 +77,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Dil Hai Ki Manta Nahin",
@@ -137,7 +139,8 @@
       }
     ],
     "clipStart": 129,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Aaj Hum Tum O Sanam",
@@ -159,7 +162,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tumse Milne Ki Tamanna Hai",
@@ -199,7 +203,8 @@
     ],
     "clipStart": 111,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tumse Milne Ko Dil Karta Hai",
@@ -255,7 +260,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Hum Tere Bin Kahin",
@@ -327,7 +333,8 @@
       }
     ],
     "approved": true,
-    "note": "Matched to the Wikipedia track list."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Dheere Dheere Pyar Ko Badhana Hai",
@@ -359,7 +366,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Zindagi Ki Talaash Mein",
@@ -390,7 +398,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jise Dekh Mera Dil Dhadka",
@@ -438,7 +447,8 @@
     ],
     "clipStart": 161,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Mainu Ishq Da Lagya Rog",
@@ -493,7 +503,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Premi Aashiq Aawara",
@@ -532,7 +543,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jeeye To Jeeye Kaise",
@@ -590,7 +602,8 @@
     ],
     "clipStart": 101,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Chudi Maza Na Degi",
@@ -661,7 +674,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Mera Dil Bhi Kitna Pagal Hai",
@@ -710,7 +724,8 @@
     ],
     "clipStart": 137,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Adayein Bhi Hain Mohabbat Bhi Hai",
@@ -750,7 +765,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Arif Khan",
@@ -769,7 +785,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Tu Shayar Hai Main Teri Shayari",
@@ -808,7 +825,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Ilu Ilu",
@@ -882,7 +900,8 @@
       }
     ],
     "clipStart": 490,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Imli Ka Boota",
@@ -931,7 +950,8 @@
     ],
     "clipStart": 93,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Aisa Bhi Dekho Waqt",
@@ -963,7 +983,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jab Jab Pyar Pe Pehra",
@@ -1011,7 +1032,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Zamane Ke Dekhein Hain Rang Hazaar",
@@ -1059,7 +1081,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Maine Pyaar Tumhi Se Kiya Hai",
@@ -1107,7 +1130,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Yaara Seeli Seeli",
@@ -1155,7 +1179,8 @@
     ],
     "clipStart": 60,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tumhein Apna Banane Ki",
@@ -1227,7 +1252,8 @@
       }
     ],
     "approved": true,
-    "note": "Matched to the Wikipedia track list."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Mujhe Allah Ki Kasam",
@@ -1300,7 +1326,8 @@
     ],
     "clipStart": 181,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "O Hare Dupattewali",
@@ -1355,7 +1382,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Saudagar Sauda Kar",
@@ -1371,7 +1399,7 @@
     "videoId": "Lpwlp1HafLo",
     "channel": "Tips Official",
     "videoTitle": "Saudagar Sauda Kar | Saudagar | Manisha | Kavita Krishnamurthy, Sukhwinder Singh, Manhar | 90's Hits",
-    "viewsAtResolve": 60994013,
+    "viewsAtResolve": 61117605,
     "uploads": [
       "Lpwlp1HafLo",
       "cCPvOpl3cyM"
@@ -1396,7 +1424,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Pehli Baar Mile Hain",
@@ -1427,7 +1456,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Priyatama O Meri Priyatama",
@@ -1468,7 +1498,8 @@
     ],
     "clipStart": 145,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Teri Yaad Aati Hain",
@@ -1500,7 +1531,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Be-Iraada Nazar Mil Gayi",
@@ -1547,7 +1579,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Bahut Pyar Karte Hain",
@@ -1620,7 +1653,8 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Romantic Gaane). Check it."
+    "note": "Not a known official channel (Romantic Gaane). Check it.",
+    "resolveNote": "Not a known official channel (Romantic Gaane). Check it."
   },
   {
     "title": "O Mere Jijaji",
@@ -1641,7 +1675,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Morni Baga Ma Bole",
@@ -1670,7 +1705,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Megha Re Megha Re",
@@ -1710,7 +1746,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Baba Bolta Hain Bas Ho Gaya Extended Version",
@@ -1747,7 +1784,8 @@
       }
     ],
     "approved": false,
-    "note": "Not a song title."
+    "note": "Not a song title.",
+    "resolveNote": null
   },
   {
     "title": "Meri Jaan Chali",
@@ -1768,7 +1806,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "I Love You",
@@ -1800,7 +1839,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Phool Aur Kaante",
@@ -1829,7 +1869,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Jumma Chumma De De",
@@ -1885,7 +1926,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Janewale O Janewale",
@@ -1907,7 +1949,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Chudiyan Khanak Gayeen",
@@ -1940,7 +1983,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Kagaz Kalam Davaat",
@@ -1980,7 +2024,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Kabhi Main Kahoon",
@@ -2020,7 +2065,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Sanam Bewafa, O Sanam Bewafa, Main Nahin Bewafa",
@@ -2052,7 +2098,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Ek Doosre Se Karte Hain Pyaar Hum",
@@ -2087,7 +2134,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Teri Dosti Se",
@@ -2127,7 +2175,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Yeh Lamhe Yeh Pal",
@@ -2158,7 +2207,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Deewane Tere Naam Ke",
@@ -2179,7 +2229,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Der Na Ho Jaye Kahin",
@@ -2214,7 +2265,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Allah Karam Karna",
@@ -2245,7 +2297,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Kabhi Tu Chhalia Lagta Hai",
@@ -2293,7 +2346,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Duja Koi Roye",
@@ -2312,7 +2366,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Tune Dil Mera Toda",
@@ -2357,7 +2412,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Dulhan Tu Dulha Main",
@@ -2397,7 +2453,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Radha Nachegi",
@@ -2429,7 +2486,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Saudagar",
@@ -2448,7 +2506,8 @@
     "source": "index",
     "alternatives": [],
     "approved": false,
-    "note": "Same song as Saudagar Sauda Kar."
+    "note": "Same song as Saudagar Sauda Kar.",
+    "resolveNote": null
   },
   {
     "title": "Yaarana Yaar Ka",
@@ -2488,7 +2547,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Bitiya Rani",
@@ -2507,7 +2567,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Mohabbat Ki Hai Tumhare Liye",
@@ -2529,7 +2590,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jao Tum Chaahe Jahan",
@@ -2558,7 +2620,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Meri Bindiya",
@@ -2577,7 +2640,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tumse Jo Dekhte Hi Pyar Hua Zindagi Mein",
@@ -2617,7 +2681,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Ja Re Ja O Besharam Chanda",
@@ -2636,7 +2701,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Dheere Dheere Hausla",
@@ -2658,7 +2724,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Gabbar Singh Yeh",
@@ -2690,7 +2757,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Angoor Ka Dana Hoon",
@@ -2721,7 +2789,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Yaad Nahin Bhool Gaya",
@@ -2761,7 +2830,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "O Mere Sapnon Ke Saudagar",
@@ -2792,7 +2862,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Le Le Dil",
@@ -2824,7 +2895,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Humse Tum Dosti Kar Lo",
@@ -2843,7 +2915,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Rehne Ko Ghar Nahin",
@@ -2876,7 +2949,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tu Chahat Hai",
@@ -2916,7 +2990,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Nadeem Sharvan",
@@ -2935,7 +3010,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Mohe Chhedo Naa",
@@ -2974,7 +3050,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Pehli Baarish Main Aur Tu",
@@ -3014,7 +3091,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Galyat Sankali Sonyachi",
@@ -3046,7 +3124,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Bahut Pyar Karte Hai-Female",
@@ -3065,7 +3144,8 @@
     "source": "index",
     "alternatives": [],
     "approved": false,
-    "note": "Not a song title."
+    "note": "Not a song title.",
+    "resolveNote": null
   },
   {
     "title": "Pyar Hua Chori Chori",
@@ -3094,7 +3174,8 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Kya Sochta Hai Ae Dil",
@@ -3115,7 +3196,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Arey Logon Zara Dekho",
@@ -3152,7 +3234,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Sun Sun Sun Sun Sun Dilruba",
@@ -3174,7 +3257,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tere In Galon Pe Ka Kha Ga Gha",
@@ -3203,7 +3287,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Har Ghadi Mere Pyar",
@@ -3240,7 +3325,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Hum Hain Prem Qaidi",
@@ -3277,7 +3363,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Mohabbat Ki Ki",
@@ -3309,7 +3396,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Antakshree",
@@ -3328,7 +3416,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Jinke Aage Ji Jinke Pichhe Ji",
@@ -3347,7 +3436,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Kaise Mizaj Aap Ke Hain",
@@ -3369,7 +3459,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Aaja Aaja Aaja",
@@ -3398,7 +3489,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Sun Dilruba Dil Ki Sada",
@@ -3429,7 +3521,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tu Hain Khush Rang",
@@ -3448,7 +3541,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Maut Se Kya Darna",
@@ -3480,7 +3574,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Mera Kanwara Padosi",
@@ -3499,7 +3594,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "O Mata Ke Ladle Soja Tu",
@@ -3518,7 +3614,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Bedardi Tere Pyar Ne",
@@ -3539,7 +3636,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Moochwale Bachche",
@@ -3558,7 +3656,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Tumse Thoda Sa",
@@ -3580,7 +3679,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "I Live For You",
@@ -3609,7 +3709,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Marhaba Sayyedi",
@@ -3630,7 +3731,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Hum To Mashhor Hue Hain",
@@ -3651,7 +3753,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Sanam Mere Sanam",
@@ -3690,7 +3793,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tak Dhin Dhin Tak",
@@ -3723,7 +3827,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Dil Tujhpe Aa Gaya",
@@ -3771,7 +3876,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Whole Day Whole Night",
@@ -3803,7 +3909,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Pyar Bada Mushkil Hai",
@@ -3835,7 +3942,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Pyar Tera Pyar",
@@ -3866,7 +3974,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Ladka Kunwara",
@@ -3897,7 +4006,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Vash Malle",
@@ -3918,7 +4028,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Aayi Bahar Phool Khilati",
@@ -3937,7 +4048,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Ek Phool Sa Chehra Hai",
@@ -3958,7 +4070,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tum Ho Ajnabee Toh",
@@ -3977,7 +4090,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Naar Daana Anar Daana",
@@ -3996,7 +4110,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Aayo Re Aayo Nandlal",
@@ -4015,7 +4130,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Yaar Pe Yeh Dil Mera",
@@ -4036,7 +4152,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Sajna Tere Bina Kya Jeena",
@@ -4058,7 +4175,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tana Dere Na Tana Na De Sundari",
@@ -4080,7 +4198,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Deewana Dil Bin Sajna Ke Maane Na",
@@ -4102,7 +4221,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Main Der Karta Nahin",
@@ -4124,7 +4244,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Main Ek Sadi Se",
@@ -4145,7 +4266,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Chitthiye Ni Dard Firaaq Valiye",
@@ -4166,7 +4288,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Ja Ja Re",
@@ -4188,6 +4311,7 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   }
 ]

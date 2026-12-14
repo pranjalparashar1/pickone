@@ -69,7 +69,8 @@
       }
     ],
     "clipStart": 198,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Man Kyun Behka",
@@ -117,7 +118,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Mujhe Naulakha Manga De",
@@ -158,7 +160,8 @@
     ],
     "clipStart": 262,
     "approved": true,
-    "note": "Matched to the Wikipedia track list."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Tohfa Tohfa",
@@ -228,7 +231,8 @@
       }
     ],
     "approved": true,
-    "note": "Matched to the Wikipedia track list."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Mujhe Tum Yaad Karna",
@@ -257,7 +261,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Intaha Ho Gai Intezar Ki",
@@ -269,7 +274,7 @@
     "videoId": "hD0vuSJxzmc",
     "channel": "Old Hindi Songs",
     "videoTitle": "Intaha Ho Gai Intezar Ki - Audio | Sharaabi | Amitabh Bachchan, Jaya P, Asha Bhosle, Kishore Kumar",
-    "viewsAtResolve": 25947300,
+    "viewsAtResolve": 26054424,
     "uploads": [
       "hD0vuSJxzmc",
       "Awvq_0H-vdo"
@@ -310,7 +315,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "O Holi Aayee",
@@ -344,7 +350,8 @@
     ],
     "clipStart": 187,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Manzilen Apni Jagah Hain",
@@ -366,7 +373,8 @@
     "source": "index",
     "alternatives": [],
     "clipStart": 60,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Ghar Ek Mandir",
@@ -385,7 +393,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Jhoom Jhoom Jhoom Baba",
@@ -404,7 +413,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Gori Tere Ang Ang Mein Roop Rang Ke Bhare Hue",
@@ -461,7 +471,8 @@
     ],
     "clipStart": 159,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Inteha Ho Gai",
@@ -480,7 +491,8 @@
     "source": "index",
     "alternatives": [],
     "approved": false,
-    "note": "Same song as Intaha Ho Gai Intezar Ki."
+    "note": "Same song as Intaha Ho Gai Intezar Ki.",
+    "resolveNote": null
   },
   {
     "title": "Zindagi Aa Raha Hoon Main",
@@ -517,7 +529,8 @@
       }
     ],
     "clipStart": 84,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Ek Aankh Maroon To Parda Hat Jaye",
@@ -557,7 +570,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Bichchoo Lad Gaya",
@@ -577,7 +591,8 @@
     "alternatives": [],
     "clipStart": 80,
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Kab Se Khada Main Tere Liye",
@@ -617,7 +632,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Kasam Paida Karne Wale Ki",
@@ -638,7 +654,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Sanjh Dhale",
@@ -677,7 +694,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Inteha Ho Gayi",
@@ -734,7 +752,8 @@
       }
     ],
     "approved": false,
-    "note": "Same song as Intaha Ho Gai Intezar Ki."
+    "note": "Same song as Intaha Ho Gai Intezar Ki.",
+    "resolveNote": null
   },
   {
     "title": "Maqsad",
@@ -771,7 +790,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Neelam Ke Nabh Chhayee Pukharaji Janki",
@@ -808,7 +828,8 @@
       }
     ],
     "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "O Devi, O Baby",
@@ -839,7 +860,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Albela Mausam Kehta Hai Swagatam",
@@ -871,7 +893,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Milan Maujon Se Maujon Ka",
@@ -903,7 +926,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Aaj Abhi Yahin",
@@ -926,7 +950,8 @@
     "alternatives": [],
     "clipStart": 241,
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "1/14",
@@ -994,8 +1019,9 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "approved": false,
+    "note": "A movie part, not a song.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "12/14",
@@ -1013,8 +1039,9 @@
     ],
     "source": "index",
     "alternatives": [],
-    "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "approved": false,
+    "note": "A movie part, not a song.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Lo Main Ban Gaya Thanedar",
@@ -1035,7 +1062,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jeena Bhi Kya Hai Jeena",
@@ -1075,7 +1103,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "14/14",
@@ -1103,8 +1132,9 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "approved": false,
+    "note": "A movie part, not a song.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Bolo Jai Seeta Ram",
@@ -1127,7 +1157,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Gussa Chhod, Dil Na Tod",
@@ -1148,7 +1179,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "13/14",
@@ -1166,8 +1198,9 @@
     ],
     "source": "index",
     "alternatives": [],
-    "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "approved": false,
+    "note": "A movie part, not a song.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Come Closer",
@@ -1188,7 +1221,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Laachari Ko, Majboori Ko",
@@ -1219,7 +1253,8 @@
       }
     ],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Har Ghadi Dhal Rahi Sham Hai Zindagi",
@@ -1238,7 +1273,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Aa Jao, Naagraja Tum Aa Jao",
@@ -1259,7 +1295,8 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Disco 84, Disco 84",
@@ -1280,6 +1317,7 @@
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "From the Wikipedia track list."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   }
 ]

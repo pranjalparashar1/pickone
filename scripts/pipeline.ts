@@ -617,7 +617,7 @@ export function castHit(f: FilmCandidate, n: string, title: string, year: number
   // The full name anywhere ("Shah Rukh Khan" normalises to short words the rule below skips).
   if (f.cast.some((a) => ` ${n} `.includes(` ${norm(a)} `))) return true
   // Common surnames ("Tulsi Kumar", "Bhushan Kumar") say nothing about the cast.
-  return f.cast.some((a) => words(a).some((w) => w.length > 3 && !/^(kamar|sig|sarma|divi)$/.test(w) && hay.has(w)))
+  return f.cast.some((a) => words(a).some((w) => w.length > 3 && !/^(kamar|sig|sarma|divi|kapar)$/.test(w) && hay.has(w)))
 }
 
 // ---------- resolve ----------

@@ -52,7 +52,8 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Ho Gaya Hai Tujhko To Pyar Sajna",
@@ -102,7 +103,8 @@
       }
     ],
     "clipStart": 101,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Zara Sa Jhoom Loon Main",
@@ -166,7 +168,8 @@
       }
     ],
     "clipStart": 194,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Mere Khwabon Mein Jo Aaye",
@@ -231,7 +234,8 @@
       }
     ],
     "clipStart": 28,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Tujhe Dekha To",
@@ -295,7 +299,8 @@
       }
     ],
     "clipStart": 169,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Yeh Bandhan To",
@@ -368,7 +373,8 @@
       }
     ],
     "clipStart": 147,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Made in India",
@@ -439,7 +445,8 @@
       }
     ],
     "clipStart": 64,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Jaati Hoon Main",
@@ -479,7 +486,8 @@
       }
     ],
     "clipStart": 150,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Ruk Ja O Dil Deewane",
@@ -518,7 +526,8 @@
       }
     ],
     "clipStart": 104,
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Nazrein Mili Dil Dhadka",
@@ -581,7 +590,8 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Kehna Hi Kya",
@@ -651,7 +661,8 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Raja Ko Rani Se Pyar Ho Gaya",
@@ -673,7 +684,8 @@
     ],
     "source": "index",
     "alternatives": [],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Humko Sirf Tumse Pyar Hai",
@@ -728,7 +740,8 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Mera Piya Ghar Aaya",
@@ -748,7 +761,8 @@
     ],
     "source": "index",
     "alternatives": [],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Tu Hi Re",
@@ -819,7 +833,8 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Rangeela Re",
@@ -849,7 +864,8 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Humma Humma",
@@ -881,7 +897,8 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Tanha Tanha",
@@ -899,7 +916,8 @@
     "uploads": [],
     "alternatives": [],
     "approved": false,
-    "note": "No upload found."
+    "note": "No upload found.",
+    "resolveNote": null
   },
   {
     "title": "Yaai Re",
@@ -919,7 +937,8 @@
     "uploads": [],
     "alternatives": [],
     "approved": false,
-    "note": "No upload found."
+    "note": "No upload found.",
+    "resolveNote": null
   },
   {
     "title": "Kya Kare Kya Na Kare",
@@ -937,7 +956,8 @@
     "uploads": [],
     "alternatives": [],
     "approved": false,
-    "note": "No upload found."
+    "note": "No upload found.",
+    "resolveNote": null
   },
   {
     "title": "Hai Rama",
@@ -956,7 +976,8 @@
     "uploads": [],
     "alternatives": [],
     "approved": false,
-    "note": "No upload found."
+    "note": "No upload found.",
+    "resolveNote": null
   },
   {
     "title": "Main To Raste Se Ja Raha Tha",
@@ -975,7 +996,8 @@
     "uploads": [],
     "alternatives": [],
     "approved": false,
-    "note": "No upload found."
+    "note": "No upload found.",
+    "resolveNote": null
   },
   {
     "title": "Husn Hai Suhana",
@@ -996,6 +1018,7 @@
     "alternatives": [],
     "clipStart": 84,
     "approved": false,
-    "note": "No upload found."
+    "note": "No upload found.",
+    "resolveNote": null
   }
 ]
