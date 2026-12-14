@@ -327,7 +327,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .board.answer.hush .slot.ringed::after { animation: none; }
 .board.answer .slot.win .plaster { transition: background 0.6s ease, color 0.6s ease; }
 .board.answer.hush .slot.win .plaster { background: var(--surface); color: var(--ink); }
-.board.answer .slot.win :is(.plaster .txt, .pickers) { transition: opacity 0.4s ease 0.05s, filter 0.4s ease 0.05s, transform 0.4s ease 0.05s; }
+.board.answer .slot.win :is(.plaster .txt, .pickers) { transition: opacity 0.2s ease, filter 0.2s ease, transform 0.2s ease; }
 .board.answer.hush .slot.win :is(.plaster .txt, .pickers) { opacity: 0; filter: blur(6px); transform: translateY(5px); transition: none; }
 .slot.win .plaster { background: var(--accent); color: var(--accent-ink); }
 .slot.win .plaster .views .raw, .slot.win .plaster .film { color: var(--accent-dim); }

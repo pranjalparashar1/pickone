@@ -1,7 +1,7 @@
 import type { GameState, Mode, RoundResult } from './types'
 
-/** Songs within this fraction of the top view count also count as correct (Q7). */
-export const TIE_TOLERANCE = 0.01
+/** Only songs with exactly the top view count win: a clear #1 is never a tie (pranjal, v2.0.5; was 1%). */
+export const TIE_TOLERANCE = 0
 
 /** Indexes of songs accepted as the answer. `views` is in any order. */
 export function winnersOf(views: number[]): number[] {

@@ -34,6 +34,7 @@ export const songKey = (year: number, i: number) => `${year}:${i}`
 export function Board(p: Props) {
   const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, avatars, animateLast, settled, hush } = p
   const total = songs.reduce((a, s) => a + s.views, 0) || 1
+  const shares = shareLabels(songs.map((s) => s.views / total))
   const mode = result ? 'answer' : onSelect ? 'pick' : 'reveal'
   return (
     <ol
@@ -117,7 +118,7 @@ export function Board(p: Props) {
                     <span className="rank rank-inline" aria-hidden>
                       {slot + 1}
                     </span>
-                    <b>{share(s.views / total)}</b>
+                    <b>{shares[songIdx]}</b>
                     <span className="raw">{formatViews(s.views)} views</span>
                   </span>
                 ) : (
@@ -164,9 +165,21 @@ export function Board(p: Props) {
 }
 
 /** Share of the year's total views: 34%, 4.2%, 0.8%. */
-function share(f: number) {
+function share(f: number, extra = 0) {
   const p = f * 100
-  return (p >= 10 ? Math.round(p) : p.toFixed(1).replace(/\.0$/, '')) + '%'
+  const d = (p >= 10 ? 0 : 1) + extra
+  return (d ? p.toFixed(d).replace(/\.?0+$/, '') : String(Math.round(p))) + '%'
+}
+
+/** Shares for a board: two different view counts never show the same number (17.4% and 17.3%, not 17% twice). */
+export function shareLabels(fs: number[]) {
+  return fs.map((f, i) => {
+    for (let extra = 0; extra < 3; extra++) {
+      const l = share(f, extra)
+      if (!fs.some((g, j) => j !== i && g !== f && share(g, extra) === l)) return l
+    }
+    return share(f, 3)
+  })
 }
 
 function Eq() {
