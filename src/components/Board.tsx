@@ -34,7 +34,12 @@ export function Board(p: Props) {
   const total = songs.reduce((a, s) => a + s.views, 0) || 1
   const mode = result ? 'answer' : onSelect ? 'pick' : 'reveal'
   return (
-    <ol className={'board ' + mode + (settled ? ' settled' : '')} aria-label={`Songs of ${year}`}>
+    <ol
+      className={'board ' + mode + (settled ? ' settled' : '')}
+      aria-label={`Songs of ${year}`}
+      // phones lay cards out two per row: count the rows that carry a picker tag, so CSS can size the playing card to fit
+      style={result ? ({ '--tagrows': new Set(order.flatMap((songIdx, slot) => (result.picks.includes(songIdx) ? [slot >> 1] : []))).size } as React.CSSProperties) : undefined}
+    >
       {order.map((songIdx, slot) => {
         if (slot >= revealed) {
           return (
@@ -106,6 +111,10 @@ export function Board(p: Props) {
                 </span>
                 {result ? (
                   <span className="views">
+                    {/* phones show the rank here, beside the share, so it stays readable however short the art gets */}
+                    <span className="rank rank-inline" aria-hidden>
+                      {slot + 1}
+                    </span>
                     <b>{share(s.views / total)}</b>
                     <span className="raw">{formatViews(s.views)} views</span>
                   </span>
@@ -120,7 +129,10 @@ export function Board(p: Props) {
               )}
               {onSelect && (
                 <button className="pick" aria-pressed={selected === songIdx} onClick={(e) => (e.stopPropagation(), onSelect(songIdx))}>
-                  {selected === songIdx ? 'Picked' : 'Pick'}
+                  <span className="pick-txt">{selected === songIdx ? 'Picked' : 'Pick'}</span>
+                  <span className="pick-dot" aria-hidden>
+                    <Icon name="check" size={16} />
+                  </span>
                 </button>
               )}
               {result && (

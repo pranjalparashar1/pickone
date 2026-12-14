@@ -37,6 +37,8 @@ button, input, select { font: inherit; color: inherit; }
 #root { min-height: 100dvh; }
 
 .app { position: relative; min-height: 100dvh; display: flex; flex-direction: column; }
+/* while playing, the game is exactly one window tall: the cards share the height instead of scrolling */
+.app.phase-reveal, .app.phase-pick, .app.phase-answer { height: 100dvh; }
 .screen { flex: 1; display: flex; flex-direction: column; min-height: 0; }
 .sample-banner { background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: 12px; text-align: center; padding: 3px 8px; }
 
@@ -82,21 +84,28 @@ button, input, select { font: inherit; color: inherit; }
 .stepper { display: flex; align-items: center; gap: 14px; }
 .stepper output { font-size: 1.4rem; font-weight: 600; min-width: 1.4ch; text-align: center; font-variant-numeric: tabular-nums; }
 .players { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+/* five or more players: two columns, so eight players fit without scrolling */
+.players.two { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 10px; }
+.players li { position: relative; }
 .player-row { display: flex; align-items: center; gap: 8px; }
 .cat-btn {
   flex: none; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center;
   background: var(--surface2); cursor: pointer; transition: transform 0.15s;
 }
 .cat-btn:hover { transform: scale(1.08) rotate(-4deg); }
-.cat-btn[aria-expanded='true'] { box-shadow: 0 0 0 2px var(--cat); }
 .cat { display: block; flex: none; }
-.cat-choices { display: flex; justify-content: center; gap: 10px; padding: 10px 0 4px; animation: rise 0.2s both; }
+/* the cat picker floats over the rows below instead of pushing them down (so it never adds a scrollbar) */
+.cat-choices {
+  position: absolute; z-index: 4; top: calc(100% + 6px); left: 0; display: flex; gap: 10px; padding: 10px;
+  border-radius: 16px; background: var(--surface); box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55); animation: rise 0.2s both;
+}
+.players.two li:nth-child(even) .cat-choices { left: auto; right: 0; }
 .cat-choice {
   width: 64px; height: 64px; padding: 0; border: 0; border-radius: 16px; display: grid; place-items: center;
   background: var(--surface2); cursor: pointer; transition: transform 0.15s, background 0.15s;
 }
 .cat-choice:hover { transform: translateY(-2px) scale(1.05); }
-.cat-choice.on { background: color-mix(in srgb, var(--cat) 28%, var(--surface2)); box-shadow: 0 0 0 2px var(--cat); }
+.cat-choice.on { background: color-mix(in srgb, var(--cat) 28%, var(--surface2)); }
 /* start year: a compact button like the old dropdown; the grid of years opens under it on tap */
 .year-pick {
   display: inline-flex; align-items: center; gap: 10px; min-height: 44px; min-width: 110px; padding: 0 12px 0 14px; justify-content: space-between;
@@ -104,10 +113,19 @@ button, input, select { font: inherit; color: inherit; }
 }
 .year-pick .icon { transition: transform 0.15s; color: var(--muted); }
 .year-pick.open .icon { transform: rotate(180deg); }
-.year-grid { flex: 1 1 100%; display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; animation: rise 0.2s both; }
+/* the year grid opens in a popup (native modal dialog: Escape and a backdrop tap close it) */
+.year-dlg {
+  width: min(440px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); padding: 0; border: 0; border-radius: 16px;
+  background: var(--surface); color: var(--ink); box-shadow: 0 24px 64px rgba(0, 0, 0, 0.6); overflow: auto;
+}
+.year-dlg[open] { animation: pop 0.18s ease-out both; }
+.year-dlg::backdrop { background: rgba(17, 19, 20, 0.72); }
+@keyframes pop { from { opacity: 0; transform: scale(0.96); } to { opacity: 1; transform: none; } }
+.year-panel { padding: 14px; }
+.year-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; }
 .year-grid .year-chip:first-child { grid-column-start: var(--c5, 1); }
 .year-chip {
-  min-height: 34px; padding: 0; border: 0; border-radius: 8px; background: var(--surface2); color: var(--ink);
+  min-height: 40px; padding: 0; border: 0; border-radius: 8px; background: var(--surface2); color: var(--ink);
   font-weight: 600; font-size: 0.86rem; font-variant-numeric: tabular-nums; cursor: pointer; transition: background 0.12s, transform 0.1s;
 }
 .year-chip:hover { background: #2c2f31; }  /* (not in #298) surface2 lifted for hover */
@@ -119,6 +137,12 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .chip { min-height: 40px; min-width: 52px; padding: 0 14px; font-weight: 600; border-radius: 10px; border: 1px solid var(--line2); background: none; cursor: pointer; }
 .chip.on { background: var(--peach); border-color: var(--peach); color: var(--bg); }
 .setup .btn.big { align-self: center; }
+/* short screens: less air around the start screen so it still fits without scrolling */
+@media (max-height: 640px) {
+  .setup { padding: 12px 16px 16px; }
+  .setup-head { margin: 0 0 12px; }
+  .setup-form { gap: 14px; }
+}
 
 /* ---------- header ---------- */
 .game-head {
@@ -148,7 +172,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   .vol input[type='range'] { width: 40px; }
   .head-ctl { gap: 4px; }
   /* phones: home | year | volume + End on one line, scores on the next */
-  .game-head { row-gap: 8px; }
+  .game-head { row-gap: 6px; padding: 8px 12px 2px; padding-top: calc(8px + env(safe-area-inset-top)); }
   .head-right { display: contents; }
   .head-right .strip { grid-row: 2; grid-column: 1 / -1; justify-content: center; }
   .head-ctl { grid-row: 1; grid-column: 3; justify-self: end; }
@@ -157,15 +181,20 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 
 /* ---------- board ---------- */
 .round-main { flex: 1; display: flex; flex-direction: column; min-height: 0; padding: 0 12px; }
+/* No scrolling: the board takes whatever height is left between the header and the button, and the rows
+   share it (1fr each, never less than a card's title plate). Art takes the rest of each row, so it gets
+   shorter on short windows instead of pushing the page down. The card that is playing needs its art at
+   least 200px tall for the YouTube player (its minimum size), so its row claims that and the other rows
+   give way; on very short phones (--live) it takes what is left and the player overlaps a little. */
 .board {
-  /* card width: as big as two rows allow, never under the player's 200px minimum so it never outgrows the art */
-  --cw: clamp(200px, calc((100dvh - 320px) / 2), 230px);
-  list-style: none; margin: 0 auto; padding: 0 0 8px; width: 100%;
-  display: grid; gap: 18px 12px; grid-template-columns: repeat(2, minmax(0, 1fr));
+  --cw: 230px;
+  --live: 200px;
+  list-style: none; margin: 0 auto; padding: 4px 0 0; width: 100%; flex: 1 1 0; min-height: 0;
+  display: grid; gap: 8px 10px; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(5, minmax(auto, 1fr));
 }
-.slot { position: relative; display: flex; flex-direction: column; gap: 8px; min-width: 0; transition: opacity 0.25s ease, filter 0.25s ease; }
+.slot { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 6px; min-width: 0; transition: opacity 0.25s ease, filter 0.25s ease; }
 .slot .art {
-  position: relative; display: block; width: 100%; aspect-ratio: 1; padding: 0; border: 0; overflow: hidden;
+  position: relative; display: block; width: 100%; flex: 1 1 0; min-height: 0; max-height: var(--cw); padding: 0; border: 0; overflow: hidden;
   border-radius: 12px; background: var(--surface2); cursor: pointer;
   box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35);
   transition: transform 0.18s ease;
@@ -183,7 +212,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .live-loading .art-btn, .live-playing .art-btn { background: var(--accent); color: var(--accent-ink); }
 /* while the player sits on a card, the art under it goes black, so no poster edge peeks out around the player;
    during the closing fade the art shows again so the clip fades into it */
-.slot.live-loading .art, .slot.live-playing .art, .slot.live-paused .art { background: #000; }
+.slot.live-loading .art, .slot.live-playing .art, .slot.live-paused .art { background: #000; min-height: var(--live); }
 .slot.live-loading .art img, .slot.live-playing .art img, .slot.live-paused .art img { visibility: hidden; }
 .slot.fading .art img { visibility: visible; }
 .no-clip .art { cursor: default; }
@@ -194,10 +223,11 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   font-size: 1rem; font-weight: 700; font-variant-numeric: tabular-nums; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 .slot.win .rank { background: var(--accent); color: var(--accent-ink); }
+.rank-inline { display: none; }
 
 .plaster {
-  position: relative; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 8px; min-height: 52px;
-  padding: 8px 10px; border-radius: 10px; border: 0; background: var(--surface); text-align: center;
+  position: relative; flex: none; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 8px; min-height: 48px;
+  padding: 7px 10px; border-radius: 10px; border: 0; background: var(--surface); text-align: center;
 }
 .plaster .txt { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
 .board.pick .plaster .txt { flex-basis: 100%; }
@@ -272,10 +302,63 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 @keyframes eq { from { height: 3px; } to { height: 14px; } }
 
 @media (min-width: 720px) {
-  .board { grid-template-columns: repeat(5, var(--cw)); width: auto; gap: 22px 16px; justify-content: center; }
-  .round-main { justify-content: center; gap: 10px; }
+  /* five columns, as wide as the window allows up to 230px; two rows share the height */
+  .board {
+    --cw: min(230px, calc((100vw - 88px) / 5));
+    grid-template-columns: repeat(5, var(--cw)); grid-template-rows: repeat(2, minmax(auto, 1fr));
+    width: auto; gap: 16px; justify-content: center; align-content: center; padding-top: 8px;
+  }
 }
-.round-main .actions { position: sticky; bottom: 0; z-index: 2; background: var(--bg); }
+.round-main .actions { flex: none; background: var(--bg); }
+
+/* phones: tighter spacing, and the whole title plate is the Pick button (a dot on the right shows the pick) */
+@media (max-width: 719px) {
+  /* the playing card's art: 200px when the rest of the board can still fit, less on short phones
+     (there the player overlaps the cards around it rather than push the page into a scroll) */
+  .board { container-type: size; }
+  /* 310px = the other four rows at their smallest (title plate only) plus gaps and this card's own plate;
+     the answer's plates are taller, and each two-card row holding a pick tag adds a tag line (--tagrows, set by Board) */
+  .board .slot { --live: clamp(48px, calc(100cqh - 272px), 200px); }
+  .board.answer .slot { --live: clamp(48px, calc(100cqh - 336px - var(--tagrows, 0) * 26px), 200px); }
+  .board { gap: 6px 8px; }
+  .slot { gap: 4px; }
+  .plaster { padding: 5px 8px; min-height: 44px; }
+  .board.pick .plaster { padding-right: 38px; }
+  .round-main .actions { padding-top: 6px; padding-bottom: calc(8px + env(safe-area-inset-bottom)); }
+  .board.pick .plaster { cursor: pointer; transition: background 0.15s; }
+  .board.pick .plaster .pick {
+    position: absolute; inset: 0; max-width: none; min-height: 0; padding: 0; border: 0; border-radius: 10px; background: transparent;
+  }
+  .board.pick .plaster .pick:hover { background: rgba(248, 237, 67, 0.04); }
+  .board.pick .plaster .pick-txt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .board.pick .plaster .pick-dot {
+    position: absolute; right: 10px; top: 50%; width: 24px; height: 24px; margin-top: -12px; border-radius: 50%;
+    display: grid; place-items: center; background: var(--surface2); color: transparent; transition: background 0.15s, color 0.15s;
+  }
+  .board.pick .slot.selected .plaster { background: var(--accent); color: var(--accent-ink); }
+  .board.pick .slot.selected .plaster .film { color: rgba(17, 19, 20, 0.66); }
+  .board.pick .slot.selected .plaster .pick { background: transparent; }
+  .board.pick .slot.selected .pick-dot { background: var(--accent-ink); color: var(--accent); }
+  .board .plaster .mini { position: relative; z-index: 1; order: -1; }
+  /* the art sits at the top of its row; when a row is short the art gets short, and the play button
+     hides once the art is too small to hold it (the art itself stays tappable) */
+  .slot { justify-content: flex-start; }
+  .slot .art { container-type: size; }
+  .slot .art .rank { display: none; }
+  .plaster .views { align-items: center; }
+  .plaster .rank-inline { display: grid; position: static; min-width: 28px; height: 26px; padding: 0 6px; border-radius: 7px; box-shadow: none; margin-right: 2px; }
+  .slot.win .plaster .rank-inline { background: var(--accent-ink); color: var(--accent); }
+  /* answer: no pause button in the plate (it would squeeze the title and views onto extra lines);
+     the player itself pauses and resumes on tap */
+  .board.answer .plaster .mini { display: none; }
+}
+@container (max-height: 46px) {
+  .art-btn { opacity: 0; }
+}
+@media (max-width: 719px) {}
+@media (min-width: 720px) {
+  .plaster .pick-dot { display: none; }
+}
 
 /* ---------- end ---------- */
 .end { width: 100%; max-width: 480px; margin: 0 auto; padding: 32px 16px; text-align: center; }
