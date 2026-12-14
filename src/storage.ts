@@ -83,22 +83,3 @@ export function saveMode(m: Mode) {
     /* ignore */
   }
 }
-
-const CAT_HINT = 'pickone:cat-hint:v1'
-
-/** The "Pick a color!" bubble shows until someone has opened the cat picker once. */
-export const catHintSeen = () => {
-  try {
-    return localStorage.getItem(CAT_HINT) === '1'
-  } catch {
-    return false
-  }
-}
-
-export function markCatHintSeen() {
-  try {
-    localStorage.setItem(CAT_HINT, '1')
-  } catch {
-    /* ignore */
-  }
-}
