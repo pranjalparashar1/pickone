@@ -5,21 +5,35 @@ import { Cat, catColor } from './components/Cat'
 import { EndScreen } from './components/EndScreen'
 import { Header } from './components/Header'
 import { Setup } from './components/Setup'
-import { dataVersion, isSample, preloadArt, songsFor, years as allYears } from './data'
+import { dataVersionFor, isSample, preloadArt, songsFor as songsForMode, yearsFor } from './data'
 import { type Action, planYears, reduce, scores, shuffled } from './game'
-import { loadGame, loadVolume, saveGame, saveVolume } from './storage'
-import type { GameState } from './types'
+import { loadGame, loadMode, loadVolume, saveGame, saveMode, saveVolume } from './storage'
+import type { GameState, Mode } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
 
 const IDLE: ClipState = { key: null, status: 'idle' }
 /** The winning song plays by itself for this long when the answer comes up. */
 const WINNER_SECONDS = 15
+/** The answer keeps the winner's title back until its clip has played this long. */
+const HUSH_SECONDS = 3
+/** ...but never waits longer than this for the clip to start (a slow load or an ad). */
+const HUSH_MAX_MS = 20000
 const topSong = (songs: { views: number }[]) => songs.reduce((best, s, i) => (s.views > songs[best].views ? i : best), 0)
 
 export default function App() {
-  const [saved, setSaved] = useState(() => loadGame(dataVersion))
+  const [saved, setSaved] = useState(() => loadGame(dataVersionFor))
   const [game, setGame] = useState<GameState | null>(null)
   const ref = useRef<GameState | null>(null)
+  // Mode chosen on the start screen (it themes the start screen live); a game keeps its own.
+  const [setupMode, setSetupModeState] = useState<Mode>(loadMode)
+  const setSetupMode = (m: Mode) => {
+    setSetupModeState(m)
+    saveMode(m)
+  }
+  /** Songs of a year in the current game's mode. */
+  const songsFor = (year: number, g: GameState | null) => songsForMode(year, g?.mode ?? 'classic')
+  // Answer: the winner's title stays hidden while its clip plays its first seconds.
+  const [hush, setHush] = useState(false)
   const [needsTap, setNeedsTap] = useState(false)
   // 3-2-1 veneer before each year; 0 = fading out. The board, art and first
   // clip warm up underneath it.
@@ -59,7 +73,7 @@ export default function App() {
   }, [])
 
   const clipOf = (year: number, idx: number, seconds = CLIP_SECONDS, fade = false): Clip => {
-    const s = songsFor(year)[idx]
+    const s = songsFor(year, ref.current)[idx]
     return { key: songKey(year, idx), videoId: s.videoId, start: s.clipStart, seconds, fade }
   }
 
@@ -98,17 +112,34 @@ export default function App() {
       p.prepare(clipOf(y, game.order[game.revealed]))
     } else if (game.phase === 'pick') {
       // The answer opens on the winner: cue it now, like the reveal's next clip (cue only, nothing plays).
-      p.prepare(clipOf(y, topSong(songsFor(y))))
+      p.prepare(clipOf(y, topSong(songsFor(y, game))))
     } else if (game.phase === 'answer' && game.years[game.round + 1] != null) {
       const ny = game.years[game.round + 1]
       p.prepare(clipOf(ny, nextOrder(game)[0]))
-      preloadArt(songsFor(ny))
+      preloadArt(songsFor(ny, game))
     } else p.prepare(null)
   }, [game])
 
   useEffect(() => {
-    if (game) preloadArt(songsFor(game.years[game.round]))
+    if (game) preloadArt(songsFor(game.years[game.round], game))
   }, [game?.years, game?.round])
+
+  // Hush: the answer opens with the winner playing and its title held back. The title comes in once the
+  // clip has played HUSH_SECONDS (counted from when it actually starts, so a slow load or an ad doesn't
+  // eat the suspense), or at once if the clip can't play, or after HUSH_MAX_MS whatever happens.
+  const winnerKey = game?.phase === 'answer' ? songKey(game.years[game.round], topSong(songsFor(game.years[game.round], game))) : null
+  useEffect(() => {
+    if (!hush) return
+    const t = window.setTimeout(() => setHush(false), HUSH_MAX_MS)
+    return () => window.clearTimeout(t)
+  }, [hush])
+  useEffect(() => {
+    if (!hush || !winnerKey) return
+    if (clip.key === winnerKey && clip.status === 'unavailable') return setHush(false)
+    if (clip.key !== winnerKey || clip.status !== 'playing') return
+    const t = window.setTimeout(() => setHush(false), HUSH_SECONDS * 1000)
+    return () => window.clearTimeout(t)
+  }, [hush, winnerKey, clip.key, clip.status])
 
   // Keep the card that just flipped in on screen (phones scroll the board).
   useEffect(() => {
@@ -144,15 +175,16 @@ export default function App() {
 
   const halt = () => playerRef.current?.halt()
 
-  function newOrder(year: number) {
-    return shuffled(songsFor(year).length)
+  function newOrder(year: number, mode: Mode = ref.current?.mode ?? 'classic') {
+    return shuffled(songsForMode(year, mode).length)
   }
 
-  const start = (players: string[], avatars: number[] | null, startYear: number) => {
-    const ys = planYears(allYears, startYear)
-    act({ type: 'start', players, ...(avatars ? { avatars } : {}), years: ys, order: newOrder(ys[0]), dataVersion })
+  const start = (players: string[], avatars: number[] | null, startYear: number, mode: Mode) => {
+    const ys = planYears(yearsFor(mode), startYear)
+    act({ type: 'start', mode, players, ...(avatars ? { avatars } : {}), years: ys, order: newOrder(ys[0], mode), dataVersion: dataVersionFor(mode) })
     setSaved(null)
     setUnavailable(new Set())
+    setHush(false)
     setCount(3)
   }
 
@@ -161,6 +193,7 @@ export default function App() {
     ref.current = saved
     setGame(saved)
     setSaved(null)
+    setHush(false)
     if (saved.phase === 'reveal') setNeedsTap(true)
   }
 
@@ -168,6 +201,8 @@ export default function App() {
     return shell(
       null,
         <Setup
+          mode={setupMode}
+          onMode={setSetupMode}
           saved={saved}
           onResume={resume}
           onDiscard={() => {
@@ -180,11 +215,14 @@ export default function App() {
   }
 
   const year = game.years[game.round]
-  const songs = songsFor(year)
-  const sc = scores(game)
+  const songs = songsFor(year, game)
+  // While the answer is hushed, the scores don't move yet (they would give the answer away).
+  const counted = hush && game.phase === 'answer' ? { ...game, results: game.results.slice(0, -1) } : game
+  const sc = scores(counted)
   // Home keeps the game: setup offers to resume it.
   const goHome = () => {
     halt()
+    setHush(false)
     setCount(null)
     setNeedsTap(false)
     const g = ref.current
@@ -273,6 +311,7 @@ export default function App() {
                 // Last pick: the answer comes up and its winner plays by itself (inside this tap, so autoplay is allowed).
                 const g = ref.current
                 if (g?.phase === 'answer') {
+                  setHush(true)
                   playSong(year, topSong(songs), undefined, WINNER_SECONDS, true)
                 }
               }}
@@ -295,12 +334,14 @@ export default function App() {
       body = (
         <Answer
           game={game}
+          hush={hush}
           songs={songs}
           clip={clip}
           unavailable={unavailable}
           onToggle={(i) => toggle(year, i, undefined, 10)}
           onNext={() => {
             halt()
+            setHush(false)
             const g = ref.current!
             act({ type: 'nextYear', order: nextOrder(g) })
             if (ref.current?.phase === 'reveal') setCount(3)
@@ -312,7 +353,7 @@ export default function App() {
       body = (
         <EndScreen
           game={game}
-          onAgain={() => start(game.players, game.avatars ?? null, game.years[0])}
+          onAgain={() => start(game.players, game.avatars ?? null, game.years[0], game.mode ?? 'classic')}
           onSetup={() => {
             ref.current = null
             setGame(null)
@@ -335,7 +376,7 @@ export default function App() {
           picker={game.phase === 'pick' ? game.picker : null}
           onHome={goHome}
           scores={sc}
-          played={game.results.length}
+          played={counted.results.length}
           volume={volume}
           onVolume={setVolume}
           onEnd={endGame}
@@ -348,7 +389,7 @@ export default function App() {
   // One stable tree so the YouTube player's mount point never remounts.
   function shell(g: GameState | null, content: React.ReactNode) {
     return (
-      <div className={'app phase-' + (g?.phase ?? 'setup')}>
+      <div className={'app phase-' + (g?.phase ?? 'setup') + ((g ? g.mode : setupMode) === 'cult' ? ' cult' : '')}>
         {isSample && <div className="sample-banner">Sample data</div>}
         <div className="screen">{content}</div>
         {g && count != null && (

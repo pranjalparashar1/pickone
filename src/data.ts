@@ -1,4 +1,4 @@
-import type { Song } from './types'
+import type { Mode, Song } from './types'
 
 // data/songs.json is the real, API-sourced snapshot. Until it exists, the app
 // falls back to data/songs.sample.json, which is made up and clearly labelled.
@@ -9,22 +9,30 @@ const all: Song[] = Object.values(real)[0] ?? Object.values(sample)[0] ?? []
 
 export const isSample = all.length > 0 && all.some((s) => s.sample)
 
-const byYearMap = new Map<number, Song[]>()
-for (const s of all) {
-  const list = byYearMap.get(s.year) ?? []
-  list.push(s)
-  byYearMap.set(s.year, list)
+// Cult classic mode: ten cult classics per year, 1997-2014 (data/cult/songs.json, built by `pipeline.ts cult`).
+const cultAll: Song[] = Object.values(import.meta.glob<Song[]>('../data/cult/songs.json', { eager: true, import: 'default' }))[0] ?? []
+
+function byYear(list: Song[]) {
+  const m = new Map<number, Song[]>()
+  for (const s of list) m.set(s.year, [...(m.get(s.year) ?? []), s])
+  for (const l of m.values()) l.sort((a, b) => b.views - a.views)
+  return m
 }
-for (const list of byYearMap.values()) list.sort((a, b) => b.views - a.views)
+const maps: Record<Mode, Map<number, Song[]>> = { classic: byYear(all), cult: byYear(isSample ? [] : cultAll) }
 
-export const years = [...byYearMap.keys()].sort((a, b) => a - b)
+export const yearsFor = (mode: Mode) => [...maps[mode].keys()].sort((a, b) => a - b)
+export const years = yearsFor('classic')
+/** Modes that have songs (cult needs the real dataset). */
+export const modes: Mode[] = (['classic', 'cult'] as const).filter((m) => maps[m].size > 0)
 
-export function songsFor(year: number): Song[] {
-  return byYearMap.get(year) ?? []
+export function songsFor(year: number, mode: Mode = 'classic'): Song[] {
+  return maps[mode].get(year) ?? []
 }
 
 export const viewsAsOf = all[0]?.viewsAsOf ?? ''
 export const dataVersion = `${viewsAsOf}:${all.length}:${isSample ? 'sample' : 'real'}`
+/** A saved game resumes only on the same data it started with. */
+export const dataVersionFor = (mode: Mode) => (mode === 'cult' ? `cult:${cultAll[0]?.viewsAsOf ?? ''}:${cultAll.length}` : dataVersion)
 
 export function formatDate(iso: string): string {
   if (!iso) return ''

@@ -1,4 +1,4 @@
-import type { GameState, RoundResult } from './types'
+import type { GameState, Mode, RoundResult } from './types'
 
 /** Songs within this fraction of the top view count also count as correct (Q7). */
 export const TIE_TOLERANCE = 0.01
@@ -34,7 +34,7 @@ export function planYears(available: number[], start: number): number[] {
 }
 
 export type Action =
-  | { type: 'start'; players: string[]; avatars?: number[]; years: number[]; order: number[]; dataVersion: string }
+  | { type: 'start'; mode?: Mode; players: string[]; avatars?: number[]; years: number[]; order: number[]; dataVersion: string }
   | { type: 'reveal' }
   | { type: 'startPredictions' }
   | { type: 'lock'; song: number; views: number[] }
@@ -46,6 +46,7 @@ export function reduce(state: GameState | null, action: Action): GameState | nul
     return {
       version: 1,
       dataVersion: action.dataVersion,
+      ...(action.mode && action.mode !== 'classic' ? { mode: action.mode } : {}),
       players: action.players,
       ...(action.avatars ? { avatars: action.avatars } : {}),
       years: action.years,

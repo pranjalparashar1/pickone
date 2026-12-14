@@ -845,7 +845,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 141
   },
   {
     "title": "Kasam Se",
@@ -902,7 +903,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 118
   },
   {
     "title": "Rishta Dilon Ka",
@@ -1017,7 +1019,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 74
   },
   {
     "title": "Tadap Tadap",
@@ -1169,7 +1172,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 38
   },
   {
     "title": "Chunnari Chunnari",
@@ -1560,7 +1564,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 60
   },
   {
     "title": "Sajan Sajan Teri Dulhan",
@@ -1986,7 +1991,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 139
   },
   {
     "title": "Mhare Hiwada Mein",
@@ -2038,7 +2044,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 249
   },
   {
     "title": "Chupke Se Koi",
@@ -2226,7 +2233,8 @@
     "alternatives": [],
     "approved": true,
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 95
   },
   {
     "title": "Jai Mata Di",

@@ -1,15 +1,15 @@
-import type { GameState } from './types'
+import type { GameState, Mode } from './types'
 
 const KEY = 'save-one-hindi:game:v1'
 const NAMES = 'save-one-hindi:names:v1'
 const PLAYERS = 'pickone:players:v1'
 
-export function loadGame(dataVersion: string): GameState | null {
+export function loadGame(versionFor: (mode: Mode) => string): GameState | null {
   try {
     const raw = localStorage.getItem(KEY)
     if (!raw) return null
     const g = JSON.parse(raw) as GameState
-    if (g.version !== 1 || g.dataVersion !== dataVersion || g.phase === 'end') return null
+    if (g.version !== 1 || g.dataVersion !== versionFor(g.mode ?? 'classic') || g.phase === 'end') return null
     // v1.5 dropped the hand-off screen.
     return g.phase === 'handoff' ? { ...g, phase: 'pick' } : g
   } catch {
@@ -65,6 +65,39 @@ export function loadVolume(): number {
 export function saveVolume(v: number) {
   try {
     localStorage.setItem(VOLUME, String(v))
+  } catch {
+    /* ignore */
+  }
+}
+
+const MODE = 'pickone:mode:v1'
+
+export function loadMode(): Mode {
+  return localStorage.getItem(MODE) === 'cult' ? 'cult' : 'classic'
+}
+
+export function saveMode(m: Mode) {
+  try {
+    localStorage.setItem(MODE, m)
+  } catch {
+    /* ignore */
+  }
+}
+
+const CAT_HINT = 'pickone:cat-hint:v1'
+
+/** The "Pick a color!" bubble shows until someone has opened the cat picker once. */
+export const catHintSeen = () => {
+  try {
+    return localStorage.getItem(CAT_HINT) === '1'
+  } catch {
+    return false
+  }
+}
+
+export function markCatHintSeen() {
+  try {
+    localStorage.setItem(CAT_HINT, '1')
   } catch {
     /* ignore */
   }

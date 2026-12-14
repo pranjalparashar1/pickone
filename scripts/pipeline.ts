@@ -27,6 +27,12 @@
 //     keeps the top N per year, writes data/songs.json and a frozen copy in
 //     data/snapshots/.
 //
+//   node scripts/pipeline.ts cult [--fresh]
+//     Builds data/cult/songs.json for cult classic mode from the picks in
+//     data/cult/picks.json (main-upload video ids per year). Views follow the
+//     same rule as the snapshot. Uses cached views unless --fresh (1 unit per
+//     50 videos). Fails if a pick is in that year's top 10 in data/songs.json.
+//
 // Every run prints the units it used per call type and appends them to
 // data/cache/quota-log.jsonl. Set YOUTUBE_API_KEY in the environment.
 
@@ -916,6 +922,61 @@ async function snapshot() {
   console.log(`Wrote data/songs.json: ${songs.length} songs, ${byYear.size} years, views as of ${asOf}.`)
 }
 
+// ---------- cult classics ----------
+
+async function cult() {
+  const picks = readJson<{ years: Record<string, string[]> }>(join(DATA, 'cult', 'picks.json'), { years: {} }).years
+  const top10 = new Set(readJson<{ year: number; videoId: string }[]>(join(DATA, 'songs.json'), []).map((s) => `${s.year}:${s.videoId}`))
+  const out: any[] = []
+  const problems: string[] = []
+  for (const [y, ids] of Object.entries(picks)) {
+    const year = Number(y)
+    const review = readJson<ReviewEntry[]>(join(DATA, 'review', `${year}.json`), [])
+    const entries = ids.map((id) => {
+      const m = review.filter((e) => e.videoId === id || e.uploads?.includes(id))
+      if (m.length !== 1) problems.push(`${year} ${id}: ${m.length} review entries match`)
+      return m[0]
+    })
+    const found = entries.filter((e): e is ReviewEntry => !!e)
+    // Without a key, cached views only.
+    const want = found.flatMap((e) => [e.videoId!, ...(e.uploads ?? [])])
+    const stats = new Map((process.env.YOUTUBE_API_KEY ? await videos(want, flag('fresh')) : want.map((id) => videoCache[id]).filter(Boolean)).map((v) => [v.videoId, v]))
+    for (const e of found) {
+      if (!e.approved) problems.push(`${year} ${e.title}: not approved`)
+      const ups = [...new Set([e.videoId!, ...(e.uploads ?? [])])].map((id) => stats.get(id)).filter((x): x is VideoInfo => !!x).sort((a, b) => b.views - a.views)
+      // An upload found by search after the last snapshot may not be cached yet: fall back to its views at resolve.
+      const cached = stats.has(e.videoId!)
+      const views = cached ? songViews(ups.map((u) => u.views)) : e.viewsAtResolve
+      const videoId = cached ? ups[0].videoId : e.videoId
+      const top = cached ? ups[0] : undefined
+      if (!views || !videoId) {
+        problems.push(`${year} ${e.title}: no views`)
+        continue
+      }
+      if (top10.has(`${year}:${videoId}`)) problems.push(`${year} ${e.title}: in the year's top 10`)
+      if (e.clipStart == null) console.warn(`No clipStart yet: ${year} ${e.title}. Using ${DEFAULT_CLIP_START}s.`)
+      out.push({
+        year,
+        title: e.title,
+        film: e.film,
+        isFilm: e.isFilm,
+        singers: e.singers,
+        composer: e.composer ?? null,
+        videoId,
+        channel: top?.channel ?? e.channel ?? null,
+        views,
+        viewsAsOf: top?.fetchedAt ?? new Date().toISOString().slice(0, 10),
+        clipStart: e.clipStart ?? DEFAULT_CLIP_START,
+      })
+    }
+  }
+  saveCaches()
+  if (problems.length) throw new Error('Cult picks need fixing:\n  ' + problems.join('\n  '))
+  out.sort((a, b) => a.year - b.year || b.views - a.views)
+  writeJson(join(DATA, 'cult', 'songs.json'), out)
+  console.log(`Wrote data/cult/songs.json: ${out.length} songs, ${new Set(out.map((s) => s.year)).size} years.`)
+}
+
 // ---------- main ----------
 
 const valued = /^--(budget|top|as-of)$/
@@ -925,6 +986,7 @@ try {
   else if (cmd === 'channels') await addChannels(rest)
   else if (cmd === 'resolve') await resolve(rest.map(Number).filter(Boolean))
   else if (cmd === 'snapshot') await snapshot()
+  else if (cmd === 'cult') await cult()
   else console.log('Usage: node scripts/pipeline.ts index | resolve <year...> | snapshot   (see the top of this file)')
 } finally {
   if (cmd) report([cmd, ...rest].join(' '))

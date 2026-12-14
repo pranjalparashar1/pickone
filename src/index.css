@@ -2,6 +2,8 @@
    Combo colors (A Dictionary of Color Combinations, #298), used as printed:
      Raw Sienna #bb7125, Lemon Yellow #f8ed43, Peach Red #f15a30, Black #111314.
    Non-combo shades are marked "(not in #298)".
+   v2 cult classic mode (.app.cult) uses Wada combination #313, Carmine as primary:
+     Yellow #fff200, Carmine #cc1236, Diamine Green #1a7444, Black #111314.
    v1.5 cat avatars use Wada combination #299 (see components/Cat.tsx):
      Vinaceous Cinnamon #eea78c, Oil Green #819238, Indian Lake #c53c69, Antwarp Blue #007190. */
 :root {
@@ -17,10 +19,34 @@
   --line2: rgba(248, 237, 67, 0.16);
   --accent: var(--yellow);
   --accent-ink: var(--bg);
+  --accent-dim: rgba(17, 19, 20, 0.66);  /* secondary text on the accent */
+  --peach-ink: var(--bg);
+  --sienna-ink: var(--bg);
   --danger: #e5484d;             /* (not in #298) unchanged from v1.2 */
   --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   color-scheme: dark;
 }
+/* v2 cult classic theme: Wada #313. Carmine is the primary (buttons, winner, Pick) with Yellow text on it;
+   Yellow takes the rank badges and selected chips (Black text); Diamine Green the Next button and picker
+   chips (Yellow text). Every pair is from #313. */
+.app.cult {
+  --accent: #cc1236;             /* Carmine */
+  --accent-ink: #fff200;         /* Yellow */
+  --accent-dim: rgba(255, 242, 0, 0.72);
+  --yellow: #cc1236;             /* volume slider follows the primary */
+  --peach: #fff200;              /* Yellow */
+  --peach-ink: #111314;          /* Black */
+  --sienna: #1a7444;             /* Diamine Green */
+  --sienna-ink: #fff200;         /* Yellow */
+  --line: rgba(255, 242, 0, 0.08);
+  --line2: rgba(255, 242, 0, 0.16);
+}
+/* switching mode on the start screen eases one theme into the other */
+@property --accent { syntax: '<color>'; inherits: true; initial-value: #f8ed43; }
+@property --accent-ink { syntax: '<color>'; inherits: true; initial-value: #111314; }
+@property --peach { syntax: '<color>'; inherits: true; initial-value: #f15a30; }
+@property --sienna { syntax: '<color>'; inherits: true; initial-value: #bb7125; }
+.app { transition: --accent 0.45s ease, --accent-ink 0.45s ease, --peach 0.45s ease, --sienna 0.45s ease; }
 * { box-sizing: border-box; }
 html, body { margin: 0; height: 100%; }
 /* page scrollbar in the theme: thin Raw Sienna thumb on the black page (Peach Red on hover where supported) */
@@ -55,8 +81,8 @@ button, input, select { font: inherit; color: inherit; }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .btn.ghost { background: transparent; }
 /* reveal-phase Next: Raw Sienna fill, warms to Peach Red and grows slightly on hover */
-.btn.skip { border: 0; background: var(--sienna); color: var(--bg); transition: transform 0.15s ease, background 0.15s; }
-.btn.skip:hover { background: var(--peach); transform: scale(1.03); }
+.btn.skip { border: 0; background: var(--sienna); color: var(--sienna-ink); transition: transform 0.15s ease, background 0.15s; }
+.btn.skip:hover { background: var(--peach); color: var(--peach-ink); transform: scale(1.03); }
 .btn.skip:active { transform: scale(0.98); }
 .btn.danger { background: var(--danger); border-color: var(--danger); color: #fff; }
 .btn.big { min-height: 52px; font-size: 1rem; width: 100%; max-width: 420px; }
@@ -80,7 +106,7 @@ button, input, select { font: inherit; color: inherit; }
 .resume .btn { flex: 1; }
 .setup-form { display: flex; flex-direction: column; gap: 18px; }
 .field { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.label { font-weight: 500; color: var(--muted); }
+.label { font-weight: 600; color: var(--ink); }
 .stepper { display: flex; align-items: center; gap: 14px; }
 .stepper output { font-size: 1.4rem; font-weight: 600; min-width: 1.4ch; text-align: center; font-variant-numeric: tabular-nums; }
 .players { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
@@ -130,13 +156,59 @@ button, input, select { font: inherit; color: inherit; }
 }
 .year-chip:hover { background: #2c2f31; }  /* (not in #298) surface2 lifted for hover */
 .year-chip:active { transform: scale(0.95); }
-.year-chip.on { background: var(--peach); color: var(--bg); }
+.year-chip.on { background: var(--peach); color: var(--peach-ink); }
 input, select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line2); background: var(--bg); padding: 0 12px; width: 100%; }
 select { width: auto; min-width: 110px; font-weight: 600; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { min-height: 40px; min-width: 52px; padding: 0 14px; font-weight: 600; border-radius: 10px; border: 1px solid var(--line2); background: none; cursor: pointer; }
-.chip.on { background: var(--peach); border-color: var(--peach); color: var(--bg); }
+.chip.on { background: var(--peach); border-color: var(--peach); color: var(--peach-ink); }
 .setup .btn.big { align-self: center; }
+
+/* game mode: two big options; the chosen one wears the mode's primary */
+.mode-field { display: block; }
+.modes { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.mode-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 12px;
+  border: 0; border-radius: 12px; background: var(--surface2); color: var(--ink); font-weight: 600; cursor: pointer;
+  transition: background 0.2s, color 0.2s, transform 0.12s;
+}
+.mode-btn .icon { color: var(--muted); transition: color 0.2s, transform 0.4s cubic-bezier(0.2, 0.9, 0.3, 1.3); }
+.mode-btn:hover { background: #2c2f31; }  /* (not in a combo) surface2 lifted for hover */
+.mode-btn:active { transform: scale(0.97); }
+.mode-btn.on { background: var(--accent); color: var(--accent-ink); }
+.mode-btn.on .icon { color: currentColor; }
+.mode-btn.mode-cult.on .icon { animation: spin 2.4s linear infinite; }
+.mode-btn.mode-classic.on .icon { transform: rotate(72deg) scale(1.1); }
+@keyframes spin { to { transform: rotate(360deg); } }
+/* the tooltip floats under the options (over whatever is below, so the screen never grows), caret under its option */
+.mode-tip {
+  position: absolute; z-index: 6; top: calc(100% + 10px); left: 0; right: 0; padding: 10px 14px; border-radius: 12px;
+  background: #26292b; color: var(--ink); font-size: 0.86rem; line-height: 1.4; text-align: center;  /* (not in a combo) lifted surface */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4); pointer-events: none;
+  opacity: 0; transform: translateY(-4px); transition: opacity 0.18s ease, transform 0.18s ease;
+}
+.mode-tip::before {
+  content: ''; position: absolute; top: -6px; left: calc(25% - 6px); width: 12px; height: 12px; background: inherit;
+  border-radius: 2px; transform: rotate(45deg);
+}
+.mode-tip.tip-cult::before { left: calc(75% - 6px); }
+.mode-tip.show { opacity: 1; transform: none; }
+
+/* "Pick a color!" bubble beside the first cat, pointing at it */
+.cat-hint {
+  position: absolute; z-index: 3; left: 54px; top: 50%; padding: 7px 12px; border-radius: 10px; white-space: nowrap;
+  background: var(--accent); color: var(--accent-ink); font-size: 0.86rem; font-weight: 700; pointer-events: none;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+  animation: hint-in 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.3) both, hint-bob 1.8s 0.4s ease-in-out infinite;
+}
+.cat-hint::before {
+  content: ''; position: absolute; left: -5px; top: 50%; width: 10px; height: 10px; margin-top: -5px; background: inherit;
+  border-radius: 2px; transform: rotate(45deg);
+}
+@keyframes hint-in { from { opacity: 0; transform: translate(-6px, -50%) scale(0.9); } to { opacity: 1; transform: translate(0, -50%); } }
+@keyframes hint-bob { 0%, 100% { transform: translate(0, -50%); } 50% { transform: translate(3px, -50%); } }
+.cat-btn.hinting { animation: wiggle 1.8s 0.4s ease-in-out infinite; }
+@keyframes wiggle { 0%, 60%, 100% { transform: none; } 70% { transform: rotate(-10deg) scale(1.06); } 80% { transform: rotate(8deg) scale(1.06); } 90% { transform: rotate(-4deg); } }
 /* short screens: less air around the start screen so it still fits without scrolling */
 @media (max-height: 640px) {
   .setup { padding: 12px 16px 16px; }
@@ -219,7 +291,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .no-clip .art-btn { opacity: 0.35; }
 .rank {
   position: absolute; z-index: 1; left: 8px; top: 8px; min-width: 32px; height: 32px; padding: 0 8px; border-radius: 8px;
-  display: grid; place-items: center; background: var(--peach); color: var(--bg);
+  display: grid; place-items: center; background: var(--peach); color: var(--peach-ink);
   font-size: 1rem; font-weight: 700; font-variant-numeric: tabular-nums; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
 }
 .slot.win .rank { background: var(--accent); color: var(--accent-ink); }
@@ -257,8 +329,18 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 
 /* answer: ranked; once settled, losing cards step back and fade in on hover */
 .board.answer .slot { animation: rise 0.4s var(--d, 0s) backwards; }
+/* hush: the answer opens on the winner alone, playing, its title held back behind a quiet equaliser;
+   then the title fades in (unblurring as it rises) and the rest of the ranking follows */
+.board.answer.hush .slot:not(.win) { visibility: hidden; animation: none; }
+.board.answer.hush .slot.ringed::after { animation: none; }
+.hush-eq { display: none; }
+.board.answer.hush .slot.win .hush-eq { display: flex; position: absolute; inset: 0; align-items: center; justify-content: center; color: var(--muted); }
+.board.answer .slot.win .plaster { transition: background 0.6s ease, color 0.6s ease; }
+.board.answer.hush .slot.win .plaster { background: var(--surface); color: var(--ink); }
+.board.answer .slot.win :is(.plaster .txt, .pickers) { transition: opacity 0.8s ease 0.1s, filter 0.8s ease 0.1s, transform 0.8s ease 0.1s; }
+.board.answer.hush .slot.win :is(.plaster .txt, .pickers) { opacity: 0; filter: blur(6px); transform: translateY(5px); transition: none; }
 .slot.win .plaster { background: var(--accent); color: var(--accent-ink); }
-.slot.win .plaster .views .raw, .slot.win .plaster .film { color: rgba(17, 19, 20, 0.66); }
+.slot.win .plaster .views .raw, .slot.win .plaster .film { color: var(--accent-dim); }
 .board.answer.settled .slot:not(.win) { opacity: 0.3; filter: grayscale(0.8); }
 .board.answer.settled .slot.picked:not(.win) { opacity: 0.55; filter: grayscale(0.4); }
 .board.answer.settled .slot:not(.win):hover,
@@ -266,11 +348,12 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .board.answer.settled .slot.live-playing,
 .board.answer.settled .slot.live-paused { opacity: 1; filter: none; }
 .pickers { flex: 1 1 100%; display: flex; flex-wrap: wrap; gap: 4px; justify-content: center; }
-.pick-chip { padding: 2px 8px; border-radius: 6px; font-size: 0.7rem; font-weight: 600; line-height: 1.4; background: var(--sienna); color: var(--bg); }
+.pick-chip { padding: 2px 8px; border-radius: 6px; font-size: 0.7rem; font-weight: 600; line-height: 1.4; background: var(--sienna); color: var(--sienna-ink); }
 .slot.win .pick-chip { background: var(--accent-ink); color: var(--accent); }
 .pick-chip.has-cat { display: inline-flex; align-items: center; gap: 4px; padding: 1px 8px 1px 2px; background: var(--cat); color: var(--bg); }
 .pick-chip.has-cat .cat { background: rgba(17, 19, 20, 0.18); border-radius: 50%; }
 .slot.win .pick-chip.has-cat { background: var(--accent-ink); color: var(--ink); box-shadow: inset 0 0 0 1.5px var(--cat); }
+.app.cult .slot.win .pick-chip.has-cat { color: var(--bg); }
 /* a losing pick stays faded, but wears a ring per picker in their cat colour (drawn at full strength) */
 .slot.ringed::after {
   content: ''; position: absolute; inset: -5px; border-radius: 16px; pointer-events: none; box-shadow: var(--ring);
@@ -336,7 +419,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
     display: grid; place-items: center; background: var(--surface2); color: transparent; transition: background 0.15s, color 0.15s;
   }
   .board.pick .slot.selected .plaster { background: var(--accent); color: var(--accent-ink); }
-  .board.pick .slot.selected .plaster .film { color: rgba(17, 19, 20, 0.66); }
+  .board.pick .slot.selected .plaster .film { color: var(--accent-dim); }
   .board.pick .slot.selected .plaster .pick { background: transparent; }
   .board.pick .slot.selected .pick-dot { background: var(--accent-ink); color: var(--accent); }
   .board .plaster .mini { position: relative; z-index: 1; order: -1; }
@@ -393,6 +476,8 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 
 @media (prefers-reduced-motion: reduce) {
   .slot.flip .art, .slot.flip .plaster, .board.answer .slot, .countdown .cd-num { animation: fade 0.2s both; }
+  .board.answer.hush .slot:not(.win) { animation: none; }
+  .cat-hint, .cat-btn.hinting, .mode-btn.on .icon { animation: none; }
   .btn.lock.turn, .btn.lock.turn.waiting .cat { animation: none; }
   .eq i { animation: none; height: 10px; }
 }
