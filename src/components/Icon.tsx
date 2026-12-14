@@ -1,10 +1,12 @@
 /** Stroke/fill icons drawn on a 24px grid, so they sit at the exact centre of any button. */
-type Name = 'minus' | 'plus' | 'play' | 'pause' | 'volume' | 'mute' | 'home' | 'chevron'
+type Name = 'minus' | 'plus' | 'play' | 'pause' | 'volume' | 'mute' | 'home' | 'chevron' | 'check'
 
 export function Icon({ name, size = 20 }: { name: Name; size?: number }) {
   return (
     <svg className="icon" width={size} height={size} viewBox="0 0 24 24" aria-hidden focusable="false">
-      {name === 'chevron' ? (
+      {name === 'check' ? (
+        <path d="M5.5 12.5l4.2 4.2 8.8-9.2" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      ) : name === 'chevron' ? (
         <path d="M6.5 9.5 12 15l5.5-5.5" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       ) : name === 'home' ? (
         <path d="M4 11.2 12 4.5l8 6.7M6.5 9.5V19a1 1 0 0 0 1 1h3.2v-5.2h2.6V20h3.2a1 1 0 0 0 1-1V9.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none" />

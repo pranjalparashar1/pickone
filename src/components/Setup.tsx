@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { years } from '../data'
 import { loadPlayers, savePlayers } from '../storage'
 import { CATS, Cat, catColor } from './Cat'
@@ -32,9 +32,34 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
   const [cats, setCats] = useState<number[]>(() => fillCats(names.length, init.avatars))
   const [choosing, setChoosing] = useState<number | null>(null)
   const [startYear, setStartYear] = useState(years[0] ?? 1980)
-  // The year grid only opens when asked for; otherwise the start screen stays as compact as before.
+  // The year grid opens in a popup over the start screen, so the screen itself never grows or scrolls.
   const [yearsOpen, setYearsOpen] = useState(false)
+  const yearDlg = useRef<HTMLDialogElement>(null)
   const solo = names.length === 1
+
+  useEffect(() => {
+    const d = yearDlg.current
+    if (!d) return
+    if (yearsOpen && !d.open) {
+      d.showModal()
+      d.querySelector<HTMLElement>('[aria-checked="true"]')?.focus()
+    } else if (!yearsOpen && d.open) d.close()
+  }, [yearsOpen])
+
+  // The cat picker floats over the list; a tap anywhere else (or Escape) closes it.
+  useEffect(() => {
+    if (choosing == null) return
+    const away = (e: PointerEvent) => {
+      if (!(e.target as Element).closest?.('.cat-choices, .cat-btn')) setChoosing(null)
+    }
+    const esc = (e: KeyboardEvent) => e.key === 'Escape' && setChoosing(null)
+    document.addEventListener('pointerdown', away)
+    document.addEventListener('keydown', esc)
+    return () => {
+      document.removeEventListener('pointerdown', away)
+      document.removeEventListener('keydown', esc)
+    }
+  }, [choosing])
 
   const setCount = (c: number) => {
     const n = Math.max(1, Math.min(MAX_PLAYERS, c))
@@ -107,7 +132,8 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
         </div>
 
         {!solo && (
-          <ul className="players">
+          // Five or more players sit in two columns, so eight still fit without scrolling.
+          <ul className={'players' + (names.length > 4 ? ' two' : '')}>
             {names.map((n, i) => (
               <li key={i} className={choosing === i ? 'choosing' : undefined}>
                 <div className="player-row">
@@ -122,8 +148,19 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
                   >
                     <Cat cat={cats[i]} size={40} />
                   </button>
+                  {/* Not called a "name" anywhere the browser looks (label, name, id), and autocomplete off:
+                      Chrome read "Name of player 1" as a person's full-name field and offered saved addresses. */}
                   <input
-                    aria-label={`Name of player ${i + 1}`}
+                    type="text"
+                    name={`pickone-player-${i + 1}`}
+                    autoComplete="off"
+                    autoCorrect="off"
+                    autoCapitalize="words"
+                    spellCheck={false}
+                    data-1p-ignore
+                    data-lpignore="true"
+                    data-form-type="other"
+                    aria-label={`Player ${i + 1}`}
                     placeholder={`Player ${i + 1}`}
                     value={n}
                     maxLength={16}
@@ -165,39 +202,51 @@ export function Setup({ saved, onResume, onDiscard, onStart }: Props) {
             className={'year-pick' + (yearsOpen ? ' open' : '')}
             aria-expanded={yearsOpen}
             aria-controls="year-grid"
+            aria-haspopup="dialog"
             aria-label={`Start year ${startYear}`}
             onClick={() => setYearsOpen(!yearsOpen)}
           >
             {startYear}
             <Icon name="chevron" size={18} />
           </button>
-          {yearsOpen && (
-            <div id="year-grid" className="year-grid" role="radiogroup" aria-label="Start year">
-              {years.map((y, i) => (
-                <button
-                  type="button"
-                  key={y}
-                  role="radio"
-                  aria-checked={y === startYear}
-                  className={'year-chip' + (y === startYear ? ' on' : '')}
-                  // first year sits in its own column so every row starts on a round year
-                  style={i === 0 ? ({ '--c5': (y % 5) + 1 } as React.CSSProperties) : undefined}
-                  onClick={() => {
-                    setStartYear(y)
-                    setYearsOpen(false)
-                  }}
-                >
-                  {y}
-                </button>
-              ))}
-            </div>
-          )}
         </div>
 
         <button type="submit" className="btn primary big">
           Start
         </button>
       </form>
+
+      <dialog
+        ref={yearDlg}
+        id="year-grid"
+        className="year-dlg"
+        aria-label="Start year"
+        onCancel={(e) => (e.preventDefault(), setYearsOpen(false))}
+        // a tap on the dimmed backdrop (the dialog element itself, outside its panel) closes it
+        onClick={(e) => e.target === e.currentTarget && setYearsOpen(false)}
+      >
+        <div className="year-panel">
+          <div className="year-grid" role="radiogroup" aria-label="Start year">
+            {years.map((y, i) => (
+              <button
+                type="button"
+                key={y}
+                role="radio"
+                aria-checked={y === startYear}
+                className={'year-chip' + (y === startYear ? ' on' : '')}
+                // first year sits in its own column so every row starts on a round year
+                style={i === 0 ? ({ '--c5': (y % 5) + 1 } as React.CSSProperties) : undefined}
+                onClick={() => {
+                  setStartYear(y)
+                  setYearsOpen(false)
+                }}
+              >
+                {y}
+              </button>
+            ))}
+          </div>
+        </div>
+      </dialog>
     </main>
   )
 }
