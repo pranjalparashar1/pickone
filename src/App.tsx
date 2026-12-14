@@ -15,7 +15,7 @@ const IDLE: ClipState = { key: null, status: 'idle' }
 /** The winning song plays by itself for this long when the answer comes up. */
 const WINNER_SECONDS = 15
 /** The answer keeps the winner's title back until its clip has played this long. */
-const HUSH_SECONDS = 1.5
+const HUSH_SECONDS = 0.75
 /** ...but never waits longer than this for the clip to start (a slow load or an ad). */
 const HUSH_MAX_MS = 20000
 const topSong = (songs: { views: number }[]) => songs.reduce((best, s, i) => (s.views > songs[best].views ? i : best), 0)

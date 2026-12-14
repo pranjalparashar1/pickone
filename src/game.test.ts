@@ -4,7 +4,8 @@ import type { GameState } from './types'
 
 describe('winnersOf', () => {
   it('picks the top song', () => expect(winnersOf([5, 100, 50])).toEqual([1]))
-  it('accepts songs within 1% of the top', () => expect(winnersOf([100, 99, 98.9])).toEqual([0, 1]))
+  it('has one winner when there is a clear #1, however close', () => expect(winnersOf([256_847_155, 255_919_587, 9])).toEqual([0]))
+  it('shares a win only on an exact tie', () => expect(winnersOf([100, 100, 98])).toEqual([0, 1]))
 })
 
 describe('planYears', () => {
@@ -43,4 +44,12 @@ describe('a full game', () => {
     expect(st.hardest).toEqual({ year: 1996, correct: 0 })
     expect(st.range).toEqual([1995, 1996])
   })
+})
+
+import { shareLabels } from './components/Board'
+it('share labels never show two different counts as the same number', () => {
+  const t = 256_847_155 + 255_919_587 + 1_000_000_000
+  const [a, b] = shareLabels([256_847_155 / t, 255_919_587 / t, 1e9 / t])
+  expect(a).not.toBe(b)
+  expect(shareLabels([0.34, 0.042, 0.008])).toEqual(['34%', '4.2%', '0.8%'])
 })
