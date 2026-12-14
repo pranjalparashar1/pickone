@@ -391,14 +391,15 @@ function pick(c: Candidate, found: VideoInfo[], f?: FilmCandidate, year?: number
 }
 
 /**
- * A song's views (person's rule, Dec 2026): its two biggest uploads added, times
- * VIEWS_MULT (1.5). The same song sits on several uploads (video, lyrical, audio),
- * so one upload alone undercounts it. Remixes, covers and jukeboxes never count.
+ * A song's views (person's rule, Dec 2026): its biggest upload, times VIEWS_MULT (1.5)
+ * when the second-biggest upload is within 20% of it (two real uploads of the same
+ * song, e.g. 72M and 65M -> 108M). Otherwise the biggest alone (75M and 25M -> 75M).
+ * Remixes, covers and jukeboxes never count.
  */
 const VIEWS_MULT = Number(process.env.VIEWS_MULT ?? 1.5)
 export function songViews(views: number[]) {
   const [a = 0, b = 0] = [...views].sort((x, y) => y - x)
-  return Math.round((a + b) * VIEWS_MULT)
+  return Math.round(b >= 0.8 * a && b > 0 ? a * VIEWS_MULT : a)
 }
 
 // ---------- films ----------
