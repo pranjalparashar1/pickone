@@ -10,8 +10,12 @@
     "videoId": "wSs2n5abdmg",
     "channel": "Shemaroo Filmi Gaane",
     "videoTitle": "Lakdi Ki Kaathi - \"लकड़ी की काठी काठी पे घोडा\" | Masoom | Childrens Songs | Popular Kids HD Songs",
-    "viewsAtResolve": 407027474,
-    "source": "search",
+    "viewsAtResolve": 407113710,
+    "uploads": [
+      "wSs2n5abdmg",
+      "chXKA41cec4"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "chXKA41cec4",
@@ -38,14 +42,6 @@
         "fetchedAt": "2026-12-08"
       },
       {
-        "videoId": "bIN3BLPSBlY",
-        "title": "Lakdi Ki Kathi with lyrics | लकड़ी की काठी | Masoom | R.D Burman | Gulzaar",
-        "channel": "Saregama Music",
-        "views": 764823,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
         "videoId": "Oz34iA8rOSI",
         "title": "Lakdi Ki Kathi - Vanita Mishra - Gauri Bapat - Gurpreet Kaur - Masoom [1983]",
         "channel": "Saregama Music",
@@ -54,16 +50,315 @@
         "fetchedAt": "2026-12-08"
       },
       {
-        "videoId": "Oz34iA8rOSI",
-        "title": "Lakdi Ki Kathi - Vanita Mishra - Gauri Bapat - Gurpreet Kaur - Masoom [1983]",
+        "videoId": "t5boXL69iSI",
+        "title": "Lakdi Ki Kaathi Kaathi Pe Ghoda | Masoom | Urmila Matondkar, Jugal Hansraj, Aradhana | R.D.Burman",
+        "channel": "Karaoke Hindi Songs",
+        "views": 245481,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "q4MQcaeYRdk",
+        "title": "लकड़ी की काठी, काठी पे घोडा | Lakdi Ki Kaathi - HD Lyrical | उर्मिला | जुगल हंसराज | Masoom (1983)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 172891,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 60,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Zindagi Pyar Ka Geet Hai",
+    "film": "Souten",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "M9YGUkKphsg",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Zindagi Pyar Ka Geet Hai | Lata M | Rajesh Khanna | Souten - HD",
+    "viewsAtResolve": 389037752,
+    "uploads": [
+      "M9YGUkKphsg",
+      "jHjxWHPDLcY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "jHjxWHPDLcY",
+        "title": "Zindagi Pyar Ka Geet Hai | Souten | Lata Mangeshkar | Usha Khanna",
         "channel": "Saregama Music",
-        "views": 724155,
+        "views": 6463311,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "bqbf-QiP_2U",
+        "title": "Zindagi Pyar Ka Geet Hai | Souten | Padmini Kolhapure, Rajesh Khanna | Kishore Kumar | 4K Video Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 4631516,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "QEhub6A3fCk",
+        "title": "Lata Mangeshkar Song | Zindagi Pyar Ka Geet Hai | Padmini Kolhapure | Rajesh Khanna | Souten (1983)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 1017683,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "y22j-PZUN9Y",
+        "title": "Zindagi Pyar Ka Geet Hai - Kishore Kumar - Souten [1983]",
+        "channel": "Saregama Music",
+        "views": 541856,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "WOXUAQFIFpc",
+        "title": "Zindagi Pyar Ka Geet Hai | Lata Mangeshkar | Padmini Kolhapure | Rajesh Khanna | Souten (1983)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 182081,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "QlE8e-eI_FQ",
+        "title": "Zindagi Pyar Ka Geet Hai | Souten (1983) | Padmini Kolhapure, Rajesh Khanna | Kishore Kumar Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 166212,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Shayad Meri Shaadi",
+    "film": "Souten",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "xtrEjGdlfYc",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "शायद मेरी शादी का | Shayad Meri Shaadi Ka | Souten | Rajesh Khanna | Kishore Kumar | #evergreensong",
+    "viewsAtResolve": 187521733,
+    "uploads": [
+      "xtrEjGdlfYc",
+      "osOHUrBejo4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "osOHUrBejo4",
+        "title": "Shayad Meri Shaadi - Kishore Kumar - Lata Mangeshkar - Souten [1983]",
+        "channel": "Saregama Music",
+        "views": 1983987,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "byO6FUgmAZw",
+        "title": "Shayad Meri Shaadi Ka Khayal - Lyrical | Rajesh Khanna | Kishore Kumar | Lata Mangeshkar | Souten",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 529259,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4CcRk9xWcwM",
+        "title": "Shayad Meri Shaadi Ka Khayal | Souten (1983)| Rajesh Khanna,Tina Munim | Lata Mangeshkar @filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 250106,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "KNg4Of0j5Pw",
+        "title": "Shayad Meri Shaadi Ka Khayal - Lyrical | Rajesh Khanna | Tina Munim | Souten (1983)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 142120,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "P87GXx3flDc",
+        "title": "Shayad Meri Shaadi Ka Khayal HD Video Song | Souten | Rajesh Khanna, Tina Munim | Lata Mangeshkar",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 117064,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "dqJu2QWtuGo",
+        "title": "Shayad Meri Shaadi Ka Khayal | Souten | Rajesh Khanna, Tina Munim | Lata Mangeshkar Songs@filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 89394,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tu Mera Hero Hai",
+    "film": "Hero",
+    "isFilm": true,
+    "singers": [
+      "Anuradha Paudwal",
+      "Manhar Udhas"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "YuYRQGZqGxE",
+    "channel": "Tips Official",
+    "videoTitle": "Tu Mera Jaanu Hai | Hero | Anuradha Paudwal, Manhar | Jackie, Meenakshi | 80's Hindi Hit Songs",
+    "viewsAtResolve": 171064906,
+    "uploads": [
+      "YuYRQGZqGxE",
+      "OyShFIsVwwc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "OyShFIsVwwc",
+        "title": "Tu Mera Hero Hai with lyrics | तू मेरा हीरो है गाने के बोल | Hero(1983)| Meenakshi/Jackie Shroff",
+        "channel": "Saregama Music",
+        "views": 2527921,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 382,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chalo, Bulaawa Aaya Hai, Maata Ne Bulaaya Hai",
+    "film": "Avtaar",
+    "isFilm": true,
+    "singers": [
+      "Mahendra Kapoor",
+      "Asha Bhosle",
+      "Narendra Chanchal"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "ANyQiYlEkmk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "चलो बुलावा आया है माता ने बुलाया है (HD)| Avtaar |Rajesh Khanna| Navratri Special Song | Jai Mata Di",
+    "viewsAtResolve": 145643076,
+    "uploads": [
+      "ANyQiYlEkmk",
+      "UYDILDouOd0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "UYDILDouOd0",
+        "title": "Chalo Bulawa Aaya Hai | Avtaar | Rajesh Khanna, Shabana Azmi | Asha Bhosle | Navratri Special Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 11746938,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "PExZQv97e6U",
+        "title": "Chalo Bulawa Aaya Hai - 4K Video | Avtaar (1983) | Rajesh Khanna, Shabana Azmi | Asha Bhosle Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 30788,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tujhse Naraz Nahi Zindagi",
+    "film": "Masoom",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "LZ_YUOr-tYw",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Tujhse Naraaz Nahin Zindagi (Male) | Masoom | Naseeruddin Shah | Jugal Hansraj | #TujhseNaraazNahin",
+    "viewsAtResolve": 123600227,
+    "uploads": [
+      "LZ_YUOr-tYw",
+      "xSvC_2qciSk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "xSvC_2qciSk",
+        "title": "Tujhse Naraaz Nahin Zindagi Lyrical VIDEO Song - Masoom Songs - Naseeruddin Shah - Jugal Hansraj",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 17739334,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "dQ23dcceAeQ",
+        "title": "Tujhse Naraz Nahin Zindagi with lyrics | तुझसे नाराज़ नहीं ज़िन्दगी | Masoom | R.D. Burman | Gulzar",
+        "channel": "Saregama Music",
+        "views": 13122996,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "b04C6hKGLXA",
+        "title": "Tujhse Naraz Nahi Zindagi (Female) – Full song | Lata Mangeshkar  | Masoom [1983]",
+        "channel": "Saregama Music",
+        "views": 10542478,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "M64QdDmTM3Q",
+        "title": "Tujhse Naraaz Nahin Zindagi (Female) | Masoom Songs | Shabana Azmi | Jugal Hansraj | Filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 3493218,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "tHK7f4VpJ48",
+        "title": "Tujhse Naraz Nahin Zindagi | Masoom | Lata Mangeshkar | R.D. Burman | Gulzar",
+        "channel": "Saregama Music",
+        "views": 2295947,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "GQLnC6ds44k",
+        "title": "Tujhse Naraz Nahi Zindagi (Make) – Full song | Anup Ghosal | Masoom [1983]",
+        "channel": "Saregama Music",
+        "views": 1292591,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       }
     ],
+    "clipStart": 118,
     "approved": true,
-    "clipStart": 60
+    "resolveNote": null
   },
   {
     "title": "Lambi Judaai",
@@ -75,7 +370,11 @@
     "videoId": "8BvM1BEzDS8",
     "channel": "Tips Official",
     "videoTitle": "Lambi Judai | Hero | Reshma | Jackie Shroff, Meenakshi Seshadri | 80's Hindi Hits",
-    "viewsAtResolve": 74792380,
+    "viewsAtResolve": 74991869,
+    "uploads": [
+      "8BvM1BEzDS8",
+      "vaPDjEpk1qw"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -103,8 +402,139 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 148,
     "approved": true,
-    "clipStart": 148
+    "resolveNote": null
+  },
+  {
+    "title": "Andhaa Kaanoon",
+    "film": "Andha Kanoon",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "h7YKIDBFyQQ",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Yeh Andha Kanoon - Andha Kanoon | Kishore Kumar | Amitabh Bachchan & Hema Malini",
+    "viewsAtResolve": 104684468,
+    "uploads": [
+      "h7YKIDBFyQQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Rote Rote Hansna Seekho",
+    "film": "Andha Kanoon",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "SHb3cp5WrR8",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Rote Rote Hansna Seekho (Happy) - Andha Kanoon | Kishore Kumar | Amitabh Bachchan & Hema Malini",
+    "viewsAtResolve": 68897393,
+    "uploads": [
+      "SHb3cp5WrR8",
+      "SLA087Le0GE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "SLA087Le0GE",
+        "title": "Rote Rote Hansna Seekho (Sad) - Andha Kanoon | Kishore Kumar | Amitabh Bachchan & Hema Malini",
+        "channel": "Zee Music Classic",
+        "views": 11250984,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "VZEvPp_nEJk",
+        "title": "Rote Rote Hasna Sikho with lyrics | रोते रोते हँसना सीखो गाने के बोल | Andhaa Kaanoon |Amitabh/Hema",
+        "channel": "Saregama Music",
+        "views": 5689400,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Tum Itna Jo Muskura Rahe Ho",
+    "film": "Arth",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "C8eAKT-zQXk",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Tum Itna Jo Muskura Rahe Ho | Jagjit Singh | Arth 1983 Songs | Ghazal Song | Shabana Azmi",
+    "viewsAtResolve": 38800640,
+    "uploads": [
+      "C8eAKT-zQXk",
+      "In3yneec2hk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "In3yneec2hk",
+        "title": "Tum Itna Jo Muskura Rahe Ho | Jagjit Singh Ghazals | Jagjit Singh Sad Ghazals | Arth | Kaifi Azmi",
+        "channel": "Saregama Ghazal",
+        "views": 10932140,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "czd71K4Xze8",
+        "title": "तुम इतना जो मुस्कुरा रहे हो HD - अर्थ - शबाना आज़मी, राज किरन - जगजीत सिंह - Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 2868097,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "lfQR8fW43YU",
+        "title": "Tum Itna Jo Muskura Rahe Ho | Lyrical Video | Jagjit Singh Ghazals | Arth | Kaifi Azmi",
+        "channel": "Saregama Ghazal",
+        "views": 664158,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "Zq5FTEc3a6Y",
+        "title": "Tum Itna Jo Muskura Rahe Ho With Lyrics | Jagjit Singh | Arth 1983 Songs | Shabana Azmi, Raj Kiran",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 209763,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "R1Bxc0S2fyc",
+        "title": "Tum Itna Jo Muskura Rahe Ho | Arth #GoldminesGaaneSuneAnsune #ShabanaAzmi #RajKiran #JagjitSingh",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 143757,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "nTm2EfsnjrA",
+        "title": "Tum Itna Jo Muskura Rahe Ho | Jhuki Jhuki Si Nazar | Jagjit Singh Ghazals | Arth | Filmi Ghazal",
+        "channel": "Saregama Ghazal",
+        "views": 25689,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 60,
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Taki O Taki",
@@ -116,7 +546,11 @@
     "videoId": "Or8ZVXB0AXo",
     "channel": "Saregama Music",
     "videoTitle": "Taki Taki Official Song Video | HIMMATWALA | Ajay Devgn | Tamannaah | Shreya Ghoshal",
-    "viewsAtResolve": 38728082,
+    "viewsAtResolve": 38740780,
+    "uploads": [
+      "Or8ZVXB0AXo",
+      "BiVOvXZMTew"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -136,7 +570,100 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": false
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Main Teri Chhoti Behana",
+    "film": "Souten",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "zkJhQyxTd80",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Main Teri Chhoti Behana | Padmini Kolhapure | Tina Munim | Souten | Old Hindi Songs | Usha Khanna",
+    "viewsAtResolve": 40051223,
+    "uploads": [
+      "zkJhQyxTd80",
+      "ayozcCILTIM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ayozcCILTIM",
+        "title": "Main Teri Chhoti Behana | Souten(1983) | Lata Mangeshkar | Rajesh Khanna, Padmini Kolhapure #SadSong",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 386630,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Din Mahine...Dekhenge Dekh Lena",
+    "film": "Avtaar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "is6xn4w3WL8",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Din Mahine…Dekhenge Dekh Lena (HD) |  Avtaar Song | Rajesh Khanna | Shabana Azmi | Bollywood Song",
+    "viewsAtResolve": 38854739,
+    "uploads": [
+      "is6xn4w3WL8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Pyar Karne Wale Kabhi Darte Nahi",
+    "film": "Hero",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Manhar Udhas"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "Tlbvj25zRYo",
+    "channel": "Saregama Music",
+    "videoTitle": "Pyar Karne Wale with lyrics | प्यार करने वाले गाने के बोल| Hero | Meenakshi Sheshadri |Jackie Shroff",
+    "viewsAtResolve": 27030291,
+    "uploads": [
+      "Tlbvj25zRYo",
+      "A03oQtA6Vhk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "A03oQtA6Vhk",
+        "title": "Pyar Karne Wale Kabhi Darte Nahi | Hero | Lata Mangeshkar, Manhar |Jackie, Meenakshi|80's Hit Songs",
+        "channel": "Tips Official",
+        "views": 16741869,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "fyUkJr3RmF4",
+        "title": "Pyar Karne Wale Kabhi Darte Nahi - Lata Mangeshkar - Manhar Udhas - Hero [1983]",
+        "channel": "Saregama Music",
+        "views": 6389063,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 60,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Mujhe Peene Ka Shauk Nahi",
@@ -149,7 +676,11 @@
     "videoId": "7DgiWQSN-jQ",
     "channel": "media",
     "videoTitle": "Mujhe Peene Ka Shauk Nahi | 4K Video Song | Coolie | Rishi Kapoor, Alka Yagnik | 90s Superhit Songs",
-    "viewsAtResolve": 28914712,
+    "viewsAtResolve": 28997311,
+    "uploads": [
+      "7DgiWQSN-jQ",
+      "btJlVYVON3w"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -157,14 +688,6 @@
         "title": "Mujhe Peene Ka Shauk Nahi | 4K Video Song | Coolie | Rishi Kapoor, Alka Yagnik | 90s Superhit Songs",
         "channel": "Sadabahar Hindi",
         "views": 4971030,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "aolAPBGzNtU",
-        "title": "Mujhe Pine Ka Shauk Nahin (Lyric Video) | Shabbir Kumar, Alka Yagnik | Rishi K, Shoma Anand | Coolie",
-        "channel": "Universal Music India",
-        "views": 4412145,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
@@ -199,245 +722,61 @@
         "views": 690469,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "tP5XDdbhwsc",
+        "title": "Mujhe Pine Ka Shauk Nahin (Lyric Video) Rishi Kapoor, Shoma A | Shabbir Kumar, Alka Yagnik | Coolie",
+        "channel": "UMusicIndiaVEVO",
+        "views": 617833,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 130,
     "approved": true,
-    "note": "Not a known official channel (media). Check it.",
-    "clipStart": 130
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Pyar Karne Wale",
-    "film": "Hero",
+    "title": "Yaar Mila",
+    "film": "Naukar Biwi Ka",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1983,
-    "videoId": "Tlbvj25zRYo",
-    "channel": "Saregama Music",
-    "videoTitle": "Pyar Karne Wale with lyrics | प्यार करने वाले गाने के बोल| Hero | Meenakshi Sheshadri |Jackie Shroff",
-    "viewsAtResolve": 18016111,
+    "videoId": "2zHj0MPC1Ng",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Yaar Mila Pyar Mila | Kishore Kumar, Asha Bhosle | Naukar Biwi Ka 1983 Songs | Anita Raj",
+    "viewsAtResolve": 30173366,
+    "uploads": [
+      "2zHj0MPC1Ng",
+      "X8KWL38gDQU"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "fyUkJr3RmF4",
-        "title": "Pyar Karne Wale Kabhi Darte Nahi - Lata Mangeshkar - Manhar Udhas - Hero [1983]",
-        "channel": "Saregama Music",
-        "views": 6389063,
+        "videoId": "X8KWL38gDQU",
+        "title": "Yaar Mila Pyar Mila | Naukar Biwi Ka | #GoldminesGaaneSuneAnsune #AnitaRaj #Dharmendra #KishoreKumar",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 48912,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "28a1JAlLHRY",
+        "title": "यार मिला प्यार मिला HD - नौकर बीवी का - अनीता राज, धर्मेंद्र - किशोर कुमार, आशा भोसले - Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 40879,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
-  },
-  {
-    "title": "Jab Hum Jawan Honge",
-    "film": "Betaab",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1983,
-    "videoId": "iihDX0bN0qY",
-    "channel": "Saregama Music",
-    "videoTitle": "Jab Hum Jawan Honge - Shabbir Kumar - Lata Mangeshkar - Betaab [1983]",
-    "viewsAtResolve": 13154654,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "clipStart": 138
-  },
-  {
-    "title": "Tujhse Naraz Nahi Zindagi",
-    "film": "Masoom",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1983,
-    "videoId": "dQ23dcceAeQ",
-    "channel": "Saregama Music",
-    "videoTitle": "Tujhse Naraz Nahin Zindagi with lyrics | तुझसे नाराज़ नहीं ज़िन्दगी | Masoom | R.D. Burman | Gulzar",
-    "viewsAtResolve": 13119018,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "b04C6hKGLXA",
-        "title": "Tujhse Naraz Nahi Zindagi (Female) – Full song | Lata Mangeshkar  | Masoom [1983]",
-        "channel": "Saregama Music",
-        "views": 10542478,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "tHK7f4VpJ48",
-        "title": "Tujhse Naraz Nahin Zindagi | Masoom | Lata Mangeshkar | R.D. Burman | Gulzar",
-        "channel": "Saregama Music",
-        "views": 2295947,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "GQLnC6ds44k",
-        "title": "Tujhse Naraz Nahi Zindagi (Make) – Full song | Anup Ghosal | Masoom [1983]",
-        "channel": "Saregama Music",
-        "views": 1292591,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "2HnXpbEVeSM",
-        "title": "Carvaan Classic Radio Show | Masoom | Naseeruddin Shah | Tujhse Naraz Nahi Zindagi | Lakdi Ki Kathi",
-        "channel": "Saregama Music",
-        "views": 38250,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true,
-    "clipStart": 118
-  },
-  {
-    "title": "Tum Itna Jo Muskura Rahe Ho",
-    "film": "Arth",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1983,
-    "videoId": "In3yneec2hk",
-    "channel": "Saregama Ghazal",
-    "videoTitle": "Tum Itna Jo Muskura Rahe Ho | Jagjit Singh Ghazals | Jagjit Singh Sad Ghazals | Arth | Kaifi Azmi",
-    "viewsAtResolve": 10932097,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "lfQR8fW43YU",
-        "title": "Tum Itna Jo Muskura Rahe Ho | Lyrical Video | Jagjit Singh Ghazals | Arth | Kaifi Azmi",
-        "channel": "Saregama Ghazal",
-        "views": 664158,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "nTm2EfsnjrA",
-        "title": "Tum Itna Jo Muskura Rahe Ho | Jhuki Jhuki Si Nazar | Jagjit Singh Ghazals | Arth | Filmi Ghazal",
-        "channel": "Saregama Ghazal",
-        "views": 25689,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "7eZKPvj6y0w",
-        "title": "Carvaan Classics Radio Show | Arth | Tere Khushboo Mein Base Khat | Tum Itna Jo Muskura Rahe Ho",
-        "channel": "Saregama Music",
-        "views": 21030,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "clipStart": 60
-  },
-  {
-    "title": "Apne Dil Se Badi Dushmani Ki",
-    "film": "Betaab",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1983,
-    "videoId": "tHcG8FC4nCg",
-    "channel": "Saregama Music",
-    "videoTitle": "Apne Dil Se Badi Dushmani Ki - Shabbir Kumar - Lata Mangeshkar - Betaab [1983]",
-    "viewsAtResolve": 2676093,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 129
-  },
-  {
-    "title": "Tu Mera Hero Hai",
-    "film": "Hero",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1983,
-    "videoId": "OyShFIsVwwc",
-    "channel": "Saregama Music",
-    "videoTitle": "Tu Mera Hero Hai with lyrics | तू मेरा हीरो है गाने के बोल | Hero(1983)| Meenakshi/Jackie Shroff",
-    "viewsAtResolve": 2527919,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 382
-  },
-  {
-    "title": "Badal Yun Garajta Hai",
-    "film": "Betaab",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1983,
-    "videoId": "eWwMZvbE8WA",
-    "channel": "Saregama Music",
-    "videoTitle": "Badal Yun Garajta Hai with lyrics | बादल यूँ गरजता है गाने के बोल | Betaab | Sunny Deol/Amrita Singh",
-    "viewsAtResolve": 2006901,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 60
-  },
-  {
-    "title": "Shayad Meri Shaadi",
-    "film": "Souten",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1983,
-    "videoId": "osOHUrBejo4",
-    "channel": "Saregama Music",
-    "videoTitle": "Shayad Meri Shaadi - Kishore Kumar - Lata Mangeshkar - Souten [1983]",
-    "viewsAtResolve": 1983984,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 172
-  },
-  {
-    "title": "Jhuki Jhuki Si Nazar",
-    "film": "Arth",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1983,
-    "videoId": "Eat7bbGgSa0",
-    "channel": "Saregama Music",
-    "videoTitle": "Jhuki Jhuki Si Nazar | Smita Patil | Jagjit Singh | Arth | Classic Bollywood Song",
-    "viewsAtResolve": 1967336,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "P5EiEnpZ75g",
-        "title": "झुकी झुकी सी नज़र | Jhuki Jhuki Si Nazar | Jagjit Singh Ghazals | Shabana Azmi | Arth | Old songs",
-        "channel": "Saregama Ghazal",
-        "views": 62433,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "DqON4pebtew",
-        "title": "Jhuki Jhuki Si Nazar | Smita Patil | Jagjit Singh | Arth | Classic Bollywood Song",
-        "channel": "Saregama Music",
-        "views": 23788,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 84
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Naino Mein Sapna",
@@ -447,10 +786,14 @@
     "composer": null,
     "alsoSearch": true,
     "year": 1983,
-    "videoId": "jq0e6Vdd-20",
-    "channel": "media",
-    "videoTitle": "Naino Mein Sapna | 4K Video Song | Himmatwala | Jeetendra, Sridevi | Kishore Kumar",
-    "viewsAtResolve": 1816027,
+    "videoId": "Y951zljvQ2I",
+    "channel": "Bollywood Hits",
+    "videoTitle": "Naino Mein Sapna By Amit Kumar, Shreya Ghoshal || Himmatwala - Valentine's Day Song",
+    "viewsAtResolve": 25538068,
+    "uploads": [
+      "Y951zljvQ2I",
+      "7IwI3j2CljM"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -465,7 +808,7 @@
         "videoId": "jq0e6Vdd-20",
         "title": "Naino Mein Sapna | 4K Video Song | Himmatwala | Jeetendra, Sridevi | Kishore Kumar",
         "channel": "media",
-        "views": 1816027,
+        "views": 1816030,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
@@ -503,21 +846,227 @@
       }
     ],
     "approved": true,
-    "note": "Picked the original film upload over Y951zljvQ2I (a remake or other song)."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Do Naina aur Ek Kahani",
-    "film": "Masoom",
+    "title": "Meri Pehle Hi Tang Thi Choli",
+    "film": "Souten",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "BPKZS2zURDc",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "O Meri Pehle Se Tang Thi Choli | Tina Munim | Rajesh Khanna | Souten | Old Hindi Songs | Holi",
+    "viewsAtResolve": 24998332,
+    "uploads": [
+      "BPKZS2zURDc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jhuki Jhuki Si Nazar",
+    "film": "Arth",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1983,
-    "videoId": "qfrdkbQHw48",
-    "channel": "Saregama Music",
-    "videoTitle": "Do Naina aur Ek Kahani with lyrics| दो नैना एक कहानी गाने क बोल |Masoom| Nasirudin Shah Shabana Azmi",
-    "viewsAtResolve": 1645939,
+    "videoId": "xY2P6IAd0MI",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Jhuki Jhuki Si Nazar | Jagjit Singh | Arth 1983 Songs | Ghazal Song | Shabana Azmi,  Raj Kiran",
+    "viewsAtResolve": 21688789,
+    "uploads": [
+      "xY2P6IAd0MI",
+      "Eat7bbGgSa0"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "Eat7bbGgSa0",
+        "title": "Jhuki Jhuki Si Nazar | Smita Patil | Jagjit Singh | Arth | Classic Bollywood Song",
+        "channel": "Saregama Music",
+        "views": 1967336,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "P5EiEnpZ75g",
+        "title": "झुकी झुकी सी नज़र | Jhuki Jhuki Si Nazar | Jagjit Singh Ghazals | Shabana Azmi | Arth | Old songs",
+        "channel": "Saregama Ghazal",
+        "views": 62433,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "VUqFnpshY1Q",
+        "title": "Jhuki Jhuki Si Nazar With Lyrics | अर्थ | जगजीत सिंह | Shabana Azmi, Raj Kiran",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 52166,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "k0rWsixkYeo",
+        "title": "Jhuki Jhuki Si Nazar | Jagjit Singh Ghazals | Kaifi Azmi | Arth | Old songs | Love Ghazal",
+        "channel": "Saregama Ghazal",
+        "views": 29850,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "DqON4pebtew",
+        "title": "Jhuki Jhuki Si Nazar | Smita Patil | Jagjit Singh | Arth | Classic Bollywood Song",
+        "channel": "Saregama Music",
+        "views": 23788,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "vgn-mEqszDg",
+        "title": "झुकी झुकी सी नज़र HD - अर्थ - शबाना आज़मी, राज किरन - जगजीत सिंह - Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 15602,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 84,
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Koi Yeh Kaise Bataye",
+    "film": "Arth",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "UByuXScv3CA",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Koi Yeh Kaise Bataye | Jagjit Singh | Arth 1983 Songs | Shabana Azmi, Smita Patil",
+    "viewsAtResolve": 13746163,
+    "uploads": [
+      "UByuXScv3CA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Jab Hum Jawan Honge",
+    "film": "Betaab",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "iihDX0bN0qY",
+    "channel": "Saregama Music",
+    "videoTitle": "Jab Hum Jawan Honge - Shabbir Kumar - Lata Mangeshkar - Betaab [1983]",
+    "viewsAtResolve": 13173120,
+    "uploads": [
+      "iihDX0bN0qY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 138,
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Din, Maheene, Saal Guzarte Jayenge",
+    "film": "Avtaar",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "TxvE1TBbc4Q",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Din Mahine Saal Guzarte | Avtaar (1983) | Rajesh Khanna, Shabana Azmi | Lata Mangeshkar Hit Songs",
+    "viewsAtResolve": 11598673,
+    "uploads": [
+      "TxvE1TBbc4Q",
+      "hFXZG_975g8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "hFXZG_975g8",
+        "title": "Din Mahine Saal Guzarte HD Video Song | Avtaar (1983) | Rajesh Khanna,Shabana Azmi | Lata Mangeshkar",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 1376403,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "BGLi_zuV-X4",
+        "title": "Din Mahine Saal Guzarte HD Video Song | Avtaar (1983) | Rajesh Khanna,Shabana Azmi | Lata Mangeshkar",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 762464,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "JoFnsvaFRkk",
+        "title": "Din Mahine Saal Guzarte - 4K Video | Avtaar | Rajesh Khanna, Shabana Azmi | Lata Mangeshkar Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 264979,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "FtKZ5c-et-U",
+        "title": "Din Mahine Saal Guzarte Jayenge | Avtaar 1983 | Rajesh Khanna, Shabana Azmi | Kishore Lata Superhits",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 75022,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Do Naina Aur Ek Kahani",
+    "film": "Masoom",
+    "isFilm": true,
+    "singers": [
+      "Aarti Mukherjee"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "T1NtFQHEZhQ",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Do Naina Aur Ek Kahani | Masoom Songs | Shabana Azmi | Urmila Matondkar | Jugal Hansraj | Filmigaane",
+    "viewsAtResolve": 10021755,
+    "uploads": [
+      "T1NtFQHEZhQ",
+      "qfrdkbQHw48"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "qfrdkbQHw48",
+        "title": "Do Naina aur Ek Kahani with lyrics| दो नैना एक कहानी गाने क बोल |Masoom| Nasirudin Shah Shabana Azmi",
+        "channel": "Saregama Music",
+        "views": 1648702,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
       {
         "videoId": "x4whSn_b7Vs",
         "title": "Do Naina Aur Ek Kahani - Aarti Mukherjee - Masoom [1983]",
@@ -525,24 +1074,185 @@
         "views": 250609,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "EDKnvH3AkrE",
+        "title": "Shabana Azmi Best Song - Do Naina Aur Ek Kahani | Bollywood Superhit Song | Masoom (1983)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 198461,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "jXV2tM-y6yM",
+        "title": "Do Naina Aur Ek Kahani - Lyrical | R.D. Burman | Shabana Azmi | Masoom (1983)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 129683,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Ding Dong O Baby Sing",
+    "title": "Bhupinder Singh",
+    "film": "Masoom",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "wM1kBO2lrYQ",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Bhupinder Singh Hit Song | Huzoor Is Kadar | Masoom (1983) Songs | R D Burman Hits",
+    "viewsAtResolve": 9647438,
+    "uploads": [
+      "wM1kBO2lrYQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Zamana To Hai Naukar Biwi Ka",
+    "film": "Naukar Biwi Ka",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Nishi Kohli"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "bHLlZ9mI_xg",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Zamana To Hai Naukar Biwi Ka | Kishore Kumar, Nishi Kohli | Naukar Biwi Ka 1983 Songs | Dharmendra",
+    "viewsAtResolve": 8570531,
+    "uploads": [
+      "bHLlZ9mI_xg",
+      "rDKMO7I1L7o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "rDKMO7I1L7o",
+        "title": "Zamana To Hai Naukar Biwi Ka With Lyrics | Kishore Kumar, Nishi Kohli | Naukar Biwi Ka 1983 Songs",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 336208,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "xpbBp--f8U8",
+        "title": "Zamana To Hai Naukar Biwi Ka | Naukar Biwi Ka | #GoldminesGaaneSuneAnsune #AnitaRaj #Dharmendra",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 31794,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "iIwOohiUtGM",
+        "title": "ज़माना तो है नौकर बीवी का HD - नौकर बीवी का - अनीता राज, धर्मेंद्र - किशोर कुमार, निशी - Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 27698,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mubarak Ho Tumko Haj Ka Mahina",
+    "film": "Coolie",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "NS9kFj-X6ZU",
+    "channel": "Universal Music India",
+    "videoTitle": "Mubarak Ho Tum Sabko Haj Ka Mahina (Official Lyric Video) | Shabbir Kumar | Amitabh, Rishi | Coolie",
+    "viewsAtResolve": 3897554,
+    "uploads": [
+      "NS9kFj-X6ZU",
+      "smU3XfaPbgg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "smU3XfaPbgg",
+        "title": "Mubarak Ho Tum Sabko Haj Ka Mahina (Coolie) Amitabh Bachchan | Madine Wale Se Mera Salam Kehna",
+        "channel": "UMusicIndiaVEVO",
+        "views": 2786617,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "MUPJHaRHQT4",
+        "title": "Mubarak Ho Tum Sabko Haj Ka Mahina (Official Lyric Video) | Shabbir Kumar | Amitabh, Rishi | Coolie",
+        "channel": "Universal Music India",
+        "views": 212561,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Nindiya Se Jaagi Bahaar",
     "film": "Hero",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1983,
-    "videoId": "a-BGJDfH9Ls",
-    "channel": "Saregama Music",
-    "videoTitle": "Ding Dong O Baby Sing Song - Anuradha Paudwal - Manhar Udhas - Hero [1983]",
-    "viewsAtResolve": 1364496,
+    "videoId": "5j5W9sFg5Jk",
+    "channel": "Tips Official",
+    "videoTitle": "Nindiya Se Jaagi Bahaar | Hero | Lata Mangeshkar |  Jackie, Meenakshi | 80's Hindi Old Hit Songs",
+    "viewsAtResolve": 6672739,
+    "uploads": [
+      "5j5W9sFg5Jk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Ding Dong",
+    "film": "Hero",
+    "isFilm": true,
+    "singers": [
+      "Anuradha Paudwal",
+      "Manhar Udhas"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "rAHC-6406kg",
+    "channel": "Tips Official",
+    "videoTitle": "Ding Dong O Baby Sing Song | Hero | Jackie | Meenakshi | Anuradha Paudwal | Manhar | 80' Hindi Hits",
+    "viewsAtResolve": 4459641,
+    "uploads": [
+      "rAHC-6406kg",
+      "a-BGJDfH9Ls"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "a-BGJDfH9Ls",
+        "title": "Ding Dong O Baby Sing Song - Anuradha Paudwal - Manhar Udhas - Hero [1983]",
+        "channel": "Saregama Music",
+        "views": 1364497,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
       {
         "videoId": "YJBXuDs5EN8",
         "title": "Ding Dong O Baby Sing Song with lyrics | डिंग डाँग ओ बेबी सिंग सांग गाने के बोल |Hero| Jackie Shroff",
@@ -553,70 +1263,585 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Huzoor Is Kadar",
-    "film": "Masoom",
+    "title": "Jab Apne Ho Jayen",
+    "film": "Souten",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1983,
-    "videoId": "SpOCaQlTFqI",
-    "channel": "Saregama Music",
-    "videoTitle": "Huzoor Is Kadar with lyrics | हुज़ूर इस कदर गाने के बोल | Masoom | Naseeruddin Shah, Shabana Azmi",
-    "viewsAtResolve": 1290486,
+    "videoId": "iIUuSoK6J4A",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Jab Apne Ho Jaye Bewafa - Tina Munim - Rajesh Khanna - Souten - Old Hindi Songs - Usha Khanna",
+    "viewsAtResolve": 4932550,
+    "uploads": [
+      "iIUuSoK6J4A"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Zindagi Pyar Ka Geet Hai",
+    "title": "Souten",
     "film": "Souten",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1983,
-    "videoId": "y22j-PZUN9Y",
-    "channel": "Saregama Music",
-    "videoTitle": "Zindagi Pyar Ka Geet Hai - Kishore Kumar - Souten [1983]",
-    "viewsAtResolve": 541856,
+    "videoId": "dKdFdFyqHx0",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Souten (1983) Movie Songs (HD) | Rajesh Khanna | Tina Munim | Padmini Kolhapure",
+    "viewsAtResolve": 4133026,
+    "uploads": [
+      "dKdFdFyqHx0"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Ek Taraf Hum Tum",
+    "title": "Uparwale Tera Jawab Nahin",
+    "film": "Avtaar",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "iHQjIMd51g0",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Uparwale Tera Jawab Nahin (HD) -  Avtaar Song - Rajesh Khanna - Shabana Azmi",
+    "viewsAtResolve": 3907916,
+    "uploads": [
+      "iHQjIMd51g0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mausam Ka Taqaaza Hai",
     "film": "Andha Kanoon",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1983,
-    "videoId": "ZzWyVzP9r7A",
-    "channel": "Saregama Music",
-    "videoTitle": "Andhaa Kaanoon |  Ek Taraf Hum Tum | Kabhi Na Kabhi | Amitabh Bachchan | Hema Malini",
-    "viewsAtResolve": 391453,
+    "videoId": "hNd3NRbfJ8U",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Mausam Ka Taqaaza - Andha Kanoon | S. P. Balasubrahmanyam & Asha Bhosle | Rajinikanth & Hema Malini",
+    "viewsAtResolve": 3796313,
+    "uploads": [
+      "hNd3NRbfJ8U"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Ladki Nahin Tu Lakdi Ka Khamba Hai",
-    "film": "Himmatwala",
+    "title": "Kabhi Na Kabhi",
+    "film": "Andha Kanoon",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "AWyRyxmjHxg",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Kabhi Na Kabhi - Andha Kanoon | Asha Bhosle | Rajinikanth, Hema Malini & Reena Roy",
+    "viewsAtResolve": 3790480,
+    "uploads": [
+      "AWyRyxmjHxg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "O Mere Sajna",
+    "film": "Naukar Biwi Ka",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "-RjOiD1nY9U",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "O Mere Sajna | Asha Bhosle | Naukar Biwi Ka 1983 Songs | Reena Roy, Dharmendra, Anita Raj,",
+    "viewsAtResolve": 3188490,
+    "uploads": [
+      "-RjOiD1nY9U",
+      "H4hW9JNnnEU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "H4hW9JNnnEU",
+        "title": "O Mere Sajna With Lyrics | नौकर बीवी का | आशा भोसले | Reena Roy, Dharmendra",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 70438,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dandiya",
+    "film": "Avtaar",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1983,
-    "videoId": "hmkAqUOAxuE",
-    "channel": "Saregama Music",
-    "videoTitle": "Ladki Nahin Tu Lakdi Ka Khamba Hai with Lyrics | लड़की नहीं तू लकड़ी का खम्बा हैँ |Sridevi |Himmatwala",
-    "viewsAtResolve": 192983,
+    "videoId": "-Jb1wBqCzck",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Dandiya Song - Chalo Bulawa Aaya Hai | Avtaar (1983) | Rajesh Khanna | Shabana Azmi",
+    "viewsAtResolve": 2902106,
+    "uploads": [
+      "-Jb1wBqCzck"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Mohabbat Ye Mohabbat",
+    "film": "Hero",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "PYPl4uerVEw",
+    "channel": "Tips Official",
+    "videoTitle": "Mohabbat Yeh Mohabbat | Hero | Jackie Sharoff, Meenakshi, Sanjeev | Lata Mangeshkar, Suresh Wadkar",
+    "viewsAtResolve": 2681862,
+    "uploads": [
+      "PYPl4uerVEw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Apne Dil Se Badi Dushmani Ki",
+    "film": "Betaab",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "tHcG8FC4nCg",
+    "channel": "Saregama Music",
+    "videoTitle": "Apne Dil Se Badi Dushmani Ki - Shabbir Kumar - Lata Mangeshkar - Betaab [1983]",
+    "viewsAtResolve": 2682396,
+    "uploads": [
+      "tHcG8FC4nCg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 129,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sasu Tirath Sasura Tirath",
+    "film": "Souten",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "9WqWbLGiL28",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Are Saasu Tirath sasura - Tina Munim - Rajesh Khanna - Souten - Old Hindi Songs - Usha Khanna",
+    "viewsAtResolve": 2639701,
+    "uploads": [
+      "9WqWbLGiL28"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Nahin Doon",
+    "film": "Naukar Biwi Ka",
+    "isFilm": true,
+    "singers": [
+      "Bappi Lahiri",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "Ohh5e4LN7Uc",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Main Nahi Doon Kisi Ko Na Doon | Basavalingaiah Hiremath, Asha Bhosle | Naukar Biwi Ka 1983 Songs",
+    "viewsAtResolve": 2016978,
+    "uploads": [
+      "Ohh5e4LN7Uc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Badal Yun Garajta Hai",
+    "film": "Betaab",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "eWwMZvbE8WA",
+    "channel": "Saregama Music",
+    "videoTitle": "Badal Yun Garajta Hai with lyrics | बादल यूँ गरजता है गाने के बोल | Betaab | Sunny Deol/Amrita Singh",
+    "viewsAtResolve": 2009819,
+    "uploads": [
+      "eWwMZvbE8WA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 60,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tere Khushboo Mein Base Khat",
+    "film": "Arth",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1983,
+    "videoId": "QWrPySCCiW0",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Tere Khushboo Mein Base Khat | Jagjit Singh | Arth 1983 Songs | Shabana Azmi, Raj Kiran",
+    "viewsAtResolve": 1708070,
+    "uploads": [
+      "QWrPySCCiW0",
+      "104haNg5WAI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "104haNg5WAI",
+        "title": "Tere Khushboo Mein Base Khat With Lyrics | Jagjit Singh | Arth 1983 Songs | Shabana Azmi, Raj Kiran",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 97059,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Zindagi Mauj Udaane Ka Naam Hai",
+    "film": "Avtaar",
+    "isFilm": true,
+    "singers": [
+      "Mahendra Kapoor",
+      "Suresh Wadkar",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "kMbWq74Q6xI",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Zindagi Mauj Udaane Ka Naam (HD) - Avtaar Song - Rajesh Khanna - Gulshan Grover - Shashi Puri",
+    "viewsAtResolve": 1483512,
+    "uploads": [
+      "kMbWq74Q6xI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yaaron Utho, Chalo, Bhaago, Daudo",
+    "film": "Avtaar",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Mahendra Kapoor"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "cUwUS__9dNM",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Yaaron Utho Chalo Bhago Daudo  (HD) -  Avtaar Song - Rajesh Khanna - Shabana Azmi",
+    "viewsAtResolve": 1458761,
+    "uploads": [
+      "cUwUS__9dNM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kya Naam Hai Tera",
+    "film": "Naukar Biwi Ka",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "nT_hwlo4gRc",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Kya Naam Hai Tera | Kishore Kumar, Asha Bhosle | Naukar Biwi Ka 1983 Songs | Reena Roy, Rishi Kapoor",
+    "viewsAtResolve": 1152045,
+    "uploads": [
+      "nT_hwlo4gRc",
+      "v_OW0b5FaAM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "v_OW0b5FaAM",
+        "title": "Kya Naam Hai Tera With Lyrics |Kishore Kumar, Asha Bhosle |Naukar Biwi Ka Songs |Rishi Kapoor, Reena",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 220282,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Y1TWn2X5uzw",
+        "title": "क्या नाम है तेरा HD | Naukar Biwi Ka | ऋषि कपूर, रीना रॉय | Kishore Kumar, Asha Bhosle | Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 13000,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yeh Saari Duniya Hai Aati Jaati",
+    "film": "Avtaar",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "IfrioQiQhxE",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Yeh Saari Duniya Hai Aati Jaati (HD) -  Avtaar Song - Rajesh Khanna - Shabana Azmi - Sachin",
+    "viewsAtResolve": 1324164,
+    "uploads": [
+      "IfrioQiQhxE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Huzur Is Qadar",
+    "film": "Masoom",
+    "isFilm": true,
+    "singers": [
+      "Suresh Wadkar",
+      "[[Bhupinder Singh (musician)"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "SpOCaQlTFqI",
+    "channel": "Saregama Music",
+    "videoTitle": "Huzoor Is Kadar with lyrics | हुज़ूर इस कदर गाने के बोल | Masoom | Naseeruddin Shah, Shabana Azmi",
+    "viewsAtResolve": 1293954,
+    "uploads": [
+      "SpOCaQlTFqI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hum ka Ishq Hua",
+    "film": "Coolie",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar",
+      "Asha Bhosle",
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "kDF-foY5BqY",
+    "channel": "Universal Music India",
+    "videoTitle": "Hum Ka Ishaq Hua (Official Lyric Video) | Shabbir Kumar, Asha Bhosle | Amitabh, Rishi, Rati | Coolie",
+    "viewsAtResolve": 332035,
+    "uploads": [
+      "kDF-foY5BqY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Accident Ho Gaya",
+    "film": "Coolie",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "CvPExcWs7KA",
+    "channel": "Universal Music India",
+    "videoTitle": "Accident Ho Gaya (Official Lyric Video) | Shabbir Kumar, Asha Bhosle | Amitabh, Rishi, Rati | Coolie",
+    "viewsAtResolve": 297317,
+    "uploads": [
+      "CvPExcWs7KA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sari Duniya Ka Bojh Hum Uthate Hai",
+    "film": "Coolie",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "fEZSorSriSw",
+    "channel": "Universal Music India",
+    "videoTitle": "Sari Duniya Ka Boj (Official Lyric Video) | Shabbir Kumar | Amitabh, Rishi, Rati | Coolie",
+    "viewsAtResolve": 271133,
+    "uploads": [
+      "fEZSorSriSw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jawani Ke Rail Kahin",
+    "film": "Coolie",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "MxPpVhFE3_Q",
+    "channel": "Universal Music India",
+    "videoTitle": "Jawani Ki Rail Kahin Choot Na Jaye (Lyrical Video) |Shabbir, Anuradha| Amitabh, Rishi, Rati | Coolie",
+    "viewsAtResolve": 146620,
+    "uploads": [
+      "MxPpVhFE3_Q"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mamma Miya",
+    "film": "Justice Chaudhury",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "G0kFTDDWKaw",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Mama Miya Pom Pom | Justice Chaudhury (1983) | Jeetendra, Sridevi | Asha Bhosle, Kishore Kumar",
+    "viewsAtResolve": 18378,
+    "uploads": [
+      "G0kFTDDWKaw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sath Mere Aaogi",
+    "film": "Justice Chaudhury",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1983,
+    "videoId": "9RhJCHc6qO0",
+    "channel": "Universal Music India",
+    "videoTitle": "Sath Mere Aaogi (Video) Jeetendra, Sridevi | Asha Bhosle, Kishore Kumar | Justice Chaudhury",
+    "viewsAtResolve": 2508,
+    "uploads": [
+      "9RhJCHc6qO0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   }
 ]

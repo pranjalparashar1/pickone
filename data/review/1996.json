@@ -1,5 +1,27 @@
 [
   {
+    "title": "Dil Ki Tanhai Ko",
+    "film": "Chaahat",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "8mweiZlvxsE",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Dil Ki Tanhai Ko | Kumar Sanu | Chaahat | Shah Rukh Khan, Ramya Krishnan, Pooja Bhatt",
+    "viewsAtResolve": 539309685,
+    "uploads": [
+      "8mweiZlvxsE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
     "title": "Tere Ishq Mein Naachenge",
     "film": "Raja Hindustani",
     "isFilm": true,
@@ -9,7 +31,11 @@
     "videoId": "Y6eCpN3jZ_0",
     "channel": "Tips Official",
     "videoTitle": "Tere Ishq Mein Naachenge Lyrical | Aamir Khan, Karisma | Kumar Sanu | Raja Hindustani | 90's Hits",
-    "viewsAtResolve": 274434733,
+    "viewsAtResolve": 274543837,
+    "uploads": [
+      "Y6eCpN3jZ_0",
+      "1z5mNyOYlYk"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -17,14 +43,6 @@
         "title": "Tere Ishq Mein Nachenge | Raja Hindustani | Aamir Khan, Karisma Kapoor | Kumar Sanu, Alisha Chinai",
         "channel": "Tips Official",
         "views": 192784559,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "EPgjyN3-Dzw",
-        "title": "Pardesi Pardesi  Jana Nahi X Tere Ishq Mein Naachenge | Raja Hindustani | 90's Sad Love Song",
-        "channel": "Tips Official",
-        "views": 33238415,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       },
@@ -45,27 +63,84 @@
         "fetchedAt": "2026-12-08"
       }
     ],
+    "clipStart": 280,
     "approved": true,
-    "clipStart": 280
+    "resolveNote": null
   },
   {
-    "title": "Kitna Pyara Tujhe Rab Ne Banaya",
+    "title": "Pardesi Pardesi",
     "film": "Raja Hindustani",
     "isFilm": true,
     "singers": [
       "Udit Narayan",
-      "Alka Yagnik"
+      "Alka Yagnik",
+      "Sapna Awasthi"
     ],
     "composer": "Nadeem–Shravan",
     "year": 1996,
-    "videoId": "KuysuMXViuE",
+    "videoId": "QKfGl39ZJWI",
     "channel": "Tips Official",
-    "videoTitle": "Kitna Pyara Tujhe Rab Ne Banaya | Raja Hindustani | Aamir Khan, Karisma | Alka Yagnik, Udit Narayan",
-    "viewsAtResolve": 235889263,
+    "videoTitle": "Pardesi Pardesi Jana Nahi | Raja Hindustani | Aamir, Karisma, Pratibha |Udit, Alka |90's Hindi Songs",
+    "viewsAtResolve": 204994346,
+    "uploads": [
+      "QKfGl39ZJWI",
+      "i9lB-am_hyY"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "i9lB-am_hyY",
+        "title": "Pardesi Pardesi Jana Nahi(Lyrical) | Raja Hindustani|Aamir,Kaishma,Pratibha,Udit Narayan,Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 128261224,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "W5lusYuAW0s",
+        "title": "Pardesi Pardesi | Raja Hindustani | Aamir Khan, Karisma, Pratibha | Udit Narayan, Alka Yagnik | 90s",
+        "channel": "Tips Official",
+        "views": 34093266,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "jtqh_aaXfKw",
+        "title": "Pardesi Pardesi (Sad) | Aamir & Karisma | Raja Hindustani | Suresh Wadkar & Bela | 90's Hindi Song",
+        "channel": "Tips Official",
+        "views": 33555581,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "p1BqT2YBJgo",
+        "title": "Pardesi Pardesi (Sad) Lyrical | Raja Hindustani | Aamir Khan, Karisma |  Kumar Sanu, Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 21038164,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "ngh4_E4QDm4",
+        "title": "Pardesi Pardesi Jana Nahin | Aamir Khan, Karisma Kapoor | Sapna Awasthi | Raja Hindustani | 90's Hit",
+        "channel": "Tips Official",
+        "views": 5334526,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "JBiQM6ZpZ8A",
+        "title": "Pardesi Pardesi (Sad) | Aamir Khan, Karisma | Kumar Sanu, Alka Yagnik | Raja Hindustani | 90's Hit",
+        "channel": "Tips Official",
+        "views": 3270843,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "clipStart": 366,
     "approved": true,
-    "clipStart": 176
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Jhanjhariya Uski Chhanak Gayi",
@@ -78,7 +153,11 @@
     "videoId": "6C34aCdjJtM",
     "channel": "Tips Official",
     "videoTitle": "Jhanjhariya - Male | Krishna | Karisma, Sunil Shetty | Abhijeet Bhattacharya | Anu Malik | 90's Hits",
-    "viewsAtResolve": 209587709,
+    "viewsAtResolve": 210240276,
+    "uploads": [
+      "6C34aCdjJtM",
+      "vkF1PPHS99s"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -106,76 +185,135 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
-    "title": "Pardesi Pardesi",
+    "title": "O Sanam",
+    "film": null,
+    "isFilm": false,
+    "singers": [
+      "Lucky Ali"
+    ],
+    "composer": "Lucky Ali",
+    "year": 1996,
+    "videoId": "AGsn2ycFRqI",
+    "channel": "Sony Music India",
+    "videoTitle": "A.R. Rahman - Tum Tak (Lyric Video) | Raanjhanaa | A. R. Rahman | Dhanush | Sonam Kapoor | Javed Ali",
+    "viewsAtResolve": 139560088,
+    "uploads": [
+      "AGsn2ycFRqI",
+      "dWqb-WqbGh8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "dWqb-WqbGh8",
+        "title": "Lucky Ali - O Sanam - Sunoh | Official Music Video",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 99108819,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "_vFaCY9XaIQ",
+        "title": "Tum Tak (Video) | Raanjhanaa | A. R. Rahman | Dhanush | Sonam Kapoor | Javed Ali | Kirti S",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 37881808,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "u7FHHuRFojk",
+        "title": "Nazar Laaye (Lyric Video) | Raanjhanaa | A. R. Rahman | Dhanush | Sonam | Rashid Ali | Neeti Mohan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 21631171,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "dXdD1_AGBZg",
+        "title": "Arziyan Lyrical | Delhi 6 | Abhishek Bachchan, Sonam Kapoor | A.R. Rahman | Javed Ali, Kailash Kher",
+        "channel": "T-Series",
+        "views": 15756273,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "etTCqAaZKQQ",
+        "title": "Sanam O Sanam | Pehchaan | Lyrical video | Abhijeet | Kavita Krishanmurthy | Madhu | Saif Ali Khan",
+        "channel": "Ishtar Music",
+        "views": 13504528,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "XDQR72sXi64",
+        "title": "O Sanam Tere Aashik Hain Hum| Full Song HD | Aashik Aawara | Saif Ali Khan, Mamta Kulkarni",
+        "channel": "Red Chillies Entertainment",
+        "views": 12123972,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Kitna Pyara Tujhe Rab Ne Banaya",
     "film": "Raja Hindustani",
     "isFilm": true,
     "singers": [
       "Udit Narayan",
-      "Alka Yagnik",
-      "Sapna Awasthi"
+      "Alka Yagnik"
     ],
     "composer": "Nadeem–Shravan",
     "year": 1996,
-    "videoId": "QKfGl39ZJWI",
+    "videoId": "KuysuMXViuE",
     "channel": "Tips Official",
-    "videoTitle": "Pardesi Pardesi Jana Nahi | Raja Hindustani | Aamir, Karisma, Pratibha |Udit, Alka |90's Hindi Songs",
-    "viewsAtResolve": 204944781,
+    "videoTitle": "Kitna Pyara Tujhe Rab Ne Banaya | Raja Hindustani | Aamir Khan, Karisma | Alka Yagnik, Udit Narayan",
+    "viewsAtResolve": 236011633,
+    "uploads": [
+      "KuysuMXViuE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 176,
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Chaahat Na Hoti",
+    "film": "Chaahat",
+    "isFilm": true,
+    "singers": [
+      "Vinod Rathod",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "jHxKiazJ__w",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Chaahat Na Hoti | Alka Yagnik, Vinod Rathod | Chaahat | Shah Rukh Khan, Pooja Bhatt",
+    "viewsAtResolve": 199364406,
+    "uploads": [
+      "jHxKiazJ__w",
+      "CLrxORb_FJY"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "i9lB-am_hyY",
-        "title": "Pardesi Pardesi Jana Nahi(Lyrical) | Raja Hindustani|Aamir,Kaishma,Pratibha,Udit Narayan,Alka Yagnik",
+        "videoId": "CLrxORb_FJY",
+        "title": "Chaahat Na Hoti Kuch Bhi Na Hota | Chaahat | Shah Rukh Khan, Pooja | Alka Yagnik, Vinod Rathod",
         "channel": "Tips Official",
-        "views": 128261224,
+        "views": 8121129,
         "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "3uTzfhqdcn8",
-        "title": "Tum To Thehre Pardesi Full Video Song (OFFICIAL) - Altaf Raja | Ishtar Regional",
-        "channel": "Ishtar Music",
-        "views": 36663447,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "W5lusYuAW0s",
-        "title": "Pardesi Pardesi | Raja Hindustani | Aamir Khan, Karisma, Pratibha | Udit Narayan, Alka Yagnik | 90s",
-        "channel": "Tips Official",
-        "views": 34093266,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "jtqh_aaXfKw",
-        "title": "Pardesi Pardesi (Sad) | Aamir & Karisma | Raja Hindustani | Suresh Wadkar & Bela | 90's Hindi Song",
-        "channel": "Tips Official",
-        "views": 33555581,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "EPgjyN3-Dzw",
-        "title": "Pardesi Pardesi  Jana Nahi X Tere Ishq Mein Naachenge | Raja Hindustani | 90's Sad Love Song",
-        "channel": "Tips Official",
-        "views": 33238415,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "p1BqT2YBJgo",
-        "title": "Pardesi Pardesi (Sad) Lyrical | Raja Hindustani | Aamir Khan, Karisma |  Kumar Sanu, Alka Yagnik",
-        "channel": "Tips Official",
-        "views": 21038164,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
+        "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "clipStart": 366
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Ghar Se Nikalte Hi",
@@ -189,7 +327,11 @@
     "videoId": "_IcVb6hFhPs",
     "channel": "T-Series",
     "videoTitle": "Ghar Se Nikalte Hi [Full Song] Papa Kehte Hain | Jugal Hansraj, Mayuri Kango",
-    "viewsAtResolve": 130681886,
+    "viewsAtResolve": 130926548,
+    "uploads": [
+      "_IcVb6hFhPs",
+      "0NT-xmLX4tk"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -225,52 +367,112 @@
         "fetchedAt": "2026-12-08"
       },
       {
+        "videoId": "ra877R2nbxg",
+        "title": "Ghar Se Nikalte Hi [Full Song] | Papa Kahte Hain | Jugal Hansraj, Mayuri Kango",
+        "channel": "T-Series Bollywood Classics",
+        "views": 872662,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "8zqlj-Twd6U",
         "title": "Ghar Se Nikalte Hi - Full Video Song | Papa Kehte Hain | Udit Narayan | Javed Akhtar | Jugal Hansraj",
         "channel": "T-Series Bollywood Classics",
         "views": 494154,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "5JOSaF85PAA",
-        "title": "Ghar Se Nikalte Hi 4K HD Video | Udit Narayan | Papa Kehte Thy | Mayuri Kanjo, Jugal Hansraj",
-        "channel": "Songs World",
-        "views": 377673,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Shaam Hai Dhuaan Dhuaan",
+    "film": "Diljale",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "DliA0vtoyhk",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Shaam Hai Dhuaan Dhuaan - Full Video Song | Diljale | Poornima | Anu Malik | Ajay Devgan, Madhoo",
+    "viewsAtResolve": 82526094,
+    "uploads": [
+      "DliA0vtoyhk",
+      "CmXPHG63fx8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CmXPHG63fx8",
+        "title": "Shaam Hai Dhuan Dhuan (HD) | Ajay Devgn, Madhoo | Diljale Song | Poornima | 90s Superhit Dance Song",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 37758110,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "gWRScAN46YQ",
+        "title": "Shaam Hai Dhuaan Dhuaan Lyrical Video | Diljale | Ajay Devgan | Madhoo | Poornima",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2584635,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4o1QwGt3ZPQ",
+        "title": "Shaam Hai Dhuan Dhuan [Full Song] | Diljale | Ajay Devgn, Sonali Bendre, Madhoo",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1503110,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Tukur Tukur Dekhte Ho Kya",
     "film": "Masoom",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kumar Sanu",
+      "Poornima"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "yoeyw3rw8pA",
     "channel": "Tips Official",
     "videoTitle": "Tukur Tukur Dekhte Ho Kya - Lyrical | Inder Kumar, Ayesha Jhulka | Kumar Sanu, Poornima | Masoom",
-    "viewsAtResolve": 113710872,
+    "viewsAtResolve": 113888555,
+    "uploads": [
+      "yoeyw3rw8pA"
+    ],
     "source": "index",
     "alternatives": [],
+    "clipStart": 171,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 171
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Dil Ka Kya Kare Saheb",
+    "title": "Dil Ka Kya Karen Saheb",
     "film": "Jeet",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kavita Krishnamurthy"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "LhKgv5UWXBQ",
     "channel": "Tips Official",
     "videoTitle": "Dil Ka Kya Kare Saheb | Jeet |  Sunny Deol, Tabu | Kavita Krishnamurthy | 90's Hits",
-    "viewsAtResolve": 94672321,
+    "viewsAtResolve": 94715198,
+    "uploads": [
+      "LhKgv5UWXBQ",
+      "VYnhTXsXqH4"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -312,11 +514,20 @@
         "views": 250806,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "Ib68cSFT1ek",
+        "title": "#ytshortsvideo #viralshort | Dil Ka Kya Karein Saaheb | Jeet (1996)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 117073,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 144,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 144
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Aaye Ho Meri Zindagi Mein",
@@ -331,7 +542,11 @@
     "videoId": "r7cUMWxS6Xo",
     "channel": "Tips Official",
     "videoTitle": "Aaye Ho Meri Zindagi Mein (Male) | Aamir, Karisma | Udit Narayan | Raja Hindustani | 90's Hit Hindi",
-    "viewsAtResolve": 84791001,
+    "viewsAtResolve": 84797022,
+    "uploads": [
+      "r7cUMWxS6Xo",
+      "vIyNwuPTafk"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -383,8 +598,152 @@
         "fetchedAt": "2026-12-08"
       }
     ],
+    "clipStart": 148,
     "approved": true,
-    "clipStart": 148
+    "resolveNote": null
+  },
+  {
+    "title": "Ho Nahin Sakta",
+    "film": "Diljale",
+    "isFilm": true,
+    "singers": [],
+    "composer": "Anu Malik",
+    "year": 1996,
+    "videoId": "0vXTVXM6HEE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ho Nahin Sakta Full Video Song | Diljale | Udit Narayan | Anu Malik | Ajay Devgn, Sonali Bendre",
+    "viewsAtResolve": 72141625,
+    "uploads": [
+      "0vXTVXM6HEE",
+      "4_a0ge-TPJs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "4_a0ge-TPJs",
+        "title": "Ho Nahi Sakta (HD) | Ajay Devgn, Sonali Bendre | Diljale 1996 Song | Udit Narayan",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 28308481,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "PjTCcf8weEU",
+        "title": "हो नहीं सकता HD - दिलजले - अजय देवगन, सोनाली बेंद्रे - उदित नारायण | Diljale | Ajay Devgn",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 2394438,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Az7T7lV4BJU",
+        "title": "Ho Nahin Sakta | Diljale| Udit Narayan | Ajay Devgan, Sonali Bendre | 90's Romantic Song",
+        "channel": "Dev Entertainment ",
+        "views": 659310,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "6okgVc_79Tk",
+        "title": "'Ho Nahin Sakta [Full Song]'  Diljale | Ajay Devgan, Sonali Bendre",
+        "channel": "T-Series",
+        "views": 568901,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "UddC3in9nWY",
+        "title": "हो नहीं सकता | Diljale | अजय देवगन, सोनाली बेंद्रे | Udit Narayan | 90s Superhit Romantic Song",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 379878,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "arlO8ynlcew",
+        "title": "Ho Nahi Sakta Terjemahan Indonesia Diljale 1996",
+        "channel": "Rafiction",
+        "views": 375527,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "clipStart": 209,
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Yeh Jo Teri Payalon Ki Chan Chan Hai",
+    "film": "Masoom",
+    "isFilm": true,
+    "singers": [
+      "Abhijeet",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "hMsoTrbtaHM",
+    "channel": "Tips Official",
+    "videoTitle": "Yeh Jo Teri Payalon Ki Chan Chan Hai - Lyrical | Ayesha J, Inder K | Abhijeet B, Sadhana S | Masoom",
+    "viewsAtResolve": 75445357,
+    "uploads": [
+      "hMsoTrbtaHM",
+      "tA3MjemMkgg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "tA3MjemMkgg",
+        "title": "Yeh Jo Teri Payalon Ki Chan Chan Hai | Masoom | Abhijeet | Sadhana Sargam | Ayesha J | Inder K",
+        "channel": "Tips Official",
+        "views": 15160449,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Shehar Ki Ladki",
+    "film": "Rakshak",
+    "isFilm": true,
+    "singers": [
+      "[[Abhijeet Bhattacharya"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "vk4Yg1s0WSk",
+    "channel": "T-Series",
+    "videoTitle": "Ladki Ladki Shehar Ki Ladki (Full Song) | Rakshak |  Sunil Shetty, Raveena Tandon",
+    "viewsAtResolve": 80471725,
+    "uploads": [
+      "vk4Yg1s0WSk",
+      "-dgXVgYHs2I"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "-dgXVgYHs2I",
+        "title": "Shehar Ki Ladki Lyrical Video Song | Rakshak | Sunil Shetty, Raveena Tandon | T-Series",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2709590,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "O-f-hdW-WPI",
+        "title": "Shehar Ki Ladki [Full Song] | Rakshak | Raveena Tandon, Sunil Shetty",
+        "channel": "T-Series Bollywood Classics",
+        "views": 391549,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tu Dharti Pe Chahe Jahan Bhi Rahegi",
@@ -397,7 +756,11 @@
     "videoId": "RQqYw5nJK7A",
     "channel": "Tips Official",
     "videoTitle": "Tu Dharti Pe Chaahe Jahan Bhi Rahegi | Jeet | Karisma, Sunny Deol |Kumar Sanu, Alka Yagnik|90's Hits",
-    "viewsAtResolve": 73397016,
+    "viewsAtResolve": 73642997,
+    "uploads": [
+      "RQqYw5nJK7A",
+      "bI5pwtWK37U"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -425,86 +788,27 @@
         "fetchedAt": "2026-12-08"
       }
     ],
+    "clipStart": 132,
     "approved": true,
-    "clipStart": 132
-  },
-  {
-    "title": "Ho Nahin Sakta",
-    "film": "Diljale",
-    "isFilm": true,
-    "singers": [],
-    "composer": "Anu Malik",
-    "year": 1996,
-    "videoId": "0vXTVXM6HEE",
-    "channel": "T-Series Bollywood Classics",
-    "videoTitle": "Ho Nahin Sakta Full Video Song | Diljale | Udit Narayan | Anu Malik | Ajay Devgn, Sonali Bendre",
-    "viewsAtResolve": 72107097,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "4_a0ge-TPJs",
-        "title": "Ho Nahi Sakta (HD) | Ajay Devgn, Sonali Bendre | Diljale 1996 Song | Udit Narayan",
-        "channel": "Goldmines Gaane Sune Ansune",
-        "views": 28308481,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "Az7T7lV4BJU",
-        "title": "Ho Nahin Sakta | Diljale| Udit Narayan | Ajay Devgan, Sonali Bendre | 90's Romantic Song",
-        "channel": "Dev Entertainment ",
-        "views": 659310,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "6okgVc_79Tk",
-        "title": "'Ho Nahin Sakta [Full Song]'  Diljale | Ajay Devgan, Sonali Bendre",
-        "channel": "T-Series",
-        "views": 568901,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "arlO8ynlcew",
-        "title": "Ho Nahi Sakta Terjemahan Indonesia Diljale 1996",
-        "channel": "Rafiction",
-        "views": 375527,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "DAcjiNvgsy0",
-        "title": "Ho 💖Nahin Sakta♥️ Full Video 💥Song | Diljale💗 | Udit ❣️Narayan 🔥| Ajay ❤️Devgn, Sonali Bendre💯💯",
-        "channel": "Circleman",
-        "views": 265144,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "CidIBL_NfJ0",
-        "title": "Ho Nahi Sakta (HD) |Ajay Devgn, SonaliBendre |Diljale 1996 Song |Udit Narayan",
-        "channel": "MICRO MUSIC TV ",
-        "views": 38786,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 209
+    "resolveNote": null
   },
   {
     "title": "Kunwara Nahin Marna",
     "film": "Jaan",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "VJBh_k1DO7k",
     "channel": "Tips Official",
     "videoTitle": "Kunwara Nahin Marna | Jaan | Ajay Devgn, Twinkle Khanna | Alka Yagnik | 90's Love Song | Hindi Song",
-    "viewsAtResolve": 62704682,
+    "viewsAtResolve": 62889910,
+    "uploads": [
+      "VJBh_k1DO7k",
+      "rVFUGXkf-hw"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -525,91 +829,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "O Yaara Dil Lagana",
-    "film": "Agnisakshi",
-    "isFilm": true,
-    "singers": [],
-    "composer": "Nadeem–Shravan",
-    "filmAliases": [
-      "Agni Sakshi"
-    ],
-    "year": 1996,
-    "videoId": "O6yl2V9jKTo",
-    "channel": "Zee Music Company",
-    "videoTitle": "O Yaara Dil Lagana | Agni Sakshi [1996] | Manisha Koirala | Kavita Krishnamurthy",
-    "viewsAtResolve": 59909119,
-    "source": "index",
-    "alternatives": [],
-    "approved": true
-  },
-  {
-    "title": "Abhi Saans Lene Ki Fursat Nahin Hai",
-    "film": "Jeet",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "wio0cXrKUAI",
-    "channel": "Tips Official",
-    "videoTitle": "Abhi Saans Lene Ki Fursat Nahin Hai - Lyrical | Jeet |Salman Khan, Karisma| Sonu Nigam, Alka Yagnik",
-    "viewsAtResolve": 57888491,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "yZDTb2gSBgg",
-        "title": "Abhi Saans Lene Ki Fursat Nahin - Jeet | Salman Khan & Karisma Kapoor | Sonu Nigam & Alka Yagnik",
-        "channel": "Tips Official",
-        "views": 6302768,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "38cbnqtdya4",
-        "title": "Abhi Saans Lene Ki Fursat Nahin Hai | Jeet | Salman Khan, Karisma | Sonu Nigam, Alka Yagnik | 90's",
-        "channel": "Tips Official",
-        "views": 1187804,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "JHiRlpXbS7c",
-        "title": "Abhi Saans Lene Ki Fursat Nahin - Lyrical | Jeet | Salman Khan, Karisma | Sonu Nigam, Alka Yagnik",
-        "channel": "Tips Official",
-        "views": 957479,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Main Kya Thi Kya Se Kya Ho Gayi",
-    "film": "Krishna",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "NnIUqx898cA",
-    "channel": "Tips Official",
-    "videoTitle": "Main Kya Thi Kya Se Kya Ho Gayi | Krishna | Sunil Shetty | Bela Sulakhe | Anu Malik | 90's Sad Song",
-    "viewsAtResolve": 57123193,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "DgRrASjf2Vs",
-        "title": "Main Kya Thi Kya Se Kya Ho Gayi - Lyrical | Krishna | Sunil Shetty | Bela Sulakhe | 90's Sad Song",
-        "channel": "Tips Official",
-        "views": 428451,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jhanjharia",
@@ -622,6 +843,10 @@
     "channel": "Tips Official",
     "videoTitle": "Jhanjharia Lyrical (Male) |Krishna | Suniel Shetty, Karisma Kapoor|Abhijeet Bhattacharya | Anu Malik",
     "viewsAtResolve": 56018904,
+    "uploads": [
+      "u0AgbGWvzdA",
+      "_8dcuNhzFLs"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -658,52 +883,167 @@
       }
     ],
     "approved": false,
-    "note": "Rejected in first-pass review: not a song title or a duplicate."
+    "note": "Rejected in first-pass review: not a song title or a duplicate.",
+    "resolveNote": null
   },
   {
-    "title": "Jaan Gayi Dil Aaya",
-    "film": "Jaan",
+    "title": "Jhanjharia Uski Chhanak Gayi",
+    "film": "Krishna",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1996,
-    "videoId": "sUL4crxsBKE",
+    "videoId": "vkF1PPHS99s",
+    "channel": "Bollywood Classic Hits",
+    "videoTitle": "Jhanjharia Uski Chhanak Gayi | Suniel Shetty, Karisma Kapoor | Krishna",
+    "viewsAtResolve": 64840851,
+    "uploads": [
+      "vkF1PPHS99s"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": false,
+    "note": "Same song as Jhanjhariya Uski Chhanak Gayi.",
+    "resolveNote": null
+  },
+  {
+    "title": "Abhi Saans Lene Ki Fursat Nahin Hai",
+    "film": "Jeet",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "wio0cXrKUAI",
     "channel": "Tips Official",
-    "videoTitle": "Jaan Gayi Dil Aaya - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna|Udit Narayan, Alka Yagnik|90's Hits",
-    "viewsAtResolve": 53171651,
+    "videoTitle": "Abhi Saans Lene Ki Fursat Nahin Hai - Lyrical | Jeet |Salman Khan, Karisma| Sonu Nigam, Alka Yagnik",
+    "viewsAtResolve": 58027755,
+    "uploads": [
+      "wio0cXrKUAI",
+      "yZDTb2gSBgg"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "91_1lNsd2t0",
-        "title": "Jaan Gayi Dil Aaya Lyrical | Jaan | Ajay Devgn, Twinkle Khanna |Udit Narayan, Alka Yagnik |90's Hits",
+        "videoId": "yZDTb2gSBgg",
+        "title": "Abhi Saans Lene Ki Fursat Nahin - Jeet | Salman Khan & Karisma Kapoor | Sonu Nigam & Alka Yagnik",
         "channel": "Tips Official",
-        "views": 2751041,
+        "views": 6302768,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       },
       {
-        "videoId": "TWLwJhSBZk0",
-        "title": "Jaan Gayi Dil Aaya | Jaan | Ajay Devgn, Twinkle Khanna |Udit Narayan, Alka Yagnik |90's Hindi Hits",
+        "videoId": "38cbnqtdya4",
+        "title": "Abhi Saans Lene Ki Fursat Nahin Hai | Jeet | Salman Khan, Karisma | Sonu Nigam, Alka Yagnik | 90's",
         "channel": "Tips Official",
-        "views": 821201,
+        "views": 1187804,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "JHiRlpXbS7c",
+        "title": "Abhi Saans Lene Ki Fursat Nahin - Lyrical | Jeet | Salman Khan, Karisma | Sonu Nigam, Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 957479,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "tUC3uIKGlSY",
+        "title": "अभी साँस लेने की फुर्सत नहीं | Abhi Saans Lene Ki Fursat Nahi - HD Lyrical | Jeet | Salman | Karisma",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 598026,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Aai Bo Woh Kaata",
-    "film": "Jaan",
+    "title": "Jiske Aane Se",
+    "film": "Diljale",
     "isFilm": true,
     "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "Dp1tvWVNI-s",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Jiske Aane Se Lyrical Video | Diljale | Kumar Sanu | Anu Malik | Ajay Devgn, Sonali Bendre",
+    "viewsAtResolve": 61962583,
+    "uploads": [
+      "Dp1tvWVNI-s",
+      "3pbNxxR-oGk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "3pbNxxR-oGk",
+        "title": "Jiske Aane Se [Full Song] | Diljale | Ajay Devgn, Sonali Bendre, Parmeet Sethi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 906857,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "O Yaara Dil Lagana",
+    "film": "Agnisakshi",
+    "isFilm": true,
+    "singers": [],
+    "composer": "Nadeem–Shravan",
+    "filmAliases": [
+      "Agni Sakshi"
+    ],
+    "year": 1996,
+    "videoId": "O6yl2V9jKTo",
+    "channel": "Zee Music Company",
+    "videoTitle": "O Yaara Dil Lagana | Agni Sakshi [1996] | Manisha Koirala | Kavita Krishnamurthy",
+    "viewsAtResolve": 59992105,
+    "uploads": [
+      "O6yl2V9jKTo",
+      "AKOMkQe_V-U"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "AKOMkQe_V-U",
+        "title": "O Yaara Dil Lagana | Agni Sakshi | Jackie Shroff & Manisha Koirala | Kavita Krishnamurthy",
+        "channel": "Zee Music Classic",
+        "views": 609080,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Aai Bo Who Kaata",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [
+      "Sapna Mukherjee",
+      "Alka Yagnik",
+      "Bhavna Pandit"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "K_7VZLsoO7U",
     "channel": "Tips Official",
     "videoTitle": "Aai Bo Woh Kaata | Jaan | Twinkle Khanna | Alka Yagnik | 90s Hits Hindi Song",
-    "viewsAtResolve": 50733875,
+    "viewsAtResolve": 51092409,
+    "uploads": [
+      "K_7VZLsoO7U",
+      "dZcdPcjXaE8"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -724,64 +1064,8 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tum To Dhokhebaaz Ho",
-    "film": "Saajan Chale Sasural",
-    "isFilm": true,
-    "singers": [],
-    "composer": "Nadeem–Shravan",
-    "year": 1996,
-    "videoId": "OepNlH9yOqs",
-    "channel": "Tips Official",
-    "videoTitle": "Tum Toh Dhokhebaaz Ho, Saajan Chale Sasural, Govinda | Karisma Kapoor, Tabu, Kumar Sanu, Alka Yagnik",
-    "viewsAtResolve": 49606325,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "tV7SndDAcl4",
-        "title": "Tum Toh Dhokhebaaz Ho | Saajan Chale Sasural | Kumar Sanu, Alka Yagnik | Govinda, Karisma |90's Hits",
-        "channel": "Tips Official",
-        "views": 3013467,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Panditji Ne Haath Mera",
-    "film": "Loafer",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "FwYZ4sz9qUs",
-    "channel": "Tips Official",
-    "videoTitle": "Panditji Ne Haath Mera | Anil Kapoor & Juhi Chawla | Loafer | Udit Narayan, Alka Yagnik | 90's Hit",
-    "viewsAtResolve": 48728754,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "dHhf7fscBV4",
-        "title": "Pandit Ji Ne Haath Mera - Lyrical | Loafer | Anil Kapoor, Juhi Chawla | Udit Narayan, Alka Yagnik",
-        "channel": "Tips Official",
-        "views": 1142777,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "QFDbv2VdcEA",
-        "title": "Pandit Ji Ne Haath Mera | Loafer | Anil Kapoor,  Juhi Chawla | Udit Narayan, Alka Yagnik | 90's Song",
-        "channel": "Tips Official",
-        "views": 805957,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Poochho Zara Poochho",
@@ -793,7 +1077,11 @@
     "videoId": "E4HtYArLiwc",
     "channel": "Tips Official",
     "videoTitle": "Pucho Zara Pucho | Aamir Khan,Karisma Kapoor | Alka Yagnik,Kumar Sanu | Raja Hindustani | 90's Hit",
-    "viewsAtResolve": 48647359,
+    "viewsAtResolve": 48679070,
+    "uploads": [
+      "E4HtYArLiwc",
+      "OhmE3h5i0M8"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -829,35 +1117,208 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
-    "title": "Dil Jaane Jigar Tujh Pe",
-    "film": "Saajan Chale Sasural",
+    "title": "Main Kya Thi Kya Se Kya Ho Gayi",
+    "film": "Krishna",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Bela Sulakhe"
+    ],
     "composer": null,
     "year": 1996,
-    "videoId": "CpSfsIn9XmM",
+    "videoId": "NnIUqx898cA",
     "channel": "Tips Official",
-    "videoTitle": "Dil Jaane Jigar Tujh Pe - Saajan Chale Sasural | Govinda & Karisma Kapoor | Kumar Sanu & Alka Yagnik",
-    "viewsAtResolve": 47199544,
+    "videoTitle": "Main Kya Thi Kya Se Kya Ho Gayi | Krishna | Sunil Shetty | Bela Sulakhe | Anu Malik | 90's Sad Song",
+    "viewsAtResolve": 57140754,
+    "uploads": [
+      "NnIUqx898cA",
+      "DgRrASjf2Vs"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "DgRrASjf2Vs",
+        "title": "Main Kya Thi Kya Se Kya Ho Gayi - Lyrical | Krishna | Sunil Shetty | Bela Sulakhe | 90's Sad Song",
+        "channel": "Tips Official",
+        "views": 428451,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Darwaze Pe Tere Baraat",
+    "title": "Jaan Gayi Dil Aaya",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "sUL4crxsBKE",
+    "channel": "Tips Official",
+    "videoTitle": "Jaan Gayi Dil Aaya - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna|Udit Narayan, Alka Yagnik|90's Hits",
+    "viewsAtResolve": 53299332,
+    "uploads": [
+      "sUL4crxsBKE",
+      "91_1lNsd2t0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "91_1lNsd2t0",
+        "title": "Jaan Gayi Dil Aaya Lyrical | Jaan | Ajay Devgn, Twinkle Khanna |Udit Narayan, Alka Yagnik |90's Hits",
+        "channel": "Tips Official",
+        "views": 2751041,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "TWLwJhSBZk0",
+        "title": "Jaan Gayi Dil Aaya | Jaan | Ajay Devgn, Twinkle Khanna |Udit Narayan, Alka Yagnik |90's Hindi Hits",
+        "channel": "Tips Official",
+        "views": 821201,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chaska",
     "film": "Krishna",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1996,
+    "videoId": "2jyj1XQv5mQ",
+    "channel": "YRF",
+    "videoTitle": "Chaska - Full Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Krishna | Pritam",
+    "viewsAtResolve": 53447710,
+    "uploads": [
+      "2jyj1XQv5mQ",
+      "b8t9TinNumE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "b8t9TinNumE",
+        "title": "Chaska Song | Badmaash Company | Shahid Kapoor | Anushka Sharma | Krishna | Url",
+        "channel": "YRF",
+        "views": 2042633,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Mann Mein Shiva",
+    "film": "Ajay",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "fuP_AFxPxuw",
+    "channel": "Zee Music Company",
+    "videoTitle": "Mann Mein Shiva - Full Video | Panipat | Arjun Kapoor & Kriti Sanon | Ajay - Atul",
+    "viewsAtResolve": 36918862,
+    "uploads": [
+      "fuP_AFxPxuw",
+      "PImdhZWfUMc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "PImdhZWfUMc",
+        "title": "Mann Mein Shiva - Panipat | Arjun Kapoor & Kriti Sanon | Ajay - Atul | Ashutosh Gowariker",
+        "channel": "Zee Music Company",
+        "views": 17954561,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Tum To Dhokhebaaz Ho",
+    "film": "Saajan Chale Sasural",
+    "isFilm": true,
+    "singers": [],
+    "composer": "Nadeem–Shravan",
+    "year": 1996,
+    "videoId": "OepNlH9yOqs",
+    "channel": "Tips Official",
+    "videoTitle": "Tum Toh Dhokhebaaz Ho, Saajan Chale Sasural, Govinda | Karisma Kapoor, Tabu, Kumar Sanu, Alka Yagnik",
+    "viewsAtResolve": 49629504,
+    "uploads": [
+      "OepNlH9yOqs",
+      "tV7SndDAcl4"
+    ],
+    "alternatives": [
+      {
+        "videoId": "tV7SndDAcl4",
+        "title": "Tum Toh Dhokhebaaz Ho | Saajan Chale Sasural | Kumar Sanu, Alka Yagnik | Govinda, Karisma |90's Hits",
+        "channel": "Tips Official",
+        "views": 3013467,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Panditji Ne Haath Mera",
+    "film": "Loafer",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "FwYZ4sz9qUs",
+    "channel": "Tips Official",
+    "videoTitle": "Panditji Ne Haath Mera | Anil Kapoor & Juhi Chawla | Loafer | Udit Narayan, Alka Yagnik | 90's Hit",
+    "viewsAtResolve": 48783737,
+    "uploads": [
+      "FwYZ4sz9qUs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Darwaze Pe Tere Baarat",
+    "film": "Krishna",
+    "isFilm": true,
+    "singers": [
+      "Abhijeet"
+    ],
+    "composer": null,
+    "year": 1996,
     "videoId": "gKyexIYESDA",
     "channel": "Tips Official",
     "videoTitle": "Darwaze Pe Tere Baraat | Krishna | Sunil Shetty | Abhijeet Bhattacharya | Anu Malik",
-    "viewsAtResolve": 43695749,
+    "viewsAtResolve": 43754695,
+    "uploads": [
+      "gKyexIYESDA",
+      "shNAr1Mlobc"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -886,35 +1347,99 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Deewana Deewana",
-    "film": "Daraar",
+    "title": "Dil Jaane Jigar Tujh Pe Nisaar",
+    "film": "Saajan Chale Sasural",
+    "isFilm": true,
+    "singers": [
+      "Kumar SanuAlka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "CpSfsIn9XmM",
+    "channel": "Tips Official",
+    "videoTitle": "Dil Jaane Jigar Tujh Pe - Saajan Chale Sasural | Govinda & Karisma Kapoor | Kumar Sanu & Alka Yagnik",
+    "viewsAtResolve": 47217851,
+    "uploads": [
+      "CpSfsIn9XmM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Shishi Bhari Gulab Ki",
+    "film": "Jeet",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1996,
-    "videoId": "eie3_rfg33I",
-    "channel": "Ishtar Music",
-    "videoTitle": "Deewana Deewana Full Video Song : Daraar | Rishi Kapoor, Juhi Chawla, Arbaaz Khan |",
-    "viewsAtResolve": 34880887,
+    "videoId": "qX0i1GsNYFo",
+    "channel": "Saregama Music",
+    "videoTitle": "Shishi Bhari Gulab Ki | Full Video | Jeet | Randhir Kapoor, Babita Kapoor| Lata Mangeshkar",
+    "viewsAtResolve": 42165222,
+    "uploads": [
+      "qX0i1GsNYFo"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Rab Se Sajan Se Jhoot Nahi Bolna",
-    "film": "Jaan",
+    "title": "Mard Maratha",
+    "film": "Ajay",
     "isFilm": true,
     "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "zoqoK0JNd04",
+    "channel": "Zee Music Company",
+    "videoTitle": "Mard Maratha - Full Video | Panipat | Sanjay Dutt, Arjun Kapoor & Kriti Sanon | Ajay - Atul",
+    "viewsAtResolve": 30535902,
+    "uploads": [
+      "zoqoK0JNd04",
+      "v2YsMtMOq1I"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "v2YsMtMOq1I",
+        "title": "Mard Maratha - Panipat | Sanjay Dutt, Arjun Kapoor & Kriti Sanon | Ajay - Atul | Ashutosh Gowariker",
+        "channel": "Zee Music Company",
+        "views": 17889875,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Rab Se Sajan Se",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "A4vg-tJE728",
     "channel": "Tips Official",
     "videoTitle": "Rab Se Sajan Se Jhoot Nahi Bolna| Jaan | Ajay Devgn, Twinkle | Udit Narayan, Alka Yagnik | 90's Hits",
-    "viewsAtResolve": 34199044,
+    "viewsAtResolve": 34347197,
+    "uploads": [
+      "A4vg-tJE728",
+      "11pifYLMONE"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -935,19 +1460,218 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Tu Kaun Hai",
-    "film": "Khiladiyon Ka Khiladi",
+    "title": "Main To Hoon Pagal Munda",
+    "film": "Army",
+    "isFilm": true,
+    "singers": [
+      "Vinod Rathod",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "P1TgdzKD6Vo",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Main To Hoon Pagal Munda - Army | Vinod Rathod, Alka Yagnik | Sridevi & Shahrukh Khan",
+    "viewsAtResolve": 36176356,
+    "uploads": [
+      "P1TgdzKD6Vo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pyar Mein Hota Hai",
+    "film": "Papa Kehte Hain",
     "isFilm": true,
     "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "5EgeVXqsDUk",
+    "channel": "T-Series",
+    "videoTitle": "\"Pyar Mein Hota Hai\" Full Song | Papa Kehte Hain | Jugal Hansraj, Mayuri Kango",
+    "viewsAtResolve": 33072607,
+    "uploads": [
+      "5EgeVXqsDUk",
+      "gh5-iWGaSCo"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "gh5-iWGaSCo",
+        "title": "Lyrical - Pyar Mein Hota Hai Kya Jaadu | Papa Kehte Hain | Kumar Sanu, Alka Yagnik | Jugal Hansraj",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2400012,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "S-4KaLNb5MY",
+        "title": "Pyar Mein Hota Hai Kya - Full Video Song | Papa Kehte Hain | Kumar Sanu, Alka Yagnik | Jugal Hansraj",
+        "channel": "T-Series Bollywood Classics",
+        "views": 628116,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "GeuAU5-v4SI",
+        "title": "Pyar Mein Hota Hai Kya - Video Song | Papa Kehte Hain | Kumar Sanu, Alka Yagnik | Jugal Hansraj",
+        "channel": "T-Series Bollywood Classics",
+        "views": 256680,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Deewana Deewana",
+    "film": "Daraar",
+    "isFilm": true,
+    "singers": [
+      "Abhijeet",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "eie3_rfg33I",
+    "channel": "Ishtar Music",
+    "videoTitle": "Deewana Deewana Full Video Song : Daraar | Rishi Kapoor, Juhi Chawla, Arbaaz Khan |",
+    "viewsAtResolve": 34944711,
+    "uploads": [
+      "eie3_rfg33I"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Chhammak Chhallo Zara Dhire Challo",
+    "film": "Ajay",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "Ov4vkL5sFX4",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Chhammak Chhallo Zara Dhire Challo | Ajay Songs | Sunny Deol | Karishma Kapoor | Fun Song",
+    "viewsAtResolve": 25859859,
+    "uploads": [
+      "Ov4vkL5sFX4",
+      "C7Sq9firOFA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "C7Sq9firOFA",
+        "title": "Chhammak Chhallo (Dance) (Official Lyric Video) | Kumar Sanu | Sunny Deol, Karisma Kapoor | Ajay",
+        "channel": "Universal Music India",
+        "views": 8431347,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "dureCHNmzKE",
+        "title": "छम्मक छल्लो ज़रा धीरे चलो | सनी देओल | करिश्मा | कुमार सानू | Ajay - HD Lyrical | 90s Hit Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 1712920,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Z6Qfmpu6Jjk",
+        "title": "Chhammak Chhallo (Hip Hop) (Official Lyric Video) | Kumar Sanu | Sunny Deol, Karisma Kapoor | Ajay",
+        "channel": "Universal Music India",
+        "views": 295454,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "dle3CWQOwi0",
+        "title": "Chhammak Chhallo Zara Dhire Chalo | Ajay (1996) | Sunny Deol, Karisma Kapoor | Kumar Sanu | 90s Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 153189,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Chhod Aaye Hum",
+    "film": "Maachis",
+    "isFilm": true,
+    "singers": [],
+    "composer": "Vishal Bhardwaj",
+    "year": 1996,
+    "videoId": "RraeHart9uY",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Chhod Aaye Hum - Maachis |Hariharan|Suresh Wadkar|Vinod Sehgal |KK |Vishal Bhardwaj",
+    "viewsAtResolve": 18557192,
+    "uploads": [
+      "RraeHart9uY",
+      "70YFS4GvuQ0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "70YFS4GvuQ0",
+        "title": "Chhod Aaye Hum - 4K Video | Maachis | Hariharan, Suresh Wadkar | Vinod Sehgal | KK | Vishal Bhardwaj",
+        "channel": "Sony Music India",
+        "views": 14327078,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "SZGuTfbwCFE",
+        "title": "KK | Chhod Aaye Hum - Lyrical Video | Maachis | Hariharan |Suresh W | Vinod S | Vishal Bhardwaj",
+        "channel": "Sony Music India",
+        "views": 4063710,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "wGafZnT75a4",
+        "title": "Chhod Aaye Hum Best Song - Maachis|Hariharan|Suresh Wadkar|KK|Gulzar|Vishal Bhardwaj",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 937542,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Tu Kaun Hai Tera Naam Kya",
+    "film": "Khiladiyon Ka Khiladi",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Sadhana Sargam"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "RsqAKafPoBw",
     "channel": "Tips Official",
     "videoTitle": "Tu Kaun Hai Lyrical |Akshay Kumar, Rekha, Raveena Tandon |Kumar S, Sadhana S |Khiladiyon Ka Khiladi",
-    "viewsAtResolve": 27990466,
+    "viewsAtResolve": 28024807,
+    "uploads": [
+      "RsqAKafPoBw",
+      "2lDafIvm0rY"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -968,64 +1692,84 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Nahin Jeena Pyar Bina",
+    "film": "Chaahat",
+    "isFilm": true,
+    "singers": [],
+    "composer": "Anu Malik",
+    "year": 1996,
+    "videoId": "Pg5pAxGf8Ck",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Nahin Jeena Yaar Bina | Udit Narayan, Kavita Krishnamurthy | Chaahat | Shah Rukh Khan, Pooja Bhatt",
+    "viewsAtResolve": 27414136,
+    "uploads": [
+      "Pg5pAxGf8Ck",
+      "Rn4xBcFKFkc"
+    ],
+    "alternatives": [
+      {
+        "videoId": "Rn4xBcFKFkc",
+        "title": "Nahin Jeena Yaar Bina Lyrical|Chaahat|Shah Rukh Khan, Pooja Bhat|Udit Narayan & Kavita Krishnamurthy",
+        "channel": "Tips Official",
+        "views": 113786,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Kaale Libaas Mein Badan",
     "film": "Masoom",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "Mtx6c991v_0",
     "channel": "Tips Official",
     "videoTitle": "Kaale Libaas Mein Badan | Masoom | Ayesha Jhulka, Inder Kumar | Udit Narayan | 90's Hit Songs",
-    "viewsAtResolve": 25924520,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "O Piya O Piya",
-    "film": "Agnisakshi",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "F2Yl6JPPr9Q",
-    "channel": "Zee Music Company",
-    "videoTitle": "O Piya O Piya | Agni Sakshi [1996] | Manisha Koirala, Jackie Shroff | Bollywood Superhit Movie",
-    "viewsAtResolve": 24117872,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Khiladiyon Ka Khiladi",
-    "film": "Khiladiyon Ka Khiladi",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "J-gJyxA2-24",
-    "channel": "Tips Official",
-    "videoTitle": "Maa Sherawaliye Lyrical- Khiladiyon Ka Khiladi | Akshay Kumar, Rekha, Raveena |Sonu Nigam |Anu Malik",
-    "viewsAtResolve": 19810832,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "ooi2OjknDzQ",
-        "title": "29 Years Of Khiladiyon Ka Khiladi | Akshay Kumar, Raveena Tandon, Rekha | 90s Hits Hindi Songs",
-        "channel": "Tips Official",
-        "views": 88864,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
+    "viewsAtResolve": 25966934,
+    "uploads": [
+      "Mtx6c991v_0"
     ],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title or a duplicate."
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Banna Ghodi Pe",
+    "film": "Ajay",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Jolly Mukherjee",
+      "Alka Yagnik",
+      "Sapna Awasthi"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "oZnGMIDI-Xg",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Banna Ghodi Pe | Ajay Songs | Sunny Deol | Karishma Kapoor |Farida Jalal | Laxmikant Berde",
+    "viewsAtResolve": 25764943,
+    "uploads": [
+      "oZnGMIDI-Xg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Chhota Bachcha Jaan Ke",
@@ -1039,7 +1783,11 @@
     "videoId": "phINuC5aIZo",
     "channel": "Tips Official",
     "videoTitle": "Chota Bacha Jaan Ke Humko Na Samjhana Re - Lyrical | Aditya Narayan | Masoom |Children's Day Special",
-    "viewsAtResolve": 16341075,
+    "viewsAtResolve": 16522348,
+    "uploads": [
+      "phINuC5aIZo",
+      "Dik5y2NYMXM"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1067,150 +1815,235 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
-    "title": "Chhod Aaye Hum",
-    "film": "Maachis",
+    "title": "Nahin Lagta",
+    "film": "Chaahat",
     "isFilm": true,
-    "singers": [],
-    "composer": "Vishal Bhardwaj",
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
     "year": 1996,
-    "videoId": "70YFS4GvuQ0",
-    "channel": "Sony Music India",
-    "videoTitle": "Chhod Aaye Hum - 4K Video | Maachis | Hariharan, Suresh Wadkar | Vinod Sehgal | KK | Vishal Bhardwaj",
-    "viewsAtResolve": 14296889,
+    "videoId": "4ulxELIM_eo",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Nahin Lagta | Alka Yagnik, Udit Narayan | Chaahat | Shah Rukh Khan & Ramya Krishnan",
+    "viewsAtResolve": 24824391,
+    "uploads": [
+      "4ulxELIM_eo",
+      "mkKwyZTzkQI"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "SZGuTfbwCFE",
-        "title": "KK | Chhod Aaye Hum - Lyrical Video | Maachis | Hariharan |Suresh W | Vinod S | Vishal Bhardwaj",
-        "channel": "Sony Music India",
-        "views": 4063710,
+        "videoId": "mkKwyZTzkQI",
+        "title": "Nahin Lagta Lyrical | Chaahat | Shah Rukh Khan, Ramya Krishnan | Udit Narayan, Alka Yagnik,Anu Malik",
+        "channel": "Tips Official",
+        "views": 276433,
         "embeddable": true,
-        "fetchedAt": "2026-12-08"
+        "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Hum Aise Karenge Pyar Ki Duniya Yaad Kare",
+    "title": "Aankh Mare",
+    "film": "Tere Mere Sapne",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "0h7PM11RKBU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aankh Mare Lyrical Video Song | Tere Mere Sapne | Kumar Sanu, Kavita Krishnamurthy | Arshad Warsi",
+    "viewsAtResolve": 14877805,
+    "uploads": [
+      "0h7PM11RKBU",
+      "rBK8yn-oA-w"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "rBK8yn-oA-w",
+        "title": "Aankh Maare - Full Video Song | Tere Mere Sapne | Kumar Sanu, Kavita Krishnamurthy | Arshad Warsi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 9635201,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "O Piya O Piya",
+    "film": "Agnisakshi",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "F2Yl6JPPr9Q",
+    "channel": "Zee Music Company",
+    "videoTitle": "O Piya O Piya | Agni Sakshi [1996] | Manisha Koirala, Jackie Shroff | Bollywood Superhit Movie",
+    "viewsAtResolve": 24151356,
+    "uploads": [
+      "F2Yl6JPPr9Q",
+      "7NlKY_IUcXM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "7NlKY_IUcXM",
+        "title": "O Piya O Piya | Agni Sakshi | Jackie Shroff & Manisha Koirala | Babul Supriyo, Kavitha Krishnamurthy",
+        "channel": "Zee Music Classic",
+        "views": 343114,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Kajal Kajal",
+    "film": "Sapoot",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "vGi_no1k9ps",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "\"Kajal Kajal\" Full Video Song | Sapoot | Amit Kumar, Asha Bhosle | Sunil Shetty, Sonali Bendre",
+    "viewsAtResolve": 16470377,
+    "uploads": [
+      "vGi_no1k9ps",
+      "Rs5N-8l39H8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Rs5N-8l39H8",
+        "title": "Kajal Kajal - Full Song | Sapoot | Asha Bhosle, Amit Kumar | Anu Malik | Sonali Bendre, Sunil Shetty",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5474108,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jaan O Meri Jaan",
     "film": "Jaan",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "l1lH4y8jC08",
-    "channel": "Tips Official",
-    "videoTitle": "Hum Aise Karenge Pyar Ki Duniya Yaad Kare | Jaan | Ajay Devgn, Twinkle |Udit Narayan, Sadhana Sargam",
-    "viewsAtResolve": 13881385,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "rkBVPE2i02o",
-        "title": "Hum Aise Karenge Pyar Ki Duniya Yaad Kare - Lyrical | Jaan | Ajav Devgn, Twinkle Khanna | 90s Hits",
-        "channel": "Tips Official",
-        "views": 2089441,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "O Sanam",
-    "film": null,
-    "isFilm": false,
     "singers": [
-      "Lucky Ali"
+      "Manhar Udhas",
+      "Alka Yagnik"
     ],
-    "composer": "Lucky Ali",
+    "composer": null,
     "year": 1996,
-    "videoId": "etTCqAaZKQQ",
-    "channel": "Ishtar Music",
-    "videoTitle": "Sanam O Sanam | Pehchaan | Lyrical video | Abhijeet | Kavita Krishanmurthy | Madhu | Saif Ali Khan",
-    "viewsAtResolve": 13470273,
+    "videoId": "Cx83s6rDDn8",
+    "channel": "Tips Official",
+    "videoTitle": "Jaan O Meri Jaan - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna| Manhar Udhas, Alka Yagnik |90's Hits",
+    "viewsAtResolve": 11728045,
+    "uploads": [
+      "Cx83s6rDDn8",
+      "2P1_BgRELPM"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "bZeQoyUzxro",
-        "title": "Do Baatein Ho Sakti Hai Sanam Tere Inkaar Ki | Imtihan | Saif Ali Khan, Raveena Tandon | Kumar Sanu",
+        "videoId": "2P1_BgRELPM",
+        "title": "Jaan O Meri Jaan | Jaan | Ajay Devgn, Twinkle Khanna| Manhar Udhas, Alka Yagnik,90s hits hindi songs",
         "channel": "Tips Official",
-        "views": 6266022,
+        "views": 9222904,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       },
       {
-        "videoId": "cADnAAsYlqM",
-        "title": "O Sanam | Official Video (4K Video) 🌅🎸: Sunoh | Lucky Ali | 90s Hindi Indian Pop Songs",
-        "channel": "Sony Music India",
-        "views": 3023343,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "9EjzWrZR1C0",
-        "title": "Do Baatein Ho Sakti Hai Sanam Tere Inkaar Ki | Imtihan |Saif Ali Khan, Raveena | Kumar Sanu,90s Gane",
+        "videoId": "ODU42W78vIA",
+        "title": "Jaan O Meri Jaan - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna| Manhar Udhas, Alka Yagnik|Hindi Gane",
         "channel": "Tips Official",
-        "views": 2457015,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "o6nn78ctKLk",
-        "title": "O Sanam | Lyrical Video | Lucky Ali - Sunoh | 90s Superhit Song",
-        "channel": "Sony Music India",
-        "views": 2109112,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "bA-5yynLy5w",
-        "title": "Do Baatein Ho Sakti Hai Sanam Tere Inkaar Ki Lyrical | Imtihan | Saif Ali Khan, Raveena | Kumar Sanu",
-        "channel": "Tips Official",
-        "views": 565924,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "OGxZ-lwo0x0",
-        "title": "Surakshaa : Masoom Sanam Full Audio Song | Saif Ali Khan, Sunil Shetty |",
-        "channel": "Ishtar Music",
-        "views": 341927,
+        "views": 1106178,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Bye Bye Miss Good Night",
-    "film": "Saajan Chale Sasural",
+    "title": "Maa Sherawaliye",
+    "film": "Khiladiyon Ka Khiladi",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sonu Nigam",
+      "[[Attaullah Khan Esakhelvi"
+    ],
     "composer": null,
     "year": 1996,
-    "videoId": "pXV9IjvT0-w",
+    "videoId": "J-gJyxA2-24",
     "channel": "Tips Official",
-    "videoTitle": "Bye Bye Miss Good Night - Video Song | Saajan Chale Sasural | Govinda & Tabu",
-    "viewsAtResolve": 12440661,
+    "videoTitle": "Maa Sherawaliye Lyrical- Khiladiyon Ka Khiladi | Akshay Kumar, Rekha, Raveena |Sonu Nigam |Anu Malik",
+    "viewsAtResolve": 19826860,
+    "uploads": [
+      "J-gJyxA2-24",
+      "qYUs7NLmMd0"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "qYUs7NLmMd0",
+        "title": "Maa Sherawaliye - Khiladiyon Ka Khiladi | Akshay, Rekha & Raveena | Sonu Nigam",
+        "channel": "Tips Official",
+        "views": 602512,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "LHHdscBKkQU",
+        "title": "Maa Sherawaliye Tera Sher Aa Gaya | Akshay Kumar, Sonu Nigam | Navratri Song | Khiladiyon Ka Khiladi",
+        "channel": "Tips Official",
+        "views": 73833,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Saanson Ka Chalna",
     "film": "Jeet",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "btoCpfN6rRE",
     "channel": "Tips Official",
     "videoTitle": "Saanson Ka Chalna - Jeet | Salman Khan & Karisma Kapoor | Udit Narayan & Alka Yagnik",
-    "viewsAtResolve": 12182313,
+    "viewsAtResolve": 12207212,
+    "uploads": [
+      "btoCpfN6rRE",
+      "cLyJ1R_7CmQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1239,52 +2072,49 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Jaan O Meri Jaan",
-    "film": "Jaan",
+    "title": "Daddy Cool",
+    "film": "Chaahat",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sudesh Bhosale",
+      "Devang Patel"
+    ],
     "composer": null,
     "year": 1996,
-    "videoId": "Cx83s6rDDn8",
-    "channel": "Tips Official",
-    "videoTitle": "Jaan O Meri Jaan - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna| Manhar Udhas, Alka Yagnik |90's Hits",
-    "viewsAtResolve": 11697727,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "2P1_BgRELPM",
-        "title": "Jaan O Meri Jaan | Jaan | Ajay Devgn, Twinkle Khanna| Manhar Udhas, Alka Yagnik,90s hits hindi songs",
-        "channel": "Tips Official",
-        "views": 9222904,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "ODU42W78vIA",
-        "title": "Jaan O Meri Jaan - Lyrical | Jaan | Ajay Devgn, Twinkle Khanna| Manhar Udhas, Alka Yagnik|Hindi Gane",
-        "channel": "Tips Official",
-        "views": 1106178,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
+    "videoId": "HcvGUM0o49g",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Daddy Cool | Chaahat | Shah Rukh Khan & Anupam Kher",
+    "viewsAtResolve": 18075597,
+    "uploads": [
+      "HcvGUM0o49g"
     ],
+    "source": "index",
+    "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "In The Night No Control",
     "film": "Khiladiyon Ka Khiladi",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sumitra Iyer"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "TfkpzWwsJp8",
     "channel": "Tips Official",
     "videoTitle": "In The Night No Control | Khiladiyon Ka Khiladi | Rekha, Akshay Kumar | Suneeta Rao | 90's Romantic",
-    "viewsAtResolve": 11523032,
+    "viewsAtResolve": 11556695,
+    "uploads": [
+      "TfkpzWwsJp8",
+      "kZcoP5RNd1Q"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1305,7 +2135,41 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hum Aise Karenge Pyar",
+    "film": "Jaan",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "l1lH4y8jC08",
+    "channel": "Tips Official",
+    "videoTitle": "Hum Aise Karenge Pyar Ki Duniya Yaad Kare | Jaan | Ajay Devgn, Twinkle |Udit Narayan, Sadhana Sargam",
+    "viewsAtResolve": 14038396,
+    "uploads": [
+      "l1lH4y8jC08",
+      "rkBVPE2i02o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "rkBVPE2i02o",
+        "title": "Hum Aise Karenge Pyar Ki Duniya Yaad Kare - Lyrical | Jaan | Ajav Devgn, Twinkle Khanna | 90s Hits",
+        "channel": "Tips Official",
+        "views": 2089441,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Bahon Ke Darmiyan",
@@ -1324,7 +2188,11 @@
     "videoId": "kHYYfKAQdHA",
     "channel": "Universal Music India",
     "videoTitle": "Bahon Ke Darmiyan (Lyrical Video) | Alka Yagnik, Hariharan | Salman Khan,Manisha Koirala | Khamoshi",
-    "viewsAtResolve": 11272670,
+    "viewsAtResolve": 11311318,
+    "uploads": [
+      "kHYYfKAQdHA",
+      "yx3pXbo1aBM"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1336,12 +2204,28 @@
         "fetchedAt": "2026-12-08"
       },
       {
+        "videoId": "TT0ohcldcow",
+        "title": "Bahon Ke Darmiyan (Music Video) Salman Khan, Manisha Koirala | Alka Yagnik, Hariharan | Khamoshi",
+        "channel": "UMusicIndiaVEVO",
+        "views": 4298852,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "-UsQaBKCSYk",
         "title": "Bahon Ke Darmiyan (Music Video) Salman Khan, Manisha Koirala | Alka Yagnik, Hariharan | Khamoshi",
         "channel": "Universal Music India",
         "views": 1505784,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "MJ2ExInfso8",
+        "title": "Bahon Ke Darmiyan (Video) Salman Khan, Manisha Koirala | Alka Yagnik, Hariharan | Khamoshi",
+        "channel": "UMusicIndiaVEVO",
+        "views": 116053,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "BVQKBHalU7Y",
@@ -1358,257 +2242,31 @@
         "views": 58753,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "r35CZC3VkzM",
-        "title": "Bahon Ke Darmiyan (Vertical Video) Salman Khan, Manisha Koirala | Alka Yagnik, Hariharan | Khamoshi",
-        "channel": "Universal Music India",
-        "views": 58338,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "G5Xgj-vtQ9U",
-        "title": "Bahon Ke Darmiyan - Khamoshi ❤️#alkayagnik #hariharan #jatinlalit",
-        "channel": "Universal Music India",
-        "views": 5138,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Koi Kaise Mohabbat Chupaye",
-    "film": "Krishna",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "6E_GzTZPxpk",
-    "channel": "Tips Official",
-    "videoTitle": "Koi Kaise Mohabbat Chupaye | Krishna | Sunil Shetty, Karisma Kapoor | Kumar Sanu, Sadhana Sargam",
-    "viewsAtResolve": 10886800,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "k5Btnejc2Yc",
-        "title": "Koi Kaise Mohabbat | Krishna | Sunil Shetty | Karisma Kapoor | Anu Malik |Kumar Sanu, Sadhana Sargam",
-        "channel": "Tips Official",
-        "views": 911401,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Telephone Dhun Mein Hasne Wali",
-    "film": "Hindustani",
-    "isFilm": true,
-    "singers": [
-      "Hariharan",
-      "Kavita Paudwal"
-    ],
-    "composer": "A. R. Rahman",
-    "matchTitle": "Telephone Dhun",
-    "year": 1996,
-    "videoId": "EbYfxW6ULGI",
-    "channel": "Tips Official",
-    "videoTitle": "90s Popular Song: Telephone Dhoon Mein | Hindustani | Hariharan, Kavita Krishnamurthy | A. R. Rahman",
-    "viewsAtResolve": 10401375,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "jTVyMjXA_MU",
-        "title": "Telephone Dhoon Mein Lyrical | Hindustani | Kamal Haasan, Manisha  |A. R. Rahman, Hari Haran, Kavita",
-        "channel": "Tips Official",
-        "views": 1865305,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "coE96cLtdhI",
-        "title": "90's Hindi Song: Telephone Dhoon Mein | Hariharan | Kavita Krishnamurthy | AR Rahman | Hindustani",
-        "channel": "Tips Official",
-        "views": 1204113,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Teri Tirchi Nazar Mein",
-    "film": "Loafer",
+    "title": "Pehle Pyaar Ka Pehla",
+    "film": "Papa Kehte Hain",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1996,
-    "videoId": "6mEOTy94XE4",
-    "channel": "Tips Official",
-    "videoTitle": "Teri Tirchi Nazar Mein | Anil Kapoor & Juhi Chawla | Loafer | Udit Narayan | 90's Hindi Song",
-    "viewsAtResolve": 9871804,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "pOQ83YAjFF0",
-        "title": "Teri Tirchi Nazar Mein Hai Jaadu | Loafer | Udit Narayan | Anil Kapoor, Juhi Chawla | 90's Hits",
-        "channel": "Tips Official",
-        "views": 440783,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
+    "videoId": "btCJ7ntx51k",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pehle Pyaar Ka Pehla -Video Song | Papa Kehte Hain | Kavita Krishnamurthy|Javed Akhtar|Jugal Hansraj",
+    "viewsAtResolve": 15185359,
+    "uploads": [
+      "btCJ7ntx51k"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ram Narayan Baaja Bajaata",
-    "film": "Saajan Chale Sasural",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "cefP0MITj6k",
-    "channel": "Tips Official",
-    "videoTitle": "Ram Narayan Baaja Bajaata - Video Song | Saajan Chale Sasural | Govinda | Udit Narayan",
-    "viewsAtResolve": 9377122,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "klSKCAc-17c",
-        "title": "Ram Narayan Baaja Bajaata | Saajan Chale Sasural | Govinda | Karisma Kapoor | Udit Narayan",
-        "channel": "Tips Official",
-        "views": 773999,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "SCZyDhFp1G8",
-        "title": "Ram Narayan Baaja Bajaata - Lyrical | Saajan Chale Sasural | Govinda, Karisma | Udit Narayan | 90's",
-        "channel": "Tips Official",
-        "views": 200308,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Main Hoon No. 1 Gawaiya",
-    "film": "Saajan Chale Sasural",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "TMTML499ThM",
-    "channel": "Tips Official",
-    "videoTitle": "Main Hoon No. 1 Gawaiya - Video Song | Saajan Chale Sasural | Govinda",
-    "viewsAtResolve": 8784764,
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Yaara O Yaara",
-    "film": "Jeet",
-    "isFilm": true,
-    "singers": [],
-    "composer": "Nadeem–Shravan",
-    "year": 1996,
-    "videoId": "4SN9smTDr6M",
-    "channel": "Tips Official",
-    "videoTitle": "Yaara O Yaara - Jeet | Sunny Deol & Karisma Kapoor | Vinod Rathod & Alka Yagnik",
-    "viewsAtResolve": 8707176,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "xYSb5oo3dNA",
-        "title": "Yaara O Yaara Lyrical - Jeet | Sunny Deol, Karisma Kapoor | Salman Khan | Nadeem-Shravan",
-        "channel": "Tips Official",
-        "views": 1561720,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "ATtjOnJ2Uus",
-        "title": "Yaara O Yaara | Jeet | Sunny Deol, Karisma Kapoor | Alka Yagnik & Vinod Rathod | 90's Love Hits",
-        "channel": "Tips Official",
-        "views": 1410509,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "6i85mRelKtI",
-        "title": "Yaara O Yaara Milna Hamara - Lyrical | Jeet | Sunny Deol, Karisma | 90's Love Hits | @tipsofficial",
-        "channel": "Tips Official",
-        "views": 203695,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Chhammak Chhallo",
-    "film": "Ajay",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "C7Sq9firOFA",
-    "channel": "Universal Music India",
-    "videoTitle": "Chhammak Chhallo (Dance) (Official Lyric Video) | Kumar Sanu | Sunny Deol, Karisma Kapoor | Ajay",
-    "viewsAtResolve": 8417718,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "Z6Qfmpu6Jjk",
-        "title": "Chhammak Chhallo (Hip Hop) (Official Lyric Video) | Kumar Sanu | Sunny Deol, Karisma Kapoor | Ajay",
-        "channel": "Universal Music India",
-        "views": 295454,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chaahat Na Hoti Kuch Bhi Na Hota",
-    "film": "Chaahat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "CLrxORb_FJY",
-    "channel": "Tips Official",
-    "videoTitle": "Chaahat Na Hoti Kuch Bhi Na Hota | Chaahat | Shah Rukh Khan, Pooja | Alka Yagnik, Vinod Rathod",
-    "viewsAtResolve": 8099391,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Love Story of a Lifetime",
-    "film": "Prem Granth",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "DotAmZHXOwc",
-    "channel": "Zee Music Company",
-    "videoTitle": "प्रेम ग्रंथ Prem Granth - Full Movie | Rishi Kapoor, Madhuri Dixit | Love Story of a Lifetime",
-    "viewsAtResolve": 8000551,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title or a duplicate."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Aaj Main Upar",
@@ -1628,7 +2286,11 @@
     "videoId": "cBhehE8AbUA",
     "channel": "Universal Music India",
     "videoTitle": "Aaj Main Upar (Lyrical Video) | Kavita Krishnamurthy | Kumar Sanu | Khamoshi The Musical",
-    "viewsAtResolve": 7499934,
+    "viewsAtResolve": 11273421,
+    "uploads": [
+      "cBhehE8AbUA",
+      "zb_hBIMoS6A"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1670,21 +2332,37 @@
         "views": 61077,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "YAlnh4yBtts",
+        "title": "Aaj Main Upar (Official Video) Salman Khan, Manisha Koirala | Khamoshi | Kavita K, Kumar Sanu",
+        "channel": "UMusicIndiaVEVO",
+        "views": 22838,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
-    "title": "Beimaan Piya Re Bada Zulm Kiya Re",
+    "title": "Beiman Piya Re",
     "film": "Jaan",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "px_uexBeqn8",
     "channel": "Tips Official",
     "videoTitle": "Beimaan Piya Re Bada Zulm Kiya Re - Lyrical | Jaan | Ajay Devgn, Twinkle |Udit Narayan, Alka Yagnik",
-    "viewsAtResolve": 7361123,
+    "viewsAtResolve": 11105112,
+    "uploads": [
+      "px_uexBeqn8",
+      "CHG84HWGc-w"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1697,23 +2375,153 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Vadon Se Nahin",
-    "film": "Jeet",
+    "title": "Bye Bye Miss Goodnight",
+    "film": "Saajan Chale Sasural",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kumar SanuAlka Yagnik"
+    ],
     "composer": null,
     "year": 1996,
-    "videoId": "tmTP3pEWFr4",
+    "videoId": "pXV9IjvT0-w",
     "channel": "Tips Official",
-    "videoTitle": "Vadon Se Nahin - Lyrical | Jeet | Salman Khan, Karishma, Sunny Deol, Kumar Sanu, Sadhana Sargam, 90s",
-    "viewsAtResolve": 6917075,
+    "videoTitle": "Bye Bye Miss Good Night - Video Song | Saajan Chale Sasural | Govinda & Tabu",
+    "viewsAtResolve": 12450281,
+    "uploads": [
+      "pXV9IjvT0-w"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Telephone Dhun Mein Hasne Wali",
+    "film": "Hindustani",
+    "isFilm": true,
+    "singers": [
+      "Hariharan",
+      "Kavita Paudwal"
+    ],
+    "composer": "A. R. Rahman",
+    "matchTitle": "Telephone Dhun",
+    "year": 1996,
+    "videoId": "EbYfxW6ULGI",
+    "channel": "Tips Official",
+    "videoTitle": "90s Popular Song: Telephone Dhoon Mein | Hindustani | Hariharan, Kavita Krishnamurthy | A. R. Rahman",
+    "viewsAtResolve": 10415679,
+    "uploads": [
+      "EbYfxW6ULGI",
+      "jTVyMjXA_MU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "jTVyMjXA_MU",
+        "title": "Telephone Dhoon Mein Lyrical | Hindustani | Kamal Haasan, Manisha  |A. R. Rahman, Hari Haran, Kavita",
+        "channel": "Tips Official",
+        "views": 1865305,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "coE96cLtdhI",
+        "title": "90's Hindi Song: Telephone Dhoon Mein | Hariharan | Kavita Krishnamurthy | AR Rahman | Hindustani",
+        "channel": "Tips Official",
+        "views": 1204113,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Chaand Sa Chehra",
+    "film": "Ajay",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "lUySpt1LD54",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Chand Sa Chehra Jheel Si Aankhein | Ajay Songs | Sunny Deol | Karishma Kapoor | Romantic Song",
+    "viewsAtResolve": 11184072,
+    "uploads": [
+      "lUySpt1LD54",
+      "fborP7YF6z4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "fborP7YF6z4",
+        "title": "Chaand Sa Chehra (Official Lyric Video) | Kumar Sanu,Alka Yagnik | Sunny Deol, Karisma Kapoor | Ajay",
+        "channel": "Universal Music India",
+        "views": 897453,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "zVPjsQ_GhNQ",
+        "title": "Chaand Sa Chehra (Official Lyric Video)- Kumar Sanu, Alka Yagnik | Sunny Deol, Karisma Kapoor | Ajay",
+        "channel": "Universal Music India",
+        "views": 287692,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "6TEkguxWCg8",
+        "title": "Chaand Sa Chehra (Official Lyric Video) | Kumar Sanu,Alka Yagnik | Sunny Deol, Karisma Kapoor | Ajay",
+        "channel": "Universal Music India",
+        "views": 64463,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Koi Kaise Mohabbat",
+    "film": "Krishna",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "6E_GzTZPxpk",
+    "channel": "Tips Official",
+    "videoTitle": "Koi Kaise Mohabbat Chupaye | Krishna | Sunil Shetty, Karisma Kapoor | Kumar Sanu, Sadhana Sargam",
+    "viewsAtResolve": 10887289,
+    "uploads": [
+      "6E_GzTZPxpk",
+      "k5Btnejc2Yc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "k5Btnejc2Yc",
+        "title": "Koi Kaise Mohabbat | Krishna | Sunil Shetty | Karisma Kapoor | Anu Malik |Kumar Sanu, Sadhana Sargam",
+        "channel": "Tips Official",
+        "views": 911401,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Mera Mulk Mera Desh",
@@ -1727,8 +2535,12 @@
     "videoId": "LA7l3yOZsB4",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "Mera Mulk Mere Desh [Full Song] | Diljale | Ajay Devgn",
-    "viewsAtResolve": 6617887,
-    "source": "search",
+    "viewsAtResolve": 6619276,
+    "uploads": [
+      "LA7l3yOZsB4",
+      "9kWz9Y-2K98"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "9kWz9Y-2K98",
@@ -1737,6 +2549,14 @@
         "views": 4324005,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "IroHLRh0DhM",
+        "title": "Mera Mulk Mera Desh HD | Ajay Devgn, Sonali Bendre | Kumar Sanu, Aditya Narayan | Diljale 1996 Song",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 3535681,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "METe1CGMnMc",
@@ -1769,112 +2589,269 @@
         "views": 313259,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "qGRvKjNqmvk",
-        "title": "Mera Mulk Mera Desh Mera Ye Watan (Lyrics)।। Diljale।।Kumar Sanu, Aditya Narayan।। Patriotic Song",
-        "channel": "Special song",
-        "views": 6060,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+    "resolveNote": null
   },
   {
-    "title": "Sajan Ghar Aana",
+    "title": "Yaara O Yaara",
     "film": "Jeet",
     "isFilm": true,
     "singers": [],
-    "composer": null,
+    "composer": "Nadeem–Shravan",
     "year": 1996,
-    "videoId": "TExBKrCoP5o",
+    "videoId": "4SN9smTDr6M",
     "channel": "Tips Official",
-    "videoTitle": "Sajan Ghar Aana | Jeet | Salman Khan, Karisma Kapoor | Udit Narayan, Alka Yagnik | 90's Hit Songs",
-    "viewsAtResolve": 4306242,
+    "videoTitle": "Yaara O Yaara - Jeet | Sunny Deol & Karisma Kapoor | Vinod Rathod & Alka Yagnik",
+    "viewsAtResolve": 8722145,
+    "uploads": [
+      "4SN9smTDr6M",
+      "xYSb5oo3dNA"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "CCF1AfKDKFI",
-        "title": "Sajan Ghar Aana Lyrical | Jeet | Salman Khan, Karisma,Udit Narayan,Alka Yagnik, Karwa Chauth Special",
+        "videoId": "xYSb5oo3dNA",
+        "title": "Yaara O Yaara Lyrical - Jeet | Sunny Deol, Karisma Kapoor | Salman Khan | Nadeem-Shravan",
         "channel": "Tips Official",
-        "views": 188923,
+        "views": 1561720,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "ATtjOnJ2Uus",
+        "title": "Yaara O Yaara | Jeet | Sunny Deol, Karisma Kapoor | Alka Yagnik & Vinod Rathod | 90's Love Hits",
+        "channel": "Tips Official",
+        "views": 1410509,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "6i85mRelKtI",
+        "title": "Yaara O Yaara Milna Hamara - Lyrical | Jeet | Sunny Deol, Karisma | 90's Love Hits | @tipsofficial",
+        "channel": "Tips Official",
+        "views": 203695,
         "embeddable": true,
         "fetchedAt": "2026-12-08"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "resolveNote": null
   },
   {
-    "title": "Aisi Mili Nigahen",
-    "film": "Daraar",
+    "title": "Ram Narayan Baaja Bajata",
+    "film": "Saajan Chale Sasural",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan"
+    ],
     "composer": null,
     "year": 1996,
-    "videoId": "u_ilme6vReo",
-    "channel": "Ishtar Music",
-    "videoTitle": "Aisi Mili Nigahen Full Video Song : Daraar | Rishi Kapoor, Juhi Chawla, Arbaaz Khan |",
-    "viewsAtResolve": 3759443,
+    "videoId": "cefP0MITj6k",
+    "channel": "Tips Official",
+    "videoTitle": "Ram Narayan Baaja Bajaata - Video Song | Saajan Chale Sasural | Govinda | Udit Narayan",
+    "viewsAtResolve": 9388657,
+    "uploads": [
+      "cefP0MITj6k",
+      "klSKCAc-17c"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "klSKCAc-17c",
+        "title": "Ram Narayan Baaja Bajaata | Saajan Chale Sasural | Govinda | Karisma Kapoor | Udit Narayan",
+        "channel": "Tips Official",
+        "views": 773999,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      },
+      {
+        "videoId": "SCZyDhFp1G8",
+        "title": "Ram Narayan Baaja Bajaata - Lyrical | Saajan Chale Sasural | Govinda, Karisma | Udit Narayan | 90's",
+        "channel": "Tips Official",
+        "views": 200308,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aaj Meri Zindagi",
+    "film": "Khiladiyon Ka Khiladi",
+    "isFilm": true,
+    "singers": [
+      "Babul Supriyo",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "XWPpKmkEA1Y",
+    "channel": "Tips Official",
+    "videoTitle": "Aaj Meri Zindagi Mein | Khiladiyon Ka Khiladi | Akshay, Raveena | Babul Supriyo, Alka Yagnik | 90's",
+    "viewsAtResolve": 9490785,
+    "uploads": [
+      "XWPpKmkEA1Y",
+      "M6ZOpX6pPKs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "M6ZOpX6pPKs",
+        "title": "Aaj Meri Zindagi Mein - Khiladiyon Ka Khiladi | Akshay & Raveena | Babul Supriyo & Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 638250,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sundara Sundara",
+    "film": "Rakshak",
+    "isFilm": true,
+    "singers": [
+      "Vinod Rathod",
+      "Sapna Mukherjee"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "ARzi21REFEA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Sundara Sundara - Full Song | Rakshak | Vinod Rathod, Sapna Mukharjee | Karisma Kapoor, Sunil Shetty",
+    "viewsAtResolve": 9091091,
+    "uploads": [
+      "ARzi21REFEA"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Meri Tirchi Nazar Mein",
-    "film": "Loafer",
+    "title": "Main Hoon No. 1 Gawaiya",
+    "film": "Saajan Chale Sasural",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1996,
-    "videoId": "ox7DhzsLnn0",
+    "videoId": "TMTML499ThM",
     "channel": "Tips Official",
-    "videoTitle": "Meri Tirchi Nazar Mein | Anil Kapoor & Juhi Chawla | Loafer | Alka Yagnik | Anand-Milind | 90's Hit",
-    "viewsAtResolve": 3408210,
+    "videoTitle": "Main Hoon No. 1 Gawaiya - Video Song | Saajan Chale Sasural | Govinda",
+    "viewsAtResolve": 8795698,
+    "uploads": [
+      "TMTML499ThM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Kuchi Kuchi",
+    "film": "Rakshak",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "_56gIOPCaOg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Kuchi Kuchi  | Rakshak | Kumar Sanu, Alka Yagnik | Anand, Milind | Karisma Kapoor, Sunil Shetty",
+    "viewsAtResolve": 7564063,
+    "uploads": [
+      "_56gIOPCaOg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Vadon Se Nahin",
+    "film": "Jeet",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "tmTP3pEWFr4",
+    "channel": "Tips Official",
+    "videoTitle": "Vadon Se Nahin - Lyrical | Jeet | Salman Khan, Karishma, Sunny Deol, Kumar Sanu, Sadhana Sargam, 90s",
+    "viewsAtResolve": 6971063,
+    "uploads": [
+      "tmTP3pEWFr4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Itna Mujhe Pata Hai",
+    "film": "Khiladiyon Ka Khiladi",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy",
+      "[[Abhijeet Bhattacharya"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "WVmAvukInTs",
+    "channel": "Tips Official",
+    "videoTitle": "Itna Mujhe Pata Hai | Khiladiyon Ka Khiladi | Akshay, Raveena | Kavita Krishnamurthy, Abhijeet | 90s",
+    "viewsAtResolve": 4261918,
+    "uploads": [
+      "WVmAvukInTs",
+      "iVo-4zAsTRQ"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "j6lvcx86SIE",
-        "title": "Meri Tirchi Nazar Mein Hai Jadu | Loafer | Anil Kapoor, Juhi Chawla | Alka Yagnik | 90's Hits",
+        "videoId": "iVo-4zAsTRQ",
+        "title": "Itna Mujhe Pata Hai - Khiladiyon Ka Khiladi - Akshay Kumar & Raveena Tandon - Full Song",
         "channel": "Tips Official",
-        "views": 829471,
+        "views": 590587,
         "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "UHnxge8eBu8",
-        "title": "Meri Tirchi Nazar Mein Hai Jadu - Lyrical | Loafer | Alka Yagnik|Anil Kapoor, Juhi Chawla |90's Hits",
-        "channel": "Tips Official",
-        "views": 253149,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "tXRVF9ucnCM",
-        "title": "Meri Tirchi Nazar Mein Hai Jadu | Loafer | Alka Yagnik | Anil Kapoor, Juhi Chawla | Hindi Love Song",
-        "channel": "Tips Official",
-        "views": 195410,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
+        "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title or a duplicate."
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Ye Pyar Pyar Kya Hai",
+    "title": "Yeh Pyar Pyar Kya Hai",
     "film": "Daraar",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Abhijeet",
+      "Kavita Krishnamurthy"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "qjszMcJ_Tic",
     "channel": "Ishtar Music",
     "videoTitle": "Ye Pyar Pyar Kya Hai Full Video Song : Daraar | Rishi Kapoor, Juhi Chawla, Arbaaz Khan |",
-    "viewsAtResolve": 3060207,
+    "viewsAtResolve": 3063226,
+    "uploads": [
+      "qjszMcJ_Tic",
+      "-Qjfe_MTivQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1887,55 +2864,346 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Ruk Majnu",
+    "title": "Saajan Ghar Aana",
+    "film": "Jeet",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "TExBKrCoP5o",
+    "channel": "Tips Official",
+    "videoTitle": "Sajan Ghar Aana | Jeet | Salman Khan, Karisma Kapoor | Udit Narayan, Alka Yagnik | 90's Hit Songs",
+    "viewsAtResolve": 4315106,
+    "uploads": [
+      "TExBKrCoP5o",
+      "CCF1AfKDKFI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CCF1AfKDKFI",
+        "title": "Sajan Ghar Aana Lyrical | Jeet | Salman Khan, Karisma,Udit Narayan,Alka Yagnik, Karwa Chauth Special",
+        "channel": "Tips Official",
+        "views": 188923,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Ladki Ka Deewana",
+    "film": "Sapoot",
+    "isFilm": true,
+    "singers": [
+      "[[Abhijeet Bhattacharya"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "tuX3qXzxqWo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Main Ladki Ka Deewana Full HD Song | Sapoot | Akshay Kumar",
+    "viewsAtResolve": 4309827,
+    "uploads": [
+      "tuX3qXzxqWo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dil Mein Kuch Hone Laga",
+    "film": "Army",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "0FwtiL78Y0Q",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Dil Mein Kuch Hone Laga - Army | Kumar Sanu, Sadhana Sargam | Sridevi & Shahrukh Khan",
+    "viewsAtResolve": 4091971,
+    "uploads": [
+      "0FwtiL78Y0Q"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aisi Mili Nigahen",
+    "film": "Daraar",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "u_ilme6vReo",
+    "channel": "Ishtar Music",
+    "videoTitle": "Aisi Mili Nigahen Full Video Song : Daraar | Rishi Kapoor, Juhi Chawla, Arbaaz Khan |",
+    "viewsAtResolve": 3766418,
+    "uploads": [
+      "u_ilme6vReo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Latka Dikha Diya Humne",
+    "film": "Hindustani",
+    "isFilm": true,
+    "singers": [
+      "Swarnalatha"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "xS_aYQuvBmw",
+    "channel": "Tips Official",
+    "videoTitle": "Latka Dikha Diya | Hindustani | Kamal | Urmila | A. R. Rahman | Swarnalatha | 90's Hits Hindi Song",
+    "viewsAtResolve": 2930257,
+    "uploads": [
+      "xS_aYQuvBmw",
+      "rhnWwvtGLyQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "rhnWwvtGLyQ",
+        "title": "Hindi Song: Latka Dikha Diya | Hindustani | Kamal Haasan | Urmila Matondkar | Swarnalatha | 90's Hit",
+        "channel": "Tips Official",
+        "views": 379673,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "yfh3QlNteG8",
+        "title": "Latka Dikha Diya Humne - Hindustani - Urmila, Kamal Hassan",
+        "channel": "Tips Official",
+        "views": 151861,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Deewana Hua Main",
     "film": "Ajay",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 1996,
-    "videoId": "EaxlATJ3UKM",
-    "channel": "Universal Music India",
-    "videoTitle": "Ruk Majnu (Official Lyric Video) - Kumar Sanu, Alka Yagnik | Sunny Deol, Karisma Kapoor | Ajay",
-    "viewsAtResolve": 2275283,
+    "videoId": "pB0_RwobKT0",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Deewana Hua Main Deewana - Ajay Songs - Sunny Deol - Karishma Kapoor - Kumar & Alka Hits - Romantic",
+    "viewsAtResolve": 3135162,
+    "uploads": [
+      "pB0_RwobKT0",
+      "JIcyzKd-aH8"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "JIcyzKd-aH8",
+        "title": "Deewana Hua Main Deewana (4K Video) | Ajay (1996) | Karisma Kapoor | Sunny Deo | Alka Yagnik",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 53945,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "3slxICNNQww",
+        "title": "Deewana Hua Main Deewana | Ajay | Karisma Kapoor, Sunny Deol | Alka Yagnik | 90's Songs @filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 50765,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "oWka0fo0MOU",
+        "title": "Deewana Hua Main - HD Lyrical | Ajay (1996) | Karisma Kapoor, Sunny Deol | Alka Yagnik Hit Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 49967,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "WhKhm2aA29I",
+        "title": "Deewana Hua Main (Official Lyric Video) | Kumar Sanu, Alka Yagnik | Sunny Deol,Karisma Kapoor | Ajay",
+        "channel": "Universal Music India",
+        "views": 9205,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dil Dene Ki Rut Aayi",
-    "film": "Prem Granth",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "ulIIuOVXU9k",
-    "channel": "Saregama Music",
-    "videoTitle": "Dil Dene Ki Rut Aayi | Prem Granth | Rishi Kapoor | Madhuri Dixit | Alka Yagnik | Vinod Rathod",
-    "viewsAtResolve": 2244213,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Pani Pani Re",
     "film": "Maachis",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "oKZWjUhnlYI",
     "channel": "Sony Music India",
     "videoTitle": "Pani Pani Re (4K Video) 💧🔥: Maachis | Tabu | Lata Mangeshkar | Gulzar | Vishal Bhardwaj",
-    "viewsAtResolve": 1868638,
+    "viewsAtResolve": 1879942,
+    "uploads": [
+      "oKZWjUhnlYI",
+      "2mRQejFk7Ls"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "2mRQejFk7Ls",
+        "title": "Pani Pani Re Best Audio Song - Maachis|Tabu|Lata Mangeshkar|Gulzar|Vishal Bhardwaj",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 582073,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ruk Majnu",
+    "film": "Ajay",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "EaxlATJ3UKM",
+    "channel": "Universal Music India",
+    "videoTitle": "Ruk Majnu (Official Lyric Video) - Kumar Sanu, Alka Yagnik | Sunny Deol, Karisma Kapoor | Ajay",
+    "viewsAtResolve": 2288251,
+    "uploads": [
+      "EaxlATJ3UKM",
+      "vECbXQrChX8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "vECbXQrChX8",
+        "title": "Ruk Majnu Aaj Mera Dil Tod Ke Jaa - Ajay Movie Song | Karishma Kapoor, Sunny Deol| 90s Romantic Hits",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 15858,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dil Dene Ki Rut",
+    "film": "Prem Granth",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik",
+      "Vinod Rathod"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "ulIIuOVXU9k",
+    "channel": "Saregama Music",
+    "videoTitle": "Dil Dene Ki Rut Aayi | Prem Granth | Rishi Kapoor | Madhuri Dixit | Alka Yagnik | Vinod Rathod",
+    "viewsAtResolve": 2245518,
+    "uploads": [
+      "ulIIuOVXU9k"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Uee Yaa Uee Yaa",
+    "film": "Rakshak",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "QWqEd2WQ5Jo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Uee Yaa Uee Yaa [Full Song] | Rakshak | Karisma Kapoor, Sunil Shetty",
+    "viewsAtResolve": 2096074,
+    "uploads": [
+      "QWqEd2WQ5Jo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Pandit Ji Haath Mera",
+    "film": "Loafer",
+    "isFilm": true,
+    "singers": [
+      "Udit NarayanAlka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "dHhf7fscBV4",
+    "channel": "Tips Official",
+    "videoTitle": "Pandit Ji Ne Haath Mera - Lyrical | Loafer | Anil Kapoor, Juhi Chawla | Udit Narayan, Alka Yagnik",
+    "viewsAtResolve": 1144689,
+    "uploads": [
+      "dHhf7fscBV4",
+      "QFDbv2VdcEA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "QFDbv2VdcEA",
+        "title": "Pandit Ji Ne Haath Mera | Loafer | Anil Kapoor,  Juhi Chawla | Udit Narayan, Alka Yagnik | 90's Song",
+        "channel": "Tips Official",
+        "views": 805957,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tu Meri Gulfam Hai",
@@ -1947,11 +3215,50 @@
     "videoId": "43VItsCW-AA",
     "channel": "Zee Music Company",
     "videoTitle": "Tu Meri Gulfam Hai | Agni Sakshi [1996] | Manisha Koirala, Jackie Shroff",
-    "viewsAtResolve": 1456536,
+    "viewsAtResolve": 1460147,
+    "uploads": [
+      "43VItsCW-AA",
+      "pcgpZxQK3KY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "pcgpZxQK3KY",
+        "title": "Tu Meri Gulfam Hai | Agni Sakshi | Manisha Koirala, Jackie Shroff | Kumar Sanu, Kavita Krishnamurthy",
+        "channel": "Zee Music Classic",
+        "views": 81034,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Ho Gayee Tiyar Hamari Army",
+    "film": "Army",
+    "isFilm": true,
+    "singers": [
+      "Vinod Rathod",
+      "Abhijeet",
+      "Jolly Mukherjee",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "wxNOoMvjeDc",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Ho Gayee Tiyar Hamari Army - Army | Vinod Rathod, Abhijeet, Jolly Mukherjee, Alka Yagnik | Sridevi",
+    "viewsAtResolve": 1487761,
+    "uploads": [
+      "wxNOoMvjeDc"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Saala Mein Toh Saab Ban Gaya",
@@ -1963,27 +3270,15 @@
     "videoId": "8OgCNsl54c8",
     "channel": "Tips Official",
     "videoTitle": "Saala Mein Toh Saab Ban Gaya | Aamir Khan, Karisma Kapoor | Raja Hindustani | 90's Hindi Song",
-    "viewsAtResolve": 1391173,
+    "viewsAtResolve": 1392137,
+    "uploads": [
+      "8OgCNsl54c8"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jungle Mein Sher",
-    "film": "Prem Granth",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "bA1pGxMuwGY",
-    "channel": "Saregama Music",
-    "videoTitle": "Prem Granth | Jungle Mein Sher |  Dil Dene Ki Ruth | Rishi Kapoor | Madhuri Dixit | Pran",
-    "viewsAtResolve": 1361780,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Bol O Gori",
@@ -1995,7 +3290,11 @@
     "videoId": "CKcPvaMAlu0",
     "channel": "Ishtar Music",
     "videoTitle": "Bol O Gori | Tu Chor Main Sipahi | Lyrical Video | Kumar Sanu | Alka Yagnik | Saif Ali Khan",
-    "viewsAtResolve": 1178774,
+    "viewsAtResolve": 1187488,
+    "uploads": [
+      "CKcPvaMAlu0",
+      "zMe-lcnZOFQ"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2008,116 +3307,26 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ganga Re Kabhi",
-    "film": "Ajay",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "29a642EGpGc",
-    "channel": "Zee Music Company",
-    "videoTitle": "Ganga Re Kabhi | Mohalla Assi | Sunny Deol & Sakshi Tanwar | Sukhwinder S, Manoj,Ajay |Gulzar |Amod",
-    "viewsAtResolve": 1146944,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chaand Sa Chehra",
-    "film": "Ajay",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "fborP7YF6z4",
-    "channel": "Universal Music India",
-    "videoTitle": "Chaand Sa Chehra (Official Lyric Video) | Kumar Sanu,Alka Yagnik | Sunny Deol, Karisma Kapoor | Ajay",
-    "viewsAtResolve": 890068,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "zVPjsQ_GhNQ",
-        "title": "Chaand Sa Chehra (Official Lyric Video)- Kumar Sanu, Alka Yagnik | Sunny Deol, Karisma Kapoor | Ajay",
-        "channel": "Universal Music India",
-        "views": 287692,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      },
-      {
-        "videoId": "6TEkguxWCg8",
-        "title": "Chaand Sa Chehra (Official Lyric Video) | Kumar Sanu,Alka Yagnik | Sunny Deol, Karisma Kapoor | Ajay",
-        "channel": "Universal Music India",
-        "views": 64463,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ek Ladki Mera Naam",
-    "film": "Daraar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "IdXDRETMwHY",
-    "channel": "Ishtar Music",
-    "videoTitle": "Ek Ladki Mera Naam Full Video Song : Daraar | Rishi Kapoor, Juhi Chawla, Arbaaz Khan |",
-    "viewsAtResolve": 835401,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ankhon Mein Kya",
-    "film": "Khamoshi: The Musical",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "lRCWWqSe6E0",
-    "channel": "Universal Music India",
-    "videoTitle": "Ankhon Mein Kya (Official Video) Salman Khan, Manisha Koirala | Khamoshi The Musical | Kumar Sanu",
-    "viewsAtResolve": 832483,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Har Pal Teri Yaad Mujhe Tadpayegi",
-    "film": "Raja Hindustani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "UPsCeYgqsrI",
-    "channel": "Tips Official",
-    "videoTitle": "Har Pal Teri Yaad Mujhe Tadpayegi - Vodafone Callertune | Raja Hindustani | Aamir Khan, Karisma",
-    "viewsAtResolve": 817655,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Jiske Liye Pal Bhar",
     "film": "Loafer",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Alka YagnikUdit Narayan"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "bU2qkrckKRE",
     "channel": "Tips Official",
     "videoTitle": "Jiske Liye Pal Bhar - Woh Maseeha | Anil Kapor, Juhi Chawla | Loafer | Udit & Alka | 90's Hindi Song",
-    "viewsAtResolve": 733844,
+    "viewsAtResolve": 735575,
+    "uploads": [
+      "bU2qkrckKRE",
+      "JKVKgfTc1cs"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2130,117 +3339,167 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Jana Suno Hum Tumpe Marte Hai",
+    "title": "Gaate Thay Pehle Akele",
     "film": "Khamoshi: The Musical",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kavita Krishnamurthy",
+      "Shraddha Pandit",
+      "Khusumum"
+    ],
     "composer": null,
     "year": 1996,
-    "videoId": "8J6ZcL4QguU",
+    "videoId": "Y5bV4DtLQTs",
     "channel": "Universal Music India",
-    "videoTitle": "Jana Suno Hum Tumpe Marte Hai (Official Video)- Udit Narayan | Salman Khan,Manisha Koirala |Khamoshi",
-    "viewsAtResolve": 636748,
+    "videoTitle": "Gaate The Pehle Akele (Lyric Video)|Kavita K,Shradha,Khusnum | Salman,Manisha | Khamoshi The Musical",
+    "viewsAtResolve": 533501,
+    "uploads": [
+      "Y5bV4DtLQTs",
+      "5tkcFvqxCJk"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "NiEpYrq3itg",
-        "title": "Jana Suno Hum Tumpe Marte Hai (Official Video) Salman Khan,Manisha Koirala | Udit Narayan | Khamoshi",
+        "videoId": "5tkcFvqxCJk",
+        "title": "Gaate The Pehle Akele (Official Video) | Kavita K, Shraddha P | Salman Khan,Manisha K| Khamoshi",
         "channel": "Universal Music India",
-        "views": 83092,
+        "views": 356397,
         "embeddable": true,
-        "fetchedAt": "2026-12-08"
+        "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Maa Sherawaliye",
-    "film": "Khiladiyon Ka Khiladi",
+    "title": "Achiko Bachiko",
+    "film": "Army",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "qYUs7NLmMd0",
-    "channel": "Tips Official",
-    "videoTitle": "Maa Sherawaliye - Khiladiyon Ka Khiladi | Akshay, Rekha & Raveena | Sonu Nigam",
-    "viewsAtResolve": 602508,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "LHHdscBKkQU",
-        "title": "Maa Sherawaliye Tera Sher Aa Gaya | Akshay Kumar, Sonu Nigam | Navratri Song | Khiladiyon Ka Khiladi",
-        "channel": "Tips Official",
-        "views": 73833,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
+    "singers": [
+      "Udit Narayan",
+      "Aditya Narayan",
+      "Sadhana Sargam"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Itna Mujhe Pata Hai",
-    "film": "Khiladiyon Ka Khiladi",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
     "year": 1996,
-    "videoId": "iVo-4zAsTRQ",
-    "channel": "Tips Official",
-    "videoTitle": "Itna Mujhe Pata Hai - Khiladiyon Ka Khiladi - Akshay Kumar & Raveena Tandon - Full Song",
-    "viewsAtResolve": 590501,
+    "videoId": "_6Q3te3TtI0",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Achiko Bachiko Kachiku - Army | Sadhna Sargam, Udit Narayan, Aditya Narayan | Sridevi",
+    "viewsAtResolve": 863300,
+    "uploads": [
+      "_6Q3te3TtI0"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Maine Kaha Chal",
+    "title": "Aankhon Mein Kya",
+    "film": "Khamoshi: The Musical",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "lRCWWqSe6E0",
+    "channel": "Universal Music India",
+    "videoTitle": "Ankhon Mein Kya (Official Video) Salman Khan, Manisha Koirala | Khamoshi The Musical | Kumar Sanu",
+    "viewsAtResolve": 887640,
+    "uploads": [
+      "lRCWWqSe6E0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ek Ladki Mera Naam",
     "film": "Daraar",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 1996,
-    "videoId": "C9O38Jrr8EA",
+    "videoId": "IdXDRETMwHY",
     "channel": "Ishtar Music",
-    "videoTitle": "Maine Kaha Chal Full Video Song : Daraar | Rishi Kapoor, Juhi Chawla, Arbaaz Khan |",
-    "viewsAtResolve": 583901,
+    "videoTitle": "Ek Ladki Mera Naam Full Video Song : Daraar | Rishi Kapoor, Juhi Chawla, Arbaaz Khan |",
+    "viewsAtResolve": 837547,
+    "uploads": [
+      "IdXDRETMwHY"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Mujhko Dilbar Yaar",
-    "film": "Agnisakshi",
+    "title": "Yeh Jo Thode Se Hai Paise",
+    "film": "Papa Kehte Hain",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1996,
-    "videoId": "j_gOKNbtiGU",
-    "channel": "Zee Music Company",
-    "videoTitle": "Mujhko Dilbar Yaar | Agni Sakshi [1996] | Didya Dutta, Ravi Behl | Bollywood Dance Hits",
-    "viewsAtResolve": 583304,
+    "videoId": "GNqafavQTAE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Yeh Jo Thode Se Hai Paise - Video Song | Papa Kehte Hain | Kumar Sanu | Javed Akhtar | Jugal Hansraj",
+    "viewsAtResolve": 691020,
+    "uploads": [
+      "GNqafavQTAE",
+      "hl4JXDvCl_U"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "hl4JXDvCl_U",
+        "title": "Yeh Jo Thode Se Hai Paise - Video Song | Papa Kehte Hain | Kumar Sanu | Jugal Hansraj, Mayuri Kango",
+        "channel": "T-Series Bollywood Classics",
+        "views": 112379,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Xj2yeqH94-4",
+        "title": "Lyrical - Yeh Jo Thode Se Hai Paise | Papa Kehte Hain | Kumar Sanu | Javed Akhtar | Jugal Hansraj",
+        "channel": "T-Series Bollywood Classics",
+        "views": 74143,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Aao Chalo Hum Kare Nain Mataka",
+    "title": "Aao Chalo Hum Karein",
     "film": "Loafer",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit NarayanPoornima"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "VCKjHtcNR7E",
     "channel": "Tips Official",
     "videoTitle": "Aao Chalo Hum Kare Nain Mataka | Loafer | Anil Kapor, Juhi Chawla | Udit, Poornima | 90's Hindi Song",
-    "viewsAtResolve": 530703,
+    "viewsAtResolve": 531840,
+    "uploads": [
+      "VCKjHtcNR7E",
+      "svW5Q8sMyDk"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2253,35 +3512,27 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Main Is Kadar Mere Mehboob",
-    "film": "Krishna",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "VEu4iRwDC3g",
-    "channel": "Tips Official",
-    "videoTitle": "Main Is Kadar Mere Mehboob | Krishna | Sunil Shetty, Karishma | Vinod Rathod, Alka Yagnik, Anu Malik",
-    "viewsAtResolve": 506855,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Pyare Panchi Baahon Mein",
+    "title": "Pyaare Panchhi",
     "film": "Hindustani",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "K. J. Yesudas",
+      "Nirmala Seshadri"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "V-k2GRzIyk4",
     "channel": "Tips Official",
     "videoTitle": "Hindustani: Pyare Panchi Baahon Mein | Kamal Haasan | A. R.Rahman | K.J.Yesudas | 90's Hindi Song",
-    "viewsAtResolve": 487126,
+    "viewsAtResolve": 488579,
+    "uploads": [
+      "V-k2GRzIyk4",
+      "Q44ar_BHT5A"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2294,101 +3545,198 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Latka Dikha Diya",
-    "film": "Hindustani",
+    "title": "Daata Mere Daata",
+    "film": "Ajay",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "rhnWwvtGLyQ",
-    "channel": "Tips Official",
-    "videoTitle": "Hindi Song: Latka Dikha Diya | Hindustani | Kamal Haasan | Urmila Matondkar | Swarnalatha | 90's Hit",
-    "viewsAtResolve": 379625,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "yfh3QlNteG8",
-        "title": "Latka Dikha Diya Humne - Hindustani - Urmila, Kamal Hassan",
-        "channel": "Tips Official",
-        "views": 151861,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
+    "singers": [
+      "Kumar Sanu"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dil Jaane Jigar Tujhpe Nisaar Kiya Hai",
-    "film": "Saajan Chale Sasural",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
     "year": 1996,
-    "videoId": "8JKj4lfJxZ0",
-    "channel": "Tips Official",
-    "videoTitle": "Dil Jaane Jigar Tujhpe Nisaar Kiya Hai | Govinda, Karisma Kapoor | Saajan Chale Sasural |Kumar, Alka",
-    "viewsAtResolve": 364911,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title or a duplicate."
-  },
-  {
-    "title": "Raja Hindustani",
-    "film": "Raja Hindustani",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "FfmnkloV_zg",
-    "channel": "Tips Official",
-    "videoTitle": "Aamir Khan's Interview - Raja Hindustani",
-    "viewsAtResolve": 361865,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "F6AuSs5fhGM",
-        "title": "28 Years Of Raja Hindustani | Aamir Khan, Karisma Kapoor | Nadeem Shravan | 90's Hindi Hit Songs",
-        "channel": "Tips Official",
-        "views": 106914,
-        "embeddable": true,
-        "fetchedAt": "2026-12-08"
-      }
+    "videoId": "ngn7autNDnQ",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Daata Mere Daata - Ajay Songs - Sunny Deol - Karishma Kapoor - Kumar Sanu - Bidai Song - Filmigaane",
+    "viewsAtResolve": 710822,
+    "uploads": [
+      "ngn7autNDnQ"
     ],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title or a duplicate."
-  },
-  {
-    "title": "Gaate The Pehle Akele",
-    "film": "Khamoshi: The Musical",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "5tkcFvqxCJk",
-    "channel": "Universal Music India",
-    "videoTitle": "Gaate The Pehle Akele (Official Video) | Kavita K, Shraddha P | Salman Khan,Manisha K| Khamoshi",
-    "viewsAtResolve": 353652,
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Zindagi Ko Jeena Hai Toh",
+    "title": "Mera Dil Gaya",
+    "film": "Tere Mere Sapne",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "DxAgIzWYW8w",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mera Dil Gaya Lyrical Video Song | Tere Mere Sapne | Udit Narayan, Alka Yagnik | Arshad Warsi,Simran",
+    "viewsAtResolve": 604635,
+    "uploads": [
+      "DxAgIzWYW8w",
+      "5_OSLSPht-I"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "5_OSLSPht-I",
+        "title": "Mera Dil Gaya Meri Jaan Gayi [Full Song] | Tere Mere Sapne | Arshad Warsi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 61810,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Maine Kaha Chal",
+    "film": "Daraar",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "C9O38Jrr8EA",
+    "channel": "Ishtar Music",
+    "videoTitle": "Maine Kaha Chal Full Video Song : Daraar | Rishi Kapoor, Juhi Chawla, Arbaaz Khan |",
+    "viewsAtResolve": 584704,
+    "uploads": [
+      "C9O38Jrr8EA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mujhko Dilbar Yaar",
+    "film": "Agnisakshi",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1996,
+    "videoId": "j_gOKNbtiGU",
+    "channel": "Zee Music Company",
+    "videoTitle": "Mujhko Dilbar Yaar | Agni Sakshi [1996] | Didya Dutta, Ravi Behl | Bollywood Dance Hits",
+    "viewsAtResolve": 584648,
+    "uploads": [
+      "j_gOKNbtiGU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "De Taali",
+    "film": "Army",
+    "isFilm": true,
+    "singers": [
+      "Vinod Rathod",
+      "Abhijeet",
+      "Jolly Mukherjee",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "NK3MGDYSlfM",
+    "channel": "Zee Music Classic",
+    "videoTitle": "De Taali - Army | Vinod Rathod, Abhijeet, Jolly Mukherjee, Sadhna Sargam | Sridevi",
+    "viewsAtResolve": 561087,
+    "uploads": [
+      "NK3MGDYSlfM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main is Kadar Mere Mehboob",
+    "film": "Krishna",
+    "isFilm": true,
+    "singers": [
+      "Vinod Rathod",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "VEu4iRwDC3g",
+    "channel": "Tips Official",
+    "videoTitle": "Main Is Kadar Mere Mehboob | Krishna | Sunil Shetty, Karishma | Vinod Rathod, Alka Yagnik, Anu Malik",
+    "viewsAtResolve": 511478,
+    "uploads": [
+      "VEu4iRwDC3g"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kuch Mere Dil Ne Kaha",
+    "film": "Tere Mere Sapne",
+    "isFilm": true,
+    "singers": [
+      "Hariharan",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "I66Y3YC-918",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Kuchh Mere Dil Ne [Full Song] | Tere Mere Sapne | Arshad Warsi",
+    "viewsAtResolve": 403225,
+    "uploads": [
+      "I66Y3YC-918"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Zindagi Ko Jina Hai To",
     "film": "Masoom",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Jolly Mukherjee",
+      "Anand Raj Anand",
+      "Arun Bakshi",
+      "Sadhana Sargam"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "nf4MiERe8ww",
     "channel": "Tips Official",
     "videoTitle": "Zindagi Ko Jeena Hai Toh | Masoom | Inder Kumar, Ayesha Jhulka | Jolly Mukherjee, Sadhana Sargam",
-    "viewsAtResolve": 302786,
+    "viewsAtResolve": 303314,
+    "uploads": [
+      "nf4MiERe8ww",
+      "gRjNqi84Anw"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2401,71 +3749,96 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mausam Ke Sargam Ko Sun",
+    "film": "Khamoshi: The Musical",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy",
+      "Shraddha Pandit"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "mGFo1Ys_2BA",
+    "channel": "Universal Music India",
+    "videoTitle": "Mausam Ke Sargam Ko (Lyric Video) | Kavita K, Shraddha Pandit | Salman,Manisha| Khamoshi The Musical",
+    "viewsAtResolve": 205785,
+    "uploads": [
+      "mGFo1Ys_2BA",
+      "uawLvwsMK2g"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "uawLvwsMK2g",
+        "title": "Mausam Ke Sargam Ko (Official Video) | Kavita K, Shraddha P | Salman Khan,Manisha K| Khamoshi",
+        "channel": "Universal Music India",
+        "views": 107530,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Catch Me If You Can",
+    "film": "Sapoot",
+    "isFilm": true,
+    "singers": [
+      "[[Suneeta Rao"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "6yP0YoumHJA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Catch Me If You Can - Video Song | Sapoot | Sunita Rao | Karishma Kapoor, Akshay Kumar, Sunil Shetty",
+    "viewsAtResolve": 259769,
+    "uploads": [
+      "6yP0YoumHJA",
+      "NaYPIKVX7eE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "NaYPIKVX7eE",
+        "title": "Catch Me If You Can - Video Song | Sapoot | Sunita Rao | Karishma Kapoor, Akshay Kumar, Sunil Shetty",
+        "channel": "T-Series Bollywood Classics",
+        "views": 37564,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Bajoo Bandh",
     "film": "Prem Granth",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Alka Yagnik",
+      "Suresh Wadkar"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "yPNYqMxSoIs",
     "channel": "Saregama Music",
     "videoTitle": "Bajoo Bandh with lyrics | बाजू बंध गाने के बोल | Prem Granth | Rishi Kapoor, Madhuri Dixit",
-    "viewsAtResolve": 291291,
+    "viewsAtResolve": 291622,
+    "uploads": [
+      "yPNYqMxSoIs"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Nahin Lagta",
-    "film": "Chaahat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "mkKwyZTzkQI",
-    "channel": "Tips Official",
-    "videoTitle": "Nahin Lagta Lyrical | Chaahat | Shah Rukh Khan, Ramya Krishnan | Udit Narayan, Alka Yagnik,Anu Malik",
-    "viewsAtResolve": 274091,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Chanchal Choodiyan",
-    "film": "Ajay",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "1zZRVEXknYs",
-    "channel": "Universal Music India",
-    "videoTitle": "Chanchal Choodiyan (Lyric Video) | Kumar Sanu, Alka Yagnik | Sunny Deol, Karisma Kapoor | Ajay",
-    "viewsAtResolve": 238327,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Tumne Dikhaye Aise Sapne",
-    "film": "Chaahat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "G8jJ3TxwGsQ",
-    "channel": "Tips Official",
-    "videoTitle": "Tumne Dikhaye Aise Sapne  - Lyrical | Chaahat | Shah Rukh Khan, Pooja Bhatt | Anu Malik | 90s",
-    "viewsAtResolve": 231163,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Chappa Chappa Charkha Chale",
@@ -2480,38 +3853,119 @@
     "videoId": "JaUzcRflw-k",
     "channel": "Sony Music India",
     "videoTitle": "Chappa chappa charkha chale - Lyrical Video | Hariharan, Suresh | Vishal Bhardwaj | Gulzar | Maachis",
-    "viewsAtResolve": 226888,
-    "source": "index",
-    "alternatives": [],
-    "approved": true
-  },
-  {
-    "title": "Doob Ke Dariya Mein",
-    "film": "Saajan Chale Sasural",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1996,
-    "videoId": "JlDhDyrEbXk",
-    "channel": "Tips Official",
-    "videoTitle": "Doob Ke Dariya Mein | Saajan Chale Sasural | Govinda, Karishma, Tabu | Udit Narayan, Poornima | 90s",
-    "viewsAtResolve": 134295,
+    "viewsAtResolve": 391259,
+    "uploads": [
+      "JaUzcRflw-k"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "resolveNote": null
+  },
+  {
+    "title": "Maya Machindra",
+    "film": "Hindustani",
+    "isFilm": true,
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Swarnalatha"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "fjxsAlOfFQw",
+    "channel": "Tips Official",
+    "videoTitle": "90s Song: Maya Machindra | Hindustani | Kamal | Manisha | SP Balasubrahmanyam | A. R. Rahman",
+    "viewsAtResolve": 265946,
+    "uploads": [
+      "fjxsAlOfFQw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tumne Dikhaye Aise Sapne",
+    "film": "Chaahat",
+    "isFilm": true,
+    "singers": [
+      "Vinod Rathod"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "G8jJ3TxwGsQ",
+    "channel": "Tips Official",
+    "videoTitle": "Tumne Dikhaye Aise Sapne  - Lyrical | Chaahat | Shah Rukh Khan, Pooja Bhatt | Anu Malik | 90s",
+    "viewsAtResolve": 237109,
+    "uploads": [
+      "G8jJ3TxwGsQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tum Gaye",
+    "film": "Maachis",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Sanjeev Abhyankar"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "qUGanrvsJ6U",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Tum Gaye Best Audio Song - Maachis|Tabu|Lata Mangeshkar|Gulzar|Vishal Bhardwaj",
+    "viewsAtResolve": 106120,
+    "uploads": [
+      "qUGanrvsJ6U",
+      "Rnw34CpES2s"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Rnw34CpES2s",
+        "title": "Tum Gaye Male version Best Audio Song - Maachis|Tabu|Chandrachur Singh|Hariharan|Gulzar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 81806,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "SD_aJPoJofY",
+        "title": "Tum Gaye (Male Version) 4K Video 🌅💔: Maachis | Tabu |Hariharan|Gulzar|Vishal Bhardwaj",
+        "channel": "Sony Music India",
+        "views": 22885,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Chal Kar Le Thoda Pyar",
     "film": "Tu Chor Main Sipahi",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kumar Sanu",
+      "Poornima"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "ww1zkRuXwcA",
     "channel": "Ishtar Music",
     "videoTitle": "Chal Kar Le Thoda Pyar | Tu Chor Main Sipahi | Lyrical Video | Kumar Sanu | Poornima | Akshay | Tabu",
-    "viewsAtResolve": 116047,
+    "viewsAtResolve": 116817,
+    "uploads": [
+      "ww1zkRuXwcA",
+      "Qkdtm0x9kAE"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2524,53 +3978,438 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Nahin Jeena Pyar Bina",
-    "film": "Chaahat",
+    "title": "Aey Hawaa",
+    "film": "Maachis",
     "isFilm": true,
-    "singers": [],
-    "composer": "Anu Malik",
-    "year": 1996,
-    "videoId": "Rn4xBcFKFkc",
-    "channel": "Tips Official",
-    "videoTitle": "Nahin Jeena Yaar Bina Lyrical|Chaahat|Shah Rukh Khan, Pooja Bhat|Udit Narayan & Kavita Krishnamurthy",
-    "viewsAtResolve": 113581,
-    "source": "index",
-    "alternatives": [],
-    "approved": true
-  },
-  {
-    "title": "Mausam Ke Sargam Ko",
-    "film": "Khamoshi: The Musical",
-    "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar"
+    ],
     "composer": null,
     "year": 1996,
-    "videoId": "uawLvwsMK2g",
-    "channel": "Universal Music India",
-    "videoTitle": "Mausam Ke Sargam Ko (Official Video) | Kavita K, Shraddha P | Salman Khan,Manisha K| Khamoshi",
-    "viewsAtResolve": 106771,
+    "videoId": "x3tZ7gnbwXI",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Aey Hawaa Best Audio Song - Maachis|Tabu|Lata Mangeshkar|Gulzar|Vishal Bhardwaj",
+    "viewsAtResolve": 184125,
+    "uploads": [
+      "x3tZ7gnbwXI"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tere Mere Sapne",
+    "film": "Tere Mere Sapne",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Vinod Rathod",
+      "Hema Sardesai"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "OZR3U6_J2dU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tere Mere Sapne Title Song Lyrical Video | Arshad Warsi | Udit Narayan,Vinod Rathod,Hema Sardesai",
+    "viewsAtResolve": 94104,
+    "uploads": [
+      "OZR3U6_J2dU",
+      "ZJwtc3SB83o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ZJwtc3SB83o",
+        "title": "Tere Mere Sapne Khile Yaaro Ke Dil Mile [Full Song] | Tere Mere Sapne | Arshad Warsi, Chanderchur",
+        "channel": "T-Series Bollywood Classics",
+        "views": 71572,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Doob Ke Dariya Mein Kar Lungi Khudkhushi",
+    "film": "Saajan Chale Sasural",
+    "isFilm": true,
+    "singers": [
+      "Udit NarayanPoornima"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "JlDhDyrEbXk",
+    "channel": "Tips Official",
+    "videoTitle": "Doob Ke Dariya Mein | Saajan Chale Sasural | Govinda, Karishma, Tabu | Udit Narayan, Poornima | 90s",
+    "viewsAtResolve": 134646,
+    "uploads": [
+      "JlDhDyrEbXk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yaad Na Aaye",
+    "film": "Maachis",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "sP_NlJyY5P4",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Yaad Na Aaye Best Audio Song - Maachis|Tabu|Lata Mangeshkar|Gulzar|Vishal Bhardwaj",
+    "viewsAtResolve": 85467,
+    "uploads": [
+      "sP_NlJyY5P4",
+      "GLzxOT-1VRQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "GLzxOT-1VRQ",
+        "title": "Yaad Na Aaye (4K Video) 🕰️💔: Maachis | Tabu | Lata Mangeshkar | Gulzar | Vishal Bhardwaj",
+        "channel": "Sony Music India",
+        "views": 47519,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Tak Dhina Tak Dhina",
     "film": "Tu Chor Main Sipahi",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 1996,
     "videoId": "dlD-UZrCbpA",
     "channel": "Ishtar Music",
     "videoTitle": "Tu Chor Main Sipahi : Tak Dhina Tak Dhina Full Audio Song | Akshay Kumar, Tabu |",
-    "viewsAtResolve": 106402,
+    "viewsAtResolve": 107010,
+    "uploads": [
+      "dlD-UZrCbpA"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Rama O Rama",
+    "film": "Tere Mere Sapne",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "ACIYn40sGGA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Rama O Rama Lyrical Video Song | Tere Mere Sapne | Arshad Warsi, Chanderchur Singh | Udit Narayan",
+    "viewsAtResolve": 85943,
+    "uploads": [
+      "ACIYn40sGGA",
+      "w2Pqd_BzK3o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "w2Pqd_BzK3o",
+        "title": "Rama O Rama Full Video Song | Tere Mere Sapne | Arshad Warsi, Chanderchur Singh | Udit Narayan",
+        "channel": "T-Series Bollywood Classics",
+        "views": 10548,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kashtiyaan Bhi",
+    "film": "Hindustani",
+    "isFilm": true,
+    "singers": [
+      "S. P. Balasubrahmanyam",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "A_FfFkxOSGU",
+    "channel": "Tips Official",
+    "videoTitle": "Kashtiyan Bhi Lad Gayi | Hindustani | Kamal Haasan | AR Rahman | Patriotic Song | 26 January Song",
+    "viewsAtResolve": 58364,
+    "uploads": [
+      "A_FfFkxOSGU",
+      "ZGIhF5jdIXc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ZGIhF5jdIXc",
+        "title": "Kashtiyan Bhi - Hindustani - Kamal Hasan - Full Song",
+        "channel": "Tips Official",
+        "views": 35878,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Huiya Ho",
+    "film": "Khamoshi: The Musical",
+    "isFilm": true,
+    "singers": [
+      "Remo Fernandes }"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "UM6SwuV0Dj0",
+    "channel": "Universal Music India",
+    "videoTitle": "Huiya Ho (Official Video) Salman Khan, Manisha Koirala | Khamoshi The Musical | Kumar Sanu",
+    "viewsAtResolve": 85809,
+    "uploads": [
+      "UM6SwuV0Dj0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kuchh Ho Gaya",
+    "film": "Tu Chor Main Sipahi",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "1kHZp51RjIE",
+    "channel": "Ishtar Music",
+    "videoTitle": "Tu Chor Main Sipahi : Kuchh Ho Gaya Full Audio Song | Akshay Kumar, Tabu |",
+    "viewsAtResolve": 78631,
+    "uploads": [
+      "1kHZp51RjIE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "So Jaa Mere Laadle",
+    "film": "Masoom",
+    "isFilm": true,
+    "singers": [
+      "Abhijeet",
+      "Kavita Krishnamurthy"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "sfdwQ3J7Ru0",
+    "channel": "Tips Official",
+    "videoTitle": "So Jaa Mere Laadle (Sad) | Masoom | Inder Kumar, Ayesha Jhulka, Renuka Shahane,Abhijeet Bhattacharya",
+    "viewsAtResolve": 72813,
+    "uploads": [
+      "sfdwQ3J7Ru0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ye Aag Thi Dil Mein",
+    "film": "Tu Chor Main Sipahi",
+    "isFilm": true,
+    "singers": [
+      "Alisha Chinai"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "LKGLE2gOo14",
+    "channel": "Ishtar Music",
+    "videoTitle": "Ye Aag Thi Dil Mein | Tu Chor Main Sipahi | Lyrical Video | Alisha Chinoy | Akshay | Tabu | Saif Ali",
+    "viewsAtResolve": 52436,
+    "uploads": [
+      "LKGLE2gOo14",
+      "s1-ml0XAE9I"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "s1-ml0XAE9I",
+        "title": "Ye Aag Thi Dil Mein | Tu Chor Main Sipahi | Lyrical Video | Alisha Chinoy | Akshay | Tabu | Saif Ali",
+        "channel": "Ishtar Music",
+        "views": 30428,
+        "embeddable": true,
+        "fetchedAt": "2026-12-08"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pan Khake Jana",
+    "film": "Ajay",
+    "isFilm": true,
+    "singers": [
+      "Jolly Mukherjee",
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "SG4jieFHVLs",
+    "channel": "Universal Music India",
+    "videoTitle": "Pan Khake Jaana (Lyrical Video) | Udit Narayan, Alka Yagnik, Jolly Mukherjee | Sunny, Karisma | Ajay",
+    "viewsAtResolve": 54135,
+    "uploads": [
+      "SG4jieFHVLs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bhej Kahaar",
+    "film": "Maachis",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "ZCqlgalyryI",
+    "channel": "Sony Music India",
+    "videoTitle": "Bhej Kahaar (4K Video) 💌🎵: Maachis | Tabu | Lata Mangeshkar | Gulzar | Vishal Bhardwaj",
+    "viewsAtResolve": 40048,
+    "uploads": [
+      "ZCqlgalyryI",
+      "k7E7K4CtfyE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "k7E7K4CtfyE",
+        "title": "Bhej Kahaar Best Audio Song - Maachis|Tabu|Lata Mangeshkar|Gulzar|Vishal Bhardwaj",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 10946,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Masti Masti",
+    "film": "Krishna",
+    "isFilm": true,
+    "singers": [
+      "Anu Malik",
+      "Poornima"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "OdmC4liaJBk",
+    "channel": "Tips Official",
+    "videoTitle": "Masti Masti | Krishna | Sunil Shetty, Karisma Kapoor | Poornima, Anu Malik | 90s Hindi Song",
+    "viewsAtResolve": 44018,
+    "uploads": [
+      "OdmC4liaJBk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yeh Dil Sun Raha Hain",
+    "film": "Khamoshi: The Musical",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "ORuAKVPWrtI",
+    "channel": "Universal Music India",
+    "videoTitle": "Yeh Dil Sun Raha Hai (Lyrical Video) - Kavita Krishnamurthy, Manisha Koirala | Khamoshi The Musical",
+    "viewsAtResolve": 29957,
+    "uploads": [
+      "ORuAKVPWrtI",
+      "9babIZ4rf80"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "9babIZ4rf80",
+        "title": "Yeh Dil Sun Raha Hai (Music Video) Salman Khan, Manisha Koirala | Kavita K | Khamoshi The Musical",
+        "channel": "UMusicIndiaVEVO",
+        "views": 1694,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Zaalim Jahan Berang Hai",
+    "film": "Rakshak",
+    "isFilm": true,
+    "singers": [
+      "S. P. Balasubrahmanyam"
+    ],
+    "composer": null,
+    "year": 1996,
+    "videoId": "fsIsQVgVz-8",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Jalim Jahan Berang Hai [Full Song] | Rakshak | Karisma Kapoor, Sunil Shetty",
+    "viewsAtResolve": 23411,
+    "uploads": [
+      "fsIsQVgVz-8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   }
 ]

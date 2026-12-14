@@ -9,7 +9,11 @@
     "videoId": "zWEOx7TSM6I",
     "channel": "YRF",
     "videoTitle": "Chand Sifarish | Full Song | Fanaa | Aamir Khan, Kajol | Shaan, Kailash Kher | Jatin-Lalit | Prasoon",
-    "viewsAtResolve": 811691394,
+    "viewsAtResolve": 814828151,
+    "uploads": [
+      "zWEOx7TSM6I",
+      "Cd-c7e2_Qog"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -19,6 +23,14 @@
         "views": 155051918,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "x5zLHQTa7HE",
+        "title": "Chand Sifarish | Full Song | Fanaa | Aamir Khan, Kajol | Shaan, Kailash Kher | Jatin-Lalit | Prasoon",
+        "channel": "YRF Music",
+        "views": 80623640,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "6XZDuN2OOtA",
@@ -51,17 +63,11 @@
         "views": 744823,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "De_HdhAWyHs",
-        "title": "Song Promo | Chand Sifarish | Fanaa | Aamir Khan | Kajol",
-        "channel": "YRF",
-        "views": 252278,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Teri Deewani",
@@ -75,9 +81,21 @@
     "videoId": "zZasH6qkn8M",
     "channel": "Sony Music India",
     "videoTitle": "Teri Deewani - Kailash Kher | Official Video | Kailasa | Paresh | Naresh",
-    "viewsAtResolve": 414553083,
+    "viewsAtResolve": 415691691,
+    "uploads": [
+      "zZasH6qkn8M",
+      "SbN6P-UQjcs"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "SbN6P-UQjcs",
+        "title": "Kailash Kher - Teri Deewani",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 66402501,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "ldDv90850iw",
         "title": "Teri Deewani Official Lyric Video | Kailash Kher | Paresh | Naresh",
@@ -117,32 +135,82 @@
         "views": 3756585,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      },
+      }
+    ],
+    "clipStart": 141,
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Pyaar Ki Ek Kahaani",
+    "film": "Krrish",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "JLqyUKT1PZc",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pyaar Ki Ek Kahani Lyrical Video Song | Krrish | Sonu Nigam|Shreya Ghosal | Hrithik Roshan,Priyanka",
+    "viewsAtResolve": 430201434,
+    "uploads": [
+      "JLqyUKT1PZc",
+      "cR74C4XqUsY"
+    ],
+    "source": "index",
+    "alternatives": [
       {
-        "videoId": "y56qL474DDg",
-        "title": "Kailash Kher - Iconic Musical Gems | Saiyyan | Teri Deewani | Tauba Tauba | Bam Lahiri | Hit Songs",
-        "channel": "Sony Music India",
-        "views": 323328,
+        "videoId": "cR74C4XqUsY",
+        "title": "Pyaar Ki Ek Kahani - Video Song | Krrish | Sonu Nigam, Shreya Ghosal | Hrithik Roshan, Priyanka",
+        "channel": "T-Series Bollywood Classics",
+        "views": 126375,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "clipStart": 141
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Chanda Chamke",
     "film": "Fanaa",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Mahalakshmi Iyer",
+      "Master Akshay Bhagwat",
+      "Babul Supriyo"
+    ],
     "composer": null,
     "year": 2006,
     "videoId": "1JCszwP5tl8",
     "channel": "YRF",
     "videoTitle": "Chanda Chamke | Full Song | Fanaa | Aamir Khan, Kajol, Rishi Kapoor, Ali Haji | Jatin-Lalit, Prasoon",
-    "viewsAtResolve": 372052339,
+    "viewsAtResolve": 373122084,
+    "uploads": [
+      "1JCszwP5tl8",
+      "hHe9Q37jseo"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "hHe9Q37jseo",
+        "title": "Chanda Chamke | Full Song | Fanaa | Aamir Khan, Kajol, Rishi Kapoor, Ali Haji | Jatin-Lalit, Prasoon",
+        "channel": "YRF Music",
+        "views": 35335550,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "NsnDLvhTJx4",
+        "title": "Chanda Chamke | Full Song | Fanaa | Aamir Khan, Kajol, Rishi Kapoor, Ali Haji | Jatin-Lalit, Prasoon",
+        "channel": "YRF Music",
+        "views": 30725512,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "Ggm0U8m3198",
         "title": "Lyrical | Chanda Chamke Song with Lyrics | Fanaa | Aamir Khan | Kajol | Jatin-Lalit | Prasoon Joshi",
@@ -158,65 +226,40 @@
         "views": 17043349,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "SksDxfOPN7g",
-        "title": "#ChandaChamke plays and suddenly we’re back in our childhood 🥹 | #Fanaa | #AamirKhan #Kajol #Dance",
-        "channel": "YRF",
-        "views": 200307,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Crazy Kiya Re",
-    "film": "Dhoom 2",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "J2Bh68GTUOU",
-    "channel": "YRF",
-    "videoTitle": "Crazy Kiya Re | Full Song | Dhoom:2 | Aishwarya Rai, Hrithik Roshan, Sunidhi Chauhan, Pritam, Sameer",
-    "viewsAtResolve": 323435470,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "w656ZPdk04I",
-        "title": "Crazy Kiya Re Song | Dhoom:2 | Aishwarya Rai, Hrithik Roshan | Sunidhi Chauhan | Pritam | Sameer",
-        "channel": "YRF",
-        "views": 22772634,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "V5_NMoTe9Gw",
-        "title": "Song Promo | Crazy Kiya Re | Dhoom:2 | Hrithik Roshan | Aishwarya Rai",
-        "channel": "YRF",
-        "views": 265489,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "clipStart": 209
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Hamari Shaadi Mein",
     "film": "Vivah",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Babul Supriyo",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2006,
     "videoId": "rY4y5FyNj4U",
     "channel": "Rajshri",
     "videoTitle": "Hamari Shaadi Mein - Vivah - Shahid Kapoor, Amrita Rao - Superhit Bollywood Song",
-    "viewsAtResolve": 316333186,
+    "viewsAtResolve": 316405423,
+    "uploads": [
+      "rY4y5FyNj4U",
+      "ADGNzX5NMOg"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "ADGNzX5NMOg",
+        "title": "Shahid Kapoor & Amrita Rao in Hamari Shaadi Mein - Vivah",
+        "channel": "Rajshri",
+        "views": 79614791,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
       {
         "videoId": "xRPfC3DtLDg",
         "title": "Hamari Shaadi Mein Lyrical Video Song | Vivah | Shahid Kapoor, Amrita Rao | Superhit Hindi Song",
@@ -226,65 +269,71 @@
         "fetchedAt": "2026-12-09"
       },
       {
+        "videoId": "JFsh4-zurqM",
+        "title": "Hamari Shaadi Mein | Vivah (2006) | Shahid Kapoor, Amrita Rao | Shreya Ghoshal | Romantic Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 258809,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "E0NWIpTr1HI",
         "title": "Hamari Shaadi Mein Video Song | Vivah | Shahid Kapoor, Amrita Rao | Superhit Hindi Song",
         "channel": "Rajshri",
         "views": 91023,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 254
-  },
-  {
-    "title": "Tere Dware Pe Aayi Baraat",
-    "film": "Vivah",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "36oG0GKlVBs",
-    "channel": "Rajshri",
-    "videoTitle": "Tere Dware Pe Aayi Baraat - Shahid Kapoor & Amrita Rao - Vivah",
-    "viewsAtResolve": 292372720,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "cCcFEjwQ9qM",
-        "title": "Tere Dware Pe Aayi Baraat | Lyrical Song | Vivah | Shahid Kapoor, Amrita Rao | Hindi Wedding Songs",
-        "channel": "Rajshri",
-        "views": 3558088,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "jVhoA2LPR-c",
-        "title": "Tere Dware Pe Aayi Baraat Video Song | Shahid Kapoor & Amrita Rao | Vivah | Old Hindi Song",
-        "channel": "Rajshri",
-        "views": 41372,
+        "videoId": "dEsd3v8W9gw",
+        "title": "हमारी शादी में | Hamari Shaadi Mein (HD) | Shreya Ghoshal | Vivah (2006) | Shahid Kapoor, Amrita Rao",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 49981,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "56wgGncDg6Y",
+        "title": "Hamari Shaadi Mein - Vivah Superhit Song | Shreya Ghoshal |Shahid Kapoor,Amrita Rao |Wedding Special",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 19244,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 254,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 24
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Do Anjaane Ajnabi",
     "film": "Vivah",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2006,
     "videoId": "tJuivqCGCpI",
     "channel": "Rajshri",
     "videoTitle": "Do Anjaane Ajnabi - Vivah - Shahid Kapoor, Amrita Rao - Old Hindi Romantic Songs",
-    "viewsAtResolve": 276690899,
+    "viewsAtResolve": 277093207,
+    "uploads": [
+      "tJuivqCGCpI",
+      "zTMbb2B4xKI"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "zTMbb2B4xKI",
+        "title": "Do Anjaane Ajnabi- Shahid Kapoor & Amrita Rao - Vivah",
+        "channel": "Rajshri",
+        "views": 115159361,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
       {
         "videoId": "cVwTZR3BRqk",
         "title": "Do Anjaane Ajnabi Video Song | Vivah | Shahid Kapoor | Amrita Rao | Old Hindi Romantic Song",
@@ -292,6 +341,22 @@
         "views": 11511292,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "neVPrDN80UA",
+        "title": "👆 Click The Link To Watch Full Song | Do Anjaane Ajnabi Song |Vivah Song |Shahid Kapoor | #hindisong",
+        "channel": "Rajshri",
+        "views": 4905687,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "ZzL3PweMtw4",
+        "title": "Do Anjaane Ajnabi Chale | Vivah (2006) | Shahid Kapoor, Amrita Rao | Shreya Ghoshal | Udit Narayan",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 1629314,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "Ldf5I85NSBo",
@@ -302,17 +367,18 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "i4cEmpObT1g",
-        "title": "Do Anjaane Ajnabi Lyrical Video Song | Vivah | Shahid Kapoor | Amrita Rao | Old Hindi Romantic Song",
-        "channel": "Rajshri",
-        "views": 213940,
+        "videoId": "Z0a1xCohn3E",
+        "title": "दो अनजाने अजनबी | Do Anjaane Ajnabi | Vivah (2006) | Shahid Kapoor, Amrita Rao | Udit Narayan",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 221455,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 128,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 128
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Dil Na Diya",
@@ -325,8 +391,12 @@
     "videoId": "NXDcea-5IfA",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "Dil Na Diya - Lyrical Video Song | Krrish | Kunal Ganjawala | Hrithik Roshan, Priyanka Chopra",
-    "viewsAtResolve": 233605165,
-    "source": "search",
+    "viewsAtResolve": 234467093,
+    "uploads": [
+      "NXDcea-5IfA",
+      "FrHFtoEHw08"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "FrHFtoEHw08",
@@ -361,25 +431,202 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "RKNxBvmoRss",
-        "title": "Dil Na Diya (Lyrical Video) Krrish | Hrithik Roshan, Priyanka Chopra |Rajesh Roshan |Kunal Ganjawala",
-        "channel": "T-Series",
-        "views": 4293837,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
         "videoId": "KPOPZSJJZZo",
         "title": "Dil Na Liya Dil Na Diya ❤️Love Song❤️ Kunal Ganjawala | Hrithik Roshan, Priyanka Chopra | Krrish",
         "channel": "Hybrid",
         "views": 3180434,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "7o2AMdU-tc8",
+        "title": "Dil Na Diya | Krrish Dil na diya song",
+        "channel": "Clips and Clips ",
+        "views": 3036163,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 84,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Tere Dware Pe Aai Baraat",
+    "film": "Vivah",
+    "isFilm": true,
+    "singers": [
+      "Sudesh Bhonsle"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "36oG0GKlVBs",
+    "channel": "Rajshri",
+    "videoTitle": "Tere Dware Pe Aayi Baraat - Shahid Kapoor & Amrita Rao - Vivah",
+    "viewsAtResolve": 292450488,
+    "uploads": [
+      "36oG0GKlVBs",
+      "5K8BquH_bjE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "5K8BquH_bjE",
+        "title": "Tere Dware Pe Aai Baraat - Shahid Kapoor & Amrita Rao - Vivaah",
+        "channel": "Rajshri",
+        "views": 81671550,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "cCcFEjwQ9qM",
+        "title": "Tere Dware Pe Aayi Baraat | Lyrical Song | Vivah | Shahid Kapoor, Amrita Rao | Hindi Wedding Songs",
+        "channel": "Rajshri",
+        "views": 3558088,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "614uR3GqZuY",
+        "title": "तेरे द्वारे पे आयी बारात | Tere Dware Pe Aai Baraat Lyrical Video Song | Shahid & Amrita | Vivaah",
+        "channel": "Rajshri",
+        "views": 189673,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Ykk1fmEoIaw",
+        "title": "Tere Dware Pe Aai Baraat | Vivah (2006) | Shahid Kapoor, Amrita Rao | Sudesh Bhosle | Marriage Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 186869,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "jVhoA2LPR-c",
+        "title": "Tere Dware Pe Aayi Baraat Video Song | Shahid Kapoor & Amrita Rao | Vivah | Old Hindi Song",
+        "channel": "Rajshri",
+        "views": 41372,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 84
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Crazy Kiya Re",
+    "film": "Dhoom 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "J2Bh68GTUOU",
+    "channel": "YRF",
+    "videoTitle": "Crazy Kiya Re | Full Song | Dhoom:2 | Aishwarya Rai, Hrithik Roshan, Sunidhi Chauhan, Pritam, Sameer",
+    "viewsAtResolve": 324195869,
+    "uploads": [
+      "J2Bh68GTUOU",
+      "AY-VxVTO23w"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "AY-VxVTO23w",
+        "title": "Crazy Kiya Re | Full Song | Dhoom:2 | Aishwarya Rai, Hrithik Roshan, Sunidhi Chauhan, Pritam, Sameer",
+        "channel": "YRF Music",
+        "views": 26238126,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "w656ZPdk04I",
+        "title": "Crazy Kiya Re Song | Dhoom:2 | Aishwarya Rai, Hrithik Roshan | Sunidhi Chauhan | Pritam | Sameer",
+        "channel": "YRF",
+        "views": 22772634,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 209,
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Teri Yaadon Mein",
+    "film": "The Killer",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "fVeJ6sJERR4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Teri Yaadon Mein Lyrical Video | The Killer | K K, Shreya Ghosal | Emraan Hashmi, Nisha Kothari",
+    "viewsAtResolve": 292509462,
+    "uploads": [
+      "fVeJ6sJERR4",
+      "cH1ENtu1qH8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "cH1ENtu1qH8",
+        "title": "Teri Yaadon Mein - Video Song | The Killer | K.K., Shreya Ghoshal | Emraan Hashmi, Nisha Kothari",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1887313,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Mere Haath Mein",
+    "film": "Fanaa",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Sunidhi Chauhan",
+      "William Rousseau",
+      "Sulaiman Merchant"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "qtz5mpvgAM0",
+    "channel": "YRF",
+    "videoTitle": "Mere Haath Mein | Full Song | Fanaa | Aamir Khan, Kajol | Sonu Nigam, Sunidhi Chauhan | Jatin-Lalit",
+    "viewsAtResolve": 199040749,
+    "uploads": [
+      "qtz5mpvgAM0",
+      "rl-bbIFjcsU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "rl-bbIFjcsU",
+        "title": "Lyrical | Mere Haath Mein Song with Lyrics | Fanaa | Aamir Khan, Kajol | Jatin-Lalit | Prasoon Joshi",
+        "channel": "YRF",
+        "views": 42187485,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "REfscMMGxNc",
+        "title": "Mere Haath Mein | Song | Fanaa | Aamir Khan | Kajol | Sonu Nigam | Sunidhi Chauhan | Jatin-Lalit",
+        "channel": "YRF",
+        "views": 40916285,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "clipStart": 121,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Kya Mujhe Pyar Hai",
@@ -395,8 +642,12 @@
     "videoId": "Gg6NMU4ivXM",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "Kya Mujhe Pyar Lyrical Video Song | Woh Lamhe | Pritam | K.K. | Shiny Ahuja, Kangna Ranaut",
-    "viewsAtResolve": 205038711,
-    "source": "search",
+    "viewsAtResolve": 205696947,
+    "uploads": [
+      "Gg6NMU4ivXM",
+      "lrAM_H7v8wM"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "lrAM_H7v8wM",
@@ -447,57 +698,38 @@
         "fetchedAt": "2026-12-09"
       }
     ],
+    "clipStart": 186,
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 186
-  },
-  {
-    "title": "Mere Haath Mein",
-    "film": "Fanaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "qtz5mpvgAM0",
-    "channel": "YRF",
-    "videoTitle": "Mere Haath Mein | Full Song | Fanaa | Aamir Khan, Kajol | Sonu Nigam, Sunidhi Chauhan | Jatin-Lalit",
-    "viewsAtResolve": 198516020,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "rl-bbIFjcsU",
-        "title": "Lyrical | Mere Haath Mein Song with Lyrics | Fanaa | Aamir Khan, Kajol | Jatin-Lalit | Prasoon Joshi",
-        "channel": "YRF",
-        "views": 42187485,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "REfscMMGxNc",
-        "title": "Mere Haath Mein | Song | Fanaa | Aamir Khan | Kajol | Sonu Nigam | Sunidhi Chauhan | Jatin-Lalit",
-        "channel": "YRF",
-        "views": 40916285,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
-    ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 121
+    "resolveNote": null
   },
   {
     "title": "Des Rangila",
     "film": "Fanaa",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Mahalakshmi Iyer",
+      "[[Amanat Ali (singer)"
+    ],
     "composer": null,
     "year": 2006,
     "videoId": "drlfr5Rtb1o",
     "channel": "YRF",
     "videoTitle": "Des Rangila | Full Song | Fanaa | Aamir Khan | Kajol | Mahalaxmi Iyer | Jatin-Lalit | Prasoon Joshi",
-    "viewsAtResolve": 195339538,
+    "viewsAtResolve": 195463467,
+    "uploads": [
+      "drlfr5Rtb1o",
+      "-Dm-iScM23Y"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "-Dm-iScM23Y",
+        "title": "Des Rangila | Full Song | Fanaa | Aamir Khan | Kajol | Mahalaxmi Iyer | Jatin-Lalit | Prasoon Joshi",
+        "channel": "YRF Music",
+        "views": 24869443,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "ILaNVFz6Me4",
         "title": "Des Rangila Song | Fanaa | Aamir Khan | Kajol | Mahalaxmi Iyer | Jatin-Lalit | Prasoon Joshi",
@@ -513,6 +745,14 @@
         "views": 5848143,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "xufH8u7QuOw",
+        "title": "Des Mera Rangila 🇮🇳  | #DesRangila | #Fanaa | #Kajol",
+        "channel": "YRF Music",
+        "views": 1583811,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "qq8An_7YUec",
@@ -532,19 +772,186 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dil Laga Na",
+    "film": "Dhoom 2",
+    "isFilm": true,
+    "singers": [
+      "[[Sukhbir (musician)"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "gavPKwaMFyc",
+    "channel": "YRF",
+    "videoTitle": "Dil Laga Na | Full Song | Dhoom:2 | Hrithik Roshan, Aishwarya Rai, Abhishek, Uday, Bipasha | Pritam",
+    "viewsAtResolve": 188049122,
+    "uploads": [
+      "gavPKwaMFyc",
+      "wwkVzp52b1c"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "wwkVzp52b1c",
+        "title": "Dil Laga Na Song | Dhoom:2 | Hrithik Roshan, Aishwarya Rai, Abhishek Bachchan, Uday, Bipasha, Pritam",
+        "channel": "YRF",
+        "views": 5009036,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kabhi Alvida Naa Kehna",
+    "film": "Kabhi Alvida Naa Kehna",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "O8fIwHfZz2E",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Kabhi Alvida Naa Kehna Full Video - Shahrukh Khan, Rani , Preity , Abhishek | Alka Yagnik",
+    "viewsAtResolve": 122458911,
+    "uploads": [
+      "O8fIwHfZz2E",
+      "eSuMSTGTExk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "eSuMSTGTExk",
+        "title": "Kabhi Alvida Naa Kehna Lyric Video - Title Song|Shahrukh,Rani,Preity,Abhishek|Alka Yagnik",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 53088246,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "nmTp_esz_Q8",
+        "title": "Kabhi Alvida Naa Kehna - Lyrical Video | Shah Rukh Khan | Rani Mukherjee | Sonu Nigam | Alka Yagnik",
+        "channel": "Sony Music India",
+        "views": 31103639,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "IVgU4lQbBW0",
+        "title": "Kabhi Alvida Naa Kehna 4K Video - Title Song | Shahrukh, Rani, Preity, Abhishek | Alka YagniK",
+        "channel": "Sony Music India",
+        "views": 14279856,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "n0TPkyGHhvM",
+        "title": "Kabhi Alvida Naa Kehna Best Title Track - Shah Rukh Khan|Rani|Sonu Nigam|Alka Yagnik",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 273841,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mujhko Yaad Sataye Teri",
+    "film": "Phir Hera Pheri",
+    "isFilm": true,
+    "singers": [
+      "Himesh Reshammiya"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "3f8tFtcuIkI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mujhko Yaad Sataye Teri Lyrical Video Song| Phir Hera Pheri |Himesh Reshammiya|Akshay Kumar,Rimi Sen",
+    "viewsAtResolve": 173510798,
+    "uploads": [
+      "3f8tFtcuIkI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tu Hi Meri Shab Hai",
+    "film": "Gangster",
+    "isFilm": true,
+    "singers": [
+      "[[KK (singer)"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "mWBvudKcByg",
+    "channel": "Vishesh Films",
+    "videoTitle": "Tu Hi Meri Shab Hai - K.K | Gangster | Emraan Hashmi, Kangna Ranaut | Full 4K Video Song",
+    "viewsAtResolve": 164548397,
+    "uploads": [
+      "mWBvudKcByg",
+      "FlE25jFlIng"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "FlE25jFlIng",
+        "title": "Tu Hi Meri Shab Hain Song - Gangster Movie | Emraan Hashmi, Kangana Ranaut | KK @visheshfilms",
+        "channel": "Vishesh Films",
+        "views": 2583266,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "khNL-NmI6Ac",
+        "title": "Tu Hi Meri Shab Hai - Lyrical Video | Emraan Hashmi, Kangana Ranaut | K.K. | Pritam | Gangster",
+        "channel": "Sony Music India",
+        "views": 2082286,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "HT-BGBbOD9I",
+        "title": "Tu Hi Meri Shab Hai - Emraan Hashmi, Kangna Ranaut | K.K | Gangster | Lyric Video",
+        "channel": "Vishesh Films",
+        "views": 425614,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Milan Abhi Aadha Adhura Hai",
     "film": "Vivah",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Shreya Ghoshal"
+    ],
     "composer": null,
     "year": 2006,
     "videoId": "bv5j1CUTVGM",
     "channel": "Rajshri",
     "videoTitle": "Milan Abhi Aadha Adhura Hai - Vivah - Shahid Kapoor, Amrita Rao - Bollywood Romantic Songs",
-    "viewsAtResolve": 146789729,
+    "viewsAtResolve": 146943568,
+    "uploads": [
+      "bv5j1CUTVGM",
+      "1BP9lGAyijY"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -564,6 +971,22 @@
         "fetchedAt": "2026-12-09"
       },
       {
+        "videoId": "X6Vx8YFJPoU",
+        "title": "Milan Abhi Aadha Adhura | Vivah (2006) | Shahid Kapoor, Amrita Rao | Udit Narayan | Shreya Ghoshal",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 1137303,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "UXq7KtL4SX0",
+        "title": "Milan Abhi Aadha Adhura Hai | Vivah(2006) | Shahid Kapoor, Amrita Rao | Shreya Ghoshal Romantic Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 477045,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "LA-U0p7v2WM",
         "title": "Milan Abhi Aadha Adhura Hai Lyrical Song | Vivah | Shahid Kapoor | Amrita Rao | Hindi Romantic Song",
         "channel": "Rajshri",
@@ -573,73 +996,54 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Ya Ali",
-    "film": "Gangster",
+    "title": "Luka Chuppi",
+    "film": "Rang De Basanti",
     "isFilm": true,
     "singers": [],
     "composer": null,
-    "alsoSearch": true,
     "year": 2006,
-    "videoId": "pmHnlBqjpm0",
-    "channel": "Vishesh Films",
-    "videoTitle": "Ya Ali (Official Video) Gangster | Emraan Hashmi | Kangana Ranaut | Zubeen Garg | 4K Video Song",
-    "viewsAtResolve": 112589699,
-    "source": "search",
+    "videoId": "WjjKlwt0UNk",
+    "channel": "Sony Music India",
+    "videoTitle": "Luka Chuppi - Lyrical Song | Rang De Basanti | Aamir Khan | Lata Mangeshkar | A.R. Rahman",
+    "viewsAtResolve": 75582885,
+    "uploads": [
+      "WjjKlwt0UNk",
+      "_ikZtcgAMxo"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "uwCqWvZvWf4",
-        "title": "Ya Ali | Zubin Garg | Pritam | Gangster | Lyrical Video | Sufi Lyricable",
-        "channel": "Sufi Lyricable",
-        "views": 12292739,
+        "videoId": "_ikZtcgAMxo",
+        "title": "A.R. Rahman - Luka Chuppi Best | Rang De Basanti | Lata Mangeshkar | A. R. Rahman | Aamir Khan",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 54624374,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "myvmueZ3NcI",
-        "title": "Ya Ali - Lyrical Video | Emraan Hashmi | Kangana | Zubeen Garg | Pritam | Sayeed Quadri | Gangster",
-        "channel": "Sony Music India",
-        "views": 9330073,
+        "videoId": "FFpgYjL2aJo",
+        "title": "A.R. Rahman - Luka Chuppi Best Video|Rang De Basanti|Aamir Khan|Lata Mangeshkar|Soha Ali",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 40818475,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "myvmueZ3NcI",
-        "title": "Ya Ali - Lyrical Video | Emraan Hashmi | Kangana | Zubeen Garg | Pritam | Sayeed Quadri | Gangster",
-        "channel": "Sony Music India",
-        "views": 9330073,
+        "videoId": "38kTyQjQLFE",
+        "title": "@A. R. Rahman - Luka Chuppi Lyric Video|Rang De Basanti|Aamir Khan|Lata Mangeshkar",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 2418904,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "tzXROyALRY8",
-        "title": "Ya Ali - Zubeen Garg | Hindi & English Lyrics | Gangster",
-        "channel": "Musico",
-        "views": 3869158,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "MJKxQRzialo",
-        "title": "Ya Ali From Gangster | Emraan Hashmi | Kangna Ranaut | Zubeen Garg Performance",
-        "channel": "Moukhum AAK মৌখাম",
-        "views": 2811655,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "N1N7s9g6rM8",
-        "title": "Ya Ali - Bina Tere Na Ek Pal Ho |  - Zubeen Garg - Gangster | #zubeengarg | Zubeen viral song |",
-        "channel": "ASD BOY  SIRAUII 51",
-        "views": 1517825,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Beedi",
@@ -651,9 +1055,21 @@
     "videoId": "XLJCtZK0x5M",
     "channel": "Sony Music India",
     "videoTitle": "Beedi Jalaile - Full Video Song | Omkara | Bipasha Basu | Sukhwinder Singh | Vishal Bhardwaj",
-    "viewsAtResolve": 95407158,
+    "viewsAtResolve": 95922253,
+    "uploads": [
+      "XLJCtZK0x5M",
+      "xkvlesSvFfs"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "xkvlesSvFfs",
+        "title": "बीडी जलाइले - पूरा वीडियो गाना | विशाल भारद्वाज | सुनिधी चौहान, सुखविंदर सिंह | ओमकारा",
+        "channel": "Sony Music India",
+        "views": 34057838,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "uUPBMV3DAck",
         "title": "Beedi - Full Audio Song | Omkara | Bipasha Basu & Ajay Devgan, Saif Ali Khan, Vivek Oberoi",
@@ -693,42 +1109,81 @@
         "views": 3928300,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "dmOXVnAVdKU",
-        "title": "Beedi - Full Video Song | Vishal Bhardwaj | Omkara",
-        "channel": "Sony Music India",
-        "views": 812035,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
-    "title": "12/14",
-    "film": "Vivah",
+    "title": "Ya Ali",
+    "film": "Gangster",
     "isFilm": true,
     "singers": [],
     "composer": null,
+    "alsoSearch": true,
     "year": 2006,
-    "videoId": "-wtnARd3_tw",
-    "channel": "Rajshri",
-    "videoTitle": "Vivah - 12/14 - Bollywood Movie - Shahid Kapoor & Amrita Rao",
-    "viewsAtResolve": 94589504,
+    "videoId": "pmHnlBqjpm0",
+    "channel": "Vishesh Films",
+    "videoTitle": "Ya Ali (Official Video) Gangster | Emraan Hashmi | Kangana Ranaut | Zubeen Garg | 4K Video Song",
+    "viewsAtResolve": 113071852,
+    "uploads": [
+      "pmHnlBqjpm0",
+      "uwCqWvZvWf4"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "GrmKVMTVDpY",
-        "title": "Vivah - 12/14 - Bollywood Movie With Arabic Subtitles - Shahid Kapoor & Amrita Rao",
-        "channel": "Rajshri",
-        "views": 19472842,
+        "videoId": "uwCqWvZvWf4",
+        "title": "Ya Ali | Zubin Garg | Pritam | Gangster | Lyrical Video | Sufi Lyricable",
+        "channel": "Sufi Lyricable",
+        "views": 12292739,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "myvmueZ3NcI",
+        "title": "Ya Ali - Lyrical Video | Emraan Hashmi | Kangana | Zubeen Garg | Pritam | Sayeed Quadri | Gangster",
+        "channel": "Sony Music India",
+        "views": 9330073,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "tzXROyALRY8",
+        "title": "Ya Ali - Zubeen Garg | Hindi & English Lyrics | Gangster",
+        "channel": "Musico",
+        "views": 3869158,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "MJKxQRzialo",
+        "title": "Ya Ali From Gangster | Emraan Hashmi | Kangna Ranaut | Zubeen Garg Performance",
+        "channel": "Moukhum AAK মৌখাম",
+        "views": 2811655,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "N1N7s9g6rM8",
+        "title": "Ya Ali - Bina Tere Na Ek Pal Ho |  - Zubeen Garg - Gangster | #zubeengarg | Zubeen viral song |",
+        "channel": "ASD BOY  SIRAUII 51",
+        "views": 1517825,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "2hXnmYTWDuA",
+        "title": "Ya Ali | Gangster 2006 | Full 1080p Video Song",
+        "channel": "Mustafiz Rahman",
+        "views": 1377748,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Koi Tumsa Nahin",
@@ -741,8 +1196,12 @@
     "videoId": "AcdylHwugeA",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "Koi Tumsa Nahin Lyrical Video Song | Krrish |Sonu Nigam,Shreya Ghosal|Hrithik Roshan,Priyanka Chopra",
-    "viewsAtResolve": 84359971,
-    "source": "search",
+    "viewsAtResolve": 84504130,
+    "uploads": [
+      "AcdylHwugeA",
+      "KYHF8nm6NAE"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "KYHF8nm6NAE",
@@ -794,120 +1253,70 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Tere Dware Pe Aai Baraat",
+    "title": "12/14",
     "film": "Vivah",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2006,
-    "videoId": "5K8BquH_bjE",
+    "videoId": "-wtnARd3_tw",
     "channel": "Rajshri",
-    "videoTitle": "Tere Dware Pe Aai Baraat - Shahid Kapoor & Amrita Rao - Vivaah",
-    "viewsAtResolve": 81671550,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Duplicate of Tere Dware Pe Aayi Baraat."
-  },
-  {
-    "title": "10/14",
-    "film": "Vivah",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "WdAOPt07go8",
-    "channel": "Rajshri",
-    "videoTitle": "Vivah - 10/14 - Bollywood Movie - Shahid Kapoor & Amrita Rao",
-    "viewsAtResolve": 75252680,
+    "videoTitle": "Vivah - 12/14 - Bollywood Movie - Shahid Kapoor & Amrita Rao",
+    "viewsAtResolve": 94661193,
+    "uploads": [
+      "-wtnARd3_tw",
+      "GrmKVMTVDpY"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "epnzjipLxbk",
-        "title": "Vivah - 10/14 - Bollywood Movie With Arabic Subtitles - Shahid Kapoor & Amrita Rao",
+        "videoId": "GrmKVMTVDpY",
+        "title": "Vivah - 12/14 - Bollywood Movie With Arabic Subtitles - Shahid Kapoor & Amrita Rao",
         "channel": "Rajshri",
-        "views": 5968372,
+        "views": 19472842,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
+    "note": "A movie part, not a song.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Luka Chuppi",
-    "film": "Rang De Basanti",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "WjjKlwt0UNk",
-    "channel": "Sony Music India",
-    "videoTitle": "Luka Chuppi - Lyrical Song | Rang De Basanti | Aamir Khan | Lata Mangeshkar | A.R. Rahman",
-    "viewsAtResolve": 75091409,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dhoom Again",
+    "title": "Touch Me",
     "film": "Dhoom 2",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Krishnakumar Kunnath"
+    ],
     "composer": null,
     "year": 2006,
-    "videoId": "WGXmDsOwW4k",
+    "videoId": "TWcSSDtSz0o",
     "channel": "YRF",
-    "videoTitle": "Dhoom Again | Full Song | Dhoom:2 | Hrithik Roshan, Aishwarya Rai, Pritam, Vishal Dadlani, Dominique",
-    "viewsAtResolve": 61190640,
+    "videoTitle": "Touch Me | Full Song | Dhoom:2 | Abhishek Bachchan | Bipasha Basu | Uday Chopra | KK | Alisha Chinai",
+    "viewsAtResolve": 102502072,
+    "uploads": [
+      "TWcSSDtSz0o",
+      "2M888Ua53-k"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "dBc_gm5ci2E",
-        "title": "Dhoom Again Song with Opening Credits | Dhoom:2 | Hrithik Roshan, Aishwarya Rai | Vishal | Dominique",
+        "videoId": "2M888Ua53-k",
+        "title": "Touch Me Song | Dhoom:2 | Abhishek Bachchan | Uday Chopra | Bipasha Basu | KK | Alisha Chinai",
         "channel": "YRF",
-        "views": 11780490,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "lP89_U3MBlU",
-        "title": "Audio | Dhoom Again | Full Song  | Dhoom:2 | Vishal Dadlani | Dominique Cerejo | Pritam",
-        "channel": "YRF",
-        "views": 8137284,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "-lPgUUc31sk",
-        "title": "Dhoom Again Song with Opening Credits | Dhoom:2 | Hrithik Roshan, Aishwarya Rai | Vishal | Dominique",
-        "channel": "YRF",
-        "views": 4062130,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ztBOtfBJUz0",
-        "title": "Song Promo | Dhoom Again | Dhoom:2 | Hrithik Roshan | Aishwarya Rai | Vishal Dadlani | Dominique",
-        "channel": "YRF",
-        "views": 2063559,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "FLhHHnyMN2g",
-        "title": "Dhoom Again Song with End Credits | Dhoom:2 | Hrithik Roshan | Aishwarya Rai | Vishal | Dominique",
-        "channel": "YRF",
-        "views": 1860650,
+        "views": 9156649,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "14/14",
@@ -919,7 +1328,11 @@
     "videoId": "eCHfVf7Kszg",
     "channel": "Rajshri",
     "videoTitle": "Vivah - 14/14 - Bollywood Movie - Shahid Kapoor & Amrita Rao",
-    "viewsAtResolve": 56599779,
+    "viewsAtResolve": 56618988,
+    "uploads": [
+      "eCHfVf7Kszg",
+      "hA_TkQFZNAY"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -948,19 +1361,163 @@
       }
     ],
     "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
+    "note": "A movie part, not a song.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "10/14",
+    "film": "Vivah",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "WdAOPt07go8",
+    "channel": "Rajshri",
+    "videoTitle": "Vivah - 10/14 - Bollywood Movie - Shahid Kapoor & Amrita Rao",
+    "viewsAtResolve": 75290336,
+    "uploads": [
+      "WdAOPt07go8",
+      "epnzjipLxbk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "epnzjipLxbk",
+        "title": "Vivah - 10/14 - Bollywood Movie With Arabic Subtitles - Shahid Kapoor & Amrita Rao",
+        "channel": "Rajshri",
+        "views": 5968372,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": false,
+    "note": "A movie part, not a song.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Dhoom Again",
+    "film": "Dhoom 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "WGXmDsOwW4k",
+    "channel": "YRF",
+    "videoTitle": "Dhoom Again | Full Song | Dhoom:2 | Hrithik Roshan, Aishwarya Rai, Pritam, Vishal Dadlani, Dominique",
+    "viewsAtResolve": 61286087,
+    "uploads": [
+      "WGXmDsOwW4k",
+      "dBc_gm5ci2E"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "dBc_gm5ci2E",
+        "title": "Dhoom Again Song with Opening Credits | Dhoom:2 | Hrithik Roshan, Aishwarya Rai | Vishal | Dominique",
+        "channel": "YRF",
+        "views": 11780490,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "lP89_U3MBlU",
+        "title": "Audio | Dhoom Again | Full Song  | Dhoom:2 | Vishal Dadlani | Dominique Cerejo | Pritam",
+        "channel": "YRF",
+        "views": 8137284,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "-lPgUUc31sk",
+        "title": "Dhoom Again Song with Opening Credits | Dhoom:2 | Hrithik Roshan, Aishwarya Rai | Vishal | Dominique",
+        "channel": "YRF",
+        "views": 4062130,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "FLhHHnyMN2g",
+        "title": "Dhoom Again Song with End Credits | Dhoom:2 | Hrithik Roshan | Aishwarya Rai | Vishal | Dominique",
+        "channel": "YRF",
+        "views": 1860650,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Chori Chori Chupke Chupke",
+    "film": "Krrish",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "GmzXuJPjRtE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Chori Chori Chupke Chupke Lyrical Video Song | Krrish | Udit Narayan,Shreya Ghosal |Hrithik,Priyanka",
+    "viewsAtResolve": 69407658,
+    "uploads": [
+      "GmzXuJPjRtE",
+      "1aEvWiSiJVE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "1aEvWiSiJVE",
+        "title": "Chori Chori Chupke Chupke - Video Song | Udit Narayan,Shreya Ghoshal | Krrish | Hrithik R,Priyanka C",
+        "channel": "T-Series Bollywood Classics",
+        "views": 503158,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Bhula Denge Tumko Sanam",
+    "film": "Humko Deewana Kar Gaye",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "KLLe5JDDwW0",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Bhula Denge Tumko Sanam Lyrical Video | Humko Deewana Kar Gaye | Sonu Nigam |Akshay Kumar, Katrina",
+    "viewsAtResolve": 64288333,
+    "uploads": [
+      "KLLe5JDDwW0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Dekho Na",
     "film": "Fanaa",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Sonu Nigam",
+      "Sunidhi Chauhan"
+    ],
     "composer": null,
     "year": 2006,
     "videoId": "v4h5iPlxj0c",
     "channel": "YRF",
     "videoTitle": "Dekho Na | Full Song | Fanaa | Aamir Khan, Kajol | Sonu Nigam, Sunidhi Chauhan, Jatin-Lalit, Prasoon",
-    "viewsAtResolve": 47203611,
+    "viewsAtResolve": 47290846,
+    "uploads": [
+      "v4h5iPlxj0c",
+      "h6sRLvmaeWg"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -981,7 +1538,66 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "O Meri Zohrajabeen",
+    "film": "Phir Hera Pheri",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "9FPAdxhYZIc",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "O Meri Zohrajabeen Lyrical Video Song| Phir Hera Pheri | Himesh Reshammiya|Akshay Kumar,Sunil Shetty",
+    "viewsAtResolve": 56792193,
+    "uploads": [
+      "9FPAdxhYZIc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Soniye",
+    "film": "Aksar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "RE46-BjrhNQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "\"Soniye\" Lyrical Video | Aksar | Himesh Reshammiya| K.K.,Sunidhi Chauhan|Emraan Hashmi,Udita Goswami",
+    "viewsAtResolve": 52953458,
+    "uploads": [
+      "RE46-BjrhNQ",
+      "0bLH9ZCZP-w"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "0bLH9ZCZP-w",
+        "title": "Soniye - Video Song | K.K.,Sunidhi Chauhan |Aksar | Himesh Reshammiya | Emraan Hashmi, Udita Goswami",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1640881,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "aq0tLanYfH8",
+        "title": "K.K. \"Soniye\" Full Video Song | Aksar | Sunidhi Chauhan | Emraan Hashmi, Udita Goswami",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1509119,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Mujhe Haq Hai",
@@ -993,9 +1609,21 @@
     "videoId": "1J1BO6lGug4",
     "channel": "Rajshri",
     "videoTitle": "Mujhe Haq Hai - Vivah - Shahid Kapoor, Amrita Rao - Superhit Bollywood Romantic Songs",
-    "viewsAtResolve": 42222081,
+    "viewsAtResolve": 42335195,
+    "uploads": [
+      "1J1BO6lGug4",
+      "CQghl0kmfaM"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "CQghl0kmfaM",
+        "title": "Mujhe Haq hai | Vivah(2006) |Shahid Kapoor,Amrita Rao | Udit Narayan| Shreya Ghoshal |Romantic Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 1036823,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "TLDKLW7sbi0",
         "title": "Shahid Kapoor & Amrita Rao in Mujhe Haq Hai - Vivah",
@@ -1013,31 +1641,235 @@
         "fetchedAt": "2026-12-09"
       },
       {
+        "videoId": "tKOsdGn9GkM",
+        "title": "The MOST ROMANTIC Song ❤ of Vivah | Mujhe Haq Hai | Shahid Kapoor & Amrita Rao | Shreya Ghoshal",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 46189,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "4voLHAei-tk",
         "title": "Mujhe Haq Hai Song | Valentine's Special | Vivah | Shahid Kapoor, Amrita Rao | Hindi Romantic Song",
         "channel": "Rajshri",
         "views": 36615,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "masqMcuM5G4",
+        "title": "Mujhe Haq Hai - Vivah | Shahid Kapoor, Amrita Rao | Shreya Ghoshal, Udit Narayan | Romantic Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 21963,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
-    "title": "Kabhi Alvida Naa Kehna",
-    "film": "Kabhi Alvida Naa Kehna",
+    "title": "Main Hoon Don",
+    "film": "Don",
+    "isFilm": true,
+    "singers": [
+      "[[Shaan (singer)"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "-NkzxwE2Yzg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Main Hoon Don Lyrical Video Song | Don-The Chase Begins Again | Shaan |Shahrukh Khan,Priyanka Chopra",
+    "viewsAtResolve": 41840697,
+    "uploads": [
+      "-NkzxwE2Yzg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Rang De Basanti",
+    "film": "Rang De Basanti",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2006,
-    "videoId": "nmTp_esz_Q8",
-    "channel": "Sony Music India",
-    "videoTitle": "Kabhi Alvida Naa Kehna - Lyrical Video | Shah Rukh Khan | Rani Mukherjee | Sonu Nigam | Alka Yagnik",
-    "viewsAtResolve": 31000181,
+    "videoId": "c769V25pX08",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Rang De Basanti - A. R. Rahman | Aamir Khan, Soha Ali Khan | Daler Mehndi",
+    "viewsAtResolve": 35204362,
+    "uploads": [
+      "c769V25pX08",
+      "CGlVHsCbbSQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CGlVHsCbbSQ",
+        "title": "A.R. Rahman - Rang De Basanti Title Track Best Audio Song||Aamir Khan|Soha|Daler Mehndi",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 6305804,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "ZHaRiHIs3X0",
+        "title": "Rang De Basanti - Aamir Khan's mother gets angry HQ",
+        "channel": "UTV Motion Pictures",
+        "views": 371154,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "pjAjraMFnmE",
+        "title": "Rang De Basanti - Aamir Khan's Bike Race HQ",
+        "channel": "UTV Motion Pictures",
+        "views": 81531,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "w81Fo1rLRLU",
+        "title": "MASTI KI PAATHSHALA-RANG DE BASANTI (2006)",
+        "channel": "Bollywood lovers",
+        "views": 684,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Pal Pal... Har Pal",
+    "film": "Lage Raho Munna Bhai",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "T53pDKTLvcY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pal Pal Har Pal Lyrical Video Song | Lage Raho Munna Bhai | Sonu Nigam,Shreya Ghosal |Sanjay D,Vidya",
+    "viewsAtResolve": 40090114,
+    "uploads": [
+      "T53pDKTLvcY",
+      "EQOcmuaq_pA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "EQOcmuaq_pA",
+        "title": "Pal Pal Har Pal - Video Song | Lage Raho Munna Bhai | Sonu Nigam,Shreya Ghosal |Sanjay Dutt,Vidya B",
+        "channel": "T-Series Bollywood Classics",
+        "views": 82583,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tu Bin Bataye",
+    "film": "Rang De Basanti",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "UqblLzBwlns",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Tu Bin Bataye - Rang De Basanti | R. Madhavan | Soha Ali Khan",
+    "viewsAtResolve": 32826130,
+    "uploads": [
+      "UqblLzBwlns",
+      "jI7FFN4wW5E"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "jI7FFN4wW5E",
+        "title": "Tu Bin Bataye - Lyrical Song | Aamir Khan, Soha Ali Khan | Rang De Basanti | Madhushree, Naresh Iyer",
+        "channel": "Sony Music India",
+        "views": 2494095,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "xhdMDR0PBlU",
+        "title": "A.R. Rahman - Tu Bin Bataye Best Audio Song|Rang De Basanti|Aamir Khan|R. Madhavan|Naresh",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 970124,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "QV4-yd5qlRE",
+        "title": "Tu Bin Bataye - Lyric Video | Rang De Basanti | Madhavan | Soha| @A. R. Rahman",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 387646,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "muc94xhxyZw",
+        "title": "A.R. Rahman - Tu Bin Bataye Best Video|Rang De Basanti|Aamir Khan|R.Madhavan|Naresh Iyer | 4K",
+        "channel": "Sony Music India",
+        "views": 60328,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Master of Disguise",
+    "film": "Dhoom 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "NTWiNf0Djhg",
+    "channel": "YRF",
+    "videoTitle": "Master of Disguise | Hrithik Makeup Sessions | Dhoom:2 | Hrithik Roshan",
+    "viewsAtResolve": 34601362,
+    "uploads": [
+      "NTWiNf0Djhg"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Tum Saanson Mein",
+    "film": "Humko Deewana Kar Gaye",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "YixKjXWLKqs",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tum Saanson Mein Lyrical Video | Humko Deewana Kar Gaye| Himesh Reshammiya,Tulsi Kumar|Akshay,Katrin",
+    "viewsAtResolve": 29801160,
+    "uploads": [
+      "YixKjXWLKqs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Khaike Paan Banaraswala",
@@ -1053,7 +1885,11 @@
     "videoId": "eH_oARs8j9Q",
     "channel": "Excel Movies",
     "videoTitle": "Khaike Paan Banaraswala Full Video Song | Don - OST| Shah Rukh Khan,Priyanka Chopra",
-    "viewsAtResolve": 24564577,
+    "viewsAtResolve": 24624062,
+    "uploads": [
+      "eH_oARs8j9Q",
+      "6KuC1tHpWSA"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -1090,7 +1926,90 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Excel Movies). Check it."
+    "note": "Not a known official channel (Excel Movies). Check it.",
+    "resolveNote": "Not a known official channel (Excel Movies). Check it."
+  },
+  {
+    "title": "Mausam Hai Bada Qatil",
+    "film": "Chup Chup Ke",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "3Mai7dsZXEQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical: Mausam Hai Bada Qatil | Chup Chup Ke | Sonu Nigam | Himesh Reshammiya | Shahid, Kareena",
+    "viewsAtResolve": 25826059,
+    "uploads": [
+      "3Mai7dsZXEQ",
+      "xuquVxhq650"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "xuquVxhq650",
+        "title": "Mausam Hai Bada Qatil (Audio) Chup Chup Ke | Sonu Nigam | Himesh Reshammiya | Shahid, Kareena",
+        "channel": "T-Series Bollywood Classics",
+        "views": 937363,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Khalbali",
+    "film": "Rang De Basanti",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "hnswwRWLi3E",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "A.R. Rahman - Khalbali Best Video|Rang De Basanti|Aamir Khan|Siddharth|Soha|Nacim",
+    "viewsAtResolve": 18688668,
+    "uploads": [
+      "hnswwRWLi3E",
+      "wfNxbB_EG1s"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "wfNxbB_EG1s",
+        "title": "A.R. Rahman - Khalbali Best Audio Song|Rang De Basanti|Aamir Khan|Siddharth|Soha|Nacim",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 5945163,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Tu Jo Nahin",
+    "film": "Woh Lamhe...",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "2z28q09koAg",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tu Jo Nahin Lyrical Video Song | Woh Lamhe | Pritam | Glenn John | Shiny Ahuja, Kangna Ranaut",
+    "viewsAtResolve": 24631969,
+    "uploads": [
+      "2z28q09koAg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Namak",
@@ -1102,7 +2021,11 @@
     "videoId": "5WB8ujhAK7c",
     "channel": "Sony Music India",
     "videoTitle": "Namak (Lyrical Full Song) | Omkara | Bipasha Basu & Saif Ali Khan",
-    "viewsAtResolve": 22472382,
+    "viewsAtResolve": 22533668,
+    "uploads": [
+      "5WB8ujhAK7c",
+      "O4-U8NAclVA"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1131,7 +2054,41 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "My Name Is Ali",
+    "film": "Dhoom 2",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Bipasha Basu"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "nChQqMR-zko",
+    "channel": "YRF",
+    "videoTitle": "My Name Is Ali | Full Song | Dhoom:2 | Uday Chopra | Bipasha Basu | Sonu Nigam | Pritam | Sameer",
+    "viewsAtResolve": 20154818,
+    "uploads": [
+      "nChQqMR-zko",
+      "ZleNxpDXV5U"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ZleNxpDXV5U",
+        "title": "My Name Is Ali Song | Dhoom:2 | Uday Chopra | Bipasha Basu | Sonu Nigam | Pritam | Sameer",
+        "channel": "YRF",
+        "views": 1677270,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Bheegi Bheegi",
@@ -1144,17 +2101,13 @@
     "videoId": "WeY9hdsmIaQ",
     "channel": "Vishesh Films",
     "videoTitle": "Bheegi Bheegi (Official Video) Gangster | Emraan Hashmi | James | Kangna Ranaut | Bollywood Songs",
-    "viewsAtResolve": 20817519,
-    "source": "search",
+    "viewsAtResolve": 20943140,
+    "uploads": [
+      "WeY9hdsmIaQ",
+      "qtPjX2wxflE"
+    ],
+    "source": "index",
     "alternatives": [
-      {
-        "videoId": "I5SQBNLJ_k8",
-        "title": "Hamari Adhuri Kahani-Bheegi Bheegi.Gangster Film Song. James(The Nagor Baul).Emraan Hashmi& Kangana.",
-        "channel": "Problem Nai Music",
-        "views": 13057597,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
       {
         "videoId": "qtPjX2wxflE",
         "title": "Gangster - Bheegi Bheegi (Lyrics) | Polo Music",
@@ -1194,22 +2147,38 @@
         "views": 180247,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "VxqEnpnasmg",
+        "title": "Bheegi Bheegi~Gangster~English Translation",
+        "channel": "Priya",
+        "views": 139897,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Vishesh Films). Check it."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Dil Tumhare Bina",
     "film": "36 China Town",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Himesh Reshammiya",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2006,
     "videoId": "tVLORlSr5bo",
     "channel": "Tips Official",
     "videoTitle": "Dil Tumhare Bina | Shahid Kapoor, Kareena Kapoor | Himesh Reshammiya, Alka Yagnik |  36 China Town",
-    "viewsAtResolve": 15393854,
+    "viewsAtResolve": 15420137,
+    "uploads": [
+      "tVLORlSr5bo",
+      "nmgSN0LajRg"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1230,39 +2199,158 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Mourya Re 8K",
-    "film": "Don",
+    "title": "Dil Vich Lagya Ve",
+    "film": "Chup Chup Ke",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Kunal Ganjawala",
+      "Akriti Kakkar"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "-8bMbnJAtsc",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "\"Dil Vich Lagya Ve\" Lyrical Video Song | Chup Chup Ke | Himesh Reshammiya | Shahid Kapoor, Kareena",
+    "viewsAtResolve": 20580732,
+    "uploads": [
+      "-8bMbnJAtsc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tere Bin",
+    "film": "Bhagam Bhag",
+    "isFilm": true,
+    "singers": [
+      "Kunal Ganjawala",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "hYJCJ_cTg_4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tere Bin - Lyrical Video Song | Bhagam Bhag | Kunal Ganjawala, Sunidhi Chauhan | Akshay Kumar",
+    "viewsAtResolve": 18904303,
+    "uploads": [
+      "hYJCJ_cTg_4",
+      "sE0NkmKHWh8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "sE0NkmKHWh8",
+        "title": "Tere Bin - Video Song | Bhagam Bhag | Kunal Ganjawala, Sunidhi Chauhan | Akshay Kumar, Lara Dutta",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1398572,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yaar Piya",
+    "film": "The Killer",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2006,
-    "videoId": "GrVOG4POsko",
-    "channel": "T-Series",
-    "videoTitle": "Mourya Re 8K Full Song | DON | Shahrukh Khan | Shankar Mahadevan | Morya Re | Ganesh Chaturthi",
-    "viewsAtResolve": 14119594,
+    "videoId": "te2RNBOyJ2M",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Yaar Piya Lyrical Video Song | The Killer | Irfan Khan, Emraan Hashmi, Nisha Kothari",
+    "viewsAtResolve": 18538737,
+    "uploads": [
+      "te2RNBOyJ2M"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Daler Mehndi & Chitra",
+    "title": "Aage Peeche",
+    "film": "Golmaal: Fun Unlimited",
+    "isFilm": true,
+    "singers": [
+      "Shekhar Ravjiani",
+      "Sneha Pant"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "eZur6lndrgY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aage Pichhe Lyrical Video Song | Golmaal | Sushmita Mukherjee,Paresh Rawal,Ajay Devgan,Arshad Warsi",
+    "viewsAtResolve": 17335071,
+    "uploads": [
+      "eZur6lndrgY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Roobaroo",
     "film": "Rang De Basanti",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2006,
-    "videoId": "Azhtn4ptHQI",
-    "channel": "Sony Music India",
-    "videoTitle": "Rang De Basanti - 4K Music Video  | A. R. Rahman | Aamir Khan | Soha | Daler Mehndi & Chitra",
-    "viewsAtResolve": 11298121,
+    "videoId": "8kMv5ssr6Dw",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "A.R. Rahman - Roobaroo - Audio | Rang De Basanti | Aamir Khan | A. R. Rahman | Naresh Iyer",
+    "viewsAtResolve": 24893087,
+    "uploads": [
+      "8kMv5ssr6Dw",
+      "BrfRB6aTZlM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "OF688uk3Il0",
+        "title": "Roobaroo - Lyrical Video | Rang De Basanti | Aamir Khan | A.R. Rahman | Naresh Iyer",
+        "channel": "Sony Music India",
+        "views": 1475325,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Roobaroo",
+    "film": "Rang De Basanti",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "8kMv5ssr6Dw",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "A.R. Rahman - Roobaroo Best Video|Rang De Basanti|Aamir Khan|Siddharth|Sharman|Naresh",
+    "viewsAtResolve": 16595391,
+    "uploads": [
+      "8kMv5ssr6Dw"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": false,
+    "note": "Duplicate of Roobaroo (same upload).",
+    "resolveNote": null
   },
   {
     "title": "Masti Ki Paathshala",
@@ -1275,8 +2363,12 @@
     "videoId": "aBetY7w04S8",
     "channel": "SonyMusicIndiaVEVO",
     "videoTitle": "Masti Ki Paathshala - Audio | Rang De Basanti | Aamir Khan | A. R. Rahman | Naresh Iyer",
-    "viewsAtResolve": 8863963,
-    "source": "search",
+    "viewsAtResolve": 8875750,
+    "uploads": [
+      "aBetY7w04S8",
+      "FC6BBII9Qs8"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "FC6BBII9Qs8",
@@ -1311,23 +2403,70 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "mEt6lC_iC0E",
-        "title": "Masti Ki Paathshala - Audio Lyrical | A.R. Rahman | Aamir Khan | Siddharth | Rang De Basanti",
-        "channel": "Sony Music India",
-        "views": 1295086,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
         "videoId": "FLO4XSqVXgU",
         "title": "Masti Ki Pathshala | Range De Basanti | Kids Special Choreography | Neel Sagar & Pratik Choreography",
         "channel": "3D Motion Official",
         "views": 275284,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "W3nEHumvUxo",
+        "title": "Masti Ki Paathshala - Rang De Basanti|Official Bollywood Lyrics|Naresh Iyer|A.R.Rahman",
+        "channel": "LyricGuruVEVO",
+        "views": 156252,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Ik Onkar",
+    "film": "Rang De Basanti",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "_YFqUPU24uI",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "A.R. Rahman - Ik Onkar Best Video|Rang De Basanti|Aamir Khan|Siddharth|Harshdeep Kaur",
+    "viewsAtResolve": 14503604,
+    "uploads": [
+      "_YFqUPU24uI",
+      "mTHUtEQfDGQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "mTHUtEQfDGQ",
+        "title": "A.R. Rahman - Ik Onkar Best Audio Song|Rang De Basanti|Aamir Khan|Siddharth|Harshdeep",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 630191,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "-AHJUESLmgM",
+        "title": "Ik Onkar - Official 4K Video | Rang De Basanti |A.R. Rahman | Aamir Khan | Siddharth | Harshdeep",
+        "channel": "Sony Music India",
+        "views": 109138,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "MNKvM4RL-wY",
+        "title": "Ik Onkar - Lyrical Video | Rang De Basanti | A.R. Rahman | Aamir Khan | Guru Nanak Jayanti Special",
+        "channel": "Sony Music India",
+        "views": 53978,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Aksar",
@@ -1339,7 +2478,11 @@
     "videoId": "jUe7Fq08oG4",
     "channel": "Venus Movies",
     "videoTitle": "Udita Goswami in anger throws a flower vase at Dino Morea (Aksar)",
-    "viewsAtResolve": 8229554,
+    "viewsAtResolve": 8229603,
+    "uploads": [
+      "jUe7Fq08oG4",
+      "rLw2nS1SCtI"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1392,7 +2535,166 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Mourya Re",
+    "film": "Don",
+    "isFilm": true,
+    "singers": [
+      "Shankar Mahadevan"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "GrVOG4POsko",
+    "channel": "T-Series",
+    "videoTitle": "Mourya Re 8K Full Song | DON | Shahrukh Khan | Shankar Mahadevan | Morya Re | Ganesh Chaturthi",
+    "viewsAtResolve": 14176238,
+    "uploads": [
+      "GrVOG4POsko"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dev",
+    "film": "Kabhi Alvida Naa Kehna",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "ZhFLZ4kN_GQ",
+    "channel": "Dharma Productions",
+    "videoTitle": "Dev, Maya & Rhea cross paths | Kabhi Alvida Naa Kehna | Shah Rukh Khan, Rani Mukerji & Preity Zinta",
+    "viewsAtResolve": 14094364,
+    "uploads": [
+      "ZhFLZ4kN_GQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Humko Deewana Kar Gaye",
+    "film": "Humko Deewana Kar Gaye",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Tulsi Kumar"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "EscdeBtFK0Y",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical Video: Humko Deewana Kar Gaye Title Song | Akshay Kumar, Katrina Kaif",
+    "viewsAtResolve": 10145062,
+    "uploads": [
+      "EscdeBtFK0Y",
+      "MNw3Y3hYWWE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "MNw3Y3hYWWE",
+        "title": "Humko Deewana Kar Gaye 8K - Title Song |Akshay Kumar,Katrina Kaif |Anu Malik |Sonu Nigam,Tulsi Kumar",
+        "channel": "T-Series",
+        "views": 3071592,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "KqPh1zBK4EA",
+        "title": "Humko Deewana Kar Gaye Title Track -Video Song | Sonu Nigam, Tulsi Kumar | Akshay Kumar,Katrina Kaif",
+        "channel": "T-Series Bollywood Classics",
+        "views": 182457,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "AwoflxYh5Lo",
+        "title": "Humko Deewana Kar Gaye (Movie Clip #9) 'Made For Each Other' | Akshay Kumar | Katrina Kaif",
+        "channel": "T-Series",
+        "views": 171088,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "URHNVJPWWv8",
+        "title": "Humko Deewana Kar Gaye (Sad) Video Song | Sonu Nigam | Akshay Kumar, Katrina Kaif, Anil Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 138275,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "uOuMPbpGCfs",
+        "title": "Humko Deewana Kar Gaye (Movie Clip #2) 'Doodh Peene Ki Umar Nahi Hai' | Akshay Kumar | Katrina Kaif",
+        "channel": "T-Series",
+        "views": 106282,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "X4BxRULnHxE",
+        "title": "Humko Deewana Kar Gaye (Movie Clip #7) 'Is That Clear?' | Akshay Kumar | Katrina Kaif",
+        "channel": "T-Series",
+        "views": 89424,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sau Dard",
+    "film": "Jaan-E-Mann",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Suzanne D'Mello"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "V0mA0jM5r48",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Sau Dard - Video Song | Jaan-E-Mann | Sonu Nigam | Gulzar | Salman Khan, Priety Zinta",
+    "viewsAtResolve": 11608662,
+    "uploads": [
+      "V0mA0jM5r48"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Daler Mehndi & Chitra",
+    "film": "Rang De Basanti",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "Azhtn4ptHQI",
+    "channel": "Sony Music India",
+    "videoTitle": "Rang De Basanti - 4K Music Video  | A. R. Rahman | Aamir Khan | Soha | Daler Mehndi & Chitra",
+    "viewsAtResolve": 11333221,
+    "uploads": [
+      "Azhtn4ptHQI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Mitwa",
@@ -1408,7 +2710,11 @@
     "videoId": "neRLa9ZXfEM",
     "channel": "Sony Music India",
     "videoTitle": "Mitwa - Live @ Amazon Great Indian Festival | Monali Thakur | Kabhi Alvida Naa Kehna",
-    "viewsAtResolve": 6172314,
+    "viewsAtResolve": 6175647,
+    "uploads": [
+      "neRLa9ZXfEM",
+      "1AqbAAthQZw"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1428,14 +2734,6 @@
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "6AbC8qF2C64",
-        "title": "How To Sing \"Mitwa - Kabhi Alvida Na Kehna\" Bollywood Singing Lessons By Mayoor",
-        "channel": "Mayoor Chaudhary",
-        "views": 102193,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
         "videoId": "W_mnXHhk5IQ",
         "title": "Shafqat Amanat Ali -  Mitwa - Kabhi Alvida Na Kehna - HD",
         "channel": "ShafqatAmanatAli",
@@ -1444,48 +2742,191 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
-    "title": "Mujhe Tujh Mein Badi Dilchaspi Hai",
-    "film": "36 China Town",
+    "title": "Aaya Re",
+    "film": "Chup Chup Ke",
+    "isFilm": true,
+    "singers": [
+      "Kunal Ganjawala",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "DHWQhQJgwS8",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aaya Re Lyrical Video Song | Chup Chup Ke | Shahid Kapoor, Kareena Kapoor",
+    "viewsAtResolve": 9593394,
+    "uploads": [
+      "DHWQhQJgwS8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ghoomar",
+    "film": "Chup Chup Ke",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2006,
-    "videoId": "EoTy-pqq8vk",
-    "channel": "Tips Official",
-    "videoTitle": "Mujhe Tujh Mein Badi Dilchaspi Hai - 36 China Town - Shahid & Kareena Kapoor - Full Song",
-    "viewsAtResolve": 4582635,
+    "videoId": "yCBVd8Zg0qo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ghoomar - Lyrical Video Song | Chup Chup Ke | K K, Sunidhi Chauhan | Shahid Kapoor, Kareena Kapoor,",
+    "viewsAtResolve": 9375614,
+    "uploads": [
+      "yCBVd8Zg0qo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Ya Ail",
+    "film": "Gangster",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "sV562vmfzK8",
+    "channel": "Zulu X0X",
+    "videoTitle": "Ya Ail - Gangster (2006)",
+    "viewsAtResolve": 8486164,
+    "uploads": [
+      "sV562vmfzK8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": false,
+    "note": "Same song as Ya Ali.",
+    "resolveNote": null
+  },
+  {
+    "title": "Loot Jayenge",
+    "film": "Aksar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "7HGKbRIgMJ4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Loot Jayenge - Video Song | Kunal Ganjawala, Sunidhi Chauhan | Aksar | Emraan Hashmi, Udita Goswami",
+    "viewsAtResolve": 7307904,
+    "uploads": [
+      "7HGKbRIgMJ4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Laagi Laagi",
+    "film": "Aksar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "qX0h5CsYj5w",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Laagi Laagi Lyrical Video Song | Aksar | Himesh Reshammiya | Emraan Hashmi, Udita Goswami",
+    "viewsAtResolve": 4296271,
+    "uploads": [
+      "qX0h5CsYj5w",
+      "UZdUbZH4J_Y"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "8ZhvVx685Kc",
-        "title": "Badi Dilchaspi Hai Lyrical | 36 China Town | Shahid Kapoor, Kareena Kapoor | KK | Himesh Reshammiya",
-        "channel": "Tips Official",
-        "views": 107996,
+        "videoId": "UZdUbZH4J_Y",
+        "title": "Lagi Lagi - Video Song | Aksar | Himesh Reshammiya, Sunidhi Chauhan | Emraan Hashmi, Udita Goswami",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2486628,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "3AcYCZEJYsI",
+        "title": "LAGI LAGI 8K Video Song | Emraan Hashmi | Himesh Reshammiya | Sunidhi Chauhan | Aksar | T-Series",
+        "channel": "T-Series",
+        "views": 355106,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Naina",
+    "film": "Omkara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "leECCKm31TA",
+    "channel": "Sony Music India",
+    "videoTitle": "Naina Song With Lyrics | Omkara | Ajay Devgn, Saif Ali Khan, Vivek Oberoi & Kareena Kapoor",
+    "viewsAtResolve": 5191142,
+    "uploads": [
+      "leECCKm31TA",
+      "DVGmHGDc_eI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "DVGmHGDc_eI",
+        "title": "Naina (Video Song) | Omkara | Kareena Kapoor & Ajay Devgn",
+        "channel": "Sony Music India",
+        "views": 2881648,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "QFe8xYJZq34",
+        "title": "Naina - Lyrical Video | Ajay Devgan,Kareena Kapoor | Vishal Bhardwaj, Rahat Fateh Ali Khan | Omkara",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 1827654,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "MQs9RzsrHKk",
+        "title": "Naina - Full Audio Song | Omkara | Ajay Devgan & Kareena Kapoor",
+        "channel": "Sony Music India",
+        "views": 206689,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "xRNlY69b5n0",
+        "title": "Naina (Song With Lyrics) | Omkara | Ajay Devgn, Saif Ali Khan, Vivek Oberoi & Kareena Kapoor",
+        "channel": "Sony Music India",
+        "views": 17159,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "Mp2CEfs-5G4",
+        "title": "Naina - Full Audio Song | Omkara | Ajay Devgan & Kareena Kapoor",
+        "channel": "Sony Music India",
+        "views": 12011,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Badi Dil Chaspi Hai",
-    "film": "36 China Town",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "lyn8HBUK0fQ",
-    "channel": "Tips Official",
-    "videoTitle": "Badi Dil Chaspi Hai |36 China Town |Shahid Kapoor, Kareena Kapoor, Akshaye Khanna |Himesh Reshammiya",
-    "viewsAtResolve": 4262580,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Jhalak Dikhlaja",
@@ -1498,7 +2939,11 @@
     "videoId": "3tx9c0clg_g",
     "channel": "A.K Music",
     "videoTitle": "Jhalak Dikhlaja Full Song - Aksar (2006) 720p *HD*",
-    "viewsAtResolve": 4217990,
+    "viewsAtResolve": 4218706,
+    "uploads": [
+      "3tx9c0clg_g",
+      "MD-fzOo0ieI"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -1527,113 +2972,96 @@
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (A.K Music). Check it."
+    "note": "Not a known official channel (A.K Music). Check it.",
+    "resolveNote": "Not a known official channel (A.K Music). Check it."
   },
   {
-    "title": "​@ARRahman",
-    "film": "Rang De Basanti",
+    "title": "Golmaal",
+    "film": "Golmaal: Fun Unlimited",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Anushka Manchanda",
+      "Vishal Dadlani"
+    ],
     "composer": null,
     "year": 2006,
-    "videoId": "_nWct7I0DnI",
-    "channel": "Sony Music India",
-    "videoTitle": "​@ARRahman - Luka Chuppi | Rang De Basanti | Aamir Khan, Soha Ali Khan | Lata Mangeshkar | 4K",
-    "viewsAtResolve": 4105202,
+    "videoId": "3_EqYjLVNoU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Golmaal (Fun Unlimited) Title Track Lyrical Video Song | Ajay Devgan, Arshad Warsi, Sharman Joshi",
+    "viewsAtResolve": 5502524,
+    "uploads": [
+      "3_EqYjLVNoU"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Jhalak Dikhla Ja 8K",
-    "film": "Aksar",
+    "title": "Lamha Lamha",
+    "film": "Gangster",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Abhijeet Bhattacharya",
+      "Sunidhi Chauhan"
+    ],
     "composer": null,
     "year": 2006,
-    "videoId": "jj5mZyNeqCA",
-    "channel": "T-Series",
-    "videoTitle": "Jhalak Dikhla Ja 8K Full Song | Emraan Hashmi | Himesh Reshammiya | Aksar | Udita Goswami,Dino Morea",
-    "viewsAtResolve": 3680010,
+    "videoId": "J0A9l2zTAjg",
+    "channel": "Vishesh Films",
+    "videoTitle": "Lamha Lamha (Official Video) Gangster | Emraan Hashmi | Kangna Ranaut | Pritam | Bollywood Songs",
+    "viewsAtResolve": 3898389,
+    "uploads": [
+      "J0A9l2zTAjg",
+      "0yy8pP47xug"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "JMbZ-B8HnOU",
-        "title": "Jhalak Dikhla Ja (Lyrical) | Emraan Hashmi | Himesh Reshammiya | Aksar | Udita Goswami,Dino Morea",
-        "channel": "T-Series",
-        "views": 1286397,
+        "videoId": "0yy8pP47xug",
+        "title": "Lamha Lamha (Lyric Video) Gangster | Emraan Hashmi | Kangna Ranaut | Pritam | Bollywood Songs",
+        "channel": "Vishesh Films",
+        "views": 1202054,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Jab Kabhi",
+    "title": "Badi Dilchaspi Hai",
     "film": "36 China Town",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Krishnakumar Kunnath"
+    ],
     "composer": null,
     "year": 2006,
-    "videoId": "5CJ4F_vflbs",
+    "videoId": "EoTy-pqq8vk",
     "channel": "Tips Official",
-    "videoTitle": "Jab Kabhi | Shahid Kapoor, Tanushree Dutta |Kunal Ganjawala, Alka Y |Himesh Reshammiya|36 China Town",
-    "viewsAtResolve": 3646985,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Naina",
-    "film": "Omkara",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "leECCKm31TA",
-    "channel": "Sony Music India",
-    "videoTitle": "Naina Song With Lyrics | Omkara | Ajay Devgn, Saif Ali Khan, Vivek Oberoi & Kareena Kapoor",
-    "viewsAtResolve": 3445118,
+    "videoTitle": "Mujhe Tujh Mein Badi Dilchaspi Hai - 36 China Town - Shahid & Kareena Kapoor - Full Song",
+    "viewsAtResolve": 4583021,
+    "uploads": [
+      "EoTy-pqq8vk",
+      "8ZhvVx685Kc"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "DVGmHGDc_eI",
-        "title": "Naina (Video Song) | Omkara | Kareena Kapoor & Ajay Devgn",
-        "channel": "Sony Music India",
-        "views": 2881648,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "MQs9RzsrHKk",
-        "title": "Naina - Full Audio Song | Omkara | Ajay Devgan & Kareena Kapoor",
-        "channel": "Sony Music India",
-        "views": 206689,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "xRNlY69b5n0",
-        "title": "Naina (Song With Lyrics) | Omkara | Ajay Devgn, Saif Ali Khan, Vivek Oberoi & Kareena Kapoor",
-        "channel": "Sony Music India",
-        "views": 17159,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "Mp2CEfs-5G4",
-        "title": "Naina - Full Audio Song | Omkara | Ajay Devgan & Kareena Kapoor",
-        "channel": "Sony Music India",
-        "views": 12011,
+        "videoId": "8ZhvVx685Kc",
+        "title": "Badi Dilchaspi Hai Lyrical | 36 China Town | Shahid Kapoor, Kareena Kapoor | KK | Himesh Reshammiya",
+        "channel": "Tips Official",
+        "views": 107996,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "O Saathi Re",
@@ -1645,7 +3073,11 @@
     "videoId": "xthAVytCTPI",
     "channel": "Sony Music India",
     "videoTitle": "O Saathi Re (Video Song) | Omkara | Kareena Kapoor & Ajay Devgn",
-    "viewsAtResolve": 3371931,
+    "viewsAtResolve": 3374531,
+    "uploads": [
+      "xthAVytCTPI",
+      "d7DPup02A0k"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1674,51 +3106,163 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Title",
-    "film": "Humko Deewana Kar Gaye",
+    "title": "Kal Jisne Janam Yahan Paaya",
+    "film": "Vivah",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Suresh Wadkar",
+      "Kumar Sanu",
+      "Ravindra Jain"
+    ],
     "composer": null,
     "year": 2006,
-    "videoId": "MNw3Y3hYWWE",
-    "channel": "T-Series",
-    "videoTitle": "Humko Deewana Kar Gaye 8K - Title Song |Akshay Kumar,Katrina Kaif |Anu Malik |Sonu Nigam,Tulsi Kumar",
-    "viewsAtResolve": 3071592,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Tu Bin Bataye",
-    "film": "Rang De Basanti",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "jI7FFN4wW5E",
-    "channel": "Sony Music India",
-    "videoTitle": "Tu Bin Bataye - Lyrical Song | Aamir Khan, Soha Ali Khan | Rang De Basanti | Madhushree, Naresh Iyer",
-    "viewsAtResolve": 2486329,
+    "videoId": "diEzAoivmy4",
+    "channel": "Rajshri",
+    "videoTitle": "कल जिसने जनम यहाँ पाया | Kal Jisne Janam Yahan Paaya Full Song | Vivah | Shahid Kapoor, Amrita Rao",
+    "viewsAtResolve": 4334664,
+    "uploads": [
+      "diEzAoivmy4",
+      "aoQ_HvukU64"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "muc94xhxyZw",
-        "title": "A.R. Rahman - Tu Bin Bataye Best Video|Rang De Basanti|Aamir Khan|R.Madhavan|Naresh Iyer | 4K",
-        "channel": "Sony Music India",
-        "views": 60328,
+        "videoId": "aoQ_HvukU64",
+        "title": "Kal Jisne Janam Yehan Paya | Vivah (2006) | Shahid Kapoor, Amrita Rao | Suresh Wadkar | Kumar Sanu",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 182230,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "zgVhm4OW8Uo",
+        "title": "Kal Jisne Janam Yahan Paaya Song Lyrical Version | Vivah Movie Song | Shahid Kapoor, Amrita Rao",
+        "channel": "Rajshri",
+        "views": 86126,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Part 1",
+    "title": "Badi Dil Chaspi Hai",
+    "film": "36 China Town",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "lyn8HBUK0fQ",
+    "channel": "Tips Official",
+    "videoTitle": "Badi Dil Chaspi Hai |36 China Town |Shahid Kapoor, Kareena Kapoor, Akshaye Khanna |Himesh Reshammiya",
+    "viewsAtResolve": 4269631,
+    "uploads": [
+      "lyn8HBUK0fQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Aaj Ki Raat",
+    "film": "Don",
+    "isFilm": true,
+    "singers": [
+      "Alisha Chinai",
+      "Mahalaxmi Iyer",
+      "Sonu Nigam"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "t36ZzmpZSzs",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aaj Ki Raat - Video Song | Don | Alisha Chinai, Sonu Nigam | Shahrukh Khan, Priyanka Chopra",
+    "viewsAtResolve": 2984132,
+    "uploads": [
+      "t36ZzmpZSzs",
+      "ttO38soZugM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ttO38soZugM",
+        "title": "Aaj Ki Raat 8K Full Song - DON | Shah Rukh Khan | Priyanka Chopra | Boman Irani | Shankar Ehsaan Loy",
+        "channel": "T-Series",
+        "views": 787382,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Signal",
+    "film": "Bhagam Bhag",
+    "isFilm": true,
+    "singers": [
+      "Remo Fernandes",
+      "Suzanne D'Mello"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "Ykul19iM89Y",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Signal Pyar Ka Lyrical Video Song | Bhagam Bhag | Govinda, Akshay Kumar, Asani, Paresh Rawal",
+    "viewsAtResolve": 3046041,
+    "uploads": [
+      "Ykul19iM89Y",
+      "39SUlHtpl6Q"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "39SUlHtpl6Q",
+        "title": "Signal - Video Song | Bhagam Bhag | Pritam | Remo Fernandes | Govinda, Akshay Kumar, Tanushree Datta",
+        "channel": "T-Series Bollywood Classics",
+        "views": 703879,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jab Kabhi",
+    "film": "36 China Town",
+    "isFilm": true,
+    "singers": [
+      "Kunal Ganjawala",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "5CJ4F_vflbs",
+    "channel": "Tips Official",
+    "videoTitle": "Jab Kabhi | Shahid Kapoor, Tanushree Dutta |Kunal Ganjawala, Alka Y |Himesh Reshammiya|36 China Town",
+    "viewsAtResolve": 3649824,
+    "uploads": [
+      "5CJ4F_vflbs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "",
     "film": "Fanaa",
     "isFilm": true,
     "singers": [],
@@ -1727,7 +3271,11 @@
     "videoId": "-VK3dd7eL28",
     "channel": "YRF",
     "videoTitle": "Aamir Khan and Kajol in conversation | Part 1 | Fanaa",
-    "viewsAtResolve": 2187968,
+    "viewsAtResolve": 2188221,
+    "uploads": [
+      "-VK3dd7eL28",
+      "FeBMjfqALb4"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1740,88 +3288,309 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Sunidhi Chauhan",
-    "film": "36 China Town",
+    "title": "Fanah",
+    "film": "Humko Deewana Kar Gaye",
+    "isFilm": true,
+    "singers": [
+      "K.K.",
+      "Anu Malik"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "vsmOJ3PKRrQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Fanah - Video Song | Humko Deewana Kar Gaye | K.K., Anu Malik | Akshay Kumar, Katrina Kaif",
+    "viewsAtResolve": 1796538,
+    "uploads": [
+      "vsmOJ3PKRrQ",
+      "lewA8jhJbPc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "lewA8jhJbPc",
+        "title": "Fana Fanah Ye Dil Hua Fanah Lyrical Video HumKo Deewana Kar Gaye | Akshay Kumar, Katrina Kaif",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1125953,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Rehja Re",
+    "film": "Golmaal: Fun Unlimited",
+    "isFilm": true,
+    "singers": [
+      "Javed Ali",
+      "Sunidhi Chauhan"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "y6AqgZh4UkQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Rehja Rehja Re Lyrical Video Song | Golmaal | Ajay Devgn, Arshad Warsi, Rimi Sen, Sharman Joshi",
+    "viewsAtResolve": 2919659,
+    "uploads": [
+      "y6AqgZh4UkQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hum Ko Maaloom Hain",
+    "film": "Jaan-E-Mann",
     "isFilm": true,
     "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "gS-q83xGeao",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Hum Ko Maaloom Hain - Video Song | Jaan-E-Mann | Sonu Nigam, Sadhana Sargam | Salman Khan, Priety Z",
+    "viewsAtResolve": 2917569,
+    "uploads": [
+      "gS-q83xGeao"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Bande Mein Tha Dum... Vande Mataram",
+    "film": "Lage Raho Munna Bhai",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Shreya Ghoshal",
+      "Pranab Kumar Biswas"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "8tDfkeUsX7c",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical: Bande Mein Tha Dum Vande Mataram | Lage Raho Munna Bhai | Sanjay Dutt, Arshad Warsi",
+    "viewsAtResolve": 2632576,
+    "uploads": [
+      "8tDfkeUsX7c",
+      "fg-GfQFczzc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "fg-GfQFczzc",
+        "title": "Bande Mein Tha Dum Vande Mataram 8K Video | Lage Raho Munna Bhai | Sanjay Dutt | Arshad Warsi",
+        "channel": "T-Series",
+        "views": 126973,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "To the good memories",
+    "film": "Fanaa",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "v6TuEspSJkA",
+    "channel": "YRF Music",
+    "videoTitle": "To the good old memories 🥹🤌 | #ChandaChamke | #Fanaa | #AamirKhan | #Kajol | #YRFTop50",
+    "viewsAtResolve": 1626782,
+    "uploads": [
+      "v6TuEspSJkA",
+      "yBAM_JPuf6s"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "yBAM_JPuf6s",
+        "title": "To the good old memories 🥹🤌 | #ChandaChamke | #Fanaa | #AamirKhan | #Kajol | #YRFTop50",
+        "channel": "YRF",
+        "views": 1038843,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Storyboard to Screen",
+    "film": "Dhoom 2",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "zod5yMvF--w",
+    "channel": "YRF",
+    "videoTitle": "Storyboard to Screen | Dhoom:2 | Hrithik Roshan",
+    "viewsAtResolve": 2113156,
+    "uploads": [
+      "zod5yMvF--w"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "24x7 I Think of You",
+    "film": "36 China Town",
+    "isFilm": true,
+    "singers": [
+      "[[Shaan (singer)"
+    ],
     "composer": null,
     "year": 2006,
     "videoId": "rBFmNMts4UQ",
     "channel": "Tips Official",
     "videoTitle": "24 X 7 I Think Of You- 36 China Town | Shahid Kapoor, Kareena Kapoor | Shaan, Sunidhi Chauhan",
-    "viewsAtResolve": 2110464,
-    "source": "index",
-    "alternatives": [],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
-  },
-  {
-    "title": "Tu Hi Meri Shab Hai",
-    "film": "Gangster",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "khNL-NmI6Ac",
-    "channel": "Sony Music India",
-    "videoTitle": "Tu Hi Meri Shab Hai - Lyrical Video | Emraan Hashmi, Kangana Ranaut | K.K. | Pritam | Gangster",
-    "viewsAtResolve": 1845262,
+    "viewsAtResolve": 2111115,
+    "uploads": [
+      "rBFmNMts4UQ"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Khalbali",
-    "film": "Rang De Basanti",
+    "title": "Bin Tere Kya Hai Jeena",
+    "film": "Woh Lamhe...",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2006,
-    "videoId": "NvxCMwEaGHI",
-    "channel": "Sony Music India",
-    "videoTitle": "Khalbali Official 4K Video | ​A.R. Rahman  | Rang De Basanti | Aamir Khan | Siddharth |Soha | Nacim",
-    "viewsAtResolve": 1767505,
+    "videoId": "0ykOUJPOzaQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Bin Tere Kya Hai Jeena Lyrical Video | Woh Lamhe | Pritam | Jawad Ahmad |Kangana Ranaut, Shiny Ahuja",
+    "viewsAtResolve": 1796483,
+    "uploads": [
+      "0ykOUJPOzaQ",
+      "F8lX34uzix0"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "CPO5rD2Znxs",
-        "title": "Khalbali - Audio Lyrical | Rang De Basanti | Aamir Khan | Soha Ali Khan | A.R. Rahman",
-        "channel": "Sony Music India",
-        "views": 97624,
+        "videoId": "F8lX34uzix0",
+        "title": "Bin Tere - Video Song | Woh Lamhe | Pritam | Jawad Ahmad | Shiny Ahuja, Kangana Ranaut",
+        "channel": "T-Series Bollywood Classics",
+        "views": 14404,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Lage Raho Munna Bhai",
+    "film": "Lage Raho Munna Bhai",
+    "isFilm": true,
+    "singers": [
+      "Vinod Rathod"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "BbwZeE1g9i0",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lage Raho Munna Bhai Title Track Lyrical Video Song | Sanjay Dutt, Arshad Warsi, Vidya Balan",
+    "viewsAtResolve": 1671436,
+    "uploads": [
+      "BbwZeE1g9i0",
+      "VsX9jf83M0g"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "VsX9jf83M0g",
+        "title": "Lage Raho Munna Bhai Title Track - Video Song | Vinod Rathod, Sanjivni | Sanjay Dutt, Arshad Warsi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 47141,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "tLq5xp-YDZQ",
+        "title": "Lage Raho Munna Bhai Movie Video (8K) Songs | Sanjay Dutt, Arshad Warsi, Vidya Balan, Boman Irani",
+        "channel": "T-Series Bollywood Classics",
+        "views": 32627,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "O Jiji",
+    "film": "Vivah",
+    "isFilm": true,
+    "singers": [
+      "Pamela Jain",
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "4ZCdU8wVIig",
+    "channel": "Rajshri",
+    "videoTitle": "O Jiji Full Lyrical Video Song | Amrita Prakash & Amrita Rao Song | Shahid Kapoor | Vivah Songs",
+    "viewsAtResolve": 1404673,
+    "uploads": [
+      "4ZCdU8wVIig",
+      "BbKyuFi0vkA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "BbKyuFi0vkA",
+        "title": "O Jiji Full Video Song | Shahid Kapoor & Amrita Rao | Shreya Ghoshal | Vivah | Old Hindi Song",
+        "channel": "Rajshri",
+        "views": 142513,
         "embeddable": true,
         "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "W4ezgrRT2hY",
-        "title": "Khalbali - 8K/4K Music Video | A.R. Rahman  | Rang De Basanti | Aamir Khan | Siddharth | Soha",
-        "channel": "Sony Music India",
-        "views": 96870,
+        "videoId": "No3iHLTrTY4",
+        "title": "O Jiji Kyaa Kehake | Vivah (2006) | Amrita Rao,Amrita Prakash | Shreya Ghoshal | Best Marriage Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 72279,
         "embeddable": true,
-        "fetchedAt": "2026-12-09"
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "uuSsGFslyDU",
+        "title": "O Jiji Kya Kehke Unko Bulaaogi | Vivah 2006 | Shreya Ghoshal,Pamela Jain | Amrita Rao, Shahid Kapoor",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 29125,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Roobaroo",
-    "film": "Rang De Basanti",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "OF688uk3Il0",
-    "channel": "Sony Music India",
-    "videoTitle": "Roobaroo - Lyrical Video | Rang De Basanti | Aamir Khan | A.R. Rahman | Naresh Iyer",
-    "viewsAtResolve": 1467115,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Paper To Celluloid",
@@ -1833,116 +3602,35 @@
     "videoId": "Ww78eiUfxKQ",
     "channel": "YRF",
     "videoTitle": "Fanaa - From Paper To Celluloid | Aamir Khan | Kajol | Kunal Kohli",
-    "viewsAtResolve": 1237519,
+    "viewsAtResolve": 1238187,
+    "uploads": [
+      "Ww78eiUfxKQ"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "To the good memories 🥹🤌",
-    "film": "Fanaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "yBAM_JPuf6s",
-    "channel": "YRF",
-    "videoTitle": "To the good old memories 🥹🤌 | #ChandaChamke | #Fanaa | #AamirKhan | #Kajol | #YRFTop50",
-    "viewsAtResolve": 1036813,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "#MereHaathMein",
-    "film": "Fanaa",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "C5mU7bM_pf4",
-    "channel": "YRF",
-    "videoTitle": "मेरे हाथ में तेरा हाथ हो ❤️ | #MereHaathMein | #Fanaa | #AamirKhan | #Kajol | #RomanticStatus",
-    "viewsAtResolve": 1006680,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "SONIYE 8K",
+    "title": "Mohabbat Ke",
     "film": "Aksar",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 2006,
-    "videoId": "hNP1jrL-kDU",
-    "channel": "T-Series",
-    "videoTitle": "SONIYE 8K Video Song | Emraan Hashmi | K.K., Sunidhi Chauhan | Himesh Reshammiya | Aksar | T-Series",
-    "viewsAtResolve": 839009,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Omkara",
-    "film": "Omkara",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "Teks_djcNZk",
-    "channel": "Sony Music India",
-    "videoTitle": "Omkara - Full Audio Song | Omkara | Ajay Devgn & Saif Ali Khan",
-    "viewsAtResolve": 837350,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "QhUNbJ-TxFU",
-        "title": "Omkara Lyrical Full Song | Ajay Devgn, Saif Ali Khan, Vivek Oberoi & Kareena Kapoor",
-        "channel": "Sony Music India",
-        "views": 159312,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "ya23efsVOZk",
-        "title": "रास्ते के बिच गाड़ी लगाके फ़ोन पे बात करने वाली को पीटा | Vivek Oberoi, Ajay Devgn, Saif | Omkara",
-        "channel": "Rajshri",
-        "views": 19317,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "J6xGh792RIk",
-        "title": "Omkara - Full Audio Song | Omkara | Ajay Devgn & Saif Ali Khan",
-        "channel": "Sony Music India",
-        "views": 18217,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "videoId": "_AEoIBrTVsU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mohabbat Ke - Video Song | Himesh Reshammiya, Tulsi Kumar | Aksar | Emraan Hashmi, Udita Goswami",
+    "viewsAtResolve": 1189511,
+    "uploads": [
+      "_AEoIBrTVsU"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Aaj Ki Raat 8K",
-    "film": "Don",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "ttO38soZugM",
-    "channel": "T-Series",
-    "videoTitle": "Aaj Ki Raat 8K Full Song - DON | Shah Rukh Khan | Priyanka Chopra | Boman Irani | Shankar Ehsaan Loy",
-    "viewsAtResolve": 778822,
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Jag Ja",
@@ -1954,7 +3642,11 @@
     "videoId": "QM21TncT3Dk",
     "channel": "Sony Music India",
     "videoTitle": "Jag Ja (Song With Lyrics) | Omkara | Ajay Devgn, Saif Ali Khan, Vivek Oberoi & Kareena Kapoor",
-    "viewsAtResolve": 603973,
+    "viewsAtResolve": 604202,
+    "uploads": [
+      "QM21TncT3Dk",
+      "gh6_FgZpQvA"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -1991,7 +3683,166 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Chal Chale",
+    "film": "Woh Lamhe...",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "ziCTzN4KG-0",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Chal Chale Lyrical Video Song | Woh Lamhe | Pritam | Kangna Ranaut, Shiny Ahuja",
+    "viewsAtResolve": 1064788,
+    "uploads": [
+      "ziCTzN4KG-0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Omkara",
+    "film": "Omkara",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "Teks_djcNZk",
+    "channel": "Sony Music India",
+    "videoTitle": "Omkara - Full Audio Song | Omkara | Ajay Devgn & Saif Ali Khan",
+    "viewsAtResolve": 842066,
+    "uploads": [
+      "Teks_djcNZk",
+      "QhUNbJ-TxFU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "QhUNbJ-TxFU",
+        "title": "Omkara Lyrical Full Song | Ajay Devgn, Saif Ali Khan, Vivek Oberoi & Kareena Kapoor",
+        "channel": "Sony Music India",
+        "views": 159312,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "j_B5Qn9mcAI",
+        "title": "Omkara - Lyrical Video | Ajay Devgan, Kareena Kapoor | Vishal Bhardwaj | Sukhwinder Singh",
+        "channel": "Sony Music India",
+        "views": 68796,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "J6xGh792RIk",
+        "title": "Omkara - Full Audio Song | Omkara | Ajay Devgn & Saif Ali Khan",
+        "channel": "Sony Music India",
+        "views": 18217,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Afreen",
+    "film": "Bhagam Bhag",
+    "isFilm": true,
+    "singers": [
+      "[[KK (singer)"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "YfDlPy_x-0I",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Afreen Lyrical Video Song | Bhagam Bhag | Akshay Kumar, Govinda",
+    "viewsAtResolve": 885613,
+    "uploads": [
+      "YfDlPy_x-0I",
+      "-2kcHexf8xY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "-2kcHexf8xY",
+        "title": "Afreen - Video Song | Pritam | Sunidhi Chauhan, K.K. | Bhagam Bhag | Akshay Kumar, Govinda",
+        "channel": "T-Series Bollywood Classics",
+        "views": 40368,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Soniye 8k",
+    "film": "Aksar",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "hNP1jrL-kDU",
+    "channel": "T-Series",
+    "videoTitle": "SONIYE 8K Video Song | Emraan Hashmi | K.K., Sunidhi Chauhan | Himesh Reshammiya | Aksar | T-Series",
+    "viewsAtResolve": 867491,
+    "uploads": [
+      "hNP1jrL-kDU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": false,
+    "note": "Not a song title.",
+    "resolveNote": null
+  },
+  {
+    "title": "Top ENCOUNTERS",
+    "film": "The Killer",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "QenXGg5AGRM",
+    "channel": "Vishesh Films",
+    "videoTitle": "Top Bollywood ENCOUNTERS from Footpath x The Killer | Emraan Hashmi | Irrfan Khan | Rahul Dev",
+    "viewsAtResolve": 523188,
+    "uploads": [
+      "QenXGg5AGRM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Compilation",
+    "film": "Woh Lamhe...",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2006,
+    "videoId": "pgfcLfjdpHA",
+    "channel": "Vishesh Films",
+    "videoTitle": "Kangana Ranaut Ki Bold Performance aur Uske Stardom Ki Keemat | Woh Lamhe Movie | Compilation",
+    "viewsAtResolve": 447677,
+    "uploads": [
+      "pgfcLfjdpHA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Namak Ishq Ka",
@@ -2003,27 +3854,77 @@
     "videoId": "tYV8a0PWRUU",
     "channel": "Sony Music India",
     "videoTitle": "Namak Ishq Ka - 8K/4K Music Video | Bipasha Basu | Saif Ali Khan | Ajay Devgn | Rekha B | Omkara",
-    "viewsAtResolve": 436244,
+    "viewsAtResolve": 446335,
+    "uploads": [
+      "tYV8a0PWRUU"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "LAGI LAGI 8K",
-    "film": "Aksar",
+    "title": "Bhagam Bhag",
+    "film": "Bhagam Bhag",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Neeraj Shridhar"
+    ],
     "composer": null,
     "year": 2006,
-    "videoId": "3AcYCZEJYsI",
-    "channel": "T-Series",
-    "videoTitle": "LAGI LAGI 8K Video Song | Emraan Hashmi | Himesh Reshammiya | Sunidhi Chauhan | Aksar | T-Series",
-    "viewsAtResolve": 351754,
+    "videoId": "0UUZ0V1H1JY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Bhagam Bhag Title Track - Video Song | Pritam | Neeraj Shridhar | Akshay Kumar, Govinda, Lara Dutta",
+    "viewsAtResolve": 347860,
+    "uploads": [
+      "0UUZ0V1H1JY"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Savaiyaa — Raadhey Krishn Ki Jyoti",
+    "film": "Vivah",
+    "isFilm": true,
+    "singers": [
+      "Shreya Ghoshal"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "qpyL-qfho_o",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Savaiyaa Raadhey Krishn Ki Jyoti | Vivah (2006) | Amrita Rao | Shreya Ghoshal | Religious Songs",
+    "viewsAtResolve": 148921,
+    "uploads": [
+      "qpyL-qfho_o",
+      "SBNRlDygFHc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "SBNRlDygFHc",
+        "title": "Raadhey Krishn Ki Jyoti Lyrical Version | राधे कृष्ण की ज्योति | Amrita Rao | Vivah Movie Song",
+        "channel": "Rajshri",
+        "views": 72911,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      },
+      {
+        "videoId": "tDstyH7t6vg",
+        "title": "राधे कृष्ण की ज्योति अलोकिक | Savaiyaa Raadhey Krishn Ki Jyoti | Amrita Rao Song | Vivah Song",
+        "channel": "Rajshri",
+        "views": 44066,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Laakad",
@@ -2035,7 +3936,11 @@
     "videoId": "b1XHV4-a3Lo",
     "channel": "Sony Music India",
     "videoTitle": "Laakad (Lyrical Song) | Omkara | Ajay Devgn, Saif Ali Khan, Vivek Oberoi & Kareena Kapoor",
-    "viewsAtResolve": 180855,
+    "viewsAtResolve": 180966,
+    "uploads": [
+      "b1XHV4-a3Lo",
+      "ReT5duW81no"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -2064,128 +3969,168 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Clip #9",
+    "title": "Dekhte Dekhte",
     "film": "Humko Deewana Kar Gaye",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Abhijeet Bhattacharya",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2006,
-    "videoId": "AwoflxYh5Lo",
-    "channel": "T-Series",
-    "videoTitle": "Humko Deewana Kar Gaye (Movie Clip #9) 'Made For Each Other' | Akshay Kumar | Katrina Kaif",
-    "viewsAtResolve": 171088,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "uOuMPbpGCfs",
-        "title": "Humko Deewana Kar Gaye (Movie Clip #2) 'Doodh Peene Ki Umar Nahi Hai' | Akshay Kumar | Katrina Kaif",
-        "channel": "T-Series",
-        "views": 106282,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "X4BxRULnHxE",
-        "title": "Humko Deewana Kar Gaye (Movie Clip #7) 'Is That Clear?' | Akshay Kumar | Katrina Kaif",
-        "channel": "T-Series",
-        "views": 89424,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "5azKP64cOy0",
-        "title": "Humko Deewana Kar Gaye (Movie Clip #5) 'Best Of Luck' | Akshay Kumar | Katrina Kaif",
-        "channel": "T-Series",
-        "views": 86059,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "0w4rc-_K3V0",
-        "title": "Humko Deewana Kar Gaye (Movie Clip #4) 'Yahan Frustration Hai' | Akshay Kumar | Katrina Kaif",
-        "channel": "T-Series",
-        "views": 71761,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "XqgKrpsfu1Q",
-        "title": "Humko Deewana Kar Gaye (Movie Clip #8) 'Pyaar Kya Hota Hai?' | Akshay Kumar | Katrina Kaif",
-        "channel": "T-Series",
-        "views": 67800,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      },
-      {
-        "videoId": "__vGBD9L8wY",
-        "title": "Humko Deewana Kar Gaye (Movie Clip #3) 'Unscheduled Mulaqat' | Akshay Kumar | Katrina Kaif",
-        "channel": "T-Series",
-        "views": 66852,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "videoId": "8-Z7qzAAiX4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Dekhte Dekhte - Video Song | Humko Deewana Kar Gaye |Abhijeet,Alka Yagnik |Akshay Kumar,Katrina Kaif",
+    "viewsAtResolve": 172904,
+    "uploads": [
+      "8-Z7qzAAiX4"
     ],
-    "approved": false,
-    "note": "Rejected in first-pass review: not a song title."
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Bande Mein Tha Dum Vande Mataram 8K",
+    "title": "Ajnabi Shehar",
+    "film": "Jaan-E-Mann",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "a_UNWJLR6SE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ajnabi Shehar -Video Song | Sonu Nigam | Gulzar | Jaan-E-Mann | Anu Malik | Salman Khan,Priety Zinta",
+    "viewsAtResolve": 94402,
+    "uploads": [
+      "a_UNWJLR6SE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "For Your Eyes Only",
+    "film": "Humko Deewana Kar Gaye",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Nandini Srikar"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "4CpuJLCdda4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "For Your Eyes Only - Video Song | Humko Deewana Kar Gaye | Sonu Nigam | Akshay Kumar, Katrina Kaif",
+    "viewsAtResolve": 73401,
+    "uploads": [
+      "4CpuJLCdda4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tumhi Dekho Naa",
+    "film": "Kabhi Alvida Naa Kehna",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "vguBzDrj4jw",
+    "channel": "Sony Music India",
+    "videoTitle": "Tumhi Dekho Naa - a timeless romantic track from Kabhi Alvida Naa Kehna. #tumhidekhona #srk",
+    "viewsAtResolve": 58983,
+    "uploads": [
+      "vguBzDrj4jw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Samjho Ho Hi Gaya",
     "film": "Lage Raho Munna Bhai",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "fg-GfQFczzc",
-    "channel": "T-Series",
-    "videoTitle": "Bande Mein Tha Dum Vande Mataram 8K Video | Lage Raho Munna Bhai | Sanjay Dutt | Arshad Warsi",
-    "viewsAtResolve": 126901,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ik Onkar",
-    "film": "Rang De Basanti",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 2006,
-    "videoId": "-AHJUESLmgM",
-    "channel": "Sony Music India",
-    "videoTitle": "Ik Onkar - Official 4K Video | Rang De Basanti |A.R. Rahman | Aamir Khan | Siddharth | Harshdeep",
-    "viewsAtResolve": 108957,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "MNKvM4RL-wY",
-        "title": "Ik Onkar - Lyrical Video | Rang De Basanti | A.R. Rahman | Aamir Khan | Guru Nanak Jayanti Special",
-        "channel": "Sony Music India",
-        "views": 53978,
-        "embeddable": true,
-        "fetchedAt": "2026-12-09"
-      }
+    "singers": [
+      "Sanjay Dutt",
+      "Arshad Warsi",
+      "Vinod Rathod"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Khoon Chala",
-    "film": "Rang De Basanti",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
     "year": 2006,
-    "videoId": "OAV1-Rbs-Gs",
-    "channel": "Sony Music India",
-    "videoTitle": "Khoon Chala - Official 4K Video|Rang De Basanti |A.R. Rahman |Aamir Khan | Siddharth | Mohit Chauhan",
-    "viewsAtResolve": 105352,
+    "videoId": "WGWo9aoDTMY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Samjho Ho Hi Gaya - Video Song | Vinod Rathod | Lage Raho Munna Bhai | Sanjay Dutt, Arshad Warsi",
+    "viewsAtResolve": 35668,
+    "uploads": [
+      "WGWo9aoDTMY"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aane Chaar Aane",
+    "film": "Lage Raho Munna Bhai",
+    "isFilm": true,
+    "singers": [
+      "[[N. C. Karunya"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "mCMqXFLhk9E",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aane Char Aane - Video Song | Lage Raho Munna Bhai | Sanjay Dutt, Arshad Warsi, Vidya Balan",
+    "viewsAtResolve": 31920,
+    "uploads": [
+      "mCMqXFLhk9E"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jaane Ke Jaane Na",
+    "film": "Jaan-E-Mann",
+    "isFilm": true,
+    "singers": [
+      "Sonu Nigam",
+      "Sukhwinder Singh",
+      "Krishna Beura"
+    ],
+    "composer": null,
+    "year": 2006,
+    "videoId": "BWqxzCMi0s8",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Jaane Ke Jaane Na - Video Song | Sonu Nigam,Sukhwinder Singh | Jaan-E-Mann |Salman Khan,Akshay Kumar",
+    "viewsAtResolve": 28947,
+    "uploads": [
+      "BWqxzCMi0s8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   }
 ]

@@ -1,5 +1,80 @@
 [
   {
+    "title": "Dil Ke Armaan",
+    "film": "Nikaah",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "alsoSearch": true,
+    "filmAliases": [
+      "Nikah"
+    ],
+    "year": 1982,
+    "videoId": "mc2pmPxlIRM",
+    "channel": "NH Hindi Songs",
+    "videoTitle": "Dil Ke Armaan Aansuo Mein Bah Gaye (HD) | Nikaah | Salma Agha | Sad Song | NH Hindi Songs",
+    "viewsAtResolve": 64470975,
+    "uploads": [
+      "mc2pmPxlIRM",
+      "or8LyI2eneg"
+    ],
+    "source": "search",
+    "alternatives": [
+      {
+        "videoId": "or8LyI2eneg",
+        "title": "Dil Ke Aramaan Aansuon Me Bah Gaye | Nikaah (1982) | Salma Agha | 80s Sad Songs | NH Hindi Songs",
+        "channel": "NH Hindi Songs",
+        "views": 43969511,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "encEy6wjuPg",
+        "title": "Dil Ke Arman Aansuon Men Bah Gaye -HD वीडियो सोंग | Nikaah (1982) | Salma Agha | 90s Sad Song",
+        "channel": "NH Music Shorts",
+        "views": 20835342,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "p3k3dj1xewI",
+        "title": "Dil Ke Armaan Aansuon Mein Beh Gaye (HD) - Nikaah 1982 | BR Chopra Emotional Song | Salma Agha",
+        "channel": "NH Hindi Songs",
+        "views": 20499603,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "X-5sWmI0Cy0",
+        "title": "Dil Ke Aramaan Aansuon Me Bah Gaye | Nikaah (1982) | Salma Agha | Sad Songs, Filmfare Awards Nominee",
+        "channel": "NH Bollywood Songs ",
+        "views": 15303026,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "xzJbXBZH88A",
+        "title": "Dil Ke Aramaan Aansuon Me Bah Gaye | Nikaah (1982) | Salma Agha | Sad Songs, Filmfare Awards Nominee",
+        "channel": "NH Hindi Songs",
+        "views": 12244615,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "dojHdx0MtR4",
+        "title": "Dil Ke Armaan Aansuo Mein Bah Gaye 💔💔 Nikaah (1982)  Sad Song - With Lyrics - Salma Agha",
+        "channel": "NH Music Shorts",
+        "views": 6713404,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 391,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
     "title": "I Am a Disco Dancer",
     "film": "Disco Dancer",
     "isFilm": true,
@@ -10,7 +85,11 @@
     "videoId": "7JdEZoffm-Q",
     "channel": "Shemaroo",
     "videoTitle": "Disco Dancer - I Am A Disco Dancer Zindagi Mera Gaana - Vijay Benedict",
-    "viewsAtResolve": 81112248,
+    "viewsAtResolve": 81205235,
+    "uploads": [
+      "7JdEZoffm-Q",
+      "BhS8ngubgTk"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -22,12 +101,12 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "fuMW1yLqLEE",
-        "title": "Top 50 Songs of Bappi Lahiri |De De Pyar De |I Am A Disco Dancer |Yaad Aa Raha Hai |Jawani Jan E Man",
-        "channel": "Saregama Music",
-        "views": 9396203,
+        "videoId": "fhr9qvGzJq0",
+        "title": "I am a Disco Dancer 🎤🕺With Lyrics | Disco Dancer (1982) | Mithun Chakraborty",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 14436486,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "OZNERx3psWc",
@@ -46,95 +125,26 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "d89cCzUIxpQ",
-        "title": "I Am A Disco Dancer with lyrics | आय ऍम अ डिस्को डांसर के बोल | Disco Dancer | Vijay Benedict|Mithun",
-        "channel": "Saregama Music",
-        "views": 6327552,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
         "videoId": "HcuTrZkFvFs",
         "title": "Tejas's Starling Performance On \"I Am A Disco Dancer\" | Super Dancer Chapter 3",
         "channel": "SET India",
         "views": 5830033,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": true,
-    "note": "Not a known official channel (Shemaroo). Check it.",
-    "clipStart": 279
-  },
-  {
-    "title": "Dil Ke Armaan",
-    "film": "Nikaah",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "alsoSearch": true,
-    "filmAliases": [
-      "Nikah"
-    ],
-    "year": 1982,
-    "videoId": "mc2pmPxlIRM",
-    "channel": "NH Hindi Songs",
-    "videoTitle": "Dil Ke Armaan Aansuo Mein Bah Gaye (HD) | Nikaah | Salma Agha | Sad Song | NH Hindi Songs",
-    "viewsAtResolve": 64353171,
-    "source": "search",
-    "alternatives": [
-      {
-        "videoId": "encEy6wjuPg",
-        "title": "Dil Ke Arman Aansuon Men Bah Gaye -HD वीडियो सोंग | Nikaah (1982) | Salma Agha | 90s Sad Song",
-        "channel": "NH Music Shorts",
-        "views": 20835342,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "p3k3dj1xewI",
-        "title": "Dil Ke Armaan Aansuon Mein Beh Gaye (HD) - Nikaah 1982 | BR Chopra Emotional Song | Salma Agha",
-        "channel": "NH Hindi Songs",
-        "views": 20499603,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "dojHdx0MtR4",
-        "title": "Dil Ke Armaan Aansuo Mein Bah Gaye 💔💔 Nikaah (1982)  Sad Song - With Lyrics - Salma Agha",
-        "channel": "NH Music Shorts",
-        "views": 6713404,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "tM7Evgutqoo",
-        "title": "#hdsongs  दिल के अरमा आंसुओं में बह गए | Nikaah (1982) Dil Ke Arman Aansuon Men Bah Gaye #salmaagha",
-        "channel": "NH Bollywood Songs ",
-        "views": 5344940,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "fyyRb13bDWk",
-        "title": "Dil Ke Armaan Ansoun Mein | Salma Agha | Kamal Hasan | Dard Bhari Ghazal | Nikaah 1982",
-        "channel": "Saregama Ghazal",
-        "views": 1493760,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "CcEoTLlFVs4",
-        "title": "Dil Ke Armaan Aansuo Mein Bah Gaye Lyrics Song | Nikaah | Salma Agha | Sad Song | NH Hindi Songs",
-        "channel": "NH Hindi Songs",
-        "views": 308063,
+        "videoId": "Z0k8c2haKwU",
+        "title": "\" I Am A  Disco Dancer\" Full Song | Golmaal 3 | Feat. Mithun Chakraborty",
+        "channel": "T-Series",
+        "views": 2591122,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 279,
     "approved": true,
-    "note": "Not a known official channel (NH Hindi Songs). Check it.",
-    "clipStart": 391
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Yaad Aa Raha Hai",
@@ -146,7 +156,11 @@
     "videoId": "eN6eDuKKDTQ",
     "channel": "Saregama Music",
     "videoTitle": "Yaad Aa Raha Hai with lyrics | याद आ रहा है के बोल | Disco Dancer | Bappi Lahiri",
-    "viewsAtResolve": 52425850,
+    "viewsAtResolve": 78719160,
+    "uploads": [
+      "eN6eDuKKDTQ",
+      "yl8R4gvVMkg"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -158,49 +172,92 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "fuMW1yLqLEE",
-        "title": "Top 50 Songs of Bappi Lahiri |De De Pyar De |I Am A Disco Dancer |Yaad Aa Raha Hai |Jawani Jan E Man",
-        "channel": "Saregama Music",
-        "views": 9396203,
+        "videoId": "ibikPYmtpLw",
+        "title": "Yaad Aa Raha Hai Tera Pyar | Mithun Chakraborty | Disco Dancer | Bollywood Hit Songs | Bappi Lahiri",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 12309525,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "o8X1o0y6JHw",
-        "title": "Best Of Mithun Chakraborty | Disco Dancer | Jimmy Jimmy Jimmy Aaja | Yaad Aa Raha Hai| Jeena Bhi Kya",
-        "channel": "Saregama Music",
-        "views": 7052026,
+        "videoId": "656Umzn7zT0",
+        "title": "Yaad Aa Raha Hai (HD) | Disco Dancer (1982) | Bappi Lahiri | Mithun Chakraborty | Bollywood Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 177502,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "03fXOF2Ej6M",
-        "title": "Disco Dancer | The Musical | Salim-Sulaiman | Jimmy Jimmy | Yaad Aa Raha Hai | Auva Auva",
-        "channel": "Saregama Music",
-        "views": 20294,
+        "videoId": "HBztkuSSSGA",
+        "title": "Yaad Aa Raha Hai Tera Pyar | Bappi Lahiri | Mithun | Disco Dancer (1982) | Hindi Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 175272,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "gNO28Q7NBoo",
+        "title": "Bappi Lahiri Best Song - Yaad Aa Raha Hai Tera Pyar With Lyrics | Mithun Chakraborty | Disco Dancer",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 85244,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "dEv8VHVjkS0",
+        "title": "Yaad Aa Raha Hai(4K Video) | Disco Dancer(1982)| Bappi Lahiri | Mithun Chakraborty | Bollywood Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 42477,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 126,
     "approved": true,
-    "clipStart": 126
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Meri Kismat Mein Tu Nahin Shayad",
+    "title": "Meri Kismat Mein Tu Nahi Shayad",
     "film": "Prem Rog",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar",
+      "Suresh Wadkar"
+    ],
     "composer": null,
     "year": 1982,
     "videoId": "uKQ99gs6B4w",
     "channel": "Saregama Music",
     "videoTitle": "Meri Kismat Mein Tu Nahin Shayad With Lyrics | Prem Rog | Rishi Kapoor | Padmini Kulhapure",
-    "viewsAtResolve": 48752546,
+    "viewsAtResolve": 48791463,
+    "uploads": [
+      "uKQ99gs6B4w",
+      "xIJeLSLjz4k"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "xIJeLSLjz4k",
+        "title": "Meri Qismat Mein Tu Nahin Shayad Kyon Tera Intezaar | Prem Rog | Rishi Kapoor & Padmini Kolhapure",
+        "channel": "Zee Music Classic",
+        "views": 33986655,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "l5zbR2hBIAM",
+        "title": "Original LP Recordings - Meri Kismat Mein Tu Nahi Shayad | Prem Rog | Rishi Kapoor | LP Classics",
+        "channel": "Saregama Music",
+        "views": 98264,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 167,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 167
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Jimmy Jimmy Aaja Aaja",
@@ -212,9 +269,21 @@
     "videoId": "fRSLPx0HSvw",
     "channel": "Saregama Music",
     "videoTitle": "Jimmy Jimmy Aaja - Full Song (HQ) | Parvati Khan | Mithun Chakraborty | Disco Dancer [1982]",
-    "viewsAtResolve": 41596507,
+    "viewsAtResolve": 41749328,
+    "uploads": [
+      "fRSLPx0HSvw",
+      "DKJ0jvO6fBA"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "DKJ0jvO6fBA",
+        "title": "Jimmy Jimmy Ajaa Ajaa | Disco Dancer | Mithun Chakraborty | Kim | Bollywood Hit Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 15679406,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "gUgSJ-syyzc",
         "title": "Jimmy Jimmy Jimmy Aaja With Lyrics |Disco Dancer | Mithun Chakraborty, Kim, Kalpana Iyer",
@@ -224,12 +293,12 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "o8X1o0y6JHw",
-        "title": "Best Of Mithun Chakraborty | Disco Dancer | Jimmy Jimmy Jimmy Aaja | Yaad Aa Raha Hai| Jeena Bhi Kya",
-        "channel": "Saregama Music",
-        "views": 7052026,
+        "videoId": "SIQzqALLkvE",
+        "title": "Jimmy Jimmy Aaja Aaja | Bappi Lahiri | Mithun | Disco Dancer - HD Lyrical",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 3409835,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "qOZ_AjkKZWc",
@@ -238,10 +307,251 @@
         "views": 1107503,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "__MruFsJEFE",
+        "title": "Jimmy Jimmy Aaja Aaja - 4K Video | Disco Dancer(1982) | Mithun Chakraborty, Kim | Bappi Lahiri Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 208288,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "izyoDBYfnI8",
+        "title": "Jimmy Jimmy Ajaa Ajaa | Disco Dancer | Mithun Chakraborty, Kim | Bappi Lahiri | Bollywood Hit Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 65043,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 32,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Aaj Rapat Jaayen To",
+    "film": "Namak Halaal",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "oeQGqEQq9qw",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Aaj Rapat Jaye Toh | Amitabh Bachchan | Smita Patil | Namak Halal | Romantic Song {HD}",
+    "viewsAtResolve": 39169064,
+    "uploads": [
+      "oeQGqEQq9qw",
+      "WpxcUsLevfs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "WpxcUsLevfs",
+        "title": "Aaj Rapat Jaayen Toh with lyrics | \"आज रपट जाए\" गाने के बोल | Namak Halal | Amitabh Bachan, Smita",
+        "channel": "Saregama Music",
+        "views": 11486928,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Mq3VL1Lv0GI",
+        "title": "Aaj Rapat Jaaye To - Lyrical | Amitabh Bachchan | Smita Patil | Namak Halal (1982) | Hit Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 9656189,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "FUOYEzYlmLU",
+        "title": "Aaj Rapat Jaye Toh Lyrical | Amitabh Bachchan | Smita Patil | Namak Halal (1982) | Popular Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 4768531,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "LdHRsTUoCFw",
+        "title": "आज रपट जाये With Lyrics | Amitabh Bachchan | Smita Patil | Namak Halal (1982) | Popular Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 914255,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "r12oKfeEqWE",
+        "title": "Aaj Rapat Jaye | Namak Halal | Amitabh Bachchan, Parveen Babi | Bappi Lahiri | Romantic Rain Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 162923,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "addOo8xYAbY",
+        "title": "Aaj Rapat Jaayein To -4K Video | Namak Halaal |Smita Patil,Amitabh Bachchan |Asha Bhosle @filmigaane",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 91741,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "clipStart": 32
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mohabbat Hai Kya Cheez",
+    "film": "Prem Rog",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "dCd1dudY6Yw",
+    "channel": "Saregama Music",
+    "videoTitle": "Mohabbat Hai Kya Chiz with lyrics | मोहब्बत है क्या चीज़ गाने के बोल |Prem Rog| Rishi Kapoor/Padmini",
+    "viewsAtResolve": 26071400,
+    "uploads": [
+      "dCd1dudY6Yw",
+      "7vyXPXhvHeE"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "7vyXPXhvHeE",
+        "title": "Mohabbat Hai Kya Cheez | Prem Rog | Rishi Kapoor & Padmini Kolhapure |Lata Mangeshkar, Suresh Wadkar",
+        "channel": "Zee Music Classic",
+        "views": 5373682,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 146,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dil Ki Ye Aarazu Thi Koi",
+    "film": "Nikaah",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1982,
+    "videoId": "RHVN4b9uy8Y",
+    "channel": "NH Bollywood Songs ",
+    "videoTitle": "Dil Ki Ye Aarazu Thi Koi | Nikaah (1982) | Mahendra Kapoor, Salma Agha | Kishore Kumar, Asha Bhosle",
+    "viewsAtResolve": 19316044,
+    "uploads": [
+      "RHVN4b9uy8Y",
+      "hUcs3QMYuNA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "hUcs3QMYuNA",
+        "title": "Dil Ki Ye Aarazu Thi Koi | Nikaah (1982) | Mahendra Kapoor, Salma Agha | Kishore Kumar, Asha Bhosle",
+        "channel": "NH Hindi Songs",
+        "views": 11627339,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "n5ba2tJo4jw",
+        "title": "Dil Ki Ye Aarazu Thi Koi | Nikaah (1982) | Mahendra Kapoor, Salma Agha | Kishore Kumar, Asha Bhosle",
+        "channel": "NH Hindi Songs",
+        "views": 2844110,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "chCPlsMxSPs",
+        "title": "Dil Ki Ye Aarazu Thi Koi (4K) | Nikaah | Mahendra Kapoor, Salma Agha Hits | 80s Romantic Songs",
+        "channel": "Hindi Filmi Songs",
+        "views": 80059,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Jawani Janeman",
+    "film": "Namak Halaal",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1982,
+    "videoId": "AIOmxYh9pBc",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Jawani Janeman 💃💃With Lyrics | Namak Halaal(1982)| Parveen Babi | Amitabh Bachchan | Shashi Kapoor",
+    "viewsAtResolve": 21644846,
+    "uploads": [
+      "AIOmxYh9pBc",
+      "K67_4DQr94g"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "K67_4DQr94g",
+        "title": "Jawani Janeman ( Lyrical ) | Asha Bhosle | Amitabh Bachan | Smita Patil | Namak Halaal",
+        "channel": "Saregama Music",
+        "views": 8865088,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "_w8Z_uqWNw4",
+        "title": "Jawani Janeman Song | Parveen Babi | Shashi Kapoor | Namak Halal (1982) | Bollywood Item Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 5078689,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "tfU79R-bfMg",
+        "title": "Asha Bhosle's Best Song Jawani Janeman 💃💃With Lyrics | Namak Halaal(1982)| Parveen Babi",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 213078,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "fjy467N20dE",
+        "title": "Jawani Janeman - Lyrical | Parveen Babi | Amitabh B | Shashi K | Namak Halaal (1982) | Hit Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 184099,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "FlchLySOlsk",
+        "title": "Jawani Janeman Haseen Dilruba | Asha Bhosle | Namak Halaal(1982) | Parveen Babi, Amitabh B, Shashi K",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 80449,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "gd6_koJWT-k",
+        "title": "Jawani Janeman | Namak Halaal (1982) | Parveen Babi, Amitabh Bachchan | Asha Bhosle | 4K Video Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 76165,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Bhanwre Ne Khilaya Phool",
@@ -250,11 +560,14 @@
     "singers": [],
     "composer": null,
     "year": 1982,
-    "videoId": "7bnzdQ6Oj2w",
-    "channel": "Saregama Music",
-    "videoTitle": "Bhanware Ne Khilaya Phool | Lyrical Video |  Suresh Wadkar | Lata Mangeshkar | Prem Rog",
-    "viewsAtResolve": 33494877,
-    "source": "index",
+    "videoId": "ce2UfoNInGw",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Bhanwre Ne Khilaya Phool | Prem Rog |Rishi Kapoor, Padmini Kolhapure |Lata Mangeshkar, Suresh Wadkar",
+    "viewsAtResolve": 23388295,
+    "uploads": [
+      "ce2UfoNInGw",
+      "aZUlLH9-X08"
+    ],
     "alternatives": [
       {
         "videoId": "aZUlLH9-X08",
@@ -265,85 +578,149 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 177,
     "approved": true,
-    "clipStart": 177
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Mohabbat Hai Kya Chiz",
-    "film": "Prem Rog",
+    "title": "Goron Ki Na Kalon Ki",
+    "film": "Disco Dancer",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Suresh Wadkar",
+      "Usha Mangeshkar"
+    ],
     "composer": null,
     "year": 1982,
-    "videoId": "dCd1dudY6Yw",
-    "channel": "Saregama Music",
-    "videoTitle": "Mohabbat Hai Kya Chiz with lyrics | मोहब्बत है क्या चीज़ गाने के बोल |Prem Rog| Rishi Kapoor/Padmini",
-    "viewsAtResolve": 26065283,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 146
-  },
-  {
-    "title": "Faza Bhi Hai Jawan",
-    "film": "Nikaah",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "zr7TrDf7AxM",
-    "channel": "Saregama Music",
-    "videoTitle": "Faza Bhi Hai Jawan – Full song | Salma Agha | Nikaah (1981)",
-    "viewsAtResolve": 10390911,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 116
-  },
-  {
-    "title": "Yeh Galiyan Yeh Chaubara",
-    "film": "Prem Rog",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "NYRQvppvWO0",
-    "channel": "Saregama Music",
-    "videoTitle": "Yeh Galiyan Yeh Chaubara | Rishi Kapoor | Lata Mangeshkar | Padmini Kolhapure | Prem Rog [1982]",
-    "viewsAtResolve": 9907353,
+    "videoId": "JpZb8Dnbwlk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Goron Ki Na Kalon Ki | Rajesh Khanna | Mithun | Disco Dancer | Bollywood Songs",
+    "viewsAtResolve": 20358414,
+    "uploads": [
+      "JpZb8Dnbwlk",
+      "SFoaOmKF3HI"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "X550OKIn6cw",
-        "title": "Yeh Galiyan Yeh Chaubara with lyrics | यह गलियां यह चौबारा गाने के बोल |Prem Rog| Padmini Kolhapure",
+        "videoId": "SFoaOmKF3HI",
+        "title": "Goron Ki Na Kaalon Ki - Suresh Wadkar - Usha Mangeshkar - Disco Dancer [1982]",
         "channel": "Saregama Music",
-        "views": 8453458,
+        "views": 216341,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "85O1iEW_3EY",
+        "title": "Goron Ki Na Kaalon Ki (Slow) - Suresh Wadkar - Rajesh Khanna - Disco Dancer [1982]",
+        "channel": "Saregama Music",
+        "views": 96111,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "Vd2Ra3Kb0_8",
+        "title": "Goron Ki Na Kalon Ki - Lyrical | Disco Dancer (1982) | Rajesh Khanna | Suresh Wadkar | Bappi Lahiri",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 38059,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 250
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Jawani Janeman",
+    "title": "Ke Pag Ghunghroo Bandh Meera",
     "film": "Namak Halaal",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1982,
-    "videoId": "K67_4DQr94g",
-    "channel": "Saregama Music",
-    "videoTitle": "Jawani Janeman ( Lyrical ) | Asha Bhosle | Amitabh Bachan | Smita Patil | Namak Halaal",
-    "viewsAtResolve": 8865043,
+    "videoId": "ywykzTV5Psw",
+    "channel": "Shudh Desi Gaane",
+    "videoTitle": "Ke Pag Ghunghroo Bandh Meera - के पग घुंघरू | Namak Halaal(1982) | Amitabh Bachchan | Kishore Kumar",
+    "viewsAtResolve": 12681730,
+    "uploads": [
+      "ywykzTV5Psw",
+      "GUF7TSVV5Jk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "GUF7TSVV5Jk",
+        "title": "Pag Ghunghroo Baandh ❤️ | Kishore Kumar | Namak Halaal (1982) | Amitabh Bachchan",
+        "channel": "Retro Hit Songs",
+        "views": 7211640,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "rTL5nX_Mfjc",
+        "title": "KE PAG GHUNGHROO hd song - NAMAK HALAAL - ALOK KATDARE - AMITABH - KISHORE KUMAR - BALAJI CREATORS",
+        "channel": "PUNEET SHARMA MUSIC",
+        "views": 2245801,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "LZ77ByFQy_o",
+        "title": "Pag Ghunghroo Bandh Meera | Namak Halaal (1982) | Amitabh Bachchan Dance Song | Kishore Kumar",
+        "channel": "Kishore Kumar Hit Songs",
+        "views": 616382,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "YrV5KQ-_TLA",
+        "title": "Pag Ghunghroo Baandh - 8K Video | Namak Halaal(1982) | Amitabh Bachchan, Smita Patil | Kishore Kumar",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 112855,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "340a8WW3FM4",
+        "title": "Pag Ghunghroo (पग घुँघरू बाँध) | Namak Halal (1982) | Amitabh Bachchan, Smita Patil | Kishore Kumar",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 98683,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "cnwf2Oilvuw",
+        "title": "Pag Ghunghroo Bandh Meera - Namak Halal | Amitabh | Kishore Kumar | Smita Patil *4K Ultra HD Audio*",
+        "channel": "Roy's Studio",
+        "views": 79696,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Yeh Gotedaar Lehanga",
+    "film": "Dharam Kanta",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1982,
+    "videoId": "dXO_wjPVsJ0",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Yeh Gotedaar Lehanga - Rajesh Khanna - Reena Roy - Dharam Kaanta - Bollywood Songs",
+    "viewsAtResolve": 19795822,
+    "uploads": [
+      "dXO_wjPVsJ0"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 56
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Kitne Bhi Tu Karle Sitam",
@@ -352,12 +729,24 @@
     "singers": [],
     "composer": null,
     "year": 1982,
-    "videoId": "JbLoKx-VtNk",
-    "channel": "Universal Music India",
-    "videoTitle": "Kitne Bhi Tu Karle Sitam (Vertical Video) - Asha Bhosle | Kamal Haasan, Reena Roy | Sanam Teri Kasam",
-    "viewsAtResolve": 7949423,
+    "videoId": "gVuj2zo8iaU",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Kitne Bhi Tu Karle Sitam - Female | Asha Bhosle | Kamal Hassan | Reena Roy | Sanam Teri Kasam (1982)",
+    "viewsAtResolve": 11788733,
+    "uploads": [
+      "gVuj2zo8iaU",
+      "JbLoKx-VtNk"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "JbLoKx-VtNk",
+        "title": "Kitne Bhi Tu Karle Sitam (Vertical Video) - Asha Bhosle | Kamal Haasan, Reena Roy | Sanam Teri Kasam",
+        "channel": "Universal Music India",
+        "views": 7949431,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
       {
         "videoId": "Xk-6OO9NYxI",
         "title": "Kitne Bhi Tu Karle Sitam (Male) (Lyric Video)- Kishore Kumar | Kamal Haasan, Reena |Sanam Teri Kasam",
@@ -375,6 +764,14 @@
         "fetchedAt": "2026-12-11"
       },
       {
+        "videoId": "Wfb3vZT65mg",
+        "title": "कितने भी तू कर ले सितम (Male Version) | Kishore Kumar | Reena Roy | Sanam Teri Kasam HD Video Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 1331949,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "_6VNzMflR1s",
         "title": "Kitne Bhi Tu Karle Sitam (Male) (Lyric Video) | Kishore Kumar | Kamal H,Reena Roy | Sanam Teri Kasam",
         "channel": "Universal Music India",
@@ -389,34 +786,80 @@
         "views": 446869,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "rO5-rADBKJw",
-        "title": "Kitne Bhi Tu Karle Sitam (Music Video) - Asha Bhosle | Kamal Haasan, Reena Roy | Sanam Teri Kasam",
-        "channel": "Universal Music India",
-        "views": 32805,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 85,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 85
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Phir Chhidi Raat Baat Phoolon Ki",
+    "title": "Yeh Galiyan Yeh Chaubara",
+    "film": "Prem Rog",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "NYRQvppvWO0",
+    "channel": "Saregama Music",
+    "videoTitle": "Yeh Galiyan Yeh Chaubara | Rishi Kapoor | Lata Mangeshkar | Padmini Kolhapure | Prem Rog [1982]",
+    "viewsAtResolve": 14890520,
+    "uploads": [
+      "NYRQvppvWO0",
+      "X550OKIn6cw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "X550OKIn6cw",
+        "title": "Yeh Galiyan Yeh Chaubara with lyrics | यह गलियां यह चौबारा गाने के बोल |Prem Rog| Padmini Kolhapure",
+        "channel": "Saregama Music",
+        "views": 8453458,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "sO4yoOy1bsQ",
+        "title": "Yeh Galiyan Yeh Chaubara Yahan Aana Na Dobara | Prem Rog | Rishi Kapoor & Padmini Kolhapure",
+        "channel": "Zee Music Classic",
+        "views": 359787,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 250,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Phir Chiddi Raat",
     "film": "Bazaar",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "alsoSearch": true,
     "year": 1982,
-    "videoId": "meif1oIfJ5o",
-    "channel": "Shemaroo",
-    "videoTitle": "Bazaar - Phir Chhidi Raat Baat Phoolon Ki Raat Hai - Talat Aziz - Lata Mangeshkar",
-    "viewsAtResolve": 7911728,
+    "videoId": "j2txOAOr3pI",
+    "channel": "Saregama Music",
+    "videoTitle": "Phir Chhiddi Raat with lyrics | फिर छिड़ी रात के बोल | Bazaar | Naseeruddin Shah, Smita Patil",
+    "viewsAtResolve": 13245239,
+    "uploads": [
+      "j2txOAOr3pI",
+      "meif1oIfJ5o"
+    ],
     "source": "search",
     "alternatives": [
+      {
+        "videoId": "meif1oIfJ5o",
+        "title": "Bazaar - Phir Chhidi Raat Baat Phoolon Ki Raat Hai - Talat Aziz - Lata Mangeshkar",
+        "channel": "Shemaroo",
+        "views": 7911728,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
       {
         "videoId": "vWZ2-OdFx4I",
         "title": "Phir Chiddi Raat Phoolo Ki - Farooq Sheikh - Supriya Pathak - Bazaar - Talat Aziz Ghazals - Khayyam",
@@ -434,6 +877,14 @@
         "fetchedAt": "2026-12-11"
       },
       {
+        "videoId": "imwTJS0_X6s",
+        "title": "Phir Chhidi Raat Baat | Bazaar | Farooq Sheikh, Supriya Pathak | Lata Mangeshkar | Romantic Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 39528,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "5dxBi0O9mX4",
         "title": "Phir chidi raat baat phoolo ki# Bazzar movie# Talat Aziz # Lata mangeshkar# super hit gazal",
         "channel": "THE _ Balanced Life _ 1999",
@@ -442,47 +893,182 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "cnyE4by7Zqs",
-        "title": "Phir Chhidi Raat Baat Phoolon Ki | Bazaar (1982) | Farooq Shaikh, Supriya Pathak | Lata Mangeshkar",
+        "videoId": "7T4ud189nEc",
+        "title": "Phir Chiddi Raat - Lyrical | Lata Mangeshkar | Talat Aziz | Farooq Sheikh | Supriya Pathak | Bazaar",
+        "channel": "Saregama Ghazal",
+        "views": 20267,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Thodi Si Jo Pee Lee Hai",
+    "film": "Namak Halaal",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "otHObWxMTMk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Thodi Si Jo Pee Li Hai - Amitabh Bachchan - Namak Halal - SuperHit Hindi Song",
+    "viewsAtResolve": 13122986,
+    "uploads": [
+      "otHObWxMTMk",
+      "NWdeqbuPqyk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "NWdeqbuPqyk",
+        "title": "Thodi Si Jo Pee Lee- Lyrical | Namak Halaal (1982) | Amitabh Bachchan, Smita Patil | Kishore Kumar",
         "channel": "Shemaroo Filmi Gaane",
-        "views": 20092,
+        "views": 57707,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "e6ZgvM-gg38",
-        "title": "Phir Chhidi Raat Baat Phoolon Ki Raat Hai | Lata Mangeshkar, Talat Aziz | Bazaar (1982) | Love Song",
-        "channel": "70s & 80s FilmiGaane",
-        "views": 3522,
+        "videoId": "gfla4oUWoI4",
+        "title": "Thodi Si Jo Pee Lee Hai | Namak Halaal 1982 | Amitabh Bachchan, Smita Patil | Kishore Kumar Hit Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 35018,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jane Kaise Kab Kahan",
+    "film": "Shakti",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "HS1SIIjNnzM",
+    "channel": "Saregama Music",
+    "videoTitle": "Jane Kaise Kab Kahan with lyrics| जाने कैसे कब कहाँ | Shakti | Amitabh Bachan | Rati Agnihotri",
+    "viewsAtResolve": 12719100,
+    "uploads": [
+      "HS1SIIjNnzM",
+      "a-8RPUFNTr4"
+    ],
+    "source": "index",
+    "alternatives": [
       {
-        "videoId": "1aHZjHgdPgc",
-        "title": "Phir Chhidi Raat Baat Phoolon Ki | Bazaar (1982) | Talat Aziz | Evergreen Ghazal Classic#PhirChhidi,",
-        "channel": "Sanjay Sargam",
-        "views": 379,
+        "videoId": "a-8RPUFNTr4",
+        "title": "Original LP Recording |Are Jane Kaise Kab Kahan Iqrar |Shakti| Amitabh Bachchan |Smita P|LP Classics",
+        "channel": "Saregama Music",
+        "views": 90786,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Shemaroo). Check it.",
-    "clipStart": 100
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Bewafa Nahin",
+    "film": "Badle Ki Aag",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Mahendra Kapoor"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "hCYPDfHHVHY",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Main Bewafa Nahi Nazar Se Na Utariye | Asha Bhosle, Mahendra Kapoor | Badle Ki Aag 1982 Songs",
+    "viewsAtResolve": 12308938,
+    "uploads": [
+      "hCYPDfHHVHY",
+      "CA0ZLTN6CoM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CA0ZLTN6CoM",
+        "title": "Main Bewafa Nahi Nazar Se Na Utariye | Badle Ki Aag #GoldminesGaaneSuneAnsune #ReenaRoy #Jeetendra",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 94005,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Faza Bhi Hai Jawaan Jawaan",
+    "film": "Nikaah",
+    "isFilm": true,
+    "singers": [
+      "Salma Agha"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "zr7TrDf7AxM",
+    "channel": "Saregama Music",
+    "videoTitle": "Faza Bhi Hai Jawan – Full song | Salma Agha | Nikaah (1981)",
+    "viewsAtResolve": 10408619,
+    "uploads": [
+      "zr7TrDf7AxM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 116,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Karoge Yaad To Har Baat",
     "film": "Bazaar",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "[[Bhupinder Singh (musician)"
+    ],
     "composer": null,
     "year": 1982,
     "videoId": "ieywRmgkrkg",
     "channel": "Saregama Music",
     "videoTitle": "Karoge Yaad To Har Baat  - Bazaar [1982]- Bhupinder Singh - Naseeruddin Shah",
-    "viewsAtResolve": 7510859,
+    "viewsAtResolve": 7518617,
+    "uploads": [
+      "ieywRmgkrkg",
+      "X-T7bF8pMCU"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "X-T7bF8pMCU",
+        "title": "Karoge Yaad Toh - Naseeruddin - Smita Patil - Bazaar - Bollywood Classic Songs - Bhupinder Singh",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 281861,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "VtWy83xhu2k",
+        "title": "Karoge Yaad Toh | Bazaar (1981) | Naseeruddin | Smita Patil | Hits Of Khayyam",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 41077,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "VMB024HuUhY",
         "title": "Karoge Yaad To - Lyrical | करोगे याद तो | Bhupinder Singh | Naseeruddin Shah | Smita Patil | Bazaar",
@@ -493,10 +1079,359 @@
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Pyar Hamein Kis Mod Pe Le Aaya",
+    "title": "Teri Mehfil Mein Hi Tujhko Woh Tamasha Dikhaungi",
+    "film": "Badle Ki Aag",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "Enhd21P9--k",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Teri Mehfil Mein Hi | Asha Bhosle | Badle Ki Aag 1982 Songs | Reena Roy, Kader Khan",
+    "viewsAtResolve": 7549252,
+    "uploads": [
+      "Enhd21P9--k",
+      "4scLq33pt7E"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "4scLq33pt7E",
+        "title": "Teri Mehfil Mein Hi | Badle Ki Aag | #GoldminesGaaneSuneAnsune #ReenaRoy #Dharmendra #AshaBhosle",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 30500,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Raat Baaqi Baat Baaqi",
+    "film": "Namak Halaal",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Bappi Lahiri"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "0oPQjMHS4gk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Raat Baaki Baat Baaki - Parveen Babi - Amitabh Bachchan - Shashi Kapoor - Namak Halal",
+    "viewsAtResolve": 5220877,
+    "uploads": [
+      "0oPQjMHS4gk",
+      "8513fb9MwCI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "8513fb9MwCI",
+        "title": "Raat Baaki with lyrics | रात बाकी गाने के बोल | Namak Halal | Amitabh Bachan, Smita Patil",
+        "channel": "Saregama Music",
+        "views": 1727602,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "jc-0sQnDD-I",
+        "title": "रात बाक़ी बात बाक़ी  | परवीन बाबी  | सुपरहिट मूवी नमक हलाल (१९८२)| आशा भोसले ओल्ड सांग्स",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 59959,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "6SMWLTjXOCI",
+        "title": "Raat Baaqi Baat Baaqi | Shashi Kapoor | Parveen Babi | Namak Halaal (1982) | Bappi Lahiri's Hits",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 59741,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4uu91OvMQy0",
+        "title": "Raat Baaqi Baat Baaqi - 4K Video | Namak Halaal (1982) | Shashi Kapoor, Parveen Babi | Bappi Lahiri",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 51137,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "IhvOtUWFMKA",
+        "title": "Original LP Recordings |Raat Baaqi Baat Baaqi |Namak Halaal| Asha B | Amitabh Bachchan |Bappi Lahiri",
+        "channel": "Saregama Music",
+        "views": 31416,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "8Laa-q_OapM",
+        "title": "Parveen Babi | Asha Bhosle Special | Namak Halaal | Raat Baki | Gaano Ki Daraaz Se | Manoj Muntashir",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 19065,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dikhayee Diye Yun",
+    "film": "Bazaar",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "zVsIxzMgwVY",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Dikhaayi Diye Yun | Bazaar Movie | Farooq Sheikh | Supriya Pathak | Naseeruddin | Ramantic Ghazal",
+    "viewsAtResolve": 6517963,
+    "uploads": [
+      "zVsIxzMgwVY",
+      "IAidVoFGUO8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "IAidVoFGUO8",
+        "title": "Dikhaayi Diye Yun | Bazaar | Farooq Sheikh, Supriya Pathak | Lata Mangeshkar | Best Romantic Ghazal",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 49893,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "UTagnDrhDD8",
+        "title": "Dikhaayi Diye Yun | Bazaar | Farooq Sheikh, Supriya Pathak | Lata Mangeshkar | Best Romantic Ghazal",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 41546,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mere Desh Premiyon",
+    "film": "Desh Premee",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Rafi"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "dBNh5gQwg5g",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Mere Desh Premiyon Song | मेरे देश प्रेमियों | Desh Premee (1982) | Hema Malini | Amitabh Bachchan",
+    "viewsAtResolve": 5744342,
+    "uploads": [
+      "dBNh5gQwg5g",
+      "v_2g_mYWaJM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "v_2g_mYWaJM",
+        "title": "Mere Desh Premiyon | Desh Premee (1982) | Mohammad Rafi | Amitabh Bachchan | Independece Day Special",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 117483,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "IKXd-h4aiWY",
+        "title": "Mere Desh Premiyon | Desh Premee | Amitabh Bachchan, Shammi Kapoor | Mohd Rafi | Patriotic Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 25332,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tum Saamne Ho",
+    "film": "Badle Ki Aag",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "Sug6s9KuxEk",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Tum Samne Ho Mere | Lata Mangeshkar | Badle Ki Aag 1982 Songs | Dharmendra, Reena Roy, Jeetendra",
+    "viewsAtResolve": 3244865,
+    "uploads": [
+      "Sug6s9KuxEk",
+      "F2MZ45tQFZk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "F2MZ45tQFZk",
+        "title": "Tum Samne Ho Mere With Lyrics | Lata Mangeshkar| Badle Ki Aag 1982 Songs| Reena Roy, Jeetendra",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 1420508,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Krishna Dharti Pe Aaja",
+    "film": "Disco Dancer",
+    "isFilm": true,
+    "singers": [
+      "Nandu Bhende"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "1MDSJdU4aLs",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Krishna Dharti Pe Aaja (HD) - Disco Dancer - Mithun Chakraborty - Bollywood Song - Bappi Lahiri Hits",
+    "viewsAtResolve": 3095951,
+    "uploads": [
+      "1MDSJdU4aLs",
+      "j53FfuoptkM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "j53FfuoptkM",
+        "title": "Krishna Dharti Pe Aaja Tu - Nandu Bhende - Mithun Chakraborty - Disco Dancer [1982]",
+        "channel": "Saregama Music",
+        "views": 510265,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "mGNFC-V9N0U",
+        "title": "Krishna Dharti Pe -Lyrical | Disco Dancer (1982) | Mithun Chakraborty | Bappi Lahiri | Dance Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 69578,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Zara Mudke Mila Aankhein",
+    "film": "Disco Dancer",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1982,
+    "videoId": "AkhYGWZsVoY",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Zara Mudke Mila Aankhein - Mithun - Kim - Disco Dancer - Bollywood Hit Songs - Bappi Lahiri",
+    "viewsAtResolve": 3546326,
+    "uploads": [
+      "AkhYGWZsVoY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Yeh Pyaar Tha Ya Kuch Aur Tha",
+    "film": "Prem Rog",
+    "isFilm": true,
+    "singers": [
+      "Sudha Malhotra",
+      "Anwar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "UsSUlwSzzvw",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Yeh Pyar Tha Ya Kuch Aur Tha | Prem Rog | Rishi Kapoor & Padmini Kolhapure | Anwar & Sudha Malhotra",
+    "viewsAtResolve": 3470278,
+    "uploads": [
+      "UsSUlwSzzvw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Khatoon Ki Khidmat Mein",
+    "film": "Desh Premee",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "PifwedPCg10",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Khaatoon Ki Khidmat | खातून की खिदमत | Desh Premee (1982) | Amitabh Bachchan | Hema Malini",
+    "viewsAtResolve": 3062161,
+    "uploads": [
+      "PifwedPCg10",
+      "DvcJQ0b5pPs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "DvcJQ0b5pPs",
+        "title": "Khatoon Ki Khidmat Mein (Lyric Video) | Kishore Kumar | Amitabh Bachchan, Hema Malini | Desh Premee",
+        "channel": "Universal Music India",
+        "views": 195030,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "I_qf98elpaI",
+        "title": "Khaatoon Ki Khidmat | Amitabh Bachchan | Hema Malini | Desh Premee (1982)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 131890,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "qrQk1qDqag0",
+        "title": "Khatoon Ki Khidmat Mein | Amitabh Bachchan & Hema Malini | Desh Premee (1982) | Kishore Kumar Hits",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 45660,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pyar Hamen Kis Mod Pe",
     "film": "Satte Pe Satta",
     "isFilm": true,
     "singers": [],
@@ -506,22 +1441,17 @@
     "videoId": "euFCJxh2tW4",
     "channel": "Bollywood Sadabahar Song",
     "videoTitle": "Pyar Hamen Kis Mod Pe Le Aaya (4K) | Amitabh Bachchan | Satte Pe Satta Superhit Song",
-    "viewsAtResolve": 2524827,
-    "source": "search",
+    "viewsAtResolve": 2579229,
+    "uploads": [
+      "euFCJxh2tW4",
+      "d63DGe8GX6A"
+    ],
     "alternatives": [
       {
         "videoId": "d63DGe8GX6A",
         "title": "Pyar Hamen Kis Mod Pe Le Aaya Lyrical Video (4K) | Amitabh Bachchan | Satte Pe Satta Superhit Song",
         "channel": "PUNEET SHARMA MUSIC",
         "views": 218514,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "3rT50cgmG7A",
-        "title": "Pyar Hamen Kis Mod Pe Le Aaya (4K) | Satte Pe Satta | R. D. Burman, Kishore Kumar | 90s Hit Songs",
-        "channel": "Hindi Filmi Songs",
-        "views": 37100,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
@@ -534,60 +1464,253 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "5Oe7Zd90jo0",
-        "title": "Pyar Hame Kis Mod Pe Le Aaya | Satte Pe Satta | #ticktickgaane  #AmitabhBachchan #Sachin",
-        "channel": "Tick Tick Gaane",
-        "views": 16371,
+        "videoId": "ZC6E2e323Lg",
+        "title": "प्यार हमें किस मोड़ पर ले आया HD | Kishore Kumar | Amitabh Bachchan | Satte Pe Satta | Surili Bahar",
+        "channel": "Surili Bahar",
+        "views": 4760,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "78_75SnFy_M",
-        "title": "Pyar Hamen Kis Mod Pe Le Aaya (4K) | Satte Pe Satta | R. D. Burman, Kishore Kumar | 90s Hit Songs",
-        "channel": "NH Hindi Songs",
-        "views": 7858,
+        "videoId": "jwNfU6YQt9s",
+        "title": "Pyar Hamen Kis Mod Pe (From \"Satte Pe Satta\") Kishore Kumar | Amitabh Bachchan, Hema Malini",
+        "channel": "UMusicIndiaVEVO",
+        "views": 1535,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "kaJxAass5Qo",
-        "title": "Pyar Hamen Kis Mod Pe Le Aaya | Kishore Kumar, R. D. Burman | Satta Pe Satta",
-        "channel": "Marvelous Melody",
-        "views": 1378,
+        "videoId": "JijN2yqJbUc",
+        "title": "Pyar Hamen Kis Mod Pe Le Aaya l Satte Pe Satta l 1982 l Kishore Kumar, R.D. Burman l Bhupinder Singh",
+        "channel": "POOJA MUSIC ",
+        "views": 639,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (Bollywood Sadabahar Song). Check it."
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Raat Baaki",
-    "film": "Namak Halaal",
+    "title": "Yaar Mera Chikna Ghada",
+    "film": "Badle Ki Aag",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Asha Bhosle",
+      "Suresh Wadkar",
+      "Sushma Shrestha"
+    ],
     "composer": null,
     "year": 1982,
-    "videoId": "8513fb9MwCI",
-    "channel": "Saregama Music",
-    "videoTitle": "Raat Baaki with lyrics | रात बाकी गाने के बोल | Namak Halal | Amitabh Bachan, Smita Patil",
-    "viewsAtResolve": 1727602,
+    "videoId": "MoHorDHOgz0",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Yaar Mera Chikna Ghada | Suresh Wadkar, Poornima, Asha Bhosle | Badle Ki Aag 1982 Songs",
+    "viewsAtResolve": 2273306,
+    "uploads": [
+      "MoHorDHOgz0",
+      "87hnmM6JqSw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "87hnmM6JqSw",
+        "title": "Yaar Mera Chikna Ghada With Lyrics | बदले की आग | सुरेश वाडकर, आशा भोसले | Dharmendra, Reena Roy",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 27512,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jao Ji Jao",
+    "film": "Desh Premee",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "1ZHaDZ04SiQ",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Jaao Jee Jaao Par Itna | जाओ जी जाओ  | Desh Premee (1982) | Amitabh Bachchan | Hema Malini",
+    "viewsAtResolve": 2009549,
+    "uploads": [
+      "1ZHaDZ04SiQ",
+      "xcectQYMhnM"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "xcectQYMhnM",
+        "title": "Jao Ji Jao Par Itna Sunlo | Desh Premee (1982) | Amitabh Bachchan, Hema Malini | Lata Mangeshkar",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 19638,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tera Naam Liya",
+    "film": "Dharam Kanta",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Rafi",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "ZJY_SsOyBiQ",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Tera Naam Liya Dil Tham Liya - Mujra - Jeetendra - Sulakshana Pandit - Dharam Kanta - Hindi Songs",
+    "viewsAtResolve": 2024903,
+    "uploads": [
+      "ZJY_SsOyBiQ"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Udi Baba",
+    "film": "Vidhaata",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "lv4N9V5HjRA",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Udi Baba Udi Baba Udi Baba [4k Song] | Vidhaata(1982) | Sanjay Dutt, Padmini Kolhapure | Asha Bhosle",
+    "viewsAtResolve": 1949303,
+    "uploads": [
+      "lv4N9V5HjRA",
+      "1lKN-9QlEh0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "1lKN-9QlEh0",
+        "title": "Udi Baba Udi Baba Udi Baba | Vidhaata (1982) | Sanjay Dutt, Padmini Kolhapure | Asha Bhosle Hit Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 35323,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Hathon Ki Chand Lakeeron Ka",
+    "film": "Vidhaata",
+    "isFilm": true,
+    "singers": [
+      "Anwar",
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "ZhjC92QEs38",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Hathon Ki Chand Lakeeron Ka [4k Song] | Vidhaata (1982) | Dilip Kumar, Shammi Kapoor | Suresh Wadkar",
+    "viewsAtResolve": 1691091,
+    "uploads": [
+      "ZhjC92QEs38",
+      "1koUQJceHA4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "1koUQJceHA4",
+        "title": "हाथों की चंद लकीरों का | Hathon Ki Chand Lakeeron Ka | Vidhaata | Shammi Kapoor, Dilip Kumar Hits",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 42873,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Saat Saheliyan Khadi Khadi Fariyad Sunayen Ghadi Ghadi",
+    "film": "Vidhaata",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Hemlata",
+      "Kanchan",
+      "Padmini Kolhapure",
+      "Shivangi Kolhapure",
+      "Anuradha Paudwal",
+      "Sadhana Sargam",
+      "Alka Yagnik"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "eedwT_mXAPo",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Saat Saheliyan Khadi Khadi Fariyad Sunayen 4K Song | Vidhaata(1982) | Sanjay Dutt, Padmini Kolhapure",
+    "viewsAtResolve": 1563505,
+    "uploads": [
+      "eedwT_mXAPo",
+      "B82dfmYDtSg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "B82dfmYDtSg",
+        "title": "सात सहेलियां खड़ी खड़ी | Saat Saheliyan Khadi Khadi | Vidhaata 1982 | Sanjay Dutt, Padmini Kolhapure",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 146476,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "FrbYYrJYIzk",
+        "title": "Saat Saheliyan Khadi Khadi (Lyrical) | Vidhaata (1982) | Sanjay Dutt, Padmini Kolhapure | 80s Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 52218,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Dilbar Mere",
     "film": "Satte Pe Satta",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Annette Pinto"
+    ],
     "composer": null,
     "year": 1982,
     "videoId": "rGJO3P_UAzs",
     "channel": "Universal Music India",
     "videoTitle": "Dilbar Mere (Satte Pe Satta) R. D. Burman | Kishore Kumar | Amitabh Bachchan & Hema Malini",
-    "viewsAtResolve": 1687108,
+    "viewsAtResolve": 1698551,
+    "uploads": [
+      "rGJO3P_UAzs",
+      "JZk53wZsqwc"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -597,10 +1720,68 @@
         "views": 14004,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "AlrDEdgROkE",
+        "title": "Dilbar Mere (Satte Pe Satta) | SANAM The Band | Amitabh Bachchan, Hema Malini | दिलबर मेरे | सनम",
+        "channel": "UMusicIndiaVEVO",
+        "views": 5734,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "j-XJ7tVRzfU",
+        "title": "Dilbar Mere (Satte Pe Satta) R. D. Burman | Kishore Kumar | Amitabh Bachchan, Hema Malini",
+        "channel": "UMusicIndiaVEVO",
+        "views": 3246,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ENoBJI2zNI4",
+        "title": "Dilbar Mere (Vertical Lyric Video) - Kishore Kumar, Anette | Amitabh Bachchan, Hema | Satte Pe Satta",
+        "channel": "Universal Music India",
+        "views": 1472,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Koi Yahan Nache Nache",
+    "film": "Disco Dancer",
+    "isFilm": true,
+    "singers": [
+      "Bappi Lahiri",
+      "Usha Uthup"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "3vylXQbEULQ",
+    "channel": "Saregama Music",
+    "videoTitle": "Auva Auva Koi Yahan Nache - Usha Uthup - Bappi Lahiri - Disco Dancer [1982]",
+    "viewsAtResolve": 1607116,
+    "uploads": [
+      "3vylXQbEULQ",
+      "CvzUzlFuglI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CvzUzlFuglI",
+        "title": "Koi Yahan Nache Nache(4K Video) | Disco Dancer (1993) | Mithun Chakraborty, Kim | Bappi Lahiri Songs",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 65948,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Beete Huye Lamho",
@@ -612,116 +1793,270 @@
     "videoId": "qRtqYUzuFLA",
     "channel": "Saregama Music",
     "videoTitle": "Beete Huye Lamho | बीते हुए लम्हो  | Nikaah | Raj Babbar, Salma Agha & Deepak Parashar",
-    "viewsAtResolve": 1627299,
+    "viewsAtResolve": 1627686,
+    "uploads": [
+      "qRtqYUzuFLA"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
-    "title": "Auva Auva Koi Yahan Nache",
-    "film": "Disco Dancer",
+    "title": "Dil Ki Ye Aarzoo Thi Koi Dilruba Mile",
+    "film": "Nikaah",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Mahendra Kapoor",
+      "Salma Agha"
+    ],
     "composer": null,
     "year": 1982,
-    "videoId": "3vylXQbEULQ",
-    "channel": "Saregama Music",
-    "videoTitle": "Auva Auva Koi Yahan Nache - Usha Uthup - Bappi Lahiri - Disco Dancer [1982]",
-    "viewsAtResolve": 1604022,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "LBE6nSmwflE",
-        "title": "Auva Auva Lyrical | औवा औवा के बोल | Mithun Chakraborty | Usha Uthup | Bappi Lahiri | Disco Dancer",
-        "channel": "Saregama Music",
-        "views": 508224,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
+    "videoId": "olF8OW2YvoE",
+    "channel": "Hindi Filmi Songs",
+    "videoTitle": "Dil Ki Ye Aarzoo Thi (HD) | Nikaah | Mahendra Kapoor Hits | Raj Babbar, Salma Agha | Romantic Songs",
+    "viewsAtResolve": 1529406,
+    "uploads": [
+      "olF8OW2YvoE"
     ],
+    "source": "index",
+    "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dekh Lo Aaj Humko Jee Bharke",
+    "film": "Bazaar",
+    "isFilm": true,
+    "singers": [
+      "Jagjit Kaur"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "CWOlf_4B3J4",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Dekh Lo Aaj Humko Ji Bhar Ke - Farooq Sheikh - Supriya Pathak - Bazaar Songs - Khayyam - Sad Ghazal",
+    "viewsAtResolve": 1512358,
+    "uploads": [
+      "CWOlf_4B3J4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Pariyon Ka Mela Hain",
     "film": "Satte Pe Satta",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar"
+    ],
     "composer": null,
     "year": 1982,
     "videoId": "O0FkhB-cGvk",
     "channel": "Universal Music India",
     "videoTitle": "Pariyon Ka Mela Hain (Official Lyric Video) | Kishore Kumar | Amitabh Bachchan, Hema |Satte Pe Satta",
-    "viewsAtResolve": 1004199,
+    "viewsAtResolve": 1009107,
+    "uploads": [
+      "O0FkhB-cGvk"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Ae Oh Aa Zara Mudke",
-    "film": "Disco Dancer",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "FymtwGUgdzQ",
-    "channel": "Saregama Music",
-    "videoTitle": "Ae Oh Aa Zara Mudke - Kishore Kumar - Mithun Chakraborty - Disco Dancer [1982]",
-    "viewsAtResolve": 764587,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Mere Deshpremiyo",
-    "film": "Desh Premee",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "xytuVfGGAhw",
-    "channel": "Universal Music India",
-    "videoTitle": "Mere Deshpremiyo (Official Lyric Video) | Mohammed Rafi | Amitabh Bachchan, Hema Malini |Desh Premee",
-    "viewsAtResolve": 747945,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Jana O Meri Jana",
-    "film": "Sanam Teri Kasam",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "N6JVHYD4ueI",
-    "channel": "Universal Music India",
-    "videoTitle": "Jana O Meri Jana (Official Lyric Video) | R D Burman | Kamal Haasan, Reena Roy | Sanam Teri Kasam",
-    "viewsAtResolve": 569703,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Disco 82",
+    "title": "Disco '82",
     "film": "Khud-Daar",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Lata Mangeshkar"
+    ],
     "composer": null,
     "year": 1982,
     "videoId": "o7zi-8ZkzAc",
     "channel": "Saregama Music",
     "videoTitle": "Disco 82 with lyrics | डिस्को 82 गाने के बोल | Khud daar | Amitabh Bachchan | Parveen Babi",
-    "viewsAtResolve": 563670,
+    "viewsAtResolve": 564557,
+    "uploads": [
+      "o7zi-8ZkzAc",
+      "kUGkfe-IBk8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "kUGkfe-IBk8",
+        "title": "Khud-Daar | Amitabh Bachchan | Parveen Babi I Mach Gaya Shor | Love You (Gujarati Mein) | Disco 82",
+        "channel": "Saregama Music",
+        "views": 239081,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ae Oh Aa",
+    "film": "Disco Dancer",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "FymtwGUgdzQ",
+    "channel": "Saregama Music",
+    "videoTitle": "Ae Oh Aa Zara Mudke - Kishore Kumar - Mithun Chakraborty - Disco Dancer [1982]",
+    "viewsAtResolve": 766331,
+    "uploads": [
+      "FymtwGUgdzQ"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Jis Mehfil Mein Jaata Hoon",
+    "film": "Badle Ki Aag",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Suresh Wadkar",
+      "Mahendra Kapoor"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "Xq_xh7WKMvI",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Main Jis Mehfil Mein | Kishore Kumar, Mahendra Kapoor, Suresh Wadkar | Badle Ki Aag 1982 Songs",
+    "viewsAtResolve": 712679,
+    "uploads": [
+      "Xq_xh7WKMvI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pyar Ka Imtihan",
+    "film": "Vidhaata",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "sbZKOSt_p6Y",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Pyar Ka Imtihaan Hum Denge 4K | Vidhaata (1982) | Asha Bhosle | Sarika,Sanjay Dutt,Padmini Kolhapure",
+    "viewsAtResolve": 671806,
+    "uploads": [
+      "sbZKOSt_p6Y"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "O Saathi Aa",
+    "film": "Vidhaata",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "jSD7P1Jdt6w",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "O Saathi Aa Saare Sahare Toot Jaye [4k Song] | Vidhaata (1982) | Sanjay Dutt, Padmini Kolhapure",
+    "viewsAtResolve": 636881,
+    "uploads": [
+      "jSD7P1Jdt6w"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ja, Jaldi Bhag Ja, Nahin Baba Nahin",
+    "film": "Desh Premee",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Amit Kumar"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "RYAK4pGgRFA",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Jaa Jaldi Bhaag Jaa Song | Desh Premee (1982) | Amitabh Bachchan | Navin Nischol | Kishore Kumar",
+    "viewsAtResolve": 468237,
+    "uploads": [
+      "RYAK4pGgRFA",
+      "5UPgHZINs-o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "5UPgHZINs-o",
+        "title": "Ja Jaldi Bhag Ja (Lyric Video)|Amit Kumar,Kishore Kumar | Amitabh Bachchan,Hema Malini | Desh Premee",
+        "channel": "Universal Music India",
+        "views": 299970,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Teri Meri Hai Nazar Qatil Ki",
+    "film": "Dharam Kanta",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "pXJxkKVSmYE",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Teri Meri Hai Nazar Qatil Ki Khair Nahin - Reena Roy - Rajesh Khanna - Dharam Kanta - Hindi Songs",
+    "viewsAtResolve": 533256,
+    "uploads": [
+      "pXJxkKVSmYE",
+      "wthbv3BbIe4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "wthbv3BbIe4",
+        "title": "Teri Meri Hai Nazar Katil Ki | Rajesh Khanna | Reena | Dharam Kanta",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 55534,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Pag Ghungroo Baandh",
@@ -737,7 +2072,11 @@
     "videoId": "YTfL4RB1pj4",
     "channel": "Saregama Music",
     "videoTitle": "Pag Ghungroo Baandh | Lyrical | Namak Halaal | Amitabh Bachchan | Smita Patil, Shashi Kapoor",
-    "viewsAtResolve": 557790,
+    "viewsAtResolve": 558974,
+    "uploads": [
+      "YTfL4RB1pj4",
+      "xApg0Lv5bjo"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -749,232 +2088,198 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": true
-  },
-  {
-    "title": "Krishna Dharti Pe Aaja Tu",
-    "film": "Disco Dancer",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "j53FfuoptkM",
-    "channel": "Saregama Music",
-    "videoTitle": "Krishna Dharti Pe Aaja Tu - Nandu Bhende - Mithun Chakraborty - Disco Dancer [1982]",
-    "viewsAtResolve": 510247,
-    "source": "index",
-    "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "resolveNote": null
   },
   {
-    "title": "Jaoji Jao",
-    "film": "Desh Premee",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "OAoCjKGXui8",
-    "channel": "Universal Music India",
-    "videoTitle": "Jaoji Jao (Official Lyric Video) | Lata Mangeshkar | Amitabh Bachchan, Hema Malini | Desh Premee",
-    "viewsAtResolve": 446578,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Ja Jaldi Bhag Ja",
-    "film": "Desh Premee",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "5UPgHZINs-o",
-    "channel": "Universal Music India",
-    "videoTitle": "Ja Jaldi Bhag Ja (Lyric Video)|Amit Kumar,Kishore Kumar | Amitabh Bachchan,Hema Malini | Desh Premee",
-    "viewsAtResolve": 299967,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Sheeshe Ke Gharon Mein",
-    "film": "Sanam Teri Kasam",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "Qs6yx2z4qwE",
-    "channel": "Universal Music India",
-    "videoTitle": "Sheeshe Ke Gharon Mein (Lyric Video) | Kishore Kumar | Kamal Haasan, Reena Roy | Sanam Teri Kasam",
-    "viewsAtResolve": 282417,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Comedy",
-    "film": "Angoor",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "nSNBfGdbgY8",
-    "channel": "Rajshri",
-    "videoTitle": "तू यहाँ क्या कर रहा है मैंने, तो तुझे रस्सी लेन भेजा था | Angoor (5/6) | Sanjeev Kumar |Hindi Comedy",
-    "viewsAtResolve": 275580,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "3wl8HFWeL5Y",
-        "title": "क्या!!! मुझे नंगा देखा है आपने!]? |  Angoor (3/6) | Sanjeev Kumar | Old Hindi Comedy Movie",
-        "channel": "Rajshri",
-        "views": 206790,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "vnz4wfXkPyk",
-        "title": "ये मैं क्या सुन रहा हूं, तू बाप बने वालम है !!? | Angoor (4/6) | Sanjeev Kumar | Old Hindi Comedy",
-        "channel": "Rajshri",
-        "views": 117046,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "PZijdfY5WdM",
-        "title": "जब तक तुम्हारा हार नहीं मिलेगा मैं घर नहीं आऊंगा | Angoor (1/6) | Sanjeev Kumar | Old Hindi Comedy",
-        "channel": "Rajshri",
-        "views": 37563,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Dekh Lo Aaj Hum Ko",
+    "title": "Chale Aao Saiyan",
     "film": "Bazaar",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Pamela Chopra"
+    ],
     "composer": null,
     "year": 1982,
-    "videoId": "V3A1OarLLx8",
-    "channel": "Saregama Music",
-    "videoTitle": "Dekh Lo Aaj Hum Ko - Bazaar [1982]  - Jagjit Kaur - Smita Patil",
-    "viewsAtResolve": 271146,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Love You",
-    "film": "Khud-Daar",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "kUGkfe-IBk8",
-    "channel": "Saregama Music",
-    "videoTitle": "Khud-Daar | Amitabh Bachchan | Parveen Babi I Mach Gaya Shor | Love You (Gujarati Mein) | Disco 82",
-    "viewsAtResolve": 239079,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Goron Ki Na Kaalon Ki",
-    "film": "Disco Dancer",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "SFoaOmKF3HI",
-    "channel": "Saregama Music",
-    "videoTitle": "Goron Ki Na Kaalon Ki - Suresh Wadkar - Usha Mangeshkar - Disco Dancer [1982]",
-    "viewsAtResolve": 216341,
+    "videoId": "nn2Ieu9CoVM",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Chale Aao Saiyan - Smita Patil - Supriya Pathak - Bazaar - Marriage song - Khayyam",
+    "viewsAtResolve": 248197,
+    "uploads": [
+      "nn2Ieu9CoVM",
+      "qgKZ6BQSd-g"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "85O1iEW_3EY",
-        "title": "Goron Ki Na Kaalon Ki (Slow) - Suresh Wadkar - Rajesh Khanna - Disco Dancer [1982]",
+        "videoId": "qgKZ6BQSd-g",
+        "title": "Chale Aao Saiyan -  Bazaar [1982] - Jagjit Kaur - Pamela Chopra",
         "channel": "Saregama Music",
-        "views": 96111,
+        "views": 60265,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Khatoon Ki Khidmat Mein",
+    "title": "Gore Nahin Hum Kale Sahi",
     "film": "Desh Premee",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Asha Bhosle",
+      "Laxmikant"
+    ],
     "composer": null,
     "year": 1982,
-    "videoId": "DvcJQ0b5pPs",
-    "channel": "Universal Music India",
-    "videoTitle": "Khatoon Ki Khidmat Mein (Lyric Video) | Kishore Kumar | Amitabh Bachchan, Hema Malini | Desh Premee",
-    "viewsAtResolve": 195030,
+    "videoId": "ODqSApWzEOQ",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Gore Nahin Hum | गोरे नहीं हम | Desh Premee (1982) | Amitabh Bachchan | Hema Malini | Navin Nischol",
+    "viewsAtResolve": 179048,
+    "uploads": [
+      "ODqSApWzEOQ"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "BAHADUR!!! Tune Phir Bhaang Chadha Li!?",
-    "film": "Angoor",
+    "title": "Main Hoon Prem Rogi",
+    "film": "Prem Rog",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Suresh Wadkar"
+    ],
     "composer": null,
     "year": 1982,
-    "videoId": "8pt4tWiZnRE",
-    "channel": "Rajshri",
-    "videoTitle": "BAHADUR!!! Tune Phir Bhaang Chadha Li!? | Angoor (2/6) | Sanjeev Kumar | Old Hindi Comedy Movie",
-    "viewsAtResolve": 152345,
+    "videoId": "BecYMhoW11Q",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Main Hoon Prem Rogi | Prem Rog | Rishi Kapoor & Padmini Kolhapure | Suresh Wadkar",
+    "viewsAtResolve": 122983,
+    "uploads": [
+      "BecYMhoW11Q"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jhuka Ke Sar Ko Puchho",
+    "film": "Satte Pe Satta",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle",
+      "Sapan Chakraborty"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "EL05BxtyMbg",
+    "channel": "Universal Music India",
+    "videoTitle": "Jhuka Ke Sar Ko Puchho (Lyrical Video) | Asha, Sapan Chakraborty | Amitabh, Hema | Satte Pe Satta",
+    "viewsAtResolve": 83112,
+    "uploads": [
+      "EL05BxtyMbg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jawaani Mein Aate Hai",
+    "film": "Badle Ki Aag",
+    "isFilm": true,
+    "singers": [
+      "Amit Kumar",
+      "Suresh Wadkar",
+      "Alka Yagnik",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "uSBqpVTeLX8",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Jawani Mein Aate Hain|Suresh Wadkar,Anuradha Paudwal,Alka Yagnik,Amit Kumar|Badle Ki Aag 1982 Songs",
+    "viewsAtResolve": 73097,
+    "uploads": [
+      "uSBqpVTeLX8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mausam Mastana",
+    "film": "Satte Pe Satta",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Dilraj Kaur",
+      "Annette Pinto",
+      "Chorus"
+    ],
+    "composer": null,
+    "year": 1982,
+    "videoId": "d1_Py_BZfxI",
+    "channel": "Universal Music India",
+    "videoTitle": "Mausam Mastana (Lyrical Video) - Asha Bhosle, Dilraj Kaur | Amitabh B, Hema Malini | Satte Pe Satta",
+    "viewsAtResolve": 53916,
+    "uploads": [
+      "d1_Py_BZfxI",
+      "OcvsX98YqcY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "OcvsX98YqcY",
+        "title": "Mausam Mastana (From \"Satte Pe Satta\") Asha Bhosle, Dilraj Kaur | Amitabh B, Hema Malini",
+        "channel": "UMusicIndiaVEVO",
+        "views": 8527,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "stCkex6p2Ks",
+        "title": "Mausam Mastana (Video) Satte Pe Satta (1982) | Asha Bhosle, Dilraj Kaur | R. D. Burman",
+        "channel": "UMusicIndiaVEVO",
+        "views": 415,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Ghunghroo Toot Gaye",
     "film": "Dharam Kanta",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1982,
-    "videoId": "lpwnIhHWfag",
-    "channel": "Saregama Music",
-    "videoTitle": "Dharam Kanta | Ghunghroo Toot Gaye | Tera Naam Liya Dil Tham Liya | Jeetendra | Rajesh Khanna",
-    "viewsAtResolve": 117122,
+    "videoId": "eM9qVJN5J9E",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Ghunghroo Toot Gaye | Asha Bhosle | Dharam Kanta (1982) | Sulakhshana Pandit | Bollywood Mujra Song",
+    "viewsAtResolve": 29770,
+    "uploads": [
+      "eM9qVJN5J9E"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Double Role Makes Hilarious Confusion",
-    "film": "Angoor",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1982,
-    "videoId": "TGBJty1C0Rw",
-    "channel": "Rajshri",
-    "videoTitle": "Double Role Makes Hilarious Confusion - Angoor - Sanjeev Kumar, Deven Verma",
-    "viewsAtResolve": 111076,
-    "source": "index",
-    "alternatives": [],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   }
 ]

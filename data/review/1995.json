@@ -1,5 +1,61 @@
 [
   {
+    "title": "Mehndi Laga Ke Rakhna",
+    "film": "Dilwale Dulhania Le Jayenge",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Udit Narayan"
+    ],
+    "composer": "Jatin–Lalit",
+    "year": 1995,
+    "videoId": "-bNwqXvMuB8",
+    "channel": "YRF",
+    "videoTitle": "Mehndi Laga Ke Rakhna Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Udit | DDLJ",
+    "viewsAtResolve": 494169049,
+    "uploads": [
+      "-bNwqXvMuB8",
+      "7iqNZrEHrLc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "7iqNZrEHrLc",
+        "title": "Mehndi Laga Ke Rakhna | Lyrical Song| Dilwale Dulhania Le Jayenge | SRK, Kajol | Anand Bakshi | DDLJ",
+        "channel": "YRF",
+        "views": 91267169,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "jRj-VATgVlM",
+        "title": "Mehndi Laga Ke Rakhna | Lyrical Song| Dilwale Dulhania Le Jayenge | SRK, Kajol | Anand Bakshi | DDLJ",
+        "channel": "YRF Music",
+        "views": 29160508,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "mA_h4iQJhoU",
+        "title": "Mehndi Laga Ke Rakhna Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Udit | DDLJ",
+        "channel": "YRF Music",
+        "views": 24811157,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "lnpedShlaDs",
+        "title": "Mehndi Laga Ke Rakhna Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Udit | DDLJ",
+        "channel": "YRF",
+        "views": 7199165,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "resolveNote": null
+  },
+  {
     "title": "Ho Gaya Hai Tujhko To Pyar Sajna",
     "film": "Dilwale Dulhania Le Jayenge",
     "isFilm": true,
@@ -14,99 +70,41 @@
     "videoId": "hw_HpTI_Wkw",
     "channel": "YRF",
     "videoTitle": "Ho Gaya Hai Tujhko | Full Song | Dilwale Dulhania Le Jayenge, Shah Rukh Khan, Kajol, Lata Mangeshkar",
-    "viewsAtResolve": 512928313,
+    "viewsAtResolve": 514238488,
+    "uploads": [
+      "hw_HpTI_Wkw",
+      "pxl0rQ6TeXI"
+    ],
+    "source": "index",
     "alternatives": [
-      {
-        "videoId": "BOBUVPrYf2s",
-        "title": "Dilwale Dulhania Le Jayenge Video Jukebox | Full Song | Jatin-Lalit | Shah Rukh Khan | Kajol | DDLJ",
-        "channel": "YRF",
-        "views": 167891273,
-        "embeddable": true
-      },
       {
         "videoId": "pxl0rQ6TeXI",
         "title": "Ho Gaya Hai Tujhko | Lyrical Song | Dilwale Dulhania Le Jayenge | SRK, Kajol | Anand Bakshi | DDLJ",
         "channel": "YRF",
-        "views": 69642994,
-        "embeddable": true
-      },
-      {
-        "videoId": "U0oVK70IFwQ",
-        "title": "Dilwale Dulhania Le Jayenge Movie All Songs | Kajol, Shahrukh Khan",
-        "channel": "Best Of Bollywood's Music",
-        "views": 18170016,
-        "embeddable": true
-      },
-      {
-        "videoId": "5nj2TFQIiLY",
-        "title": "Dilwale Dulhania Le Jayenge Movie All Songs |kojal and shah rukh khan",
-        "channel": "i love india",
-        "views": 5102323,
-        "embeddable": true
+        "views": 69699415,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "DDgcpFC2n0g",
         "title": "Ho Gaya Hai Tujhko Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan | Kajol | DDLJ",
         "channel": "YRF",
-        "views": 883162,
-        "embeddable": true
+        "views": 883524,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "A8tPOJ2-aO4",
+        "title": "Ho Gaya Hai Tujhko To | Lata Mangeshkar | Udit Narayan | SRK | Kajol | Dilwale Dulhania Le Jayenge",
+        "channel": "Saregama Music",
+        "views": 267998,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 101,
     "approved": true,
-    "clipStart": 101
-  },
-  {
-    "title": "Mehndi Laga Ke Rakhna",
-    "film": "Dilwale Dulhania Le Jayenge",
-    "isFilm": true,
-    "singers": [
-      "Lata Mangeshkar",
-      "Udit Narayan"
-    ],
-    "composer": "Jatin–Lalit",
-    "year": 1995,
-    "videoId": "-bNwqXvMuB8",
-    "channel": "YRF",
-    "videoTitle": "Mehndi Laga Ke Rakhna Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Udit | DDLJ",
-    "viewsAtResolve": 491899733,
-    "alternatives": [
-      {
-        "videoId": "7iqNZrEHrLc",
-        "title": "Mehndi Laga Ke Rakhna | Lyrical Song| Dilwale Dulhania Le Jayenge | SRK, Kajol | Anand Bakshi | DDLJ",
-        "channel": "YRF",
-        "views": 91167858,
-        "embeddable": true
-      },
-      {
-        "videoId": "deoT-HPVcSU",
-        "title": "इस Duo ने बख़ूबी निभाए 'Mehndi Laga Ke Rakhna' Song के Emotions! | Superstar Singer | Performance",
-        "channel": "SET India",
-        "views": 42477750,
-        "embeddable": true
-      },
-      {
-        "videoId": "lnpedShlaDs",
-        "title": "Mehndi Laga Ke Rakhna Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Udit | DDLJ",
-        "channel": "YRF",
-        "views": 7187446,
-        "embeddable": true
-      },
-      {
-        "videoId": "1VCh_6sl91Y",
-        "title": "Mehandi Laga Ke Rakhna • DDLJ • HD 1080p • Shahrukh Khan, Kajol Superb Hits 1995",
-        "channel": "Nemesiss",
-        "views": 2021460,
-        "embeddable": true
-      },
-      {
-        "videoId": "hvBLpVVkx74",
-        "title": "Mehndi Laga Ke Rakhna Song |DilwaleDulhania Le Jayenge |Shah Rukh Khan, Kajol| Lata, Udit |DDLJ",
-        "channel": "Majumder Trishna",
-        "views": 1153207,
-        "embeddable": true
-      }
-    ],
-    "approved": true
+    "resolveNote": null
   },
   {
     "title": "Zara Sa Jhoom Loon Main",
@@ -121,100 +119,57 @@
     "videoId": "kjUTs76Gnks",
     "channel": "YRF",
     "videoTitle": "Lyrical | Zara Sa Jhoom Loon Main | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | DDLJ Songs",
-    "viewsAtResolve": 333995883,
+    "viewsAtResolve": 334705597,
+    "uploads": [
+      "kjUTs76Gnks",
+      "96YVQBjrtWE"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "96YVQBjrtWE",
         "title": "Zara Sa Jhoom Loon Main | Full Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | DDLJ",
         "channel": "YRF",
-        "views": 121179712,
-        "embeddable": true
-      },
-      {
-        "videoId": "qT3zNXxlNHc",
-        "title": "Zara Sa Jhoom Loon Main - Asha Bhosle - Abhijeet - Shahrukh Khan - Kajol - DDLJ",
-        "channel": "Saregama Music",
-        "views": 9396667,
-        "embeddable": false
+        "views": 121309837,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "hgjyZlvV0RE",
         "title": "Zara Sa Jhoom Loon Main Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan | Kajol | DDLJ",
         "channel": "YRF",
-        "views": 2221061,
-        "embeddable": true
+        "views": 2224675,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "MhzZz5T3-Us",
-        "title": "Zara sa Jhoom Loon Main🎵Love from Japan😊✨Dilwale Dulhania Le Jayenge.  #DDLJ #shahrukhkhan #kajol",
-        "channel": "KAKETAKU",
-        "views": 1864521,
-        "embeddable": true
+        "videoId": "ZGtowxq3TRg",
+        "title": "\"Zara Sa Jhoom Loon Main\" with Lyrics | Dilwale Dulhania Le Jayenge | Asha Bhosle | Abhijeet",
+        "channel": "Saregama Music",
+        "views": 743308,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "11TJrA33uno",
-        "title": "Zara Sa Jhoom Loon Main Lyrical | ज़रा सा झूम | Dilwale Dulhania Le Jayenge | Asha Bhosle | Abhijeet",
-        "channel": "Asha Bhosle Retro Vibes",
-        "views": 1679919,
-        "embeddable": true
+        "videoId": "20EhjERk0vQ",
+        "title": "Zara Sa Jhoom Loon Main | Shahrukh Khan | Kajol | Dilwale Dulhania Le Jayenge | Old Hindi Song",
+        "channel": "Saregama Music",
+        "views": 642347,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "WB3AqTRBZNI",
+        "title": "Zara Sa Jhoom Loon Main | Shahrukh Khan | Kajol | Dilwale Dulhania Le Jayenge | Old Hindi Song",
+        "channel": "Saregama Music",
+        "views": 54903,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 194,
     "approved": true,
-    "clipStart": 194
-  },
-  {
-    "title": "Tujhe Dekha To",
-    "film": "Dilwale Dulhania Le Jayenge",
-    "isFilm": true,
-    "singers": [
-      "Lata Mangeshkar",
-      "Kumar Sanu"
-    ],
-    "composer": "Jatin–Lalit",
-    "year": 1995,
-    "videoId": "cNV5hLSa9H8",
-    "channel": "YRF",
-    "videoTitle": "Tujhe Dekha Toh Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Kumar Sanu | DDLJ",
-    "viewsAtResolve": 319674311,
-    "alternatives": [
-      {
-        "videoId": "hw_HpTI_Wkw",
-        "title": "Ho Gaya Hai Tujhko | Full Song | Dilwale Dulhania Le Jayenge, Shah Rukh Khan, Kajol, Lata Mangeshkar",
-        "channel": "YRF",
-        "views": 512928313,
-        "embeddable": true
-      },
-      {
-        "videoId": "BOBUVPrYf2s",
-        "title": "Dilwale Dulhania Le Jayenge Video Jukebox | Full Song | Jatin-Lalit | Shah Rukh Khan | Kajol | DDLJ",
-        "channel": "YRF",
-        "views": 167891273,
-        "embeddable": true
-      },
-      {
-        "videoId": "O3q6OZbjgKU",
-        "title": "Tujhe Dekha Toh | Lyrical Song | Dilwale Dulhania Le Jayenge | SRK | Kajol | Anand Bakshi | DDLJ",
-        "channel": "YRF",
-        "views": 40621756,
-        "embeddable": true
-      },
-      {
-        "videoId": "ay6pwhXPNvo",
-        "title": "Tujhe Dekha To Ye Jana Sanam - Lyrical | Shah Rukh Khan | Kajol | Kumar Sanu | Lata Mangeshkar",
-        "channel": "Kumar Sanu Hits",
-        "views": 16100551,
-        "embeddable": true
-      },
-      {
-        "videoId": "vCTW2GfcepQ",
-        "title": "Tujhe Dekha Toh Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Kumar Sanu, Lata | DDLJ",
-        "channel": "YRF",
-        "views": 11330910,
-        "embeddable": true
-      }
-    ],
-    "approved": true,
-    "clipStart": 169
+    "resolveNote": null
   },
   {
     "title": "Mere Khwabon Mein Jo Aaye",
@@ -230,100 +185,122 @@
     "videoId": "Zxgvob1Ew0c",
     "channel": "YRF",
     "videoTitle": "Mere Khwabon Mein (Lyrical) | Dilwale Dulhania Le Jayenge | Kajol, Shah Rukh Khan | Lata Mangeshkar",
-    "viewsAtResolve": 304139778,
+    "viewsAtResolve": 304419946,
+    "uploads": [
+      "Zxgvob1Ew0c",
+      "s1LozokQjIg"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "s1LozokQjIg",
         "title": "Mere Khwabon Mein | Full Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata | DDLJ",
         "channel": "YRF",
-        "views": 145205450,
-        "embeddable": true
+        "views": 145541422,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "gPugQ5T73xo",
         "title": "Mere Khwabon Mein | Lyrical Song | Dilwale Dulhania Le Jayenge | Kajol, SRK | Lata Mangeshkar | DDLJ",
         "channel": "YRF Music",
-        "views": 28903465,
-        "embeddable": true
+        "views": 28997911,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "VMiEvpMfGmU",
-        "title": "Mere Khwabon Mein ! Lata Mangeshkar & Mandira Sarkar ! Dilwale Dulhania Le Jayenge ! #dj_alak",
-        "channel": "Dj Alak Stage Program",
-        "views": 3588100,
-        "embeddable": true
+        "videoId": "Y9JvS2TmSvA",
+        "title": "Mere Khwabon Mein - Full Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan | Kajol | DDLJ",
+        "channel": "YRF Music",
+        "views": 24457307,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "g5ZeZQbBDx4",
-        "title": "Mere Khwabon Mein With Lyrics | मेरे ख्वाबों में | Lata Mangeshkar | DDLJ | Shahrukh Khan | Kajol",
+        "videoId": "BUDcZF08Kcw",
+        "title": "Mere Khwabon Mein Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan | Kajol | Lata Mangeshkar",
+        "channel": "YRF",
+        "views": 7877341,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "26wiEKZuUFE",
+        "title": "Mere Khwabo Mein with lyrics | मेरे ख्वाबों में गाने के बोल | Dilwale Dulhaniya Le Jayenge | #DDLJ25",
         "channel": "Saregama Music",
-        "views": 1874703,
-        "embeddable": true
-      },
-      {
-        "videoId": "ztSdEnWRy9s",
-        "title": "Mere Khwabon Mein - Jhankar Beats",
-        "channel": "Lata Mangeshkar - Topic",
-        "views": 276940,
-        "embeddable": true
+        "views": 292094,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 28,
     "approved": true,
-    "clipStart": 28
+    "resolveNote": null
   },
   {
-    "title": "Jaati Hoon Main",
-    "film": "Karan Arjun",
+    "title": "Tujhe Dekha To",
+    "film": "Dilwale Dulhania Le Jayenge",
     "isFilm": true,
     "singers": [
-      "Kumar Sanu",
-      "Alka Yagnik"
+      "Lata Mangeshkar",
+      "Kumar Sanu"
     ],
-    "composer": "Rajesh Roshan",
+    "composer": "Jatin–Lalit",
     "year": 1995,
-    "videoId": "l7iTcZ__Ejg",
-    "channel": "Tips Official",
-    "videoTitle": "Jaati Hoon Main Jaldi Hai Kya | Karan Arjun | Shah Rukh Khan, Kajol | Kumar Sanu, Alka Yagnik | 90's",
-    "viewsAtResolve": 201937157,
+    "videoId": "cNV5hLSa9H8",
+    "channel": "YRF",
+    "videoTitle": "Tujhe Dekha Toh Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Kumar Sanu | DDLJ",
+    "viewsAtResolve": 320164292,
+    "uploads": [
+      "cNV5hLSa9H8",
+      "O3q6OZbjgKU"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "ro8wx6JtX4Q",
-        "title": "Jaati Hoon Main | Karan Arjun | Shahrukh Khan | Kajol | Kumar Sanu | Alka Yagnik | 90's Love Song",
-        "channel": "90's Gaane",
-        "views": 71856046,
-        "embeddable": true
+        "videoId": "O3q6OZbjgKU",
+        "title": "Tujhe Dekha Toh | Lyrical Song | Dilwale Dulhania Le Jayenge | SRK | Kajol | Anand Bakshi | DDLJ",
+        "channel": "YRF",
+        "views": 40631708,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "8eKSZ9gXYaE",
-        "title": "Ek Munda Meri Umra Da | Lata Mangeshkar | Karan Arjun | Salman Khan & Mamta Kulkarni",
-        "channel": "90's Gaane",
-        "views": 44034768,
-        "embeddable": true
+        "videoId": "r7NVIwO8_pI",
+        "title": "Tujhe Dekha Toh Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Lata, Kumar Sanu | DDLJ",
+        "channel": "YRF Music",
+        "views": 28889106,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "nKKVCaPbS3M",
-        "title": "Jaati Hoon Main Lyrical- Karan Arjun | Shah Rukh Khan, Kajol, Salman Khan, Mamta | Kumar, Alka",
-        "channel": "Tips Official",
-        "views": 13974660,
-        "embeddable": true
+        "videoId": "vCTW2GfcepQ",
+        "title": "Tujhe Dekha Toh Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Kumar Sanu, Lata | DDLJ",
+        "channel": "YRF",
+        "views": 11335776,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "jtTQcaJoV3k",
-        "title": "Leke Tere Labb Ki Laali | Jaati Hoon Main | Karan Arjun | Kumar Sanu | Alka Yagnik #sorts #status",
-        "channel": "Arati Sudan",
-        "views": 1958293,
-        "embeddable": true
+        "videoId": "EYA-aTnbKIQ",
+        "title": "Tujhe Dekha To | Kumar Sanu | Lata Mangeshkar | Shah Rukh Khan | Kajol | Dilwale Dulhania Le Jayenge",
+        "channel": "Saregama Music",
+        "views": 222800,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "zb43jsOsRlA",
-        "title": "Jaati Hoon Main Jaldi Hai Kya | Karan Arjun | Shah Rukh Khan, Kajol | Kumar Sanu, Alka Yagnik | 90's",
-        "channel": "Tips Official",
-        "views": 1902758,
-        "embeddable": true
+        "videoId": "_hKJEqxn_OU",
+        "title": "Tujhe Dekha To - Lyrical | Kumar Sanu | Lata Mangeshkar | SRK | Kajol | Dilwale Dulhania Le Jayenge",
+        "channel": "Saregama Music",
+        "views": 200082,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 169,
     "approved": true,
-    "clipStart": 150
+    "resolveNote": null
   },
   {
     "title": "Yeh Bandhan To",
@@ -339,46 +316,65 @@
     "videoId": "9JYT_dyGW7k",
     "channel": "Tips Official",
     "videoTitle": "Yeh Bandhan Toh | Karan Arjun | Shahrukh Khan, Salman Khan | Kumar Sanu, Udit Narayan | Alka Yagnik",
-    "viewsAtResolve": 191928468,
+    "viewsAtResolve": 192052385,
+    "uploads": [
+      "9JYT_dyGW7k",
+      "ch_OSoNOeVg"
+    ],
+    "source": "index",
     "alternatives": [
-      {
-        "videoId": "8LCKijN6Wuo",
-        "title": "Yeh Bandhan Toh | Kumar Sanu | Udit Narayan | Alka Yagnik | Karan Arjun | 1995",
-        "channel": "Evergreen Bollywood Hits",
-        "views": 111902461,
-        "embeddable": true
-      },
-      {
-        "videoId": "rkW6--_AKk4",
-        "title": "Yeh Bandhan Toh Pyaar Ka Bandhan Hai | Shahrukh Khan | Salman Khan | Kumar Sanu, Alka Y, Udit N",
-        "channel": "Gaane Filmi",
-        "views": 91030579,
-        "embeddable": true
-      },
       {
         "videoId": "ch_OSoNOeVg",
         "title": "Yeh Bandhan Toh Pyar Ka Bandhan Hai | Mothers Day Song | Karan Arjun | Salman Khan, Shah Rukh Khan",
         "channel": "Tips Official",
-        "views": 34807330,
-        "embeddable": true
+        "views": 35455228,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "ZyhXjDr9wmg",
-        "title": "Yeh Bandhan Toh | Karan Arjun | Kumar Sanu, Udit Narayan | Alka Yagnik | Shahrukh Khan, Salman Khan",
-        "channel": "Bollywood Mush",
-        "views": 4112780,
-        "embeddable": true
+        "videoId": "OeuJ33L477M",
+        "title": "Yeh Bandhan Toh Lyrical - Karan Arjun | ShahRukh Khan, Salman Khan, Raakhee | Rajesh Roshan",
+        "channel": "Tips Official",
+        "views": 11826507,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "D_OdJefyOlo",
         "title": "Yeh Bandhan Toh Pyar Ka Bandhan Hai (Sad) | Karan Arjun | Salman Khan, Shah Rukh Khan | 90's Hits",
         "channel": "Tips Official",
-        "views": 3951103,
-        "embeddable": true
+        "views": 3962349,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "OPHZKBRI5oc",
+        "title": "Yeh Bandhan Toh -8K| Karan Arjun | Shahrukh Khan, Salman Khan |Kumar Sanu, Udit Narayan, Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 895595,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "XP6d-KBFO30",
+        "title": "Yeh Bandhan To Pyar Ka Bandhan Hai | Karan Arjun Songs | Mother's Day Special | Mamta Ke Mandir Hai",
+        "channel": "Tips Official",
+        "views": 428472,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "AQ4jE0XzWaE",
+        "title": "Yeh Bandhan Toh | Karan Arjun | Shah Rukh Khan, Salman Khan | Kumar Sanu, Udit Narayan, Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 425333,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 147,
     "approved": true,
-    "clipStart": 147
+    "resolveNote": null
   },
   {
     "title": "Made in India",
@@ -392,46 +388,106 @@
     "videoId": "IvloHsmi_vg",
     "channel": "Sony Music India",
     "videoTitle": "Made In India - Alisha Chinai | Official Video | Biddu | Shyam Anuragi",
-    "viewsAtResolve": 177214734,
+    "viewsAtResolve": 177400384,
+    "uploads": [
+      "IvloHsmi_vg",
+      "0eEHVJXCT1k"
+    ],
+    "source": "index",
     "alternatives": [
+      {
+        "videoId": "0eEHVJXCT1k",
+        "title": "Lover Girl - Alisha Chinai | Official Video | Made In India| Biddu",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 44148997,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "_rGo1s6iEjc",
         "title": "Alisha Chinai - Made In India - Alisha Chinai | Official Lyric Video",
         "channel": "SonyMusicIndiaVEVO",
-        "views": 32970309,
-        "embeddable": true
-      },
-      {
-        "videoId": "8yKAzXwl4SY",
-        "title": "Made In India || Alisha Chinai || Full Hd Video Song",
-        "channel": "Vinod Kumar",
-        "views": 20033275,
-        "embeddable": true
-      },
-      {
-        "videoId": "r3qhabgKGUo",
-        "title": "made in India ।। Alisha Chinai ।। dance perform ।।Jyoti International school",
-        "channel": "EduChamp",
-        "views": 5253170,
-        "embeddable": true
-      },
-      {
-        "videoId": "ei72Br5OYvk",
-        "title": "Alisha जी का 'Made In India' पे Mind-Blowing Performance | Indian Idol Season 3",
-        "channel": "SET India",
-        "views": 5176239,
-        "embeddable": true
+        "views": 33248010,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "pi4HDAa2hC8",
         "title": "Alisha Chinai - Made in India | Official Music Video",
         "channel": "Sony Music India",
-        "views": 4481309,
-        "embeddable": true
+        "views": 4492448,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Rd7exYYBsCA",
+        "title": "🎶 Lover Girl - Alisha Chinai | Official 4K Video | Made In India | Breathtaking visuals! 🌟🎥💖",
+        "channel": "Sony Music India",
+        "views": 3199235,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "FzGhz42zYq4",
+        "title": "Alisha Chinai - Lover Girl | Lyrical Video | Made In India | Biddu",
+        "channel": "Sony Music India",
+        "views": 648079,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "nDQZfQWFV58",
+        "title": "Made In India | Alisha Chinai |#alishachinai #90severgreen #trendingshorts",
+        "channel": "Sony Music India",
+        "views": 212370,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 64,
     "approved": true,
-    "clipStart": 64
+    "resolveNote": null
+  },
+  {
+    "title": "Jaati Hoon Main",
+    "film": "Karan Arjun",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": "Rajesh Roshan",
+    "year": 1995,
+    "videoId": "l7iTcZ__Ejg",
+    "channel": "Tips Official",
+    "videoTitle": "Jaati Hoon Main Jaldi Hai Kya | Karan Arjun | Shah Rukh Khan, Kajol | Kumar Sanu, Alka Yagnik | 90's",
+    "viewsAtResolve": 202138371,
+    "uploads": [
+      "l7iTcZ__Ejg",
+      "nKKVCaPbS3M"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "nKKVCaPbS3M",
+        "title": "Jaati Hoon Main Lyrical- Karan Arjun | Shah Rukh Khan, Kajol, Salman Khan, Mamta | Kumar, Alka",
+        "channel": "Tips Official",
+        "views": 14046557,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "zb43jsOsRlA",
+        "title": "Jaati Hoon Main Jaldi Hai Kya | Karan Arjun | Shah Rukh Khan, Kajol | Kumar Sanu, Alka Yagnik | 90's",
+        "channel": "Tips Official",
+        "views": 1908818,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 150,
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Ruk Ja O Dil Deewane",
@@ -445,155 +501,33 @@
     "videoId": "jBpRItrod-Q",
     "channel": "YRF",
     "videoTitle": "Ruk Ja O Dil Deewane - Full Song| Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol | Udit Narayan",
-    "viewsAtResolve": 141960737,
+    "viewsAtResolve": 142444970,
+    "uploads": [
+      "jBpRItrod-Q",
+      "oNtNX-TvSow"
+    ],
+    "source": "index",
     "alternatives": [
-      {
-        "videoId": "BOBUVPrYf2s",
-        "title": "Dilwale Dulhania Le Jayenge Video Jukebox | Full Song | Jatin-Lalit | Shah Rukh Khan | Kajol | DDLJ",
-        "channel": "YRF",
-        "views": 167891273,
-        "embeddable": true
-      },
       {
         "videoId": "oNtNX-TvSow",
         "title": "Ruk Ja O Dil Deewane | Lyrical Song | Dilwale Dulhania Le Jayenge | SRK, Kajol | Anand Bakshi | DDLJ",
         "channel": "YRF",
-        "views": 22124694,
-        "embeddable": true
+        "views": 22141593,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "Ew1NqL4RGhw",
-        "title": "Ruk Ja O Dil Deewane with lyrics | रुको जा ओ दिल दिवाने | Shah Rukh Khan | Kajol | #DDLJ",
-        "channel": "Saregama Music",
-        "views": 4038206,
-        "embeddable": true
-      },
-      {
-        "videoId": "zjc3DFIoq94",
-        "title": "Raj Born Piano Player | Comedy Scene | Dilwale Dulhania Le Jayenge | Shah Rukh Khan | Kajol",
+        "videoId": "uafw8rzyUv8",
+        "title": "Ruk Ja O Dil Deewane Song | Dilwale Dulhania Le Jayenge | Shah Rukh Khan, Kajol, Udit Narayan | DDLJ",
         "channel": "YRF",
-        "views": 3374303,
-        "embeddable": true
-      },
-      {
-        "videoId": "eOE39MvwEAA",
-        "title": "Ruk ja o dil deewane 🖤🥀💥 Shah Rukh Khan & Kajol | Udit Narayan #shorts #youtubeshorts #90s",
-        "channel": "Sukhen Cabin ",
-        "views": 3095671,
-        "embeddable": true
+        "views": 1673071,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 104,
     "approved": true,
-    "clipStart": 104
-  },
-  {
-    "title": "Husn Hai Suhana",
-    "film": "Coolie No. 1",
-    "isFilm": true,
-    "singers": [
-      "Abhijeet",
-      "Chandana Dixit"
-    ],
-    "composer": "Anand–Milind",
-    "query": "Husn Hai Suhana Coolie No 1 1995 Govinda Karisma",
-    "year": 1995,
-    "videoId": "bZnyTYzYGMM",
-    "channel": "Tips Official",
-    "videoTitle": "Husn Hai Suhana [Lyrical] Govinda & Karisma Kapoor | Coolie No 1 | 90's Blockbuster Songs",
-    "viewsAtResolve": 87982820,
-    "alternatives": [
-      {
-        "videoId": "jE1CavSI5TQ",
-        "title": "Husn Hai Suhana | Coolie No. 1 | Govinda & Karisma Kapoor | Abhijeet & Chandana Dixit | 90's Hits",
-        "channel": "Tips Official",
-        "views": 63343709,
-        "embeddable": true
-      },
-      {
-        "videoId": "UcUCU69pH_k",
-        "title": "Husn Hai Suhana | Coolie No. 1 (1995) | Govinda, Karisma Kapoor | Abhijeet, Chandana Dixit",
-        "channel": "Bollywood Chhupa",
-        "views": 23795,
-        "embeddable": true
-      },
-      {
-        "videoId": "4xgJ9vzUKH0",
-        "title": "Husn Hai Suhana | Coolie No. 1 (1995) | Govinda, Karisma Kapoor | Abhijeet, Chandana Dixit",
-        "channel": "Bollywood Gustakhiyan",
-        "views": 23769,
-        "embeddable": true
-      },
-      {
-        "videoId": "NxeOr98BI9U",
-        "title": "Husn Hai Suhana | Coolie No. 1 (1995) | Govinda, Karisma Kapoor | Abhijeet, Chandana Dixit",
-        "channel": "Bollywood Gustakhiyan",
-        "views": 19657,
-        "embeddable": true
-      },
-      {
-        "videoId": "KYu7v_CTPkE",
-        "title": "COOLIE No.1 - Full Movie Songs Audio Jukebox | Govinda | Karisma Kapoor | Hindi Songs",
-        "channel": "Hasu Mia",
-        "views": 19072,
-        "embeddable": true
-      }
-    ],
-    "approved": true,
-    "clipStart": 84
-  },
-  {
-    "title": "Main To Raste Se Ja Raha Tha",
-    "film": "Coolie No. 1",
-    "isFilm": true,
-    "singers": [
-      "Kumar Sanu",
-      "Alka Yagnik"
-    ],
-    "composer": "Anand–Milind",
-    "year": 1995,
-    "videoId": "ekPjEpWKk74",
-    "channel": "Bollywood Classic Hits",
-    "videoTitle": "Main Toh Raste Se Ja Raha Tha | Kumar Sanu | Alka Yagnik | Coolie No.1 | 1995",
-    "viewsAtResolve": 76812316,
-    "alternatives": [
-      {
-        "videoId": "EQlYzDdOLxI",
-        "title": "Tujhko Mirchi Lagi Toh Main Kya Karoon | Coolie No.1 | Varun Dhawan, Sara Ali Khan | Love Song",
-        "channel": "Tips Official",
-        "views": 150926223,
-        "embeddable": true
-      },
-      {
-        "videoId": "T6iE8pJOg44",
-        "title": "Main Toh Raste Se Ja Raha Tha | Govinda | Karisma Kapoor | Coolie No.1 | Kumar S, Alka Y | 90's Hit",
-        "channel": "Tips Official",
-        "views": 11248584,
-        "embeddable": true
-      },
-      {
-        "videoId": "qoh8C9UlvY0",
-        "title": "Mai Toh Raste Se Ja Raha Tha | Coolie No.1 | Kumar sanu & Alka Yagnik Live #sorts #status #bollywood",
-        "channel": "Arati Sudan",
-        "views": 4092928,
-        "embeddable": true
-      },
-      {
-        "videoId": "GH5876hF8u8",
-        "title": "Mirchi Lagi Toh - Full Song - Coolie No.1 | Varun D, Sara Ali K | Alka Y, Kumar S | Lijo, Dj Chetas",
-        "channel": "Tips Official",
-        "views": 3644191,
-        "embeddable": true
-      },
-      {
-        "videoId": "I5_BhsgR9G8",
-        "title": "Main Toh Raste Se Ja Raha Tha | Coolie No. 1 | Govinda & Karisma Kapoor | 90's Blockbuster Song",
-        "channel": "Tips Official",
-        "views": 63891217,
-        "embeddable": true
-      }
-    ],
-    "approved": true,
-    "note": "Unofficial upload (Bollywood Classic Hits); biggest upload rule."
+    "resolveNote": null
   },
   {
     "title": "Nazrein Mili Dil Dhadka",
@@ -608,45 +542,127 @@
     "videoId": "3h97bQsMBjc",
     "channel": "Tips Official",
     "videoTitle": "Nazrein Mili Dil Dhadka Song Video- Raja | Madhuri Dixit & Sanjay Kapoor",
-    "viewsAtResolve": 39695488,
+    "viewsAtResolve": 60936297,
+    "uploads": [
+      "3h97bQsMBjc",
+      "Q-0NNaJ4SCc"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "Q-0NNaJ4SCc",
         "title": "Nazrein Mili Dil Dhadka | Raja Songs | Madhuri Dixit | Sanjay Kapoor | Udit Narayan | Alka Yagnik",
         "channel": "Shemaroo Filmi Gaane",
-        "views": 35909445,
-        "embeddable": true
+        "views": 35925263,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "wTuS2FFgrxs",
         "title": "Nazrein Mili Dil Dhadka - Lyrical | Raja | Alka Yagnik, Udit Narayan | 90's Hit Love Song | Madhuri",
         "channel": "Tips Official",
-        "views": 25988362,
-        "embeddable": true
+        "views": 26007247,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "YdmHOtMM8Yc",
+        "title": "Nazrein Mili Dil Dhadka - Lyrical | Madhuri Dixit | Sanjay Kapoor | Raja (1995) | 90s Hit Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 207454,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
         "videoId": "FouC7QaT5CQ",
         "title": "Nazaren Mili Dil Dhadakaa(4K Video) | नज़रें मिली दिल धड़का | Raja Movie (1995) | Alka Yagnik Hit Song",
         "channel": "Shemaroo Filmi Gaane",
-        "views": 131917,
-        "embeddable": true
+        "views": 132031,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "fQ6dnPmy79A",
-        "title": "Nazrein Mili Dil Dhadka - Raja | Love You Raja | Alka Yagnik & Udit Narayan | Madhuri Dixit & Sanjay",
-        "channel": "90's Gaane",
-        "views": 91798,
-        "embeddable": true
-      },
-      {
-        "videoId": "kjhEeiAc-AU",
-        "title": "Nazrein Mili Dil Dhadka(HD)| Raja Songs | Madhuri Dixit | Sanjay Kapoor | Udit Narayan | Alka Yagnik",
-        "channel": "Shemaroo Romantic Songs",
-        "views": 87176,
-        "embeddable": true
+        "videoId": "AcDaR-Ui8BI",
+        "title": "Nazrein Mili Dil Dhadka | Raja Songs | Madhuri, Sanjay | Udit Narayan | Alka Yagnik | 90's Hit Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 74281,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Kehna Hi Kya",
+    "film": "Bombay",
+    "isFilm": true,
+    "singers": [
+      "K. S. Chithra"
+    ],
+    "composer": "A. R. Rahman",
+    "year": 1995,
+    "videoId": "_YB1taxJPgk",
+    "channel": "Universal Music India",
+    "videoTitle": "Kehna Hi Kya (Lyrical Video)| Chitra | A. R. Rahman | Mehboob | Bombay",
+    "viewsAtResolve": 30058172,
+    "uploads": [
+      "_YB1taxJPgk",
+      "RfK54g1wo9k"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "RfK54g1wo9k",
+        "title": "Kehna Hi Kya (Lyrical Video)| Chitra | A. R. Rahman | Mehboob | Bombay",
+        "channel": "Universal Music India",
+        "views": 15862823,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4w4FHupEIo8",
+        "title": "Kehna Hi Kya (From \"Bombay\") Manisha Koirala | Chitra | A. R. Rahman | Mehboob | Bombay",
+        "channel": "UMusicIndiaVEVO",
+        "views": 6754153,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "x2kiRgLd3-k",
+        "title": "Kehna Hi Kya (Lyrical Video) Chitra | A. R. Rahman | Arvind Swamy, Manisha Koirala | Mehboob|Bombay",
+        "channel": "UMusicIndiaVEVO",
+        "views": 1764188,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "8sjlyqONvOo",
+        "title": "Kehna Hi Kya (Lyrical Video)| Chitra | A. R. Rahman | Mehboob | Bombay",
+        "channel": "Universal Music India",
+        "views": 1171317,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "UUoQnQB4NNE",
+        "title": "Kehna Hi Kya - Bombay #dancevideo",
+        "channel": "Universal Music India",
+        "views": 397260,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "_Kp7n2RQfSM",
+        "title": "Chitra - Kehna Hi Kya (Lyrical Video)| Chitra | A. R. Rahman | Mehboob | Bombay",
+        "channel": "UMusicIndiaVEVO",
+        "views": 199432,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Raja Ko Rani Se Pyar Ho Gaya",
@@ -662,201 +678,14 @@
     "videoId": "t5JSLRB9ZAU",
     "channel": "Venus Movies",
     "videoTitle": "Raja Ko Rani Se Pyar Ho Gaya Video Song | Akele Hum Akele Tum | Aamir Khan, Manisha Koirala |",
-    "viewsAtResolve": 38180069,
-    "alternatives": [
-      {
-        "videoId": "LHsccf8Embs",
-        "title": "Akele Hum Akele Tum - 4K Video | Aamir Khan | Manisha Koirala | Udit Narayan | Ishtar Regional",
-        "channel": "Ishtar Music",
-        "views": 154569192,
-        "embeddable": true
-      },
-      {
-        "videoId": "MEw30n7T_X8",
-        "title": "Raja ko Rani se Pyar Ho Geya | Akele Hum Akele Tum | Cute Love Story | New Hindi Song 2020 | RDS",
-        "channel": "RDS CREATIONS",
-        "views": 3983601,
-        "embeddable": true
-      },
-      {
-        "videoId": "uehJjhmMDPs",
-        "title": "Raja Ko Rani Se - Kumar Sanu & Alka Yagnik (Akele Hum Akele Tum)",
-        "channel": "Ishtar Music",
-        "views": 2803452,
-        "embeddable": true
-      },
-      {
-        "videoId": "aA6o96wkEt0",
-        "title": "Raja Ko Rani Se Lyrical Video Song | Akele Hum Akele Tum | Aamir Khan & Manisha Koirala",
-        "channel": "Ishtar Music",
-        "views": 2161193,
-        "embeddable": true
-      },
-      {
-        "videoId": "zzUPS0644Z8",
-        "title": "Raja Ko Rani Se Pyar Ho Gaya Full Video | Alka Yagnik, Udit Narayan | Aamir Khan, Manisha Koirala",
-        "channel": "Hybrid",
-        "views": 442437,
-        "embeddable": false
-      }
+    "viewsAtResolve": 38214838,
+    "uploads": [
+      "t5JSLRB9ZAU"
     ],
-    "approved": true
-  },
-  {
-    "title": "Rangeela Re",
-    "film": "Rangeela",
-    "isFilm": true,
-    "singers": [
-      "Asha Bhosle"
-    ],
-    "composer": "A. R. Rahman",
-    "year": 1995,
-    "videoId": "QSpQkE5D_WI",
-    "channel": "Tips Official",
-    "videoTitle": "Rangeela Re | Urmila Matondkar | Aditya Narayan | Asha Bhosle | Rangeela Movie | Popular Hindi Song",
-    "viewsAtResolve": 35732280,
-    "alternatives": [
-      {
-        "videoId": "c8RvZWF5syE",
-        "title": "Rongila Re | রঙ্গিলা রে || F A Sumon || Nodi | Torikul Islam | Bangla New Song | Offical Music Video",
-        "channel": "G Series Music",
-        "views": 54289716,
-        "embeddable": false
-      },
-      {
-        "videoId": "i65HIFzIfec",
-        "title": "Rangeela Re | Rangeela | Urmila Matondkar | Aditya Narayan | Asha Bhosle",
-        "channel": "90's Gaane",
-        "views": 14662534,
-        "embeddable": true
-      },
-      {
-        "videoId": "eh1EVWng2rE",
-        "title": "Rangeela Re With Lyrics|\"रंगीला रे\" गाने के बोल| Prem Pujari| Dev Anand |Waheeda Rehman |Lyric Video",
-        "channel": "Saregama Music",
-        "views": 4246343,
-        "embeddable": true
-      },
-      {
-        "videoId": "A8xNU7IAjY8",
-        "title": "Rangeela Re 8K Full Video Song | Rangeela | Urmila Matondkar | Aditya Narayan | Asha Bhosle |",
-        "channel": "Bollywood Shorts",
-        "views": 2968899,
-        "embeddable": true
-      },
-      {
-        "videoId": "GmMPZUorefY",
-        "title": "Rangeela Re-Prem Pujari 1970-Full HD Video song- Dev Anand-Waheeda Rehman",
-        "channel": "Chand Lamhe Fursat Ke",
-        "views": 2580472,
-        "embeddable": true
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Tanha Tanha",
-    "film": "Rangeela",
-    "isFilm": true,
-    "singers": [
-      "Asha Bhosle"
-    ],
-    "composer": "A. R. Rahman",
-    "year": 1995,
-    "videoId": "W1GNGlaFKYw",
-    "channel": "Tips Official",
-    "videoTitle": "Tanha Tanha Yahan Pe Jeena | Urmila Matondkar | Jackie Shroff | Asha Bhosle | Rangeela | 90's Songs",
-    "viewsAtResolve": 31040477,
-    "alternatives": [
-      {
-        "videoId": "fvnbKR6W5N8",
-        "title": "Tanha Tanha Yahan Pe Jeena | Urmila Matondkar | Jackie Shroff | Asha Bhosle | Rangeela | A.R. Rahman",
-        "channel": "Tips Official",
-        "views": 1188642,
-        "embeddable": true
-      },
-      {
-        "videoId": "EmFGOLBzmo4",
-        "title": "Tanha Tanha Yahan Pe Jeena Ye Koi Baat Hai | Asha Bhosle | Urmila Matondkar | Hindi soong",
-        "channel": "90's Dard - Bollywood Songs",
-        "views": 950603,
-        "embeddable": true
-      },
-      {
-        "videoId": "Q1_WRkS5O6s",
-        "title": "Tanha Tanha Yahan Pe Jeena - Lyrical | Rangeela | AR Rahman | Urmila, Jackie Shroff | Asha Bhosle",
-        "channel": "Tips Official",
-        "views": 245652,
-        "embeddable": true
-      },
-      {
-        "videoId": "85QW4_LyqbY",
-        "title": "तन्हा तन्हा यहाँ पे जीना | Tanha Tanha | Asha Bhosle | Rangeela | 1995 | Evergreen 90's Hit Song",
-        "channel": "90's Gaane",
-        "views": 188518,
-        "embeddable": true
-      },
-      {
-        "videoId": "udB55Cd3aVg",
-        "title": "Tanha Tanha Yahan Pe Jeena Ye Koi Baat Hai | Asha Bhosle | Rangeela | Urmila Matondkar",
-        "channel": "Bollywood Dhamaka",
-        "views": 184650,
-        "embeddable": true
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Kehna Hi Kya",
-    "film": "Bombay",
-    "isFilm": true,
-    "singers": [
-      "K. S. Chithra"
-    ],
-    "composer": "A. R. Rahman",
-    "year": 1995,
-    "videoId": "_YB1taxJPgk",
-    "channel": "Universal Music India",
-    "videoTitle": "Kehna Hi Kya (Lyrical Video)| Chitra | A. R. Rahman | Mehboob | Bombay",
-    "viewsAtResolve": 29975884,
-    "alternatives": [
-      {
-        "videoId": "eb7jLoU9x64",
-        "title": "KEHNA HI KYA | Bombay | K S Chitra | 55th Bengaluru Ganesh Utsava 2017",
-        "channel": "Bengaluru Ganesh Utsava",
-        "views": 30324091,
-        "embeddable": true
-      },
-      {
-        "videoId": "RfK54g1wo9k",
-        "title": "Kehna Hi Kya (Lyrical Video)| Chitra | A. R. Rahman | Mehboob | Bombay",
-        "channel": "Universal Music India",
-        "views": 15662200,
-        "embeddable": true
-      },
-      {
-        "videoId": "cjkz_N6rXk0",
-        "title": "Kehna Hi Kya - Bombay - Hindi",
-        "channel": "Th6bo",
-        "views": 10286141,
-        "embeddable": true
-      },
-      {
-        "videoId": "BGsFgZnP7yc",
-        "title": "'Kehna Hi Kya' पर Amritha से Mesmerise होकर Shreya ने छुपाया अपना Face |Indian Idol S16| Performance",
-        "channel": "SET India",
-        "views": 7836795,
-        "embeddable": true
-      },
-      {
-        "videoId": "XWSXJUvJhJk",
-        "title": "Kehna Hi Kya | Bombay | Arvind Swamy, Manisha Koirala | K.S. Chithra | A.R. Rahman | Evergreen Song",
-        "channel": "SRE MUSIC",
-        "views": 2548615,
-        "embeddable": true
-      }
-    ],
-    "approved": true
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Humko Sirf Tumse Pyar Hai",
@@ -868,49 +697,51 @@
     ],
     "composer": "Nadeem–Shravan",
     "year": 1995,
-    "videoId": "0YowVGUqc2Y",
-    "channel": "Music Beats",
-    "videoTitle": "Humko Sirf Tumse Pyaar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik | Sameer",
-    "viewsAtResolve": 30402725,
+    "videoId": "Uk6CB2o2eY0",
+    "channel": "Tips Official",
+    "videoTitle": "Humko Sirf Tumse Pyar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik|90's Hits",
+    "viewsAtResolve": 23198475,
+    "uploads": [
+      "Uk6CB2o2eY0",
+      "XORxoZS8FtA"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "t8aOUxUpoeI",
-        "title": "Humko Sirf Tumse Pyar Hai | Barsaat | Kumar Sanu | Alka Yagnik | 1995",
-        "channel": "Bollywood Songs",
-        "views": 15411717,
-        "embeddable": true
+        "videoId": "XORxoZS8FtA",
+        "title": "Humko Sirf Tumse Pyaar Hai Lyrical - Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 9610912,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "16lGG4RtyUE",
-        "title": "Humko Sirf Tumse Pyaar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik | Sameer",
-        "channel": "Best Of Alka Yagnik",
-        "views": 1885098,
-        "embeddable": true
+        "videoId": "p8lmJkGeZKM",
+        "title": "Humko Sirf Tumse Pyar Hai Lyrical | Barsaat | Bobby Deol | Twinkle Khanna |  Kumar Sanu, Alka Yagnik",
+        "channel": "Tips Official",
+        "views": 1970679,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       },
       {
         "videoId": "37DOSofVFPs",
         "title": "Humko Sirf Tumse Pyar Hai | Barsaat | Bobby Deol, Twinkle Khanna Kumar Sanu, Alka Yagnik | 90's Hits",
         "channel": "Tips Official",
-        "views": 1001410,
-        "embeddable": true
+        "views": 1001678,
+        "embeddable": true,
+        "fetchedAt": "2026-12-09"
       },
       {
-        "videoId": "iMl423qp1VI",
-        "title": "Humko Sirf Tumse Pyaar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik | Sameer",
-        "channel": "90's Gaane",
-        "views": 436530,
-        "embeddable": true
-      },
-      {
-        "videoId": "Uk6CB2o2eY0",
-        "title": "Humko Sirf Tumse Pyar Hai | Barsaat | Bobby Deol, Twinkle Khanna | Kumar Sanu, Alka Yagnik|90's Hits",
+        "videoId": "BCNcdA5aBDA",
+        "title": "Humko Sirf Tumse Pyar Hai  | Barsaat | Kumar Sanu, Alka Yagnik | 90's Hit Songs",
         "channel": "Tips Official",
-        "views": 23106236,
-        "embeddable": true
+        "views": 246547,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Unofficial upload (Music Beats); biggest upload rule."
+    "resolveNote": null
   },
   {
     "title": "Mera Piya Ghar Aaya",
@@ -921,102 +752,17 @@
     ],
     "composer": "Anu Malik",
     "year": 1995,
-    "videoId": "TD722LCTwok",
-    "channel": "NH Hindi Songs",
-    "videoTitle": "Mera Piya Ghar Aaya (Original Video Song) | Yaraana (1995) | Madhuri Dixit | Kavita Krishnamurthy",
-    "viewsAtResolve": 22211697,
-    "alternatives": [
-      {
-        "videoId": "TLHSz08c_Xo",
-        "title": "Mera Piya Ghar Aaya 2.0 | Sunny Leone | Neeti Mohan | Enbee | Anu Malik | Zee Music Originals",
-        "channel": "Zee Music Company",
-        "views": 71237543,
-        "embeddable": true
-      },
-      {
-        "videoId": "VbTVR-RDVqc",
-        "title": "Piya Ghar Aaya - Homecoming | Awarapan 2 | Emraan Hashmi, Disha Patani, Puran Gabbi| Akhil Sachdeva",
-        "channel": "Sony Music India",
-        "views": 15795657,
-        "embeddable": true
-      },
-      {
-        "videoId": "kPuqD64Yp3w",
-        "title": "Mera Piya Ghar Aaya - 4K Video Song | Rishi Kapoor, Madhuri Dixit, Raj Babbar | Kavita Krishnamurthy",
-        "channel": "Shamur",
-        "views": 6050353,
-        "embeddable": true
-      },
-      {
-        "videoId": "G02bydux2TM",
-        "title": "Mera Piya Ghar Aaya - 4K Video Song | Rishi Kapoor, Madhuri Dixit, Raj Babbar | Kavita Krishnamurthy",
-        "channel": "NH Hindi Songs",
-        "views": 4594380,
-        "embeddable": true
-      },
-      {
-        "videoId": "xVViRaALOLM",
-        "title": "Mera Piya Ghar Aaya | Yaraana [1995] | Madhuri Dixit | Bollywood Item Song",
-        "channel": "Zee Music Company",
-        "views": 20796841,
-        "embeddable": true
-      }
+    "videoId": "xVViRaALOLM",
+    "channel": "Zee Music Company",
+    "videoTitle": "Mera Piya Ghar Aaya | Yaraana [1995] | Madhuri Dixit | Bollywood Item Song",
+    "viewsAtResolve": 20807370,
+    "uploads": [
+      "xVViRaALOLM"
     ],
+    "source": "index",
+    "alternatives": [],
     "approved": true,
-    "note": "Unofficial upload (NH Hindi Songs); biggest upload rule."
-  },
-  {
-    "title": "Hai Rama",
-    "film": "Rangeela",
-    "isFilm": true,
-    "singers": [
-      "Hariharan",
-      "Swarnalatha"
-    ],
-    "composer": "A. R. Rahman",
-    "year": 1995,
-    "videoId": "11v9ALkOiio",
-    "channel": "Tips Official",
-    "videoTitle": "Hai Rama Lyrical - Rangeela | Jackie Shroff & Urmila Matondkar | Swarnalata & Hariharan | Aamir Khan",
-    "viewsAtResolve": 19373572,
-    "alternatives": [
-      {
-        "videoId": "T1mUUV7fdmY",
-        "title": "'Hai Rama' पर Amritha की Performance देखकर Judges ने उसे कहा Lightning |Indian Idol S16| Performance",
-        "channel": "SET India",
-        "views": 9168826,
-        "embeddable": true
-      },
-      {
-        "videoId": "EfLfKIqlvUM",
-        "title": "Hai Rama Full Song | Rangeli Movie Video Songs | Urmila | AR Rahman | Jackie Shroff | Rangeela",
-        "channel": "Mango Music",
-        "views": 1952546,
-        "embeddable": true
-      },
-      {
-        "videoId": "PwNi4s5CETs",
-        "title": "'Hai Rama' पर Amritha की Performance ने किया Shreya को Stun | Indian Idol S16 | Performances",
-        "channel": "SET India",
-        "views": 1586767,
-        "embeddable": true
-      },
-      {
-        "videoId": "-wuo6f01ODA",
-        "title": "Hai Rama Yeh Kya Hua Aise Humein Sataane Lage | Hariharan & Swarnalatha | Rangeela",
-        "channel": "Bollywood Gaane",
-        "views": 501919,
-        "embeddable": true
-      },
-      {
-        "videoId": "yXVEZPrPrXs",
-        "title": "Hai Rama Yeh Kya Hua | Urmila Matondkar | Hariharan, Swarnlatha | Rangeela | 90's Hindi Song",
-        "channel": "Bollywood Gold Collection",
-        "views": 194059,
-        "embeddable": true
-      }
-    ],
-    "approved": true
+    "resolveNote": null
   },
   {
     "title": "Tu Hi Re",
@@ -1031,151 +777,95 @@
     "videoId": "waTwDgK2tkk",
     "channel": "Universal Music India",
     "videoTitle": "Tu Hi Re (Music Video) | A. R. Rahman | Bombay Movie | Hariharan, Kavita K | Bollywood Hindi Song",
-    "viewsAtResolve": 7378612,
+    "viewsAtResolve": 7432806,
+    "uploads": [
+      "waTwDgK2tkk",
+      "Tyqfkf4G_5s"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "V9mN0qBgEzQ",
-        "title": "Tu Hi Re (Lyrical Video) | A. R. Rahman | Hariharan, Kavita Krishnamurthy | Revibe | Hindi Songs",
+        "videoId": "Tyqfkf4G_5s",
+        "title": "Tu Hi Re - Bombay | #hariharan #90severgreen #sadsong",
         "channel": "Universal Music India",
-        "views": 36671641,
-        "embeddable": true
+        "views": 122242,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "ZR4k8gFXNyk",
-        "title": "Tu Hi Re | 2.0 | Rajinikanth | Akshay Kumar | A.R. Rahman | S. Shankar",
-        "channel": "Dharma Productions",
-        "views": 28731971,
-        "embeddable": true
-      },
-      {
-        "videoId": "ZEKVXZU127Q",
-        "title": "Tu Hi re  Abhijit pohankar feat Hariharan & Pt Ajay pohankar mov",
-        "channel": "Vikram Shankar",
-        "views": 5205268,
-        "embeddable": true
-      },
-      {
-        "videoId": "pjYU9bbM5to",
-        "title": "Tu Hi Re (Lyrical Video) | A. R. Rahman | Hariharan, Kavita Krishnamurthy | Revibe | Hindi Songs",
+        "videoId": "tbNDoahbiQY",
+        "title": "Tu Hi Re - Bombay | Old Bollywood Songs",
         "channel": "Universal Music India",
-        "views": 2557793,
-        "embeddable": true
+        "views": 115738,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "IrEXmXSla2Y",
-        "title": "Tu Hi Re Tu Hi Re - Bombay (1995)",
-        "channel": "Rayhan Murshed",
-        "views": 915515,
-        "embeddable": true
+        "videoId": "EcBBfTMvaIw",
+        "title": "Tu Hi Re - Bombay | Hariharan",
+        "channel": "Universal Music India",
+        "views": 111582,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "YsW9YlOXFvk",
+        "title": "Tu Hi Re (Vertical Video) Bombay | A. R. Rahman | Hariharan, Kavita K | Bollywood Love Song",
+        "channel": "Universal Music India",
+        "views": 47510,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "7nDxyS23ePQ",
+        "title": "Tu Hi Re | Bombay #flute #hariharan",
+        "channel": "Universal Music India",
+        "views": 31945,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "yvg_Bt0qGd4",
+        "title": "Tu Hi Re (Music Video) A. R. Rahman | Bombay Movie | Hariharan, Kavita K | Bollywood Hindi Song",
+        "channel": "UMusicIndiaVEVO",
+        "views": 9763,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
-    "title": "Kya Kare Kya Na Kare",
-    "film": "Rangeela",
-    "isFilm": true,
-    "singers": [
-      "Udit Narayan"
-    ],
-    "composer": "A. R. Rahman",
-    "year": 1995,
-    "videoId": "o5UhsxipDq0",
-    "channel": "Tips Official",
-    "videoTitle": "Kya Kare Kya Na Kare | Urmila Matondkar | Aamir Khan | Udit Narayan | Rangeela | Hindi Song 90's",
-    "viewsAtResolve": 4452587,
-    "alternatives": [
-      {
-        "videoId": "Adb8ZKmpNjc",
-        "title": "देश मेरा रंगीला डांस वीडियो | Desh Mera Rangila | Fanaa | Independence Day  Special Dance video",
-        "channel": "Shikha Patel",
-        "views": 12398479,
-        "embeddable": true
-      },
-      {
-        "videoId": "uLoey6BM8ak",
-        "title": "Desh Rangeela Rangeela | देश मेरा रंगीला डांस वीडियो | Fanaa | Independence Day Special | 15 August",
-        "channel": "Bindass Mamta",
-        "views": 4006553,
-        "embeddable": true
-      },
-      {
-        "videoId": "-mk_mvPQGkY",
-        "title": "Kya Kare Kya Na Kare | Urmila Matondkar | Aamir Khan | Udit Narayan | Rangeela (1995)",
-        "channel": "King Of 90's",
-        "views": 683087,
-        "embeddable": true
-      },
-      {
-        "videoId": "NiszMlqvofg",
-        "title": "Kya Karein Kya Na Karein - Rangeela | Udit Narayan | Live-in Concert Bangladesh 2014",
-        "channel": "A. R. Rahman",
-        "views": 274067,
-        "embeddable": true
-      },
-      {
-        "videoId": "UTJGOUobq6Q",
-        "title": "Kya Kare Kya Na Kare Song REACTION!! | Rangeela | Urmila Matondkar & Aamir Khan",
-        "channel": "OUR STUPID REACTIONS",
-        "views": 193338,
-        "embeddable": true
-      }
-    ],
-    "approved": true
-  },
-  {
-    "title": "Yaai Re",
+    "title": "Rangeela Re",
     "film": "Rangeela",
     "isFilm": true,
     "singers": [
       "Asha Bhosle"
     ],
     "composer": "A. R. Rahman",
-    "matchTitle": "Yai Re",
-    "query": "Yai Re Yai Re Rangeela song",
     "year": 1995,
-    "videoId": "dgZG_FQlG20",
+    "videoId": "U_xcPOpY2VQ",
     "channel": "Tips Official",
-    "videoTitle": "Rangeela Re - Yai Re Yai Re - Rangeela - Urmila Matondkar - AR Rahman - Asha Bhosle",
-    "viewsAtResolve": 867525,
+    "videoTitle": "Urmila Matondkar DANCES to her famous 'Rangeela Re' #bollywood #hindisong #90severgreen #90s",
+    "viewsAtResolve": 339651,
+    "uploads": [
+      "U_xcPOpY2VQ",
+      "abRHwhvYND4"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "GNFy-Vrh-6M",
-        "title": "Yai Re | Yo Yo Honey Singh, Iulia Vantur | Mihir Gulati | Honey Singh Remake Songs | Party Song",
+        "videoId": "abRHwhvYND4",
+        "title": "Aamir Khan on Rangeela Re-Release | Urmila, Jackie Shroff, Ram Gopal Varma, A.R.Rahman | 28 Nov",
         "channel": "Tips Official",
-        "views": 45746162,
-        "embeddable": true
-      },
-      {
-        "videoId": "QSpQkE5D_WI",
-        "title": "Rangeela Re | Urmila Matondkar | Aditya Narayan | Asha Bhosle | Rangeela Movie | Popular Hindi Song",
-        "channel": "Tips Official",
-        "views": 35732280,
-        "embeddable": true
-      },
-      {
-        "videoId": "i65HIFzIfec",
-        "title": "Rangeela Re | Rangeela | Urmila Matondkar | Aditya Narayan | Asha Bhosle",
-        "channel": "90's Gaane",
-        "views": 14662534,
-        "embeddable": true
-      },
-      {
-        "videoId": "A8xNU7IAjY8",
-        "title": "Rangeela Re 8K Full Video Song | Rangeela | Urmila Matondkar | Aditya Narayan | Asha Bhosle |",
-        "channel": "Bollywood Shorts",
-        "views": 2968899,
-        "embeddable": true
-      },
-      {
-        "videoId": "f6IEGNGgXRI",
-        "title": "Hoja Rangeela re! Urmila Matondkar | Yai Re Yai Re Jor Laga Ke Nacho Re | Asha Bhosle | Aditya",
-        "channel": "Hindi Film Music",
-        "views": 2398226,
-        "embeddable": true
+        "views": 33908,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Humma Humma",
@@ -1188,48 +878,147 @@
     "composer": "A. R. Rahman",
     "query": "Humma Humma Bombay Hindi song A R Rahman",
     "year": 1995,
-    "videoId": "HiJr9A-wZJY",
-    "channel": "Madhosh With Bollywood",
-    "videoTitle": "Humma Humma original song from Bombay| A R Rahman",
-    "viewsAtResolve": 10714,
+    "videoId": "iS_vWPIm0hw",
+    "channel": "Universal Music India",
+    "videoTitle": "Hamma Hamma (Ek Ho Gaye Hum Aur Tum) A.R. Rahman | Remo Fernandes  | Arvind S, Manisha K | Bombay",
+    "viewsAtResolve": 71664,
+    "uploads": [
+      "iS_vWPIm0hw",
+      "Yj2aEjvMs3c"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "1tVL11ULjYY",
-        "title": "The Humma Song – OK Jaanu | Shraddha Kapoor | Aditya Roy Kapur | @ARRahman, Badshah, Tanishk",
-        "channel": "Sony Music India",
-        "views": 424209290,
-        "embeddable": true
-      },
-      {
-        "videoId": "6XMFMFvSTa4",
-        "title": "Ek Ho Gaye Hum Aur Tum (Lyrical Video) | Remo Fernandes | A. R. Rahman | Bombay",
-        "channel": "Universal Music India",
-        "views": 9924804,
-        "embeddable": true
-      },
-      {
-        "videoId": "SMK57IW8sqg",
-        "title": "Humma Humma - A.R. Rahman Live in Chennai",
-        "channel": "BToS Productions",
-        "views": 9566825,
-        "embeddable": true
-      },
-      {
-        "videoId": "fx_PfCkeZ6A",
-        "title": "Bombay 1995 (Hindi) | All movie Songs |Jukebox | A. R. Rahman | Hariharan, Kavita Krishnamurthy|",
-        "channel": "Legend of Rafi & Lata ",
-        "views": 2704754,
-        "embeddable": true
-      },
-      {
-        "videoId": "nvKZ8EETiPE",
-        "title": "The Humma Song - A.R. Rahman, Badshah, Tanishk Bagchi, Jubin Nautiyal (Lyrics) | 7clouds Hindi",
-        "channel": "7clouds Hindi",
-        "views": 2691870,
-        "embeddable": true
+        "videoId": "Yj2aEjvMs3c",
+        "title": "Hamma Hamma (Ek Ho Gaye Hum Aur Tum) A.R. Rahman | Remo Fernandes | Arvind S, Manisha K | Bombay",
+        "channel": "UMusicIndiaVEVO",
+        "views": 14785,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Tanha Tanha",
+    "film": "Rangeela",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": "A. R. Rahman",
+    "year": 1995,
+    "videoId": null,
+    "channel": null,
+    "videoTitle": null,
+    "viewsAtResolve": null,
+    "uploads": [],
+    "alternatives": [],
     "approved": false,
-    "note": "Only unofficial uploads found. Needs a videoId by hand."
+    "note": "No upload found.",
+    "resolveNote": null
+  },
+  {
+    "title": "Yaai Re",
+    "film": "Rangeela",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": "A. R. Rahman",
+    "matchTitle": "Yai Re",
+    "query": "Yai Re Yai Re Rangeela song",
+    "year": 1995,
+    "videoId": null,
+    "channel": null,
+    "videoTitle": null,
+    "viewsAtResolve": null,
+    "uploads": [],
+    "alternatives": [],
+    "approved": false,
+    "note": "No upload found.",
+    "resolveNote": null
+  },
+  {
+    "title": "Kya Kare Kya Na Kare",
+    "film": "Rangeela",
+    "isFilm": true,
+    "singers": [
+      "Udit Narayan"
+    ],
+    "composer": "A. R. Rahman",
+    "year": 1995,
+    "videoId": null,
+    "channel": null,
+    "videoTitle": null,
+    "viewsAtResolve": null,
+    "uploads": [],
+    "alternatives": [],
+    "approved": false,
+    "note": "No upload found.",
+    "resolveNote": null
+  },
+  {
+    "title": "Hai Rama",
+    "film": "Rangeela",
+    "isFilm": true,
+    "singers": [
+      "Hariharan",
+      "Swarnalatha"
+    ],
+    "composer": "A. R. Rahman",
+    "year": 1995,
+    "videoId": null,
+    "channel": null,
+    "videoTitle": null,
+    "viewsAtResolve": null,
+    "uploads": [],
+    "alternatives": [],
+    "approved": false,
+    "note": "No upload found.",
+    "resolveNote": null
+  },
+  {
+    "title": "Main To Raste Se Ja Raha Tha",
+    "film": "Coolie No. 1",
+    "isFilm": true,
+    "singers": [
+      "Kumar Sanu",
+      "Alka Yagnik"
+    ],
+    "composer": "Anand–Milind",
+    "year": 1995,
+    "videoId": null,
+    "channel": null,
+    "videoTitle": null,
+    "viewsAtResolve": null,
+    "uploads": [],
+    "alternatives": [],
+    "approved": false,
+    "note": "No upload found.",
+    "resolveNote": null
+  },
+  {
+    "title": "Husn Hai Suhana",
+    "film": "Coolie No. 1",
+    "isFilm": true,
+    "singers": [
+      "Abhijeet",
+      "Chandana Dixit"
+    ],
+    "composer": "Anand–Milind",
+    "query": "Husn Hai Suhana Coolie No 1 1995 Govinda Karisma",
+    "year": 1995,
+    "videoId": null,
+    "channel": null,
+    "videoTitle": null,
+    "viewsAtResolve": null,
+    "uploads": [],
+    "alternatives": [],
+    "clipStart": 84,
+    "approved": false,
+    "note": "No upload found.",
+    "resolveNote": null
   }
 ]

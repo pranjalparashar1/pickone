@@ -13,49 +13,13 @@
     "videoId": "G-XMiVMlLRI",
     "channel": "T-Series",
     "videoTitle": "DANCE MERI RANI: Guru Randhawa Ft Nora Fatehi | Tanishk, Zahrah | Rashmi Virag, Bosco | Bhushan K",
-    "viewsAtResolve": 287706143,
+    "viewsAtResolve": 287788651,
+    "uploads": [
+      "G-XMiVMlLRI",
+      "DIw43JGXWW0"
+    ],
     "source": "index",
     "alternatives": [
-      {
-        "videoId": "YAOIbHBEvi0",
-        "title": "Tu Meri Full Video | BANG BANG! | Hrithik Roshan & Katrina Kaif | Vishal Shekhar | Dance Party Song",
-        "channel": "Zee Music Company",
-        "views": 268285618,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "JW49iK-crwY",
-        "title": "Mehboob Mere | Fiza | Sushmita Sen | Sunidhi Chauhan & Karsan Sargathiya | Anu Malik | Dance Song",
-        "channel": "Tips Official",
-        "views": 166422747,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "J1SVvFhabwY",
-        "title": "Naach Meri Jaan Full Video | Disney's ABCD 2 | Varun Dhawan & Shraddha Kapoor | Sachin Jigar | dance",
-        "channel": "Zee Music Company",
-        "views": 29232832,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "WDGRIn8Avao",
-        "title": "Tu Meri | BANG BANG! | Hrithik Roshan & Katrina Kaif | Vishal Shekhar | Dance Party Song | Lyrical",
-        "channel": "Zee Music Company",
-        "views": 9201052,
-        "embeddable": true,
-        "fetchedAt": "2026-12-10"
-      },
-      {
-        "videoId": "GzZzjg8HUjU",
-        "title": "O Behna Meri | Sisters Special Dance Choreography | Twirl With Jazz",
-        "channel": "Twirlwithjazz By Jasmin Dangodra",
-        "views": 6846026,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
       {
         "videoId": "DIw43JGXWW0",
         "title": "Zindagi Meri Dance Dance Song | Daddy | Arjun Rampal | Aishwarya Rajesh",
@@ -63,9 +27,50 @@
         "views": 6515234,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "GAEm6yFqh2Y",
+        "title": "DANCE MERI RANI (Lyrical) Guru Randhawa, Nora Fatehi, Tanishk, Zahrah, Rashmi Virag, Bhushan K",
+        "channel": "T-Series",
+        "views": 4650846,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ybBj5CN7xv8",
+        "title": "Zindagi Meri Dance Dance Song With Lyrics | Daddy | Arjun Rampal | Aishwarya Rajesh",
+        "channel": "T-Series",
+        "views": 3344334,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "3tGWDL9Haeo",
+        "title": "DANCE MERI RANI Audio | Guru Randhawa Ft Nora Fatehi | Tanishk, Zahrah|Rashmi Virag, Bosco|Bhushan K",
+        "channel": "T-Series",
+        "views": 333920,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "rTe_1CkFaFk",
+        "title": "Zindagi Meri Dance Dance Song (Full Audio Song) | Daddy | Arjun Rampal | Aishwarya Rajesh",
+        "channel": "T-Series",
+        "views": 311283,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "ZzNc1vNHgmU",
+        "title": "Mehboob Mere #dance #hindisong #bollywood #music #bollywoodsongs #fiza #sunidhichauhan",
+        "channel": "Tips Official",
+        "views": 167350,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": false
+    "approved": true,
+    "resolveNote": null
   },
   {
     "title": "Zindagi Ki Yahi Reet Hai",
@@ -84,8 +89,12 @@
     "videoId": "4Tpm7D4-6DU",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "\"Zindagi Ki Yahi Reet Hai\" Lyrical Video | Mr. India | Kishore Kumar | Javed Akhtar | Anil Kapoor",
-    "viewsAtResolve": 101414901,
-    "source": "search",
+    "viewsAtResolve": 101593768,
+    "uploads": [
+      "4Tpm7D4-6DU",
+      "6db52BxXxfQ"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "6db52BxXxfQ",
@@ -136,82 +145,62 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 143,
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 143
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
-    "title": "Hawa Hawai",
-    "film": "Mr. India",
+    "title": "Patli Kamar Lambe Baal",
+    "film": "Loha",
     "isFilm": true,
-    "singers": [
-      "Kavita Krishnamurthy"
-    ],
-    "composer": "Laxmikant–Pyarelal",
-    "alsoSearch": true,
-    "filmAliases": [
-      "Mr India",
-      "Mister India"
-    ],
+    "singers": [],
+    "composer": null,
     "year": 1987,
-    "videoId": "IgKdXLfxgQQ",
+    "videoId": "Ef3StT6yxAk",
     "channel": "T-Series Bollywood Classics",
-    "videoTitle": "'Hawa Hawai\" Full Video Song | Mr. India | Sridevi,Anil Kapoor | Kavita Krishnamurthy | Javed Akhtar",
-    "viewsAtResolve": 67522888,
-    "source": "search",
+    "videoTitle": "Patli Kamar Lambe Baal Lyrical Video | Loha | Anuradha P, Kavita K | Dharmendra, Shatrughan Sinha",
+    "viewsAtResolve": 87864370,
+    "uploads": [
+      "Ef3StT6yxAk",
+      "SFznt7KDpDo"
+    ],
+    "source": "index",
     "alternatives": [
       {
-        "videoId": "-8QTG6c6GLk",
-        "title": "Lyrical Video \"Hawa Hawai\" | Mr. India | Kavita Krishnamurthy | Sridevi",
+        "videoId": "SFznt7KDpDo",
+        "title": "Patli Kamar Lambe Baal - Video Song | Loha | Anuradha Paudwal, Kavita Krishnamurthy | Mandakini",
         "channel": "T-Series Bollywood Classics",
-        "views": 5837424,
+        "views": 15216875,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "k13FdZNq2zc",
-        "title": "Hawa Hawai - Video Song | Mr. India | Kavita Krishnamurthy | Javed Akhtar | Anil Kapoor, Sridevi",
-        "channel": "T-Series Bollywood Classics",
-        "views": 3555049,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "UgFSKcQBZ_M",
-        "title": "Hawa Hawai - Mr. India -by Kavita Krishnamurthy Live HappyLucky Entertainment",
-        "channel": "HAPPY LUCKY ENTERTAINMENT",
-        "views": 1664903,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "uSzApX_TCrw",
-        "title": "Hawa Hawai | Mr. India | Kavita Krishnamurthy | Sridevi",
-        "channel": "AliSvitMusik",
-        "views": 1172760,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "aUPHa1QAEhQ",
-        "title": "Hawa Hawai - Mr India | Richa Chandra Choreography",
-        "channel": "Richa Chandra",
-        "views": 686839,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "Mg1gsALMJk8",
-        "title": "Hawa Hawai  Full Video Song   Mr  India   Sridevi,Anil Kapoor   Kavita Krishnamurthy   Javed Akhtar",
-        "channel": "Subtitle Song",
-        "views": 581933,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 71
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Zooby Zooby",
+    "film": "Dance Dance",
+    "isFilm": true,
+    "singers": [
+      "Alisha Chinai"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "HXbq49vLRC8",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "\"Zooby Zooby\" Lyrical Video | Dance Dance | Alisha Chinoy | Bappi Lahiri | Mithun, Smita Patil",
+    "viewsAtResolve": 101144485,
+    "uploads": [
+      "HXbq49vLRC8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Patjhad Saawan Basant Bahar",
@@ -227,8 +216,12 @@
     "videoId": "Oqg5u-JI3vI",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "Patjhad Saawan Basant Bahaar Full Song | Sindoor | Lata Mangeshkar, Mohd Aziz | Govinda, Neelam",
-    "viewsAtResolve": 54980878,
-    "source": "search",
+    "viewsAtResolve": 55056042,
+    "uploads": [
+      "Oqg5u-JI3vI",
+      "ZtGqkjZS4tU"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "ZtGqkjZS4tU",
@@ -279,9 +272,160 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 154,
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 154
+    "resolveNote": null
+  },
+  {
+    "title": "Hawa Hawai",
+    "film": "Mr. India",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy"
+    ],
+    "composer": "Laxmikant–Pyarelal",
+    "alsoSearch": true,
+    "filmAliases": [
+      "Mr India",
+      "Mister India"
+    ],
+    "year": 1987,
+    "videoId": "IgKdXLfxgQQ",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "'Hawa Hawai\" Full Video Song | Mr. India | Sridevi,Anil Kapoor | Kavita Krishnamurthy | Javed Akhtar",
+    "viewsAtResolve": 67576273,
+    "uploads": [
+      "IgKdXLfxgQQ",
+      "vdgwvgYdQT8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "vdgwvgYdQT8",
+        "title": "'Hawa Hawai\" Full Video Song | Mr. India | Kavita Krishnamurthy | Javed Akhtar |Anil Kapoor, Sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 11269838,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "-8QTG6c6GLk",
+        "title": "Lyrical Video \"Hawa Hawai\" | Mr. India | Kavita Krishnamurthy | Sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5837424,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "k13FdZNq2zc",
+        "title": "Hawa Hawai - Video Song | Mr. India | Kavita Krishnamurthy | Javed Akhtar | Anil Kapoor, Sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 3555049,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "UgFSKcQBZ_M",
+        "title": "Hawa Hawai - Mr. India -by Kavita Krishnamurthy Live HappyLucky Entertainment",
+        "channel": "HAPPY LUCKY ENTERTAINMENT",
+        "views": 1664903,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "uSzApX_TCrw",
+        "title": "Hawa Hawai | Mr. India | Kavita Krishnamurthy | Sridevi",
+        "channel": "AliSvitMusik",
+        "views": 1172760,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "aUPHa1QAEhQ",
+        "title": "Hawa Hawai - Mr India | Richa Chandra Choreography",
+        "channel": "Richa Chandra",
+        "views": 686839,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 71,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Tu Ladki Number One Hai",
+    "film": "Loha",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "YmimufRFSrs",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tu Ladki Number One Hai Lyrical Video | Loha | Shabbir Kumar, Alka Yagnik | Dharmendra, Mandakini",
+    "viewsAtResolve": 51590900,
+    "uploads": [
+      "YmimufRFSrs",
+      "CpkRYHEXv8s"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "CpkRYHEXv8s",
+        "title": "Tu Ladki Number One Hai Full Song | Loha | Dharmendra, Shatrughan Sinha, Mandakini",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2801849,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Mr. India",
+    "film": "Mr. India",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "sUQynsqrkcE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mr.India \"Parody Song\"Lyrical Video|Shabbir Kumar,Aanuradha Paudwal|Javed Akhtar|Anil Kapoor,Sridevi",
+    "viewsAtResolve": 43943967,
+    "uploads": [
+      "sUQynsqrkcE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Naam Sare Mujhe Bhool Jane Lage",
+    "film": "Sindoor",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar",
+      "Mohammed Aziz"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "iel0PbOEiy0",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Naam Saare Mujhe Bhool | Govinda | Neelam | Sindoor | Lata | Mohd Aziz | Best Hindi Songs",
+    "viewsAtResolve": 34522639,
+    "uploads": [
+      "iel0PbOEiy0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Kaate Nahin Katte",
@@ -301,8 +445,12 @@
     "videoId": "9FjuBvzF1E4",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "Kate Nahin Kat Te -Video Song | Mr. India | Kishore Kumar, Alisha Chanai | Anil Kapoor, Sridevi",
-    "viewsAtResolve": 23634610,
-    "source": "search",
+    "viewsAtResolve": 23643009,
+    "uploads": [
+      "9FjuBvzF1E4",
+      "EK00yMk9sKc"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "EK00yMk9sKc",
@@ -353,9 +501,10 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 31,
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 31
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
   },
   {
     "title": "Mera Kuchh Saamaan",
@@ -370,8 +519,12 @@
     "videoId": "OlvXDGJAMT0",
     "channel": "Goldmines Gaane Sune Ansune",
     "videoTitle": "Mera Kuch Samaan | Asha Bhosle | Ijaazat 1987 Songs | Anuradha Patel",
-    "viewsAtResolve": 21563108,
-    "source": "search",
+    "viewsAtResolve": 21571772,
+    "uploads": [
+      "OlvXDGJAMT0",
+      "YzN4NpblU98"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "YzN4NpblU98",
@@ -390,6 +543,22 @@
         "fetchedAt": "2026-12-11"
       },
       {
+        "videoId": "87AHBOc2KSU",
+        "title": "मेरा कुछ सामान तुम्हारे पास पड़ा है🙍‍♀️|best of Asha bhosle|Ijaazat| #lyrics #song #short #sadstatus",
+        "channel": "Reema Films ",
+        "views": 29652,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "b-4wji19qno",
+        "title": "Mera Kuch Saman (Lyrics On Screen) | Asha Bhosle | Ijaazat 1987 | 80’s Classic Song",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 28040,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
         "videoId": "LqGO2ZUwiXw",
         "title": "MERA KUCHH SAMAN | SAYLI KAMBLE INDIAN IDOL | IJAAZAT SONGS | ASHA BHOSLE | PUNEET SHARMA MUSIC",
         "channel": "PUNEET SHARMA MUSIC",
@@ -398,32 +567,41 @@
         "fetchedAt": "2026-12-11"
       },
       {
-        "videoId": "nu5qydd__F8",
-        "title": "Mera Kuch Saamaan 🥰 | मेरा कुछ सामान 💞 | Ijaazat | Asha Bhosle",
-        "channel": "Retro Rythem",
-        "views": 8443,
+        "videoId": "agHeszxN0yo",
+        "title": "मेरा कुछ सामान HD - इजाज़त - अनुराधा पटेल, नसीरुद्दीन शाह - आशा भोसले - Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 23213,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "sWZism0_3tc",
-        "title": "Mera Kuchh Samaan | Asha Bhosle Evergreen Classic | Ijaazat | Bollywood Old Songs",
-        "channel": "Gulzaar Songs",
-        "views": 5480,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      },
-      {
-        "videoId": "fsz_bBosdsM",
-        "title": "Mera Kuchh Samaan | Asha Bhosle Evergreen Classic | Ijaazat | Bollywood Old Songs",
-        "channel": "Purane Sadabahaar Geet",
-        "views": 1345,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       }
     ],
+    "clipStart": 233,
     "approved": true,
-    "clipStart": 233
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Tere Mere Beech Mein Kaun Aayega",
+    "film": "Watan Ke Rakhwale",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz",
+      "Kavita Krishnamurthy"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "lI73Tfd4New",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Tere Mere Beech Mein Kaun | Mohammed Aziz, Kavita Krishnamurthy | Watan Ke Rakhwale Songs | Sridevi",
+    "viewsAtResolve": 20901123,
+    "uploads": [
+      "lI73Tfd4New"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Karte Hain Hum Pyar Mr. India Se",
@@ -443,8 +621,12 @@
     "videoId": "xrAhrTIupi0",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "'Karte Hain Hum Pyaar Mr. India Se' Video Song | Kishore Kumar | Kavita Krishnamurthy | Anil,Sridevi",
-    "viewsAtResolve": 19134155,
-    "source": "search",
+    "viewsAtResolve": 19144748,
+    "uploads": [
+      "xrAhrTIupi0",
+      "W0GB_ZqKHI4"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "W0GB_ZqKHI4",
@@ -485,28 +667,563 @@
         "views": 101661,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "cIHhCPjGXQg",
+        "title": "karte Hain Ham pyar mister India se Hindi song",
+        "channel": "Asfak bihari",
+        "views": 115,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "clipStart": 138,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Dance With Pa Pa",
+    "film": "Dance Dance",
+    "isFilm": true,
+    "singers": [
+      "Vijay Benedict"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "fiIklhLZ39Y",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Everybody Dance With Pa | Dance Dance Song | Mithun Chakraborty | Shakti Kapoor | Bappi Lahiri",
+    "viewsAtResolve": 12611425,
+    "uploads": [
+      "fiIklhLZ39Y",
+      "eMhGBZwOEwg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "eMhGBZwOEwg",
+        "title": "Dance With Pa Pa - Full Song | Dance Dance | Vijay Benedict | Bappi Lahiri | Mithun Chakraborty",
+        "channel": "T-Series Bollywood Classics",
+        "views": 6169627,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 138
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mata Bhi Tu",
+    "film": "Watan Ke Rakhwale",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz",
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "Kysab7t5OfU",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Mata Bhi Tu Pita Bhi Tu | Mohammed Rafi, Anuradha Paudwal | Watan Ke Rakhwale 1987 | Dharmendra",
+    "viewsAtResolve": 16450312,
+    "uploads": [
+      "Kysab7t5OfU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Chhoti Si Kahani Se",
     "film": "Ijaazat",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1987,
     "videoId": "3wmmqnoW_us",
     "channel": "Saregama Music",
     "videoTitle": "Chhoti Si Kahani Se - Asha Bhosle - Ijaazat [1987]",
-    "viewsAtResolve": 10353985,
+    "viewsAtResolve": 10362099,
+    "uploads": [
+      "3wmmqnoW_us",
+      "4GWmE0VbNbk"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "4GWmE0VbNbk",
+        "title": "Chhoti Si Kahani Se Barishon Ke Pani Se | Asha Bhosle | Ijaazat 1987 Songs | Rekha",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 4084825,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "HgkU3vN3tH8",
+        "title": "Chotisi Kahani Se Barishon Ke Pani Se | Ijaazat | #GoldminesGaaneSuneAnsune #NaseeruddinShah #Rekha",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 50297,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ebbBmO2b22Q",
+        "title": "छोटी सी कहानी से HD - इजाज़त - रेखा, नसीरुद्दीन शाह - आशा भोसले - Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 25331,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 66,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Romeo",
+    "film": "Dance Dance",
+    "isFilm": true,
+    "singers": [
+      "Alisha Chinai",
+      "Vijay Benedict"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "9uSxEtq6yGI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Romeo - Full Song | Dance Dance | Alisha Chanai, Vijay Benedict | Bappi Lahiri | Mithun Chakraborty",
+    "viewsAtResolve": 14393971,
+    "uploads": [
+      "9uSxEtq6yGI"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 66
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Parody",
+    "film": "Mr. India",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "V3rRrDT9HN4",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Parody Song - Video Song | Mr. India | Shabbir Kumar, Aanuradha Paudwal | Anil Kapoor, Sridevi",
+    "viewsAtResolve": 13466186,
+    "uploads": [
+      "V3rRrDT9HN4",
+      "xhmzRLNLEfs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "dVQPnVFOfeg",
+        "title": "Parody Song Full Song (Audio) | Mr. India | Anil Kapoor, Sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 510712,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Na Zulm Na Zalim Ka",
+    "film": "Hukumat",
+    "isFilm": true,
+    "singers": [
+      "Alka Yagnik",
+      "Kavita Krishnamurthy",
+      "Mohammed Aziz"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "oBos6xmglQ0",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Na Zulam Na Zalim Ka - Full Song | Hukumat | Mohd.Aziz,Kavita Krishnamurthy,Alka yagnik |Dharmendra",
+    "viewsAtResolve": 9827780,
+    "uploads": [
+      "oBos6xmglQ0",
+      "GbjYyH6bnpY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "GbjYyH6bnpY",
+        "title": "Na Zulam Na Zalim Ka | Alka Yagnik, Mohammed Aziz, Kavita Krishnamurthy| Hukumat Songs | Dharmendra",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 4146885,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Z2d2KdSsqNQ",
+        "title": "Na Zulam Na Zalim Ka Full Song | Hukumat | Dharmendra, Rati Agnihotri",
+        "channel": "T-Series Bollywood Classics",
+        "views": 808479,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "Wk5UYlop8QY",
+        "title": "ना ज़ुल्म ना ज़ालिम का HD - हुकूमत - धर्मेन्द्र, रति - अलका याग्निक, मोहम्मद अज़ीज़, कविता कृष्णमूर्ति",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 125240,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "9GY238M3qYc",
+        "title": "Na Zulm Na Zalim Ka - Video Song | Hukumat | Mohammed Aziz, Kavita Krishnamurthy | Dharmendra",
+        "channel": "T-Series Bollywood Classics",
+        "views": 14342,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Super Dancer",
+    "film": "Dance Dance",
+    "isFilm": true,
+    "singers": [
+      "Alisha Chinai",
+      "Bappi Lahiri"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "4VEpjjPrpj4",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Super Dancer Aaye Hai - Mithun - Smita Patil - Dance Dance - Bollywood Songs - Bappi Lahiri",
+    "viewsAtResolve": 11835556,
+    "uploads": [
+      "4VEpjjPrpj4",
+      "9zNuvttwjJU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "9zNuvttwjJU",
+        "title": "Super Dancer Lyrical Video | Dance Dance | Bappi Lahiri, Alisha Chanai | Mithun Chakraborty",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1749140,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Maine Tumhe Pyar Kiya Hai",
+    "film": "Pyaar Karke Dekho",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "aIoQH5WOOBo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Maine Tumhe Pyar Kiya Hai - Full Song | Pyaar Karke Dekho | Kishore Kumar | Bappi Lahiri | Govinda",
+    "viewsAtResolve": 13535249,
+    "uploads": [
+      "aIoQH5WOOBo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Qatra Qatra Milti Hai",
+    "film": "Ijaazat",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "PZzK3CVzLKo",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Katra Katra Milti Hai Katra Katra Jeene Do | Asha Bhosle | Ijaazat 1987 Songs|  R. D. Burman | Rekha",
+    "viewsAtResolve": 11676804,
+    "uploads": [
+      "PZzK3CVzLKo",
+      "fi7x967DhAY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "fi7x967DhAY",
+        "title": "Katra Katra Milti Hai Katra Katra Jeene Do | Ijaazat | #GoldminesGaaneSuneAnsune #Rekha #AshaBhosle",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 58846,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "xsWTm4fD1CQ",
+        "title": "कतरा कतरा मिलती हैं कतरा कतरा जीने दो HD - इजाज़त - रेखा, नसीरुद्दीन शाह - आशा भोसले - Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 10268,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Teri Hasti Hai Kya",
+    "film": "Loha",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "tW5H8Z2hxrw",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Teri Hasti Hai Kya - Full Song | Loha | Laxmikant-Pyarelal | Dharmendra, Shatrughan Sinha, Mandakini",
+    "viewsAtResolve": 6241868,
+    "uploads": [
+      "tW5H8Z2hxrw",
+      "VRfhwv1k-Uw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "VRfhwv1k-Uw",
+        "title": "Teri Hasti Hai Kya - Video Song | Loha | Laxmikant-Pyarelal | Dharmendra,Shatrughan Sinha, Mandakini",
+        "channel": "T-Series Bollywood Classics",
+        "views": 4399142,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Saat Taalon Mein Rakh",
+    "film": "Loha",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "ijXyaNCEQ5E",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Saat Taalon Mein Rakh - Full Video Song | Loha | Anuradha Paudwal, Kavita Krishnamurthy | Dharmendra",
+    "viewsAtResolve": 9582812,
+    "uploads": [
+      "ijXyaNCEQ5E"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Aa Gaya Aa Gaya Halwawala",
+    "film": "Dance Dance",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "7TZBvtyOIfI",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Aa Gaya Aa Gaya Halwawala - Mithun - Smita Patil - Dance Dance - Bollywood Party Songs",
+    "viewsAtResolve": 6351851,
+    "uploads": [
+      "7TZBvtyOIfI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Chalo Chalo Door Kahin",
+    "film": "Sindoor",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "oTyiKw0NsW4",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Chalo Chalo Door Kahin - Govinda - Neelam - Sindoor - Kavita Krishnamurthy - Best Hindi Songs",
+    "viewsAtResolve": 4985841,
+    "uploads": [
+      "oTyiKw0NsW4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Aap Ke Aa Jaane Se",
+    "film": "Khudgarz",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz",
+      "Sadhana Sargam"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "K6VOF0ymgnI",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Aap Ke Aa Jane Se | Khudgarz | Govinda, Neelam | Mohammed Aziz & Sadhana Sargam | Rajesh Roshan",
+    "viewsAtResolve": 3644135,
+    "uploads": [
+      "K6VOF0ymgnI",
+      "tv6sI2vm63E"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "tv6sI2vm63E",
+        "title": "Aap Ke Aa Jane Se - Govinda & Neelam | Mohammed Aziz & Sadhana Sargam | Khudgarz | Superhit Song",
+        "channel": "Zee Music Classic",
+        "views": 84324,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "It's My Challenge",
+    "film": "Pyaar Karke Dekho",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "bmOrFyq_Cns",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "It's My Challenge Full Song | Pyaar Karke Dekho | Govinda, Mandakini",
+    "viewsAtResolve": 3499746,
+    "uploads": [
+      "bmOrFyq_Cns"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Madhavi",
+    "film": "Loha",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "vw-h5im7Yyo",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Loha (1987) HD Songs | लोहा | Dharmendra | Shatrughan Sinha | Mandakini | Madhavi | Karan Kapoor",
+    "viewsAtResolve": 2751623,
+    "uploads": [
+      "vw-h5im7Yyo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "note": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Patthar Ke Sanam Kuchh Bol Zara",
+    "film": "Watan Ke Rakhwale",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "1C-6nso5Wmg",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Patthar Ke Sanam Kuchh Bol Zara | Watan Ke Rakhwale | #GoldminesGaaneSuneAnsune #Sridevi #Mithun",
+    "viewsAtResolve": 1528123,
+    "uploads": [
+      "1C-6nso5Wmg",
+      "ntiPPj9eD4w"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "ntiPPj9eD4w",
+        "title": "Patthar Ke Sanam Kuchh Bol Zara With Lyrics |वतन के रखवाले | मोहम्मद अज़ीज़,अनुराधा| Sridevi, Mithun",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 626811,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Pairody",
+    "film": "Mr. India",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "xhmzRLNLEfs",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pairody Video Song - Mr. India | Shabbir Kumar,Anuradha Paudwal | Javed Akhtar |Anil Kapoor,Sri Devi",
+    "viewsAtResolve": 2055710,
+    "uploads": [
+      "xhmzRLNLEfs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": false,
+    "note": "Same song as Parody.",
+    "resolveNote": null
+  },
+  {
+    "title": "Dil Mera Todo Na",
+    "film": "Dance Dance",
+    "isFilm": true,
+    "singers": [
+      "Alisha Chinai"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "WAPVKEaYsnw",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Honton Pe Taaje Gulab Ki Lali…Dil Mera Todo Na (HD) - Dance Dance Songs - Mandakini - Mithun",
+    "viewsAtResolve": 1946466,
+    "uploads": [
+      "WAPVKEaYsnw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Action Movies",
@@ -518,23 +1235,217 @@
     "videoId": "asCCA3kX-6g",
     "channel": "Venus Movies",
     "videoTitle": "Bollywood Action Movies | Pyaar Karke Dekho | Hindi Movies | Govinda Movies",
-    "viewsAtResolve": 1864982,
+    "viewsAtResolve": 1864992,
+    "uploads": [
+      "asCCA3kX-6g"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Zindagi Ka Naam Dosti-Duet",
-    "film": "Khudgarz",
+    "title": "Watan Ke Rakhwale",
+    "film": "Watan Ke Rakhwale",
     "isFilm": true,
     "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "nWQABvHVKzc",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "पत्थर के सनम कुछ बोल ज़रा HD- वतन के रखवाले- मिथुन चक्रवर्ती, श्रीदेवी- मोहम्मद अज़ीज़,अनुराधा पौडवाल",
+    "viewsAtResolve": 1772898,
+    "uploads": [
+      "nWQABvHVKzc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Hum Gharibon Ne Tera",
+    "film": "Loha",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "p1OG4iep_aU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Hum Gharibon Ne Tera Full Song | Loha | Dharmendra, Shatrughan Sinha, Mandakini",
+    "viewsAtResolve": 1706421,
+    "uploads": [
+      "p1OG4iep_aU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Kismat Achchhi Meri Ban Gayi Tu",
+    "film": "Pyaar Karke Dekho",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "AdjLTG0Clyo",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Kismat Achchhi Meri Ban Gayi Tu Full Song | Pyaar Karke Dekho | Govinda, Mandakini",
+    "viewsAtResolve": 1465629,
+    "uploads": [
+      "AdjLTG0Clyo"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Collection",
+    "film": "Sindoor",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "9O-yqpc1Dnk",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Sindoor {HD} - Songs Collection - Govinda - Shashi Kapoor - Neelam - Lata Mangeshkar",
+    "viewsAtResolve": 1025406,
+    "uploads": [
+      "9O-yqpc1Dnk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Jabse Tujhe Dekha Rab Se Tujhe Manga",
+    "film": "Pyaar Karke Dekho",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "AVEfqGEILTA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Jabse Tujhe Dekha Rab Se Tujhe Manga Full Song | Pyaar Karke Dekho | Govinda, Mandakini",
+    "viewsAtResolve": 976766,
+    "uploads": [
+      "AVEfqGEILTA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Khali Haath Sham Aayi",
+    "film": "Ijaazat",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "D96Ni_A4BxM",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Khali Haath Sham Aayi Hai | Asha Bhosle | Ijaazat 1987 Songs | Rekha",
+    "viewsAtResolve": 651200,
+    "uploads": [
+      "D96Ni_A4BxM",
+      "d4bSTOvZNEg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "d4bSTOvZNEg",
+        "title": "Khali Haath Shaam Aayi Hai With Lyrics | Asha Bhosle | Ijaazat Songs | Rekha",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 287777,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "cUuhtJHur3g",
+        "title": "Khali Haath Sham With Lyrics |\"खाली हाथ शाम आयी है\" गाने के बोल | Ijaazat | Rekha and Naseeruddin",
+        "channel": "Saregama Music",
+        "views": 245791,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "TRJowB1VBec",
+        "title": "Khali Haath Shaam Aayi Hai With Lyrics | Ijaazat | #GoldminesGaaneSuneAnsune #Rekha #AshaBhosle",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 74608,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "fDIhfmhxumo",
+        "title": "Khali Haat Sham Ayi Hai - Lyrical | Asha Bhosle | R D Burman | Gulzar | Rekha | Ijaazat",
+        "channel": "Saregama Ghazal",
+        "views": 14736,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "UTaXVIYjn0w",
+        "title": "खाली हाथ शाम आई हैं HD - इजाज़त - रेखा - आशा भोसले - Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 7645,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tumhare Bin Hum Adhoore",
+    "film": "Pyaar Karke Dekho",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "K6KZ1JyU5tE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tumhare Bin Hum Adhoore Full Song | Pyaar Karke Dekho | Govinda, Mandakini",
+    "viewsAtResolve": 884923,
+    "uploads": [
+      "K6KZ1JyU5tE"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Zindagi Ka Naam Dosti",
+    "film": "Khudgarz",
+    "isFilm": true,
+    "singers": [
+      "Nitin Mukesh"
+    ],
     "composer": null,
     "year": 1987,
     "videoId": "fMzeH7sReTE",
     "channel": "Ishtar Music",
     "videoTitle": "Zindagi Ka Naam Dosti-Duet | Khudgarz | Lyrical video | Nitin Mukesh | Mohammed Aziz | Jeetendra",
-    "viewsAtResolve": 692975,
+    "viewsAtResolve": 704717,
+    "uploads": [
+      "fMzeH7sReTE",
+      "Un6a_ayTA60"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -544,45 +1455,297 @@
         "views": 191509,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "XYIRFbY_0qU",
+        "title": "Zindagi Ka Naam Dosti (Sad Version 2) | Khudgarz | Shatrughan Sinha & Jeetendra | Nitin Mukesh",
+        "channel": "Zee Music Classic",
+        "views": 38212,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "G7UBdBNL2J0",
+        "title": "Zindagi Ka Naam Dosti-Sad | Khudgarz | Lyrical Video | Nitin Mukesh | Jeetendra |Shatrughan",
+        "channel": "Ishtar Music",
+        "views": 25399,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "dc1ykurjjBI",
+        "title": "Zindagi Ka Naam Dosti (Duet) | Khudgarz | Jeetendra & Shatrughan Sinha | Nitin Mukesh, Mohammed Aziz",
+        "channel": "Zee Music Classic",
+        "views": 20806,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "IXKBG8izEFI",
+        "title": "Zindagi Ka Naam Dosti (Sad Version) | Khudgarz | Shatrughan Sinha | Nitin Mukesh",
+        "channel": "Zee Music Classic",
+        "views": 20103,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "clipStart": 175,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ram Ram Bol",
+    "film": "Hukumat",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar",
+      "Alka Yagnik",
+      "Kavita Krishnamurthy"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "FFbn3zm7fxw",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Ram Ram Bol | Alka Yagnik,Shabbir Kumar,Kavita Krishnamurthy| Hukumat 1987 Songs| Dharmendra",
+    "viewsAtResolve": 727203,
+    "uploads": [
+      "FFbn3zm7fxw",
+      "k9-_WcHfcpY"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "k9-_WcHfcpY",
+        "title": "Ram Ram Bol Full Song | Hukumat | Dharmendra",
+        "channel": "T-Series Bollywood Classics",
+        "views": 392816,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "_0K5gqGOQgc",
+        "title": "Ram Ram Bol - Video Song | Hukumat | Shabbir Kumar, Kavita Krishnamurthy | Dharmendra",
+        "channel": "T-Series Bollywood Classics",
+        "views": 9274,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 175
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Saajan Aa Jao",
-    "film": "Aag Hi Aag",
+    "title": "Log Kehte Hain Ke",
+    "film": "Khudgarz",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Mohammed Aziz",
+      "Sadhana Sargam"
+    ],
     "composer": null,
     "year": 1987,
-    "videoId": "j6dp4Lt_S2I",
-    "channel": "Ishtar Music",
-    "videoTitle": "Saajan Aa Jao | Aag Hi Aag  | Lyrical Video | Asha Bhosle | Shabbir | Chunky | Neelam | Dharmendra",
-    "viewsAtResolve": 644033,
+    "videoId": "V9c7bZmRAyQ",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Log Kehte Hain | Khudgarz | Jeetendra, Bhanupriya  | Mohammed Aziz & Sadhana Sargam | Rajesh Roshan",
+    "viewsAtResolve": 686470,
+    "uploads": [
+      "V9c7bZmRAyQ",
+      "kKLruFq4QLA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "kKLruFq4QLA",
+        "title": "Log Kehte Hain | Khudgarz | Lyrical Video | Mohammed Aziz | Sadhana Sargam | Jeetendra | Shatrughan",
+        "channel": "Ishtar Music",
+        "views": 69239,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Mere Yaar Ko Mere Allah",
+    "film": "Dacait",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "-rl6Aes5lwk",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mere Yaar Ko Mere Allah [Full Song] | Dacait | Sunny Deol, Minakshi Sheshadri",
+    "viewsAtResolve": 731164,
+    "uploads": [
+      "-rl6Aes5lwk"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 154
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Halwa Wala Aa Gaya",
+    "film": "Dance Dance",
+    "isFilm": true,
+    "singers": [
+      "Uttara Kelkar",
+      "Vijay Benedict",
+      "Sarika Kapoor"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "CDncpgibS6A",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Halwa Wala Aa Gaya-2 [Full Song] | Dance Dance | Mithun Chakraborty",
+    "viewsAtResolve": 405916,
+    "uploads": [
+      "CDncpgibS6A",
+      "VecWtpD9ywg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "VecWtpD9ywg",
+        "title": "Halwa Wala Aa Gaya Lyrical Video | Dance Dance | Mithun Chakraborty",
+        "channel": "T-Series Bollywood Classics",
+        "views": 243991,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kis Kaaran Naiya Doli",
+    "film": "Dacait",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "FjPMXOaKuhA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical: Kis Karan Naiya Doli | Suresh Wadkar, Asha Bhosle | Dacait | Sunny Deol",
+    "viewsAtResolve": 505605,
+    "uploads": [
+      "FjPMXOaKuhA",
+      "Jx18yz_rzQg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Jx18yz_rzQg",
+        "title": "Kis Kaaran Naiya Doli - Video Song | R.D. Burman | Asha Bhosle, Suresh Wadkar | Dacait | Sunny Deol",
+        "channel": "T-Series Bollywood Classics",
+        "views": 63786,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Woh Teri Duniya Nahin",
+    "film": "Dacait",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "j4Rd3uBXobY",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Woh Teri Duniya Nahin [Full Song] | Dacait | Sunny Deol, Minakshi Sheshadri",
+    "viewsAtResolve": 436350,
+    "uploads": [
+      "j4Rd3uBXobY"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Aapke Aa Jaane Se",
     "film": "Khudgarz",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
+    "singers": [
+      "Mohammed Aziz",
+      "Sadhana Sargam"
+    ],
+    "composer": "Rajesh Roshan",
+    "alsoSearch": true,
     "year": 1987,
     "videoId": "6paPQ1ErMK0",
     "channel": "Ishtar Music",
     "videoTitle": "आपके आ जाने से - Lyrical Video | Khudgarz | Govinda & Neelam | Mohammed Aziz, Sadhna Sargam |",
-    "viewsAtResolve": 430212,
+    "viewsAtResolve": 438467,
+    "uploads": [
+      "6paPQ1ErMK0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 57,
+    "approved": true,
+    "resolveNote": null
+  },
+  {
+    "title": "Feeling Hot Hot Hot",
+    "film": "Jalwa",
+    "isFilm": true,
+    "singers": [
+      "Sharon Prabhakar",
+      "Chorus"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "siWJ-6IdPfA",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Feeling Hot Hot Hot - Sharon Prabhakar | Jalwa (1987) | Bollywood Dance Hit",
+    "viewsAtResolve": 407389,
+    "uploads": [
+      "siWJ-6IdPfA"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 57
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "I Am A Break Dancer",
+    "film": "Pyaar Karke Dekho",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "l37RWDTP1PI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "I Am A Break Dancer - Video Song | Pyar Karke Dekho | Amit Kumar, Vijay Benedict | Mandakini,Govinda",
+    "viewsAtResolve": 335466,
+    "uploads": [
+      "l37RWDTP1PI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Pyaar Karke Dekho",
@@ -594,7 +1757,11 @@
     "videoId": "tSg_BpwnUBU",
     "channel": "Venus Movies",
     "videoTitle": "मंदाकिनी सचमुच गोविंदा की बीवी बनकर उनके घर पहुँची  | Govinda, Mandakini | Pyaar Karke Dekho",
-    "viewsAtResolve": 299505,
+    "viewsAtResolve": 299516,
+    "uploads": [
+      "tSg_BpwnUBU",
+      "t3YOVZ3kbsc"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -614,82 +1781,291 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
-  },
-  {
-    "title": "Khali Haath Sham",
-    "film": "Ijaazat",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1987,
-    "videoId": "cUuhtJHur3g",
-    "channel": "Saregama Music",
-    "videoTitle": "Khali Haath Sham With Lyrics |\"खाली हाथ शाम आयी है\" गाने के बोल | Ijaazat | Rekha and Naseeruddin",
-    "viewsAtResolve": 245791,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "fDIhfmhxumo",
-        "title": "Khali Haat Sham Ayi Hai - Lyrical | Asha Bhosle | R D Burman | Gulzar | Rekha | Ijaazat",
-        "channel": "Saregama Ghazal",
-        "views": 14736,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
-    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 186
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
-    "title": "Kasam Paida Karnewale Ki",
-    "film": "Dance Dance",
+    "title": "Insaniyat Ke Dushman",
+    "film": "Loha",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1987,
-    "videoId": "PRUceeHWVAo",
-    "channel": "Saregama Music",
-    "videoTitle": "Kasam Paida Karnewale Ki | Dance Dance | Come Closer | Mithun Chakraborty | Salma Agha | Smita Patil",
-    "viewsAtResolve": 150691,
+    "videoId": "j-5Opw_CUjw",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Loha Lyrical Video Song | Insaniyat Ke Dushman (1987) | Raj Babbar, Shatrughan Sinha, Anita Raj",
+    "viewsAtResolve": 281756,
+    "uploads": [
+      "j-5Opw_CUjw"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 707
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Es Afsar Ka Baja",
+    "film": "Hukumat",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar",
+      "Kavita Krishnamurthy"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "zShAzVkkclY",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Is Afsar Ka Baja Baja Do | Shabbir Kumar,Kavita Krishnamurthy | Hukumat 1987 Songs | Dharmendra",
+    "viewsAtResolve": 150961,
+    "uploads": [
+      "zShAzVkkclY",
+      "o2ZEcdCMZfs"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "o2ZEcdCMZfs",
+        "title": "Es Afsar Ka Baja Full Song | Hukumat | Dharmendra",
+        "channel": "T-Series Bollywood Classics",
+        "views": 112923,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "t8m8umTONk4",
+        "title": "Es Afsar Ka Baja - Video Song | Hukumat | Shabbir Kumar, Kavita Krishnamurthy | Dharmendra",
+        "channel": "T-Series Bollywood Classics",
+        "views": 5994,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sulgati Hai Aankhe",
+    "film": "Insaaf",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "UDDzQuMl6Co",
+    "channel": "Zee Music Classic",
+    "videoTitle": "Sulgati Hai Aankhe, Tarasati Hai Baahe - Insaaf | Anuradha Paudwal & Mohammed Aziz | Vinod Khanna",
+    "viewsAtResolve": 239516,
+    "uploads": [
+      "UDDzQuMl6Co"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Ding Dong",
+    "film": "Insaaf",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1987,
+    "videoId": "YdqrlkPAMTk",
+    "channel": "Tips Official",
+    "videoTitle": "Ding Dong | Insaaf | Akshay Kumar, Shilpa Shetty | Vinod Rathod | 90's Songs",
+    "viewsAtResolve": 167069,
+    "uploads": [
+      "YdqrlkPAMTk"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Maine Kaha, Tumne Suna, Yeh Hawa Kehti Hai Kya",
+    "film": "Dacait",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "wlEdKvNGOz0",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Maine Kaha Tumne Suna Lyrical Video | Dacait | Asha Bhosle, Suresh Wadkar | Sunny Deol, Meenakshi",
+    "viewsAtResolve": 147869,
+    "uploads": [
+      "wlEdKvNGOz0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Milne Se Pehle",
     "film": "Aag Hi Aag",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Lata Mangeshkar"
+    ],
     "composer": null,
     "year": 1987,
     "videoId": "7OQ9FLZrk50",
     "channel": "Ishtar Music",
     "videoTitle": "Milne Se Pehle | Aag Hi Aag | lyrical Video | Lata Mangeshkar | Bappi Lahiri | Chunky Pandey|Neelam,",
-    "viewsAtResolve": 121978,
+    "viewsAtResolve": 122132,
+    "uploads": [
+      "7OQ9FLZrk50"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Aaja Re Saajan",
+    "title": "Sajan Aaja Re",
     "film": "Aag Hi Aag",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Asha Bhosle",
+      "Shabbir Kumar"
+    ],
     "composer": null,
     "year": 1987,
     "videoId": "moix09jFRxg",
     "channel": "Ishtar Music",
     "videoTitle": "Aaja Re Saajan |  Aag Hi Aag | Lyrical Video | Asha Bhosle | Shabbir Kumar | Chunky Pandey | Neelam",
-    "viewsAtResolve": 107268,
+    "viewsAtResolve": 107288,
+    "uploads": [
+      "moix09jFRxg"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Dekho Dekho Yeh Hai Jalwa",
+    "film": "Jalwa",
+    "isFilm": true,
+    "singers": [
+      "Remo"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "bPPRoDgbgT4",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Dekho Dekho Yeh Hai Jalwa - Remo Fernandes | Jalwa (1987) | Bollywood Dance Hit",
+    "viewsAtResolve": 79390,
+    "uploads": [
+      "bPPRoDgbgT4"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Gaon Mein Mach Gaya Shor",
+    "film": "Dacait",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle",
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "Nc8bAaHY61s",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Gaon Mein Mach Gaya Shor -Video Song | R.D. Burman | Asha Bhosle,Kishore Kumar | Dacait | Sunny Deol",
+    "viewsAtResolve": 59177,
+    "uploads": [
+      "Nc8bAaHY61s"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Milke Jo Na Bichhde",
+    "film": "Aag Hi Aag",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "xScV03gj0M0",
+    "channel": "Ishtar Music",
+    "videoTitle": "Aag Hi Aag : Milke Jo Na Bichhade Full Audio Song | Chunky Pandey, Neelam |",
+    "viewsAtResolve": 40308,
+    "uploads": [
+      "xScV03gj0M0"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kaisi Hichki Lagli",
+    "film": "Aag Hi Aag",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "w25sHhxngSg",
+    "channel": "Ishtar Music",
+    "videoTitle": "Lagli Lagli Kaisi Hichki | Aag Hi Aag | Lyrical Video | Asha Bhosle | Chunky Pandey | Neelam",
+    "viewsAtResolve": 25132,
+    "uploads": [
+      "w25sHhxngSg"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Iss Jadu Ke Dande Main",
+    "film": "Jalwa",
+    "isFilm": true,
+    "singers": [
+      "Remo",
+      "Alka Yagnik",
+      "Chorus"
+    ],
+    "composer": null,
+    "year": 1987,
+    "videoId": "Ilkh2xcUGXc",
+    "channel": "SonyMusicIndiaVEVO",
+    "videoTitle": "Iss Jadoo Ke Dande Main - Jalwa (1987) | Remo Fernandes & Alka Yagnik | Bollywood Song",
+    "viewsAtResolve": 14473,
+    "uploads": [
+      "Ilkh2xcUGXc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   }
 ]

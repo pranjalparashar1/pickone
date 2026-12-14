@@ -1,5 +1,38 @@
 [
   {
+    "title": "Pyar Hamara Amar Rahega",
+    "film": "Muddat",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "Q8hsyBJUlKw",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Pyar Hamara Amar Rahega | Mohammed Aziz, Asha Bhosle | Muddat Songs | Mithun Chakraborty, Jaya Prada",
+    "viewsAtResolve": 447276295,
+    "uploads": [
+      "Q8hsyBJUlKw",
+      "q5r68YYyuW8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "q5r68YYyuW8",
+        "title": "Pyar Hamara Amar Rahega - Video Song | Muddat | Asha Bhosle, Mohd Aziz | Mithun, Jaya Prada",
+        "channel": "T-Series Bollywood Classics",
+        "views": 26682004,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
     "title": "Chitthi Aayi Hai",
     "film": "Naam",
     "isFilm": true,
@@ -12,8 +45,12 @@
     "videoId": "v0_IRIFYC0k",
     "channel": "Goldmines Gaane Sune Ansune",
     "videoTitle": "Chitthi Aayi Hai | Pankaj Udhas | Naam 1986 Songs | Sanjay Dutt, Nutan, Amrita Singh",
-    "viewsAtResolve": 361425172,
-    "source": "search",
+    "viewsAtResolve": 361511969,
+    "uploads": [
+      "v0_IRIFYC0k",
+      "2-_7Xe8NpA8"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "2-_7Xe8NpA8",
@@ -28,6 +65,14 @@
         "title": "Chitthi Aayi Hai Vatan Se -NAAM (1986)-Pankaj Udhas Hits  | Sanjay Dutt,Nutan | HD 4K SONG",
         "channel": "sp",
         "views": 2699374,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "y2df3Bhr7pk",
+        "title": "Republic Day Special Chitthi Aayi Hai With Lyrics |नाम | पंकज उधास |Sanjay Dutt, Nutan, Amrita Singh",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 403657,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
       },
@@ -54,18 +99,58 @@
         "views": 92151,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
-      },
+      }
+    ],
+    "clipStart": 162,
+    "approved": true,
+    "note": "Matched to the Wikipedia track list.",
+    "resolveNote": "Matched to the Wikipedia track list."
+  },
+  {
+    "title": "Tu Kal Chala Jayega To Main Kya Karunga",
+    "film": "Naam",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "opVwEZ5080g",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Tu Kal Chala Jayega To Main Kya Karunga (I)|Manhar Udhas,Mohammed Aziz|Naam 1986 Songs | Sanjay Dutt",
+    "viewsAtResolve": 215573965,
+    "uploads": [
+      "opVwEZ5080g",
+      "eDTsXvpcOPY"
+    ],
+    "source": "index",
+    "alternatives": [
       {
-        "videoId": "NZdxsrkjGU0",
-        "title": "Chitthi Aayi Hai | Pankaj Udhas | Naam | Sanjay Dutt, Amrita Singh - Hindi Song",
-        "channel": "bskeepsmiling",
-        "views": 63557,
+        "videoId": "eDTsXvpcOPY",
+        "title": "Tu Kal Chala Jayega with lyrics | तू कल चला जायेगा गाने के बोल | Naam | Kumar Gaurav/Sanjay Dutt",
+        "channel": "Saregama Music",
+        "views": 45886436,
         "embeddable": true,
         "fetchedAt": "2026-12-11"
+      },
+      {
+        "videoId": "5Nt0SDSgN4k",
+        "title": "Tu Kal Chala Jayega To Mai Kya Karunga (II) | Mohammed Aziz | Naam 1986 Songs | Sanjay Dutt",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 5986674,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "FlRBcItEhBs",
+        "title": "Tu Kal Chala Jayega To Main Kya Karunga With Lyrics | नाम |मोहम्मद अज़ीज़ | Sanjay Dutt, KumarGaurav",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 3227442,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "clipStart": 162
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Main Teri Dushman",
@@ -80,8 +165,12 @@
     "videoId": "xE7DSwF8niw",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "'Main Teri Dushman, Dushman Tu Mera' Video Song | Nagina | Lata Mangeshkar | Rishi Kapoor, Sridevi",
-    "viewsAtResolve": 205229862,
-    "source": "search",
+    "viewsAtResolve": 205431038,
+    "uploads": [
+      "xE7DSwF8niw",
+      "V2l4DFosutY"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "V2l4DFosutY",
@@ -132,43 +221,117 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 93,
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 93
+    "resolveNote": null
   },
   {
-    "title": "Aye Watan Tere Liye",
-    "film": "Karma",
+    "title": "Aaj Kal Yaad Kuch Aur Rahata",
+    "film": "Nagina",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1986,
-    "videoId": "rja5OuQGpAg",
-    "channel": "Tips Official",
-    "videoTitle": "Aye Watan Tere Liye | Karma | Mohammad Aziz, Kavita Krishnamurthy | Nutan | Dilip Kumar | 80's Hits",
-    "viewsAtResolve": 81418091,
+    "videoId": "exAAEljV-68",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical Video: \"Aaj Kal Yaad Kuch Aur Rahata\"  | Nagina | Mohammad Aziz | Sridevi, Rishi Kapoor",
+    "viewsAtResolve": 114665678,
+    "uploads": [
+      "exAAEljV-68",
+      "FOioh0Hbzgo"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "ou3knA61uUY",
-        "title": "Aye Watan Tere Liye - Mohammad Aziz - Kavita Krishnamurthy - Karma [1986]",
-        "channel": "Saregama Music",
-        "views": 40160593,
+        "videoId": "FOioh0Hbzgo",
+        "title": "'Aaj Kal Yaad Kuch Aur Rahata Hain' Full VIDEO Song - Nagina | Sridevi, Rishi Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 4183979,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       },
       {
-        "videoId": "n01JRbvDFyQ",
-        "title": "Dil Diya Hai Jaan Bhi Denge Aye Watan Tere Liye | Karma | Dilip Kumar | Mohammad Aziz | 80's Hits",
-        "channel": "Tips Official",
-        "views": 3007820,
+        "videoId": "tixpE6I00rc",
+        "title": "Aaj Kal Yaad Kuch Aur Rahata Nahin Full song (Audio) | Nagina | Sridevi, Rishi Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 299306,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       }
     ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 139
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Veriya Ve Kiya Kya Kasoor Maine",
+    "film": "Naam",
+    "isFilm": true,
+    "singers": [
+      "Lata Mangeshkar"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "0NVULakQfSE",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "वैरिया वे किया क्या कसूर मैंने तेरा HD - नाम - अमृता सिंह, संजय दत्त - लता मंगेशकर - Old Is Gold",
+    "viewsAtResolve": 66922692,
+    "uploads": [
+      "0NVULakQfSE",
+      "WYu4cSRl_9o"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "WYu4cSRl_9o",
+        "title": "Veriya Ve Kiya Kya Kasoor Maine Tera| Lata Mangeshkar| Naam 1986 Songs | Sanjay Dutt, Amrita Singh",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 48929836,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tune Bechain Itna Ziada Kiya",
+    "film": "Nagina",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "PxbI8UA86jU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "'Tune Bechain Itna Ziada Kiya' Lyrical Video | Nagina | Moh. Aziz,Anuradha P | Sridevi, Rishi Kapoor",
+    "viewsAtResolve": 60377893,
+    "uploads": [
+      "PxbI8UA86jU",
+      "KyT_OBotjlQ"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "KyT_OBotjlQ",
+        "title": "'Tune Bechain Itna Ziada Kiya' Video Song| Nagina |Mohd, Aziz,Anuradha Paudwal |Sridevi,Reshi Kapoor",
+        "channel": "T-Series Bollywood Classics",
+        "views": 20921043,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "4jGYONrV9CE",
+        "title": "Tune Bechain Itna Ziada Kiya Full Song (Audio) | Nagina | Reshi Kapoor, sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 146013,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
     "title": "Balma Tum Balma Ho Mere Khali",
@@ -183,8 +346,12 @@
     "videoId": "MVMbYaGuNLM",
     "channel": "T-Series Bollywood Classics",
     "videoTitle": "\"Balma Tum Balma Ho Mere Khali\" Lyrical Video | Nagina | Kavita Krishnamurthy |Rishi Kapoor, Sridevi",
-    "viewsAtResolve": 52511692,
-    "source": "search",
+    "viewsAtResolve": 52581427,
+    "uploads": [
+      "MVMbYaGuNLM",
+      "KEV2YdPMBKs"
+    ],
+    "source": "index",
     "alternatives": [
       {
         "videoId": "KEV2YdPMBKs",
@@ -235,64 +402,51 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 119,
     "approved": true,
-    "note": "Not a known official channel (T-Series Bollywood Classics). Check it.",
-    "clipStart": 119
+    "resolveNote": null
   },
   {
-    "title": "Aye Sanam Tere Liye",
-    "film": "Karma",
+    "title": "Sun Ri Meri Behna",
+    "film": "Swarag Se Sunder",
     "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "year": 1986,
-    "videoId": "DaKfOeQuF18",
-    "channel": "Tips Official",
-    "videoTitle": "Aye Sanam Tere Liye | Karma | Dilip Kumar | Nutan |  Mohammad Aziz, Kavita Krishnamurthy | 80's Hits",
-    "viewsAtResolve": 52190753,
-    "source": "index",
-    "alternatives": [
-      {
-        "videoId": "AnXPjX9uQbs",
-        "title": "Aye Sanam Tere Liye - Dilip Kumar, Mohammad Aziz - Kavita Krishnamurthy - Karma [1986]",
-        "channel": "Saregama Music",
-        "views": 1259167,
-        "embeddable": true,
-        "fetchedAt": "2026-12-11"
-      }
+    "singers": [
+      "Lata Mangeshkar",
+      "Asha Bhosle"
     ],
-    "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 162
-  },
-  {
-    "title": "Tu Kal Chala Jayega",
-    "film": "Naam",
-    "isFilm": true,
-    "singers": [],
     "composer": null,
     "year": 1986,
-    "videoId": "eDTsXvpcOPY",
-    "channel": "Saregama Music",
-    "videoTitle": "Tu Kal Chala Jayega with lyrics | तू कल चला जायेगा गाने के बोल | Naam | Kumar Gaurav/Sanjay Dutt",
-    "viewsAtResolve": 45886350,
+    "videoId": "F6L7tKItTFg",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Sun Ri Meri Behna | Padmini Kolhapure | Jaya Prada | Swarag Se Sunder | Best Hindi Fun Songs",
+    "viewsAtResolve": 53292092,
+    "uploads": [
+      "F6L7tKItTFg"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 144
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Na Jaiyo Pardes",
     "film": "Karma",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Kavita Krishnamurthy"
+    ],
     "composer": null,
     "year": 1986,
     "videoId": "PEqAg8wbP4A",
     "channel": "Tips Official",
     "videoTitle": "Na Jaiyo Pardes | Karma | Anil Kapoor, Poonam Dhillon | Kishore Kumar & Kavita Krishnamurthy | 80's",
-    "viewsAtResolve": 33134005,
+    "viewsAtResolve": 33170381,
+    "uploads": [
+      "PEqAg8wbP4A",
+      "L-L2UWwRMBI"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -304,38 +458,187 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 81,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 81
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Maine Rab Se Tujhe",
-    "film": "Karma",
+    "title": "Bhooli Bisri Ek Kahani",
+    "film": "Nagina",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1986,
-    "videoId": "nytTgFIwz7k",
-    "channel": "Tips Official",
-    "videoTitle": "Maine Rab Se Tujhe | Karma | Sridevi, Jackie Shroff | Anuradha Paudwal, Manhar Udhas |80's Hit Songs",
-    "viewsAtResolve": 32577873,
+    "videoId": "rNNzNRaYe5E",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Lyrical Video \"Bhooli Bisri Ek Kahani\" | Nagina | Anuradha Paudwal | Rishi Kapoor, Sridevi",
+    "viewsAtResolve": 44173433,
+    "uploads": [
+      "rNNzNRaYe5E",
+      "36734HKmjgA"
+    ],
     "source": "index",
-    "alternatives": [],
+    "alternatives": [
+      {
+        "videoId": "36734HKmjgA",
+        "title": "Bhooli Bisri Ek Kahani - Video Song | Anuradha Paudwal | Nagina | Rishi Kapoor, Sri Devi,Amrish Puri",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1716550,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ttM_8OqN3bk",
+        "title": "Bhooli Bisri Ek Kahani Full Song (Audio) | Nagina | Rishi Kapoor, Sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 303154,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 180
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Tere Dil Ki Tu Jaane",
+    "film": "Naam",
+    "isFilm": true,
+    "singers": [
+      "Kavita Krishnamurthy"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "lF8VOkvtuso",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Tere Dil Ki Tu Jaane| Kavita Krishnamurthy| Naam 1986 Songs | Poonam Dhillon, Kumar Gaurav",
+    "viewsAtResolve": 39362846,
+    "uploads": [
+      "lF8VOkvtuso",
+      "HiiFCBn8fnA"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "HiiFCBn8fnA",
+        "title": "तेरे दिल की तू जाने HD - नाम - कुमार गौरव, पूनम ढिल्लों - कविता कृष्णमूर्ति - Old Is Gold",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 3056693,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "1m1UPUA17jQ",
+        "title": "Tere Dil Ki Tu Jaane With Lyrics | नाम (1986) | Kumar Gaurav, Poonam Dhillon | कविता कृष्णमूर्ति",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 112096,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "pFMnVf49ytc",
+        "title": "तेरे दिल की तू जाने | Naam | कुमार गौरव, पूनम ढिल्लों | Kavita Krishnamurthy | 80s Superhit Song",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 63148,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aei Mere Doston",
+    "film": "Jaal",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "8d2ae7QmFsk",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Aei Mere Doston | Mohammed Aziz | Jaal | Anu Malik | Mithun Chakraborty",
+    "viewsAtResolve": 33266541,
+    "uploads": [
+      "8d2ae7QmFsk",
+      "OkjTA_yOyO0"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "OkjTA_yOyO0",
+        "title": "Aei Mere Doston - Jaal | Mithun Chakraborty | Mandakini | Anu Malik | Mohammed Aziz",
+        "channel": "SonyMusicIndiaVEVO",
+        "views": 9148804,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "gFTsPnlbv84",
+        "title": "Aei Mere Doston - Lyrical Video | Jaal | Mithun Chakraborty | Mandakini | Anu Malik | Mohammed Aziz",
+        "channel": "Sony Music India",
+        "views": 181040,
+        "embeddable": true,
+        "fetchedAt": "2026-12-11"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Gori Ka Saajan Saajan Ki Gori",
+    "film": "Aakhree Raasta",
+    "isFilm": true,
+    "singers": [
+      "Mohammad Aziz",
+      "S. Janaki"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "k30LjwXPfHU",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Gori Ka Sajan, Sajan Ki Gori Full Song | Aakhree Raasta |S. Janaki,Moh.Aziz|Amitabh Bachchan,Sridevi",
+    "viewsAtResolve": 39446961,
+    "uploads": [
+      "k30LjwXPfHU",
+      "O1FDU4ziEjg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "O1FDU4ziEjg",
+        "title": "Gori Ka Sajan, Sajan Ki Gori Lyrical Video | Aakhree Raasta | Amitabh Bachchan, Sridevi",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2464714,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "De Daru",
     "film": "Karma",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Mahendra Kapoor",
+      "Manhar Udhas"
+    ],
     "composer": null,
     "year": 1986,
     "videoId": "wNCwkNSyF_0",
     "channel": "Tips Official",
     "videoTitle": "De Daru | Karma | Jackie | Anil Kapoor | Naseerudin Shah | Kishore Kumar | Mahendra K | Manhar",
-    "viewsAtResolve": 25738251,
+    "viewsAtResolve": 25753888,
+    "uploads": [
+      "wNCwkNSyF_0",
+      "J2HkBlBskwU"
+    ],
     "source": "index",
     "alternatives": [
       {
@@ -355,9 +658,68 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 205,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 205
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Ab Ke Baras Barson Ke Baad",
+    "film": "Swarag Se Sunder",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "jgqgczhuoo8",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Ab Ke Baras | Mithun Chakraborty | Padmini Kolhapure | Swarag Se Sunder | Best Hindi Love Songs",
+    "viewsAtResolve": 27606590,
+    "uploads": [
+      "jgqgczhuoo8",
+      "a-ER80E35sI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "a-ER80E35sI",
+        "title": "Ab Ke Baras - Lyrical | Kishore Kumar | Asha Bhosle | Swarag Se Sunder (1986)",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 15517479,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Maine Rab Se Tujhe",
+    "film": "Karma",
+    "isFilm": true,
+    "singers": [
+      "Manhar Udhas",
+      "Anuradha Paudwal",
+      "Sukhwinder Singh"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "nytTgFIwz7k",
+    "channel": "Tips Official",
+    "videoTitle": "Maine Rab Se Tujhe | Karma | Sridevi, Jackie Shroff | Anuradha Paudwal, Manhar Udhas |80's Hit Songs",
+    "viewsAtResolve": 32629292,
+    "uploads": [
+      "nytTgFIwz7k"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 180,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Har Kisi Ko Nahin Milta",
@@ -373,7 +735,11 @@
     "videoId": "daGYnTH4lYw",
     "channel": "Roy's Studio",
     "videoTitle": "Har Kisi Ko Nahi Milta Yahan Pyar Zindagi Mein (4K Video UHD Audio) - Janbaaz | Feroz Khan | Sridevi",
-    "viewsAtResolve": 12664102,
+    "viewsAtResolve": 12686258,
+    "uploads": [
+      "daGYnTH4lYw",
+      "dPkBJMnpsyo"
+    ],
     "source": "search",
     "alternatives": [
       {
@@ -425,23 +791,268 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 60,
     "approved": true,
     "note": "Not a known official channel (Roy's Studio). Check it.",
-    "clipStart": 60
+    "resolveNote": "Not a known official channel (Roy's Studio). Check it."
   },
   {
-    "title": "Pyar Do Pyar lo",
-    "film": "Janbaaz",
+    "title": "Ameeron Ki Shaam Gareebon Ke Naam",
+    "film": "Naam",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "Swg6deSq0RA",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Amiron Ki Sham Gharibon Ke Naam| Mohammed Aziz| Naam 1986 Songs | Kumar Gaurav, Poonam Dhillon",
+    "viewsAtResolve": 20692388,
+    "uploads": [
+      "Swg6deSq0RA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Tune Mera Doodh Piya Hai",
+    "film": "Aakhree Raasta",
     "isFilm": true,
     "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "FeYyJq-xFm8",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Tune Mera Doodh Piya Hai -Video Song | Aakhree Raasta | S. Janaki, Mohammed Aziz | Amitabh Bachchan",
+    "viewsAtResolve": 20459635,
+    "uploads": [
+      "FeYyJq-xFm8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Mujhe Kehte Hain Romeo",
+    "film": "Muddat",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "yOfpOGr66H0",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mujhko Kehte Hai Romeo -Full Video Song | Muddat | Kishore Kumar | Bappi Lahiri | Mithun Chakraborty",
+    "viewsAtResolve": 13258279,
+    "uploads": [
+      "yOfpOGr66H0",
+      "_EvGJShEMcU"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "_EvGJShEMcU",
+        "title": "Mujhe Kehte Hain Romeo | Kishore Kumar | Muddat 1986 Songs | Mithun Chakraborty",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 2213215,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "0DTa5S9YVOk",
+        "title": "Mujhe Kehte Hain Romeo With Lyrics | Kishore Kumar | Muddat 1986 Songs | Mithun Chakraborty",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 129958,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Aaya Tere Liye",
+    "film": "Ilzaam",
+    "isFilm": true,
+    "singers": [
+      "Nazia Hassan",
+      "Zoheb Hassan"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "e7stZmS1t_E",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Main Aaya Tere Liye - Full Song | Ilzaam | Nazia Hasan, Zoheb Hasan | Bappi Lahiri | Govinda",
+    "viewsAtResolve": 10048553,
+    "uploads": [
+      "e7stZmS1t_E",
+      "Yc89qFh7yYI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Yc89qFh7yYI",
+        "title": "Main Aaya Tere Liye Lyrical Video  | Ilzaam | Bappi Lahiri | Govinda",
+        "channel": "T-Series Bollywood Classics",
+        "views": 2903258,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kya Cheez Hai Tu",
+    "film": "Jaal",
+    "isFilm": true,
+    "singers": [
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "q3SIytoUBx8",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Oye Kya Cheez Hai Tu | Shabbir Kumar | Jaal | Anu Malik | Mithun Chakraborty",
+    "viewsAtResolve": 12804025,
+    "uploads": [
+      "q3SIytoUBx8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Woh Din Yaad Karo",
+    "film": "Swarag Se Sunder",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "u7VlWN6_pG8",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Woh Din Yad Karo - Mithun Chakraborty - Padmini Kolhapure - Swarag Se Sunder - Hindi Romantic Songs",
+    "viewsAtResolve": 12402259,
+    "uploads": [
+      "u7VlWN6_pG8"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pehle Pehle Pyar Ki",
+    "film": "Ilzaam",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "Hc9q6fbvSuc",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pehle Pehle Pyar Ki - Full Song | Ilzaam | Amit Kumar, Asha Bhosle | Bappi Lahiri | Govinda, Neelam",
+    "viewsAtResolve": 9634809,
+    "uploads": [
+      "Hc9q6fbvSuc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Mata Prakat Ho",
+    "film": "Swarag Se Sunder",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "41GvGdeygLI",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Mata Prakat Ho - Jeetendra - Jaya Pradha - Swarag Se Sunder - Best Bollywood Bhajjans & Aartis",
+    "viewsAtResolve": 9530076,
+    "uploads": [
+      "41GvGdeygLI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Maa O Maa Sherawaliye",
+    "film": "Ek Chadar Maili Si",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "ID8ONXmyskw",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Maa O Maa Sherawaliye - Full Song | Ek Chadar Maili Si | Mohd. Aziz | Rishi Kapoor, Hema Malini",
+    "viewsAtResolve": 5883063,
+    "uploads": [
+      "ID8ONXmyskw",
+      "nT4WcRnMAA4"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "nT4WcRnMAA4",
+        "title": "Maa O Maa Sherawaliye | Shabbir Kumar | Ek Chadar Maili Si 1986Songs | Rishi Kapoor, Hema Malini",
+        "channel": "Goldmines Gaane Sune Ansune",
+        "views": 3401273,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Pyar Do Pyar Lo",
+    "film": "Janbaaz",
+    "isFilm": true,
+    "singers": [
+      "Sapna Mukherjee"
+    ],
     "composer": null,
     "year": 1986,
     "videoId": "jPXJtCYnbkE",
     "channel": "Universal Music India",
     "videoTitle": "Pyar Do Pyar lo (Lyrical Video) | Sapna | Feroz Khan, Anil Kapoor, Sridevi, Dimple Kapadia | Janbaaz",
-    "viewsAtResolve": 7526166,
+    "viewsAtResolve": 7546719,
+    "uploads": [
+      "jPXJtCYnbkE",
+      "QzWlpg23GEg"
+    ],
     "source": "index",
     "alternatives": [
+      {
+        "videoId": "QzWlpg23GEg",
+        "title": "Pyar Do Pyar Lo (From \"Janbaaz\") Rekha Dance Song | Sapna | Feroz K, Anil K, Sridevi, Dimple K",
+        "channel": "UMusicIndiaVEVO",
+        "views": 1192938,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "OmJJv3gB4hI",
         "title": "Pyar Do Pyar lo (Lyrical Video) | Sapna | Feroz Khan, Anil Kapoor, Sridevi, Dimple Kapadia | Janbaaz",
@@ -459,51 +1070,269 @@
         "fetchedAt": "2026-12-11"
       }
     ],
+    "clipStart": 90,
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 90
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Aye Mohabbat Teri Dastan",
-    "film": "Karma",
+    "title": "Apna Ghar Hai Swarag Se Sunder",
+    "film": "Swarag Se Sunder",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1986,
-    "videoId": "c7h8A3ud9iU",
-    "channel": "Tips Official",
-    "videoTitle": "Aye Mohabbat Teri Dastan | Karma | Sridevi | Anuradha Paudwal | 80's Hit Songs",
-    "viewsAtResolve": 3100012,
+    "videoId": "H8c6KL1piY8",
+    "channel": "Shemaroo Filmi Gaane",
+    "videoTitle": "Apna Ghar Hai - Jeetendra - Jayapradha - Swarag Se Sunder - Laxmikant - Pyarelal - Hindi Love Songs",
+    "viewsAtResolve": 7677287,
+    "uploads": [
+      "H8c6KL1piY8"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers.",
-    "clipStart": 133
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Sadashiv Amrapurkar",
+    "title": "Pariyon Ki Hogi Wo Shehzadi",
     "film": "Aakhree Raasta",
     "isFilm": true,
     "singers": [],
     "composer": null,
     "year": 1986,
-    "videoId": "k9xW24_OejA",
-    "channel": "Rajshri",
-    "videoTitle": "डबल रोल अमिताभ का खतरनाक एक्शन सीन | Aakhree Raasta Climax | Amitabh Bachchan | Sadashiv Amrapurkar",
-    "viewsAtResolve": 2880179,
+    "videoId": "pjdAXES-mec",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pariyon Ki Hogi Wo Shehzadi [Full Song] | Aakhree Raasta | Amitabh Bachchan, Sridevi",
+    "viewsAtResolve": 7350839,
+    "uploads": [
+      "pjdAXES-mec"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Ye Tujhe Kya Hua",
+    "film": "Ilzaam",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "FDbKxmHLBjk",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Ye Tujhe Kya Hua [Full Song] | Ilzaam | Govinda, Neelam",
+    "viewsAtResolve": 3739007,
+    "uploads": [
+      "FDbKxmHLBjk",
+      "idmgPWVjFlc"
+    ],
     "source": "index",
     "alternatives": [
       {
-        "videoId": "n-FEEpdhTis",
-        "title": "डबल रोल अमिताभ का धमाकेदार एक्शन सीन | Aakhree Raasta Climax | Amitabh Bachchan, Sadashiv Amrapurkar",
-        "channel": "Rajshri",
-        "views": 457660,
+        "videoId": "idmgPWVjFlc",
+        "title": "Ye Tujhe Kya Hua Lyrical Video | Ilzaam | Asha Bhosle, Amit Kumar | Govinda, Neelam",
+        "channel": "T-Series Bollywood Classics",
+        "views": 243043,
         "embeddable": true,
-        "fetchedAt": "2026-12-11"
+        "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Duniya Ki Aisi Tesi \"Pyar Kiya Hain",
+    "film": "Ilzaam",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "fFqRN7HPfAI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Duniya Ki Aisi Tesi \"Pyar Kiya Hain\" [Full Song] | Ilzaam | Govinda, Neelam",
+    "viewsAtResolve": 3342024,
+    "uploads": [
+      "fFqRN7HPfAI",
+      "UET5hcOOYk8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "UET5hcOOYk8",
+        "title": "\"Duniya Ki Aisi Tesi\" Lyrical Video | Ilzaam | Bappi Lahiri | Govinda, Neelam",
+        "channel": "T-Series Bollywood Classics",
+        "views": 259632,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "Love Express",
+    "film": "Muddat",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "0ydX1LOzgtI",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Love Express | Kishore Kumar, Asha Bhosle | Muddat 1986 Songs | Mithun Chakraborty, Jaya Prada",
+    "viewsAtResolve": 2705778,
+    "uploads": [
+      "0ydX1LOzgtI",
+      "YjXiDrlHLy8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "YjXiDrlHLy8",
+        "title": "Love Express (Ladki Ladki Ladki) | Muddat | Mithun, Jaya Prada",
+        "channel": "T-Series Bollywood Classics",
+        "views": 1725343,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "AsuNoErkRKc",
+        "title": "Love Express - Video Song | Kishore Kumar, Asha Bhosle | Muddat | Mithun Chakraborty, Jaya Prada",
+        "channel": "T-Series Bollywood Classics",
+        "views": 21822,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aye Mohabbat Teri Dastan",
+    "film": "Karma",
+    "isFilm": true,
+    "singers": [
+      "Anuradha Paudwal"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "c7h8A3ud9iU",
+    "channel": "Tips Official",
+    "videoTitle": "Aye Mohabbat Teri Dastan | Karma | Sridevi | Anuradha Paudwal | 80's Hit Songs",
+    "viewsAtResolve": 3101203,
+    "uploads": [
+      "c7h8A3ud9iU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 133,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aye Watan Tere Liye",
+    "film": "Karma",
+    "isFilm": true,
+    "singers": [
+      "Mohammad Aziz",
+      "Kavita Krishnamurthy"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "n01JRbvDFyQ",
+    "channel": "Tips Official",
+    "videoTitle": "Dil Diya Hai Jaan Bhi Denge Aye Watan Tere Liye | Karma | Dilip Kumar | Mohammad Aziz | 80's Hits",
+    "viewsAtResolve": 3014738,
+    "uploads": [
+      "n01JRbvDFyQ"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "clipStart": 139,
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jano Janam Janeman",
+    "film": "Sultanat",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "T8qsaFfDYMI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Jano Janam Janeman [Full Song] | Sultanat | Sunny Deol, Sridevi",
+    "viewsAtResolve": 2660787,
+    "uploads": [
+      "T8qsaFfDYMI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Pedon Ko Gaali Dene Do",
+    "film": "Muddat",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar",
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "CiqO-DsVP3U",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Pedo Ko Gaali Dene Do [Full Song] | Muddat | Mithun, Padmini",
+    "viewsAtResolve": 2577722,
+    "uploads": [
+      "CiqO-DsVP3U"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Aapdi Ki Topdi",
+    "film": "Jaal",
+    "isFilm": true,
+    "singers": [
+      "Kishore Kumar"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "Ty1HWKaX9pc",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Aapdi Ki Topdi, Haye Meri Amma | Kishore Kumar | Jaal | Anu Malik | Mithun Chakraborty",
+    "viewsAtResolve": 2317297,
+    "uploads": [
+      "Ty1HWKaX9pc"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
     "title": "Introduction",
@@ -515,58 +1344,407 @@
     "videoId": "C1Bx2MgPTSc",
     "channel": "Saregama Music",
     "videoTitle": "Karma (Introduction) - Karma [1986]",
-    "viewsAtResolve": 1894325,
+    "viewsAtResolve": 1894383,
+    "uploads": [
+      "C1Bx2MgPTSc"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+  },
+  {
+    "title": "I Am A Street Dancer",
+    "film": "Ilzaam",
+    "isFilm": true,
+    "singers": [
+      "Amit Kumar"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "wZCBLAi6QBE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "I Am A Street Dancer [Full Song] | Ilzaam | Govinda, Neelam",
+    "viewsAtResolve": 1083409,
+    "uploads": [
+      "wZCBLAi6QBE",
+      "1KgbbA24Lrg"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "1KgbbA24Lrg",
+        "title": "I Am A Street Dancer Lyrical Video | Ilzaam | Amit Kumar | Govinda, Neelam",
+        "channel": "T-Series Bollywood Classics",
+        "views": 611379,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yaara Dilbar Dildar",
+    "film": "Sultanat",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "V4Xr2tYnnZI",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Yaara Dilbar Dildar [Full Song] | Sultanat | Sridevi, Sunny Deol",
+    "viewsAtResolve": 1604120,
+    "uploads": [
+      "V4Xr2tYnnZI"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
     "title": "Mera Karma Tu",
     "film": "Karma",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Manhar Udhas",
+      "Mohammad Aziz",
+      "Suresh Wadkar"
+    ],
     "composer": null,
     "year": 1986,
     "videoId": "p-ujCer8zQA",
     "channel": "Saregama Music",
     "videoTitle": "Mera Karma Tu - Mohammad Aziz - Suresh Wadkar - Manhar Udhas - Karma [1986]",
-    "viewsAtResolve": 1468103,
+    "viewsAtResolve": 1468215,
+    "uploads": [
+      "p-ujCer8zQA"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Carvaan Radio Show",
-    "film": "Naam",
+    "title": "Mar Gayi, Mar Gayi, Mar Gayi",
+    "film": "Ek Chadar Maili Si",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Asha Bhosle",
+      "Gurcharan Kaur"
+    ],
     "composer": null,
     "year": 1986,
-    "videoId": "REnxvY-z17U",
-    "channel": "Saregama Music",
-    "videoTitle": "Carvaan Classic Radio Show | Naam (1986) | Sanjay Dutt | Poonam Dhillon | Chitthi Aai Hai",
-    "viewsAtResolve": 253919,
+    "videoId": "XNgtHYCWDeM",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Mar Gayee Mar Gayee [Full Song] | Ek Chadar Maili Si | Hema Malini",
+    "viewsAtResolve": 1111764,
+    "uploads": [
+      "XNgtHYCWDeM"
+    ],
     "source": "index",
     "alternatives": [],
-    "approved": false,
-    "note": "Found from the film. Check the song title and add singers."
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   },
   {
-    "title": "Aei Mere Doston",
+    "title": "Nazar Ne Nazar Se Kya Kaha",
+    "film": "Sultanat",
+    "isFilm": true,
+    "singers": [
+      "Sadhana Sargam",
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "1VfaAptc8rw",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Nazar Ne Nazar Se Full Video Song | Sultanant | Sridevi, Sunny Deol",
+    "viewsAtResolve": 1056017,
+    "uploads": [
+      "1VfaAptc8rw"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Is Duniya Mein Aurat Kya Hai",
+    "film": "Ek Chadar Maili Si",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "nblbWXWbkqw",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Is Duniya Mein [Full Song] | Ek Chadar Maili Si | Rishi Kapoor, Hema Malini",
+    "viewsAtResolve": 950448,
+    "uploads": [
+      "nblbWXWbkqw",
+      "4O7RMdDigbw"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "4O7RMdDigbw",
+        "title": "Is Duniya Mein Aurat Kya Hai [Full Song] | Ek Chadar Maili Si | Rishi Kapoor, Hema Malini",
+        "channel": "T-Series Bollywood Classics",
+        "views": 59451,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Too Hai Kamaal",
+    "film": "Sultanat",
+    "isFilm": true,
+    "singers": [
+      "Suresh Wadkar"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "lfKpqiiz6OE",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Too Hai Kamaal (Allah Ke Liye) | Sultanat | Dharmendra",
+    "viewsAtResolve": 749126,
+    "uploads": [
+      "lfKpqiiz6OE",
+      "53FBnwud8go"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "53FBnwud8go",
+        "title": "Tu Hai Kamaal Song | Sultanat | Dharmendra",
+        "channel": "T-Series Bollywood Classics",
+        "views": 60977,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Break Dance, Let's Go",
     "film": "Jaal",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Asha Bhosle"
+    ],
     "composer": null,
     "year": 1986,
-    "videoId": "gFTsPnlbv84",
-    "channel": "Sony Music India",
-    "videoTitle": "Aei Mere Doston - Lyrical Video | Jaal | Mithun Chakraborty | Mandakini | Anu Malik | Mohammed Aziz",
-    "viewsAtResolve": 181040,
+    "videoId": "wlEEBH0spfc",
+    "channel": "Red Chillies Entertainment",
+    "videoTitle": "Break Dance | Asha Bhosle | Jaal | Anu Malik | Rekha",
+    "viewsAtResolve": 709770,
+    "uploads": [
+      "wlEEBH0spfc"
+    ],
     "source": "index",
     "alternatives": [],
     "approved": true,
-    "note": "Found from the film. Check the song title and add singers."
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Jab Jab Teri",
+    "film": "Janbaaz",
+    "isFilm": true,
+    "singers": [
+      "Mahesh Gadhvi",
+      "Sapna Mukherjee"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "zVpc6MgsNBU",
+    "channel": "UMusicIndiaVEVO",
+    "videoTitle": "Jab Jab Teri Surat Dekhun (Video) Anil Kapoor & Dimple Kapadia | Janbaaz | Jane Jana O Jane Jana",
+    "viewsAtResolve": 668381,
+    "uploads": [
+      "zVpc6MgsNBU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Koi Sona, Koi Chandi, Koi Pitalbhari Paraat",
+    "film": "Ek Chadar Maili Si",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle",
+      "Shabbir Kumar"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "-VgQGXNEhZk",
+    "channel": "Goldmines Gaane Sune Ansune",
+    "videoTitle": "Koi Sona Koi Chandi | Asha Bhosle, Shabbir Kumar | Ek Chadar Maili Si 1986 Songs |",
+    "viewsAtResolve": 456692,
+    "uploads": [
+      "-VgQGXNEhZk",
+      "Wji2dB6HkS8"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "Wji2dB6HkS8",
+        "title": "Koi Sona Koi Chandi [Full Song] | Ek Chadar Maili Si | Rishi Kapoor, Poonam Dhillon",
+        "channel": "T-Series Bollywood Classics",
+        "views": 175727,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Kya Hoon Main Too Jane Na",
+    "film": "Sultanat",
+    "isFilm": true,
+    "singers": [
+      "Asha Bhosle"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "JlFfuWasoSs",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Kya Hoon Main Too Jane Na [Full Song] | Sultanat | Sridevi, Sunny Deol",
+    "viewsAtResolve": 376614,
+    "uploads": [
+      "JlFfuWasoSs"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Sri Devi",
+    "film": "Nagina",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "miZvJjgCKek",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Nagina (1986) Movie Full Songs | Laxmikant-Pyarelal | Rishi Kapoor, Sri Devi, Amrish Puri",
+    "viewsAtResolve": 354416,
+    "uploads": [
+      "miZvJjgCKek"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "Aaj Kal Yaad Kuch Aur Rehta Nahin",
+    "film": "Nagina",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 1986,
+    "videoId": "sgBJGKC2r90",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Aaj Kal Yaad Kuch Aur Rehta Nahin - Video Song | Mohammed Aziz | Nagina | Rishi Kapoor, Sri Devi",
+    "viewsAtResolve": 135403,
+    "uploads": [
+      "sgBJGKC2r90"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+  },
+  {
+    "title": "O Miss De De Kiss",
+    "film": "Love 86",
+    "isFilm": true,
+    "singers": [
+      "Suresh Wadkar",
+      "[[Shailendra Singh (singer)"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "qQfzBC6oTOA",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Miss De De Kiss  Lyrical Video | Love 86 | Govinda, Rohan Kapoor, Neelam",
+    "viewsAtResolve": 122441,
+    "uploads": [
+      "qQfzBC6oTOA"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Give Me Love",
+    "film": "Janbaaz",
+    "isFilm": true,
+    "singers": [
+      "Miriam Stockley"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "e4-nxm3RHpU",
+    "channel": "Universal Music India",
+    "videoTitle": "Give Me Love (Lyric Video) | Miriam Stockley | Feroz Khan, Anil Kapoor, Dimple Kapadia | Janbaaz",
+    "viewsAtResolve": 68122,
+    "uploads": [
+      "e4-nxm3RHpU"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Main Maafi Maangne Aaya",
+    "film": "Ek Chadar Maili Si",
+    "isFilm": true,
+    "singers": [
+      "Mohammed Aziz"
+    ],
+    "composer": null,
+    "year": 1986,
+    "videoId": "_XXUtfjIgoM",
+    "channel": "T-Series Bollywood Classics",
+    "videoTitle": "Main Mafhi Mangne Aaya - Video Song | Ek Chadar Maili Si | Anu Malik | Rishi Kapoor, Poonam Dhillon",
+    "viewsAtResolve": 7868,
+    "uploads": [
+      "_XXUtfjIgoM"
+    ],
+    "source": "index",
+    "alternatives": [],
+    "approved": true,
+    "note": "From the Wikipedia track list.",
+    "resolveNote": "From the Wikipedia track list."
   }
 ]

@@ -273,6 +273,14 @@
       ],
       "composer": "Sandeep Chowta",
       "alsoSearch": true
+    },
+    {
+      "isFilm": true,
+      "singers": [],
+      "composer": null,
+      "alsoSearch": true,
+      "title": "Taal Se Taal Mila",
+      "film": "Taal"
     }
   ]
 }
