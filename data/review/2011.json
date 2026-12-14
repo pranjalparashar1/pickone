@@ -1060,16 +1060,25 @@
     "singers": [],
     "composer": null,
     "year": 2011,
-    "videoId": "m1rcse8INWk",
+    "videoId": "NRHIBKNNzAk",
     "channel": "T-Series",
-    "videoTitle": "Lyrical Video :Phir Mohabbat  | Murder 2 | Emraan Hashmi, Jacqueline Fernandez",
-    "viewsAtResolve": 84114798,
+    "videoTitle": "\"Phir Mohabbat Karne Chala\" Murder 2  Song   | Original Version (HD)",
+    "viewsAtResolve": 166099679,
     "uploads": [
+      "NRHIBKNNzAk",
       "m1rcse8INWk",
       "v71SiUe0KYY"
     ],
-    "source": "index",
+    "source": "search",
     "alternatives": [
+      {
+        "videoId": "m1rcse8INWk",
+        "title": "Lyrical Video :Phir Mohabbat  | Murder 2 | Emraan Hashmi, Jacqueline Fernandez",
+        "channel": "T-Series",
+        "views": 84120415,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
       {
         "videoId": "v71SiUe0KYY",
         "title": "Phir Mohabbat 8K Video Song | Murder 2 | Emraan Hashmi, Jacqueline F | Mohd Irfan,Arjit,Saim,Mithoon",
@@ -1080,7 +1089,7 @@
       }
     ],
     "approved": true,
-    "note": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "note": "Main upload found by search 2026-12-14 (pranjal flagged it).",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
   },
   {
