@@ -14,10 +14,6 @@ import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
 const IDLE: ClipState = { key: null, status: 'idle' }
 /** The winning song plays by itself for this long when the answer comes up. */
 const WINNER_SECONDS = 15
-/** The answer keeps the winner's title back until its clip has played this long. */
-const HUSH_SECONDS = 0.75
-/** ...but never waits longer than this for the clip to start (a slow load or an ad). */
-const HUSH_MAX_MS = 20000
 const topSong = (songs: { views: number }[]) => songs.reduce((best, s, i) => (s.views > songs[best].views ? i : best), 0)
 
 export default function App() {
@@ -32,8 +28,6 @@ export default function App() {
   }
   /** Songs of a year in the current game's mode. */
   const songsFor = (year: number, g: GameState | null) => songsForMode(year, g?.mode ?? 'classic')
-  // Answer: the winner's title stays hidden while its clip plays its first seconds.
-  const [hush, setHush] = useState(false)
   const [needsTap, setNeedsTap] = useState(false)
   // 3-2-1 veneer before each year; 0 = fading out. The board, art and first
   // clip warm up underneath it.
@@ -126,22 +120,6 @@ export default function App() {
     if (game) preloadArt(songsFor(game.years[game.round], game))
   }, [game?.years, game?.round])
 
-  // Hush: the answer opens with the winner playing and its title held back. The title comes in once the
-  // clip has played HUSH_SECONDS (counted from when it actually starts, so a slow load or an ad doesn't
-  // eat the suspense), or at once if the clip can't play, or after HUSH_MAX_MS whatever happens.
-  const winnerKey = game?.phase === 'answer' ? songKey(game.years[game.round], topSong(songsFor(game.years[game.round], game))) : null
-  useEffect(() => {
-    if (!hush) return
-    const t = window.setTimeout(() => setHush(false), HUSH_MAX_MS)
-    return () => window.clearTimeout(t)
-  }, [hush])
-  useEffect(() => {
-    if (!hush || !winnerKey) return
-    if (clip.key === winnerKey && clip.status === 'unavailable') return setHush(false)
-    if (clip.key !== winnerKey || clip.status !== 'playing') return
-    const t = window.setTimeout(() => setHush(false), HUSH_SECONDS * 1000)
-    return () => window.clearTimeout(t)
-  }, [hush, winnerKey, clip.key, clip.status])
 
   // Keep the card that just flipped in on screen (phones scroll the board).
   useEffect(() => {
@@ -186,7 +164,6 @@ export default function App() {
     act({ type: 'start', mode, players, ...(avatars ? { avatars } : {}), years: ys, order: newOrder(ys[0], mode), dataVersion: dataVersionFor(mode) })
     setSaved(null)
     setUnavailable(new Set())
-    setHush(false)
     setCount(3)
   }
 
@@ -195,7 +172,6 @@ export default function App() {
     ref.current = saved
     setGame(saved)
     setSaved(null)
-    setHush(false)
     if (saved.phase === 'reveal') setNeedsTap(true)
   }
 
@@ -218,13 +194,10 @@ export default function App() {
 
   const year = game.years[game.round]
   const songs = songsFor(year, game)
-  // While the answer is hushed, the scores don't move yet (they would give the answer away).
-  const counted = hush && game.phase === 'answer' ? { ...game, results: game.results.slice(0, -1) } : game
-  const sc = scores(counted)
+  const sc = scores(game)
   // Home keeps the game: setup offers to resume it.
   const goHome = () => {
     halt()
-    setHush(false)
     setCount(null)
     setNeedsTap(false)
     const g = ref.current
@@ -313,7 +286,6 @@ export default function App() {
                 // Last pick: the answer comes up and its winner plays by itself (inside this tap, so autoplay is allowed).
                 const g = ref.current
                 if (g?.phase === 'answer') {
-                  setHush(true)
                   playSong(year, topSong(songs), undefined, WINNER_SECONDS, true)
                 }
               }}
@@ -336,14 +308,12 @@ export default function App() {
       body = (
         <Answer
           game={game}
-          hush={hush}
           songs={songs}
           clip={clip}
           unavailable={unavailable}
           onToggle={(i) => toggle(year, i, undefined, 10)}
           onNext={() => {
             halt()
-            setHush(false)
             const g = ref.current!
             act({ type: 'nextYear', order: nextOrder(g) })
             if (ref.current?.phase === 'reveal') setCount(3)
@@ -378,7 +348,7 @@ export default function App() {
           picker={game.phase === 'pick' ? game.picker : null}
           onHome={goHome}
           scores={sc}
-          played={counted.results.length}
+          played={game.results.length}
           volume={volume}
           onVolume={setVolume}
           onEnd={endGame}

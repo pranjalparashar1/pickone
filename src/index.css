@@ -321,14 +321,6 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 
 /* answer: ranked; once settled, losing cards step back and fade in on hover */
 .board.answer .slot { animation: rise 0.4s var(--d, 0s) backwards; }
-/* hush: the answer opens on the winner alone, playing, its title held back (blank plate);
-   then the title fades in (unblurring as it rises) and the rest of the ranking follows */
-.board.answer.hush .slot:not(.win) { visibility: hidden; animation: none; }
-.board.answer.hush .slot.ringed::after { animation: none; }
-.board.answer .slot.win .plaster { transition: background 0.6s ease, color 0.6s ease; }
-.board.answer.hush .slot.win .plaster { background: var(--surface); color: var(--ink); }
-.board.answer .slot.win :is(.plaster .txt, .pickers) { transition: opacity 0.2s ease, filter 0.2s ease, transform 0.2s ease; }
-.board.answer.hush .slot.win :is(.plaster .txt, .pickers) { opacity: 0; filter: blur(6px); transform: translateY(5px); transition: none; }
 .slot.win .plaster { background: var(--accent); color: var(--accent-ink); }
 .slot.win .plaster .views .raw, .slot.win .plaster .film { color: var(--accent-dim); }
 .board.answer.settled .slot:not(.win) { opacity: 0.3; filter: grayscale(0.8); }
@@ -466,7 +458,6 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 
 @media (prefers-reduced-motion: reduce) {
   .slot.flip .art, .slot.flip .plaster, .board.answer .slot, .countdown .cd-num { animation: fade 0.2s both; }
-  .board.answer.hush .slot:not(.win) { animation: none; }
   .cat-hint, .cat-btn.hinting, .mode-btn.on .icon { animation: none; }
   .btn.lock.turn, .btn.lock.turn.waiting .cat { animation: none; }
   .eq i { animation: none; height: 10px; }
