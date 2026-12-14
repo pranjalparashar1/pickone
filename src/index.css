@@ -185,14 +185,14 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   position: absolute; z-index: 6; top: calc(100% + 10px); left: 0; right: 0; padding: 10px 14px; border-radius: 12px;
   background: #26292b; color: var(--ink); font-size: 0.86rem; line-height: 1.4; text-align: center;  /* (not in a combo) lifted surface */
   box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4); pointer-events: none;
-  opacity: 0; transform: translateY(-4px); transition: opacity 0.18s ease, transform 0.18s ease;
+  opacity: 0; transform: translateY(-4px); transition: opacity 0.12s ease, transform 0.12s ease; cursor: pointer;
 }
 .mode-tip::before {
   content: ''; position: absolute; top: -6px; left: calc(25% - 6px); width: 12px; height: 12px; background: inherit;
   border-radius: 2px; transform: rotate(45deg);
 }
 .mode-tip.tip-cult::before { left: calc(75% - 6px); }
-.mode-tip.show { opacity: 1; transform: none; }
+.mode-tip.show { opacity: 1; transform: none; pointer-events: auto; transition-duration: 0.16s; }
 
 /* "Pick a color!" bubble beside the first cat, pointing at it */
 .cat-hint {
@@ -282,6 +282,9 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .slot .art:hover .art-btn { transform: scale(1.06); background: rgba(17, 19, 20, 0.9); }
 .slot .art:active { transform: scale(0.98); }
 .live-loading .art-btn, .live-playing .art-btn { background: var(--accent); color: var(--accent-ink); }
+/* a clip the browser wouldn't start without a tap: its play button calls for one */
+.live-blocked .art-btn { background: var(--accent); color: var(--accent-ink); animation: nudge 1.2s ease-in-out infinite; }
+@keyframes nudge { 50% { transform: scale(1.12); } }
 /* while the player sits on a card, the art under it goes black, so no poster edge peeks out around the player;
    during the closing fade the art shows again so the clip fades into it */
 .slot.live-loading .art, .slot.live-playing .art, .slot.live-paused .art { background: #000; min-height: var(--live); }

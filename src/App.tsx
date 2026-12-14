@@ -4,6 +4,7 @@ import { Board, songKey } from './components/Board'
 import { Cat, catColor } from './components/Cat'
 import { EndScreen } from './components/EndScreen'
 import { Header } from './components/Header'
+import { Icon } from './components/Icon'
 import { Setup } from './components/Setup'
 import { dataVersionFor, isSample, preloadArt, songsFor as songsForMode, yearsFor } from './data'
 import { type Action, planYears, reduce, scores, shuffled } from './game'
@@ -135,7 +136,7 @@ export default function App() {
   }, [hush])
   useEffect(() => {
     if (!hush || !winnerKey) return
-    if (clip.key === winnerKey && clip.status === 'unavailable') return setHush(false)
+    if (clip.key === winnerKey && (clip.status === 'unavailable' || clip.status === 'blocked')) return setHush(false)
     if (clip.key !== winnerKey || clip.status !== 'playing') return
     const t = window.setTimeout(() => setHush(false), HUSH_SECONDS * 1000)
     return () => window.clearTimeout(t)
@@ -239,6 +240,8 @@ export default function App() {
   switch (game.phase) {
     case 'reveal': {
       const done = game.revealed >= game.order.length
+      // The browser refused to start a clip by itself (phones and Safari want a tap first): Play starts it.
+      const blocked = clip.status === 'blocked' && clip.key?.startsWith(year + ':') ? Number(clip.key.slice(String(year).length + 1)) : null
       body = (
         <main className="round-main">
           <Board
@@ -252,7 +255,15 @@ export default function App() {
             onToggle={(i) => toggle(year, i, () => ref.current?.phase === 'reveal' && revealNext())}
           />
           <footer className="actions">
-            {needsTap ? (
+            {blocked != null ? (
+              <button
+                className="btn primary big"
+                onClick={(e) => (e.stopPropagation(), playSong(year, blocked, () => ref.current?.phase === 'reveal' && revealNext()))}
+              >
+                <Icon name="play" size={20} />
+                Play
+              </button>
+            ) : needsTap ? (
               <button className="btn primary big" onClick={(e) => (e.stopPropagation(), revealNext())}>
                 {game.revealed ? 'Continue' : 'Play'}
               </button>
