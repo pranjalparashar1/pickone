@@ -233,7 +233,10 @@ export class ClipPlayer {
       const cx = r.left + r.width / 2 - L.left - width / 2
       // Phones: a card can be narrower than the player; keep it on screen.
       const x = Math.round(Math.min(Math.max(cx, 4), this.layer.clientWidth - width - 4))
-      const y = Math.round(r.top + r.height / 2 - L.top - height / 2)
+      // Normally the art is at least as tall as the player. On short phones it can be shorter: then the
+      // player grows upward from the art's bottom edge (so the card's own title stays visible), kept on screen.
+      const cy = height > a.offsetHeight + 1 ? r.bottom - L.top - height : r.top + r.height / 2 - L.top - height / 2
+      const y = Math.round(Math.min(Math.max(cy, 0), this.layer.clientHeight - height))
       const t = `translate(${x}px, ${y}px)`
       if (w.style.transform !== t) w.style.transform = t
       if (w.style.width !== width + 'px') w.style.width = width + 'px'
