@@ -373,8 +373,8 @@
       }
     ],
     "clipStart": 113,
-    "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "approved": false,
+    "note": "Wrong film: this song is from Talaash: The Hunt Begins (2003, Akshay Kumar), not Talaash (2012).",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
@@ -689,7 +689,7 @@
     "film": "Rowdy Rathore",
     "isFilm": true,
     "singers": [
-      "[[Sajid (music director)"
+      "Sajid"
     ],
     "composer": null,
     "year": 2012,
@@ -2866,8 +2866,8 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "approved": false,
+    "note": "Wrong film: this song is from Talaash: The Hunt Begins (2003, Akshay Kumar), not Talaash (2012).",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
@@ -3011,8 +3011,8 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "approved": true,
-    "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "approved": false,
+    "note": "Wrong film: this song is from Talaash: The Hunt Begins (2003, Akshay Kumar), not Talaash (2012).",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
   },
   {
