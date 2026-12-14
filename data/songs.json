@@ -3390,6 +3390,19 @@
   },
   {
     "year": 2003,
+    "title": "Yaar Badal Na Jaana",
+    "film": "Talaash: The Hunt Begins",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "videoId": "vXh0QDAti0A",
+    "channel": "Ishtar Music",
+    "views": 365491625,
+    "viewsAsOf": "2026-12-14",
+    "clipStart": 113
+  },
+  {
+    "year": 2003,
     "title": "Hori Khele Raghuveera",
     "film": "Baghban",
     "isFilm": true,
@@ -3444,21 +3457,6 @@
     "views": 278037308,
     "viewsAsOf": "2026-12-14",
     "clipStart": 154
-  },
-  {
-    "year": 2003,
-    "title": "Lagan Lagi",
-    "film": "Tere Naam",
-    "isFilm": true,
-    "singers": [
-      "Sukhwinder Singh"
-    ],
-    "composer": null,
-    "videoId": "CIr3TCIDAOs",
-    "channel": "T-Series Bollywood Classics",
-    "views": 266398490,
-    "viewsAsOf": "2026-12-14",
-    "clipStart": 60
   },
   {
     "year": 2004,
@@ -4718,19 +4716,6 @@
   },
   {
     "year": 2012,
-    "title": "Yaar Badal Na Jaana",
-    "film": "Talaash",
-    "isFilm": true,
-    "singers": [],
-    "composer": null,
-    "videoId": "vXh0QDAti0A",
-    "channel": "Ishtar Music",
-    "views": 365491625,
-    "viewsAsOf": "2026-12-14",
-    "clipStart": 113
-  },
-  {
-    "year": 2012,
     "title": "Tumhi Ho Bandhu",
     "film": "Cocktail",
     "isFilm": true,
@@ -4770,6 +4755,21 @@
     "views": 288066453,
     "viewsAsOf": "2026-12-14",
     "clipStart": 286
+  },
+  {
+    "year": 2012,
+    "title": "Dhadhang Dhang",
+    "film": "Rowdy Rathore",
+    "isFilm": true,
+    "singers": [
+      "Sajid"
+    ],
+    "composer": null,
+    "videoId": "5iGf_KNuN4w",
+    "channel": "Sony Music India",
+    "views": 279147002,
+    "viewsAsOf": "2026-12-14",
+    "clipStart": 60
   },
   {
     "year": 2013,

@@ -4416,5 +4416,128 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
+  },
+  {
+    "title": "Yaar Badal Na Jaana",
+    "film": "Talaash: The Hunt Begins",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2003,
+    "videoId": "vXh0QDAti0A",
+    "channel": "Ishtar Music",
+    "videoTitle": "Yaar Badal Na Jaana Full Song With Lyrics | Talaash | Akshay Kumar & Kareena Kapoor",
+    "viewsAtResolve": 365488351,
+    "uploads": [
+      "vXh0QDAti0A",
+      "qhz-ghBCDok"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "qhz-ghBCDok",
+        "title": "Yaar Badal Na Jaana 💕 | Talaash | Akshay Kumar & Kareena Kapoor",
+        "channel": "Ishtar Music",
+        "views": 44309,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "KMzn9w1amNM",
+        "title": "Yaar Badal Na Jaana Mausam Ki Tarah | Talaash: The Hunt Begins (2003) | Akshay Kumar, Kareena Kapoor",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 40717,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      },
+      {
+        "videoId": "ZdWqD_Jr1nY",
+        "title": "Yaar Badal Na Jaana Song | Talaash | Akshay Kumar & Kareena Kapoor",
+        "channel": "Ishtar Music",
+        "views": 40038,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "gX21nUvZ7ac",
+        "title": "Yaar badal naJaana mausam ki tarah  | Talaash | Akshay Kumar & Kareena Kapoor",
+        "channel": "Ishtar Music",
+        "views": 37495,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      }
+    ],
+    "clipStart": 113,
+    "approved": true,
+    "note": "Moved from 2012: this is Talaash: The Hunt Begins (2003), not Talaash (2012).",
+    "resolveNote": "Moved from 2012: this is Talaash: The Hunt Begins (2003), not Talaash (2012)."
+  },
+  {
+    "title": "Dil Le Gaya Pardesi",
+    "film": "Talaash: The Hunt Begins",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2003,
+    "videoId": "qgab_ap1V-Y",
+    "channel": "Ishtar Music",
+    "videoTitle": "Dil Le Gaya Pardesi Full Lyrical Video Song | Talaash | Akshay Kumar, Kareena Kapoor |",
+    "viewsAtResolve": 27393843,
+    "uploads": [
+      "qgab_ap1V-Y",
+      "RuW6QNu3VkI"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "RuW6QNu3VkI",
+        "title": "Dil Le Gaya Pardesi Koi Rokna Tha | Talaash (2003) | Alka Yagnik Hits | Akshay Kumar, Kareena Kapoor",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 5203,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Moved from 2012: this is Talaash: The Hunt Begins (2003), not Talaash (2012).",
+    "resolveNote": "Moved from 2012: this is Talaash: The Hunt Begins (2003), not Talaash (2012)."
+  },
+  {
+    "title": "Masoom Chehra",
+    "film": "Talaash: The Hunt Begins",
+    "isFilm": true,
+    "singers": [],
+    "composer": null,
+    "year": 2003,
+    "videoId": "8x25Qik9Gvo",
+    "channel": "Ishtar Music",
+    "videoTitle": "Masoom Chehra (Female) Full Song With Lyrics | Talaash | Akshay Kumar & Kareena Kapoor",
+    "viewsAtResolve": 23668868,
+    "uploads": [
+      "8x25Qik9Gvo",
+      "3oX60Bcytzc"
+    ],
+    "source": "index",
+    "alternatives": [
+      {
+        "videoId": "3oX60Bcytzc",
+        "title": "Masoom Chehra Full Lyrical Video Song | Talaash | Akshay Kumar, Kareena Kapoor | Kumar Sanu",
+        "channel": "Ishtar Music",
+        "views": 1374709,
+        "embeddable": true,
+        "fetchedAt": "2026-12-10"
+      },
+      {
+        "videoId": "60_ipQeEPpA",
+        "title": "Masoom Chehra Nigahen Farebi - Talaash | Akshay Kumar, Kareena Kapoor | Alka Yagnik Sad Hindi Song",
+        "channel": "Shemaroo Filmi Gaane",
+        "views": 22371,
+        "embeddable": true,
+        "fetchedAt": "2026-12-14"
+      }
+    ],
+    "approved": true,
+    "note": "Moved from 2012: this is Talaash: The Hunt Begins (2003), not Talaash (2012).",
+    "resolveNote": "Moved from 2012: this is Talaash: The Hunt Begins (2003), not Talaash (2012)."
   }
 ]
