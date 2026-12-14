@@ -1,14 +1,12 @@
 import { useEffect, useRef, useState } from 'react'
 import { modes, yearsFor } from '../data'
-import { catHintSeen, loadPlayers, markCatHintSeen, savePlayers } from '../storage'
+import { loadPlayers, savePlayers } from '../storage'
 import { CATS, Cat, catColor } from './Cat'
 import type { GameState, Mode } from '../types'
 import { Icon } from './Icon'
 import { MODES } from '../modes'
 
 export const MAX_PLAYERS = 8
-/** A mode tooltip goes away by itself after this long (or at once on any tap). */
-const TIP_MS = 2000
 
 interface Props {
   mode: Mode
@@ -40,31 +38,8 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
   const [startYear, setStartYear] = useState(years[0] ?? 1980)
   // Cult classic covers fewer years: a start year outside the mode's range moves to its nearest end.
   const start = years.length ? Math.min(Math.max(startYear, years[0]), years[years.length - 1]) : startYear
-  // Mode tooltip: shows on hover or keyboard focus, and for a few seconds after a tap (phones have no hover).
-  const [tip, setTip] = useState<Mode | null>(null)
-  const tipTimer = useRef(0)
-  const showTip = (m: Mode | null, ms = 0) => {
-    window.clearTimeout(tipTimer.current)
-    setTip(m)
-    if (m && ms) tipTimer.current = window.setTimeout(() => setTip(null), ms)
-  }
-  useEffect(() => () => window.clearTimeout(tipTimer.current), [])
-  // A tap anywhere (the tooltip itself included) closes it.
-  useEffect(() => {
-    if (!tip) return
-    const away = (e: PointerEvent) => {
-      if (!(e.target as Element).closest?.('.mode-btn, .mode-tip')) showTip(null)
-    }
-    document.addEventListener('pointerdown', away)
-    return () => document.removeEventListener('pointerdown', away)
-  }, [tip])
-  // "Pick a color!" bubble beside the first cat: the first time the game goes multiplayer, until a cat is chosen.
-  const [catHint, setCatHint] = useState(() => !catHintSeen() && init.count > 1)
-  useEffect(() => {
-    if (!catHint) return
-    const t = window.setTimeout(() => setCatHint(false), 6000)
-    return () => window.clearTimeout(t)
-  }, [catHint])
+  // "Pick a color!" bubble beside the first cat whenever the game goes multiplayer, until a cat or name is tapped.
+  const [catHint, setCatHint] = useState(() => init.count > 1)
   // The year grid opens in a popup over the start screen, so the screen itself never grows or scrolls.
   const [yearsOpen, setYearsOpen] = useState(false)
   const yearDlg = useRef<HTMLDialogElement>(null)
@@ -96,7 +71,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
 
   const setCount = (c: number) => {
     const n = Math.max(1, Math.min(MAX_PLAYERS, c))
-    if (names.length === 1 && n > 1 && !catHintSeen()) setCatHint(true)
+    if (names.length === 1 && n > 1) setCatHint(true)
     if (n === 1) setCatHint(false)
     setNames((prev) => Array.from({ length: n }, (_, i) => prev[i] ?? ''))
     setCats((prev) => fillCats(n, prev.slice(0, n)))
@@ -183,7 +158,6 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
                     onClick={() => {
                       setChoosing(choosing === i ? null : i)
                       setCatHint(false)
-                      markCatHintSeen()
                     }}
                   >
                     <Cat cat={cats[i]} size={40} />
@@ -242,39 +216,26 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
 
         {modes.length > 1 && (
           <div className="field mode-field">
-            <div className="modes" role="radiogroup" aria-label="Game mode" onPointerLeave={(e) => e.pointerType === 'mouse' && showTip(null)}>
+            <div className="modes" role="radiogroup" aria-label="Game mode">
               {modes.map((m) => (
                 <button
                   type="button"
                   key={m}
                   role="radio"
                   aria-checked={mode === m}
-                  aria-describedby={`tip-${m}`}
+                  aria-describedby="mode-desc"
                   className={'mode-btn mode-' + m + (mode === m ? ' on' : '')}
-                  onPointerEnter={(e) => e.pointerType === 'mouse' && showTip(m, TIP_MS)}
-                  onFocus={(e) => e.currentTarget.matches(':focus-visible') && showTip(m, TIP_MS)}
-                  onBlur={() => showTip(null)}
-                  onClick={() => {
-                    onMode(m)
-                    showTip(m, TIP_MS)
-                  }}
+                  onClick={() => onMode(m)}
                 >
                   <Icon name={m === 'cult' ? 'disc' : 'star'} size={18} />
                   {MODES[m].name}
                 </button>
               ))}
-              {modes.map((m) => (
-                <span
-                  key={m}
-                  id={`tip-${m}`}
-                  role="tooltip"
-                  className={'mode-tip tip-' + m + (tip === m ? ' show' : '')}
-                  onClick={() => showTip(null)}
-                >
-                  {MODES[m].tip}
-                </span>
-              ))}
             </div>
+            {/* the chosen mode's description stays on screen (pranjal's wording) */}
+            <p id="mode-desc" key={mode} className="mode-desc" aria-live="polite">
+              {MODES[mode].tip}
+            </p>
           </div>
         )}
 

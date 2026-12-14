@@ -180,19 +180,11 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .mode-btn.mode-cult.on .icon { animation: spin 2.4s linear infinite; }
 .mode-btn.mode-classic.on .icon { transform: rotate(72deg) scale(1.1); }
 @keyframes spin { to { transform: rotate(360deg); } }
-/* the tooltip floats under the options (over whatever is below, so the screen never grows), caret under its option */
-.mode-tip {
-  position: absolute; z-index: 6; top: calc(100% + 10px); left: 0; right: 0; padding: 10px 14px; border-radius: 12px;
-  background: #26292b; color: var(--ink); font-size: 0.86rem; line-height: 1.4; text-align: center;  /* (not in a combo) lifted surface */
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4); pointer-events: none;
-  opacity: 0; transform: translateY(-4px); transition: opacity 0.12s ease, transform 0.12s ease; cursor: pointer;
+/* the chosen mode's description sits under the options, always readable; room for three lines so switching never shifts the screen */
+.mode-desc {
+  margin: 10px 2px 0; min-height: calc(3 * 1.4em); font-size: 0.86rem; line-height: 1.4; color: var(--ink); text-align: center;
+  animation: fade 0.25s both;
 }
-.mode-tip::before {
-  content: ''; position: absolute; top: -6px; left: calc(25% - 6px); width: 12px; height: 12px; background: inherit;
-  border-radius: 2px; transform: rotate(45deg);
-}
-.mode-tip.tip-cult::before { left: calc(75% - 6px); }
-.mode-tip.show { opacity: 1; transform: none; pointer-events: auto; transition-duration: 0.16s; }
 
 /* "Pick a color!" bubble beside the first cat, pointing at it */
 .cat-hint {
