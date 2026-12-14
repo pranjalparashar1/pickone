@@ -107,11 +107,6 @@ export function Board(p: Props) {
               {result && <span className="rank">{slot + 1}</span>}
             </button>
             <div className="plaster">
-              {win && (
-                <span className="hush-eq" aria-hidden>
-                  <Eq />
-                </span>
-              )}
               <div className="txt" aria-hidden={win && hush ? true : undefined}>
                 <span className="title" title={win && hush ? undefined : s.title}>
                   {s.title}
