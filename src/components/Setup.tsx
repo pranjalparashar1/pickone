@@ -7,6 +7,8 @@ import { Icon } from './Icon'
 import { MODES } from '../modes'
 
 export const MAX_PLAYERS = 8
+/** A mode tooltip goes away by itself after this long (or at once on any tap). */
+const TIP_MS = 2000
 
 interface Props {
   mode: Mode
@@ -47,6 +49,15 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
     if (m && ms) tipTimer.current = window.setTimeout(() => setTip(null), ms)
   }
   useEffect(() => () => window.clearTimeout(tipTimer.current), [])
+  // A tap anywhere (the tooltip itself included) closes it.
+  useEffect(() => {
+    if (!tip) return
+    const away = (e: PointerEvent) => {
+      if (!(e.target as Element).closest?.('.mode-btn, .mode-tip')) showTip(null)
+    }
+    document.addEventListener('pointerdown', away)
+    return () => document.removeEventListener('pointerdown', away)
+  }, [tip])
   // "Pick a color!" bubble beside the first cat: the first time the game goes multiplayer, until a cat is chosen.
   const [catHint, setCatHint] = useState(() => !catHintSeen() && init.count > 1)
   useEffect(() => {
@@ -240,12 +251,12 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
                   aria-checked={mode === m}
                   aria-describedby={`tip-${m}`}
                   className={'mode-btn mode-' + m + (mode === m ? ' on' : '')}
-                  onPointerEnter={(e) => e.pointerType === 'mouse' && showTip(m)}
-                  onFocus={(e) => e.currentTarget.matches(':focus-visible') && showTip(m)}
+                  onPointerEnter={(e) => e.pointerType === 'mouse' && showTip(m, TIP_MS)}
+                  onFocus={(e) => e.currentTarget.matches(':focus-visible') && showTip(m, TIP_MS)}
                   onBlur={() => showTip(null)}
                   onClick={() => {
                     onMode(m)
-                    showTip(m, 4500)
+                    showTip(m, TIP_MS)
                   }}
                 >
                   <Icon name={m === 'cult' ? 'disc' : 'star'} size={18} />
@@ -253,7 +264,13 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
                 </button>
               ))}
               {modes.map((m) => (
-                <span key={m} id={`tip-${m}`} role="tooltip" className={'mode-tip tip-' + m + (tip === m ? ' show' : '')}>
+                <span
+                  key={m}
+                  id={`tip-${m}`}
+                  role="tooltip"
+                  className={'mode-tip tip-' + m + (tip === m ? ' show' : '')}
+                  onClick={() => showTip(null)}
+                >
                   {MODES[m].tip}
                 </span>
               ))}
