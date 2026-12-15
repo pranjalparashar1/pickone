@@ -68,7 +68,7 @@ export default {
     if (dz) {
       if (request.method !== 'GET') return json({ error: 'method' }, 405, origin)
       try {
-        const res = await fetch(`https://api.deezer.com/track/${dz[1]}`, { cf: { cacheTtl: 300, cacheEverything: true } })
+        const res = await fetch(`https://api.deezer.com/track/${dz[1]}`, { headers: { Accept: 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; pickone/1.0)' } })
         if (!res.ok) return json({ error: 'upstream' }, 502, origin)
         const data = (await res.json()) as { preview?: string }
         const previewUrl = typeof data.preview === 'string' && data.preview.startsWith('https://') ? data.preview : null
