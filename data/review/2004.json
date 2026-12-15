@@ -140,7 +140,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 121,
+    "clipStart": 61,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -217,7 +217,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 51
   },
   {
     "title": "Dhoom Machale",
@@ -285,7 +286,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 120,
+    "clipStart": 70,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -329,7 +330,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 30
   },
   {
     "title": "Do Pal",
@@ -400,7 +402,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 99,
+    "clipStart": 106,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -478,7 +480,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 66
   },
   {
     "title": "Hum Tum",
@@ -584,7 +587,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 334,
+    "clipStart": 64,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -658,7 +661,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 246,
+    "clipStart": 38,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -760,7 +763,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 143,
+    "clipStart": 33,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -804,7 +807,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 32
   },
   {
     "title": "Bheed Mein",
@@ -961,7 +965,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 147
+    "clipStart": 28
   },
   {
     "title": "Yeh Hum Aa Gaye Hain Kahaan",
@@ -1054,7 +1058,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 220
+    "clipStart": 1
   },
   {
     "title": "Woh Humse Khafa Hain",
@@ -1129,7 +1133,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 219
+    "clipStart": 59
   },
   {
     "title": "Talatum Talatum",
@@ -1172,7 +1176,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 306
+    "clipStart": 63
   },
   {
     "title": "Main Hoon Na",
@@ -1266,7 +1270,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 20
+    "clipStart": 30
   },
   {
     "title": "Yun Hi Chala Chal",
@@ -1301,7 +1305,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 45
   },
   {
     "title": "Gori Gori",
@@ -1393,7 +1397,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 137
+    "clipStart": 47
   },
   {
     "title": "Aao Naa",
@@ -1496,7 +1500,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 255
+    "clipStart": 99
   },
   {
     "title": "Maine Soch Liya",

@@ -67,7 +67,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 42
   },
   {
     "title": "Chalte Chalte",
@@ -201,7 +202,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 135,
+    "clipStart": 47,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -313,7 +314,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 92,
+    "clipStart": 25,
     "approved": true,
     "resolveNote": null
   },
@@ -464,7 +465,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 154,
+    "clipStart": 86,
     "approved": true,
     "resolveNote": null
   },
@@ -534,7 +535,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 130,
+    "clipStart": 46,
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
@@ -670,7 +671,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 145,
+    "clipStart": 61,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -714,7 +715,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 31
   },
   {
     "title": "Layi Ve Na Gaye",
@@ -754,7 +756,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 42
   },
   {
     "title": "Tumse Milna",
@@ -809,7 +812,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 143
+    "clipStart": 59
   },
   {
     "title": "Daiya Daiya Daiya Re",
@@ -853,7 +856,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 136,
+    "clipStart": 60,
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
@@ -900,7 +903,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 251,
+    "clipStart": 55,
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
@@ -1008,7 +1011,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 104
+    "clipStart": 13
   },
   {
     "title": "Dil Ka Rishta",
@@ -1081,7 +1084,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 291
+    "clipStart": 35
   },
   {
     "title": "Aishwariya Rai",
@@ -1424,7 +1427,7 @@
     ],
     "approved": true,
     "resolveNote": null,
-    "clipStart": 161
+    "clipStart": 59
   },
   {
     "title": "Rabba Ishq Na Hove",
@@ -1742,7 +1745,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 123
+    "clipStart": 47
   },
   {
     "title": "Kitna Pagal Dil Hai",
@@ -1832,7 +1835,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 90
   },
   {
     "title": "Odhni",
@@ -1975,7 +1978,7 @@
     ],
     "approved": true,
     "resolveNote": null,
-    "clipStart": 150
+    "clipStart": 71
   },
   {
     "title": "Aitbaar Nahi Karna",
@@ -4465,7 +4468,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 113,
+    "clipStart": 46,
     "approved": true,
     "note": "Moved from 2012: this is Talaash: The Hunt Begins (2003), not Talaash (2012).",
     "resolveNote": "Moved from 2012: this is Talaash: The Hunt Begins (2003), not Talaash (2012)."

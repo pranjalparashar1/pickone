@@ -70,7 +70,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 43
   },
   {
     "title": "Sochenge Tumhe Pyar",
@@ -140,7 +141,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 137,
+    "clipStart": 52,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -200,7 +201,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 30
   },
   {
     "title": "Aisi Deewangi",
@@ -271,7 +273,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 169,
+    "clipStart": 57,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -347,7 +349,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 120
   },
   {
     "title": "Teri Umeed Tera Intezar",
@@ -418,7 +421,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 155,
+    "clipStart": 44,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -563,7 +566,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 55
   },
   {
     "title": "Pehla Nasha",
@@ -635,7 +639,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 48,
     "approved": true,
     "note": "Not a known official channel (Rakib Sultan Music). Check it.",
     "resolveNote": "Not a known official channel (Rakib Sultan Music). Check it."

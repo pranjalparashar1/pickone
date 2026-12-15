@@ -67,7 +67,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 63
   },
   {
     "title": "Teri Deewani",
@@ -137,7 +138,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 141,
+    "clipStart": 107,
     "approved": true,
     "resolveNote": null
   },
@@ -230,7 +231,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 17
   },
   {
     "title": "Hamari Shaadi Mein",
@@ -301,7 +303,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 254,
+    "clipStart": 26,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -375,7 +377,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 128,
+    "clipStart": 32,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -447,7 +449,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 84,
+    "clipStart": 71,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -550,7 +552,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 209,
+    "clipStart": 59,
     "approved": true,
     "resolveNote": null
   },
@@ -582,7 +584,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 71
   },
   {
     "title": "Mere Haath Mein",
@@ -774,7 +777,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 26
+    "clipStart": 64
   },
   {
     "title": "Dil Laga Na",
@@ -864,7 +867,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 158
+    "clipStart": 72
   },
   {
     "title": "Mujhko Yaad Sataye Teri",
@@ -936,7 +939,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 33
   },
   {
     "title": "Milan Abhi Aadha Adhura Hai",
@@ -1002,7 +1005,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 172
+    "clipStart": 91
   },
   {
     "title": "Luka Chuppi",
@@ -1118,7 +1121,7 @@
     ],
     "approved": true,
     "resolveNote": null,
-    "clipStart": 80
+    "clipStart": 76
   },
   {
     "title": "Ya Ali",
@@ -1190,7 +1193,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 145
+    "clipStart": 23
   },
   {
     "title": "Koi Tumsa Nahin",
@@ -1453,7 +1456,7 @@
     ],
     "approved": true,
     "resolveNote": null,
-    "clipStart": 34
+    "clipStart": 71
   },
   {
     "title": "Chori Chori Chupke Chupke",
@@ -1568,7 +1571,7 @@
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "clipStart": 58
+    "clipStart": 51
   },
   {
     "title": "Soniye",
@@ -1937,7 +1940,7 @@
     "approved": true,
     "note": "Not a known official channel (Excel Movies). Check it.",
     "resolveNote": "Not a known official channel (Excel Movies). Check it.",
-    "clipStart": 237
+    "clipStart": 70
   },
   {
     "title": "Mausam Hai Bada Qatil",

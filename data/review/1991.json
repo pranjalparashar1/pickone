@@ -46,7 +46,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 52
   },
   {
     "title": "Hui Aankh Nam",
@@ -78,7 +79,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 19
   },
   {
     "title": "Dil Hai Ki Manta Nahin",
@@ -138,7 +140,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 129,
+    "clipStart": 20,
     "approved": true,
     "resolveNote": null
   },
@@ -163,7 +165,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 24
   },
   {
     "title": "Tumse Milne Ki Tamanna Hai",
@@ -201,7 +204,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 111,
+    "clipStart": 19,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -261,7 +264,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 22
   },
   {
     "title": "Hum Tere Bin Kahin",
@@ -334,7 +338,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 6
   },
   {
     "title": "Dheere Dheere Pyar Ko Badhana Hai",
@@ -367,7 +372,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 14
   },
   {
     "title": "Zindagi Ki Talaash Mein",
@@ -399,7 +405,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 37
   },
   {
     "title": "Jise Dekh Mera Dil Dhadka",
@@ -544,7 +551,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 12
   },
   {
     "title": "Jeeye To Jeeye Kaise",

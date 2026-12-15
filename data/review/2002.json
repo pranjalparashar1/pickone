@@ -61,7 +61,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 46
   },
   {
     "title": "Main Agar Saamne",
@@ -113,7 +114,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 235,
+    "clipStart": 23,
     "approved": true,
     "resolveNote": null
   },
@@ -162,7 +163,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 128,
+    "clipStart": 31,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -196,7 +197,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 87,
+    "clipStart": 75,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -239,7 +240,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 92
   },
   {
     "title": "O Sahiba O Sahiba",
@@ -270,7 +272,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 130,
+    "clipStart": 39,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -347,7 +349,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 55
   },
   {
     "title": "Andekhi Anjaani",
@@ -378,7 +381,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 272,
+    "clipStart": 47,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -449,7 +452,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 120,
+    "clipStart": 26,
     "approved": true,
     "resolveNote": null
   },
@@ -540,7 +543,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 133,
+    "clipStart": 52,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -626,7 +629,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 82
+    "clipStart": 16
   },
   {
     "title": "Ishq Samundar",
@@ -709,7 +712,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 171
+    "clipStart": 71
   },
   {
     "title": "Aapke Pyaar Mein",
@@ -749,7 +752,7 @@
     "approved": true,
     "note": "Not a known official channel (90's Hits). Check it.",
     "resolveNote": "Not a known official channel (90's Hits). Check it.",
-    "clipStart": 130
+    "clipStart": 30
   },
   {
     "title": "Zindagi Ko Bina Pyaar",
@@ -862,7 +865,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 72
   },
   {
     "title": "Mujhse Dosti Karoge!",
@@ -897,7 +900,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 27
   },
   {
     "title": "Kaho Naa Pyaar Hai",
@@ -1009,7 +1012,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 115
+    "clipStart": 26
   },
   {
     "title": "I Am In Love",
@@ -1158,7 +1161,7 @@
     ],
     "approved": true,
     "resolveNote": null,
-    "clipStart": 27
+    "clipStart": 1
   },
   {
     "title": "Dil Hai Tumhaara",
@@ -1250,7 +1253,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 170
+    "clipStart": 70
   },
   {
     "title": "Sajana Tere Pyar Mein",
@@ -1421,7 +1424,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 136
+    "clipStart": 4
   },
   {
     "title": "O Humdum Soniyo Re",
@@ -1456,7 +1459,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 22
+    "clipStart": 42
   },
   {
     "title": "Mubarak Mubarak",

@@ -69,7 +69,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 391,
+    "clipStart": 16,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -141,7 +141,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 279,
+    "clipStart": 89,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -212,7 +212,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 126,
+    "clipStart": 50,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -254,7 +254,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 167,
+    "clipStart": 16,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -325,7 +325,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 32,
+    "clipStart": 51,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -401,7 +401,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 65
   },
   {
     "title": "Mohabbat Hai Kya Cheez",
@@ -432,7 +433,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 146,
+    "clipStart": 79,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -551,7 +552,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 57
   },
   {
     "title": "Bhanwre Ne Khilaya Phool",
@@ -578,7 +580,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 177,
+    "clipStart": 48,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -630,7 +632,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 39
   },
   {
     "title": "Ke Pag Ghunghroo Bandh Meera",

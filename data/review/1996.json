@@ -19,7 +19,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 46
   },
   {
     "title": "Tere Ishq Mein Naachenge",
@@ -63,7 +64,7 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "clipStart": 280,
+    "clipStart": 98,
     "approved": true,
     "resolveNote": null
   },
@@ -137,7 +138,7 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "clipStart": 366,
+    "clipStart": 84,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -186,7 +187,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 45
   },
   {
     "title": "O Sanam",
@@ -257,7 +259,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 36
   },
   {
     "title": "Kitna Pyara Tujhe Rab Ne Banaya",
@@ -278,7 +281,7 @@
     ],
     "source": "index",
     "alternatives": [],
-    "clipStart": 176,
+    "clipStart": 50,
     "approved": true,
     "resolveNote": null
   },
@@ -384,7 +387,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 58
   },
   {
     "title": "Shaam Hai Dhuaan Dhuaan",
@@ -451,7 +455,7 @@
     ],
     "source": "index",
     "alternatives": [],
-    "clipStart": 171,
+    "clipStart": 40,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -524,7 +528,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 144,
+    "clipStart": 59,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."

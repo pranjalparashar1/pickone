@@ -67,7 +67,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 45
   },
   {
     "title": "Tumse Bana Mera Jeevan",
@@ -100,7 +101,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 15
   },
   {
     "title": "Papa Kehte Hain",
@@ -197,7 +199,8 @@
     "alternatives": [],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 35
   },
   {
     "title": "Naachegi Saraswati",
@@ -219,7 +222,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 23
   },
   {
     "title": "Aaj Phir Tum Pe Pyaar Aaya Hai",
@@ -291,7 +295,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 189,
+    "clipStart": 17,
     "approved": true,
     "resolveNote": null
   },
@@ -311,7 +315,7 @@
     ],
     "source": "index",
     "alternatives": [],
-    "clipStart": 121,
+    "clipStart": 30,
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
@@ -388,7 +392,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 134,
+    "clipStart": 22,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -490,7 +494,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 48
   },
   {
     "title": "Ek Ek Ho Jaaye",
@@ -513,7 +518,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 22
   },
   {
     "title": "Chahe Meri Jaan Tu Le Le",

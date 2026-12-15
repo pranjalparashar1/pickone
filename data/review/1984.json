@@ -68,7 +68,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 198,
+    "clipStart": 47,
     "approved": true,
     "resolveNote": null
   },
@@ -119,7 +119,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 34
   },
   {
     "title": "Mujhe Naulakha Manga De",
@@ -158,7 +159,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 262,
+    "clipStart": 3,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -232,7 +233,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 37
   },
   {
     "title": "Mujhe Tum Yaad Karna",
@@ -262,7 +264,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 10
   },
   {
     "title": "Intaha Ho Gai Intezar Ki",
@@ -316,7 +319,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 65
   },
   {
     "title": "O Holi Aayee",
@@ -348,7 +352,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 187,
+    "clipStart": 27,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -372,7 +376,7 @@
     ],
     "source": "index",
     "alternatives": [],
-    "clipStart": 60,
+    "clipStart": 52,
     "approved": true,
     "resolveNote": null
   },
@@ -414,7 +418,8 @@
     "alternatives": [],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 70
   },
   {
     "title": "Gori Tere Ang Ang Mein Roop Rang Ke Bhare Hue",

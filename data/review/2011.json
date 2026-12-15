@@ -29,7 +29,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 147,
+    "clipStart": 52,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -68,7 +68,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 55,
+    "clipStart": 61,
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
@@ -140,7 +140,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 194,
+    "clipStart": 84,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -200,7 +200,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 42
   },
   {
     "title": "Teri Meri",
@@ -269,7 +270,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 123,
+    "clipStart": 42,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -341,7 +342,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 151,
+    "clipStart": 45,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -392,7 +393,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 48
   },
   {
     "title": "Subha Hone Na De",
@@ -443,7 +445,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 87
   },
   {
     "title": "Saathiya",
@@ -484,7 +487,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 33
   },
   {
     "title": "Senorita",
@@ -558,7 +562,7 @@
     ],
     "approved": true,
     "resolveNote": null,
-    "clipStart": 60
+    "clipStart": 65
   },
   {
     "title": "Isq Risk",
@@ -586,7 +590,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 113,
+    "clipStart": 73,
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
@@ -688,7 +692,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 145,
+    "clipStart": 56,
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
@@ -730,7 +734,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 26
   },
   {
     "title": "Ooh La La",
@@ -764,7 +768,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 110
+    "clipStart": 50
   },
   {
     "title": "Phir Se Ud Chala",
@@ -880,7 +884,7 @@
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "clipStart": 282
+    "clipStart": 79
   },
   {
     "title": "Dildaara",
@@ -995,7 +999,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 332
+    "clipStart": 108
   },
   {
     "title": "Aye Khuda",
@@ -1060,7 +1064,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 101
+    "clipStart": 63
   },
   {
     "title": "Phir Mohabbat",
@@ -1100,7 +1104,7 @@
     "approved": true,
     "note": "Main upload found by search 2026-12-14 (pranjal flagged it).",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "clipStart": 84
+    "clipStart": 51
   },
   {
     "title": "Madhubala",
@@ -1184,7 +1188,7 @@
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "clipStart": 130
+    "clipStart": 132
   },
   {
     "title": "Raftaarein",

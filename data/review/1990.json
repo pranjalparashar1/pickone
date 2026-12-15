@@ -38,7 +38,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 1
   },
   {
     "title": "Gori Hain Kalaiyan",
@@ -167,7 +168,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 167,
+    "clipStart": 72,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -219,7 +220,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 44
   },
   {
     "title": "Ab Tere Bin",
@@ -292,7 +294,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 29
   },
   {
     "title": "Main Duniya Bhula Doonga",
@@ -341,7 +344,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 27
   },
   {
     "title": "Dheere Dheere",
@@ -415,7 +419,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 27
   },
   {
     "title": "Bas Ek Sanam Chahiye Aashiqui Ke Liye",
@@ -486,7 +491,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 152,
+    "clipStart": 75,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -546,7 +551,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 47
   },
   {
     "title": "Nazar Ke Samne",
@@ -673,7 +679,8 @@
     "alternatives": [],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 73
   },
   {
     "title": "Jaan-E-Jigar Jaaneman",

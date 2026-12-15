@@ -51,7 +51,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 19,
+    "clipStart": 45,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -109,7 +109,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 17,
+    "clipStart": 25,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -133,7 +133,8 @@
     "alternatives": [],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 40
   },
   {
     "title": "Sanam Re",
@@ -262,7 +263,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 108,
+    "clipStart": 54,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -337,7 +338,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 44
   },
   {
     "title": "Ae Dil Hai Mushkil",
@@ -391,7 +393,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 69
   },
   {
     "title": "The Breakup",
@@ -445,7 +448,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 51
   },
   {
     "title": "Bulleya",
@@ -596,7 +600,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 71
   },
   {
     "title": "Kar Gayi Chull",
@@ -661,7 +666,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 15,
+    "clipStart": 41,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."

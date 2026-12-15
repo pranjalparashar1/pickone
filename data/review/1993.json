@@ -68,7 +68,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 344,
+    "clipStart": 90,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -134,7 +134,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 188,
+    "clipStart": 78,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -207,7 +207,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 57
   },
   {
     "title": "Tumhein Dekhen Meri Aankhen",
@@ -229,7 +230,7 @@
     ],
     "source": "index",
     "alternatives": [],
-    "clipStart": 158,
+    "clipStart": 60,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -263,7 +264,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 188,
+    "clipStart": 47,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -312,7 +313,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 88,
+    "clipStart": 12,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -386,7 +387,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 53,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -436,7 +437,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 119,
+    "clipStart": 35,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -512,7 +513,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 34
   },
   {
     "title": "Ae Mere Humsafar",
@@ -754,7 +756,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 34,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."

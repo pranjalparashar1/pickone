@@ -53,7 +53,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 30
   },
   {
     "title": "Ho Gaya Hai Tujhko To Pyar Sajna",
@@ -102,7 +103,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 101,
+    "clipStart": 103,
     "approved": true,
     "resolveNote": null
   },
@@ -167,7 +168,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 194,
+    "clipStart": 44,
     "approved": true,
     "resolveNote": null
   },
@@ -298,7 +299,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 169,
+    "clipStart": 71,
     "approved": true,
     "resolveNote": null
   },
@@ -372,7 +373,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 147,
+    "clipStart": 65,
     "approved": true,
     "resolveNote": null
   },
@@ -444,7 +445,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 64,
+    "clipStart": 52,
     "approved": true,
     "resolveNote": null
   },
@@ -485,7 +486,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 150,
+    "clipStart": 36,
     "approved": true,
     "resolveNote": null
   },
@@ -525,7 +526,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 104,
+    "clipStart": 24,
     "approved": true,
     "resolveNote": null
   },
@@ -591,7 +592,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 57
   },
   {
     "title": "Kehna Hi Kya",
