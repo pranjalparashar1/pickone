@@ -10,8 +10,8 @@ import { type Action, randomSeed, reduce, roundSongs, scores } from './game'
 import { loadGame, loadMode, loadVolume, saveGame, saveMode, saveVolume } from './storage'
 import type { GameState, Mode } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
-import { createRoom, fetchWaitingCount, forgetRoom, me, roomFromPath, roomPath, saveMe } from './online/net'
-import { OnlineRoom, QuickMatch } from './online/Online'
+import { createRoom, forgetRoom, me, roomFromPath, roomPath, saveMe } from './online/net'
+import { OnlineRoom } from './online/Online'
 
 const IDLE: ClipState = { key: null, status: 'idle' }
 /** The winning song plays by itself for this long when the answer comes up. */
@@ -48,21 +48,8 @@ export default function App() {
   const [room, setRoom] = useState<string | null>(() => roomFromPath())
   const [online, setOnline] = useState(() => roomFromPath() != null)
   const [create, setCreate] = useState<{ name: string; cat: number; mode: Mode; startYear?: number; host: boolean } | null>(null)
-  const [matching, setMatching] = useState<{ name: string; cat: number; mode: Mode; startYear: number } | null>(null)
-  const [waiting, setWaiting] = useState(0)
   const [creating, setCreating] = useState(false)
   const [createError, setCreateError] = useState<string | null>(null)
-  useEffect(() => {
-    if (!online || room || matching) return
-    let active = true
-    const poll = () => void fetchWaitingCount().then((n) => active && setWaiting(n))
-    poll()
-    const t = window.setInterval(poll, 15_000)
-    return () => {
-      active = false
-      window.clearInterval(t)
-    }
-  }, [online, room, matching])
   const [look, setLook] = useState<{ mode: Mode; phase: string }>({ mode: 'classic', phase: 'setup' })
   const onLook = useCallback((mode: Mode, phase: string) => setLook((l) => (l.mode === mode && l.phase === phase ? l : { mode, phase })), [])
   useEffect(() => {
@@ -96,14 +83,8 @@ export default function App() {
   const joinRoom = (code: string, name: string, cat: number) => {
     saveMe(name, cat)
     setCreateError(null)
-    setCreate({ name, cat, mode: 'h2h', host: false })
+    setCreate({ name, cat, mode: 'classic', host: false })
     goRoom(code)
-  }
-
-  const startRandom = (name: string, cat: number, mode: Mode, startYear: number) => {
-    saveMe(name, cat)
-    setCreateError(null)
-    setMatching({ name, cat, mode, startYear })
   }
 
   // --- clip player -------------------------------------------------------
@@ -230,29 +211,6 @@ export default function App() {
     if (saved.phase === 'reveal') setNeedsTap(true)
   }
 
-  if (matching) {
-    return shell(
-      null,
-      <QuickMatch
-        name={matching.name}
-        cat={matching.cat}
-        mode={matching.mode}
-        startYear={matching.startYear}
-        onMatched={(code) => {
-          setMatching(null)
-          setCreate(null)
-          goRoom(code)
-        }}
-        onPrivateRoom={() => {
-          const { name, cat, mode, startYear } = matching
-          setMatching(null)
-          void makeRoom(name || 'Player', cat, mode, startYear)
-        }}
-        onCancel={() => setMatching(null)}
-      />,
-    )
-  }
-
   if (room) {
     return shell(
       null,
@@ -280,8 +238,6 @@ export default function App() {
           me={(({ name, cat }) => ({ name, cat }))(me())}
           onCreate={makeRoom}
           onJoinCode={joinRoom}
-          onRandom={startRandom}
-          waiting={waiting}
           busy={creating}
           error={online ? createError : null}
           mode={setupMode}
@@ -468,7 +424,7 @@ export default function App() {
 
   // One stable tree so the YouTube player's mount point never remounts.
   function shell(g: GameState | null, content: React.ReactNode) {
-    const m = room ? look.mode : matching ? matching.mode : g ? g.mode : setupMode
+    const m = room ? look.mode : g ? g.mode : setupMode
     const phase = room ? look.phase : (g?.phase ?? 'setup')
     return (
       <div className={'app phase-' + phase + (m === 'cult' ? ' cult' : '') + ((room || g) && m === 'h2h' ? ' h2h' : '') + (m === 'h2h' ? ' theme-h2h' : '') + (room ? ' online' : '')}>

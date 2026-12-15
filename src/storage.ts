@@ -81,7 +81,7 @@ const MODE = 'pickone:mode:v1'
 
 export function loadMode(): Mode {
   const m = localStorage.getItem(MODE)
-  return m === 'cult' || m === 'h2h' ? m : 'classic'
+  return m === 'cult' ? m : 'classic'
 }
 
 export function saveMode(m: Mode) {
