@@ -417,6 +417,18 @@ select { width: auto; min-width: 110px; font-weight: 600; }
      the player itself pauses and resumes on tap */
   .board.answer .plaster .mini { display: none; }
 }
+/* short phones (iPhone SE in Safari is 375x548): the answer's ten plates, their pick tags and the winner's
+   art must all fit between the header and the Next button. The same text at the same sizes, with less
+   air: a shorter rank badge (its number keeps its size), thinner plate padding and tighter gaps bring the
+   five rows from about 326px to about 260px, and each row of pick tags from 26px to 23px. The playing card's
+   art takes what is left and may shrink to nothing; the YouTube player keeps its 200x200 and overlaps the
+   cards around it, as it already does on short phones. Sizes are worked out by hand: change them together. */
+@media (max-width: 719px) and (max-height: 700px) {
+  .board.answer { row-gap: 4px; }
+  .board.answer .slot { gap: 2px; --live: clamp(0px, calc(100cqh - 266px - var(--tagrows, 0) * 23px), 200px); }
+  .board.answer .plaster { padding-top: 3px; padding-bottom: 3px; row-gap: 3px; }
+  .board.answer .plaster .rank-inline { height: 20px; line-height: 1; }
+}
 @container (max-height: 46px) {
   .art-btn { opacity: 0; }
 }

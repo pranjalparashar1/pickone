@@ -1141,7 +1141,7 @@
     "film": "Anjaam",
     "isFilm": true,
     "singers": [
-      "[[Sushma Shrestha"
+      "Sushma Shrestha"
     ],
     "composer": null,
     "year": 1994,
@@ -2113,7 +2113,7 @@
     "film": "Kabhi Haan Kabhi Naa",
     "isFilm": true,
     "singers": [
-      "[[Amit Kumar (singer)"
+      "Amit Kumar"
     ],
     "composer": null,
     "year": 1994,
@@ -4060,7 +4060,7 @@
     "film": "Aao Pyaar Karen",
     "isFilm": true,
     "singers": [
-      "[[Sushma Shrestha"
+      "Sushma Shrestha"
     ],
     "composer": null,
     "year": 1994,
@@ -4689,7 +4689,7 @@
     "film": "Pehla Pehla Pyar",
     "isFilm": true,
     "singers": [
-      "Poornima (singer)",
+      "Poornima",
       "Udit Narayan"
     ],
     "composer": null,

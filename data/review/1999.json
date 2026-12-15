@@ -1026,9 +1026,7 @@
     "title": "Tadap Tadap",
     "film": "Hum Dil De Chuke Sanam",
     "isFilm": true,
-    "singers": [
-      "{{hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 1999,
     "videoId": "KwiDJclWo44",
@@ -1066,9 +1064,7 @@
     "title": "Nimbooda",
     "film": "Hum Dil De Chuke Sanam",
     "isFilm": true,
-    "singers": [
-      "{{hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 1999,
     "videoId": "YLsIl0G0qlM",
@@ -2443,7 +2439,7 @@
     "film": "Hum Saath-Saath Hain",
     "isFilm": true,
     "singers": [
-      "[[Hariharan (singer)"
+      "Hariharan"
     ],
     "composer": null,
     "year": 1999,
@@ -2826,9 +2822,7 @@
     "title": "Hum Dil De Chuke Sanam",
     "film": "Hum Dil De Chuke Sanam",
     "isFilm": true,
-    "singers": [
-      "{{hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 1999,
     "videoId": "T8iLHmKBjLE",
@@ -3031,7 +3025,7 @@
     "isFilm": true,
     "singers": [
       "S.P. Balasubrahmanyam",
-      "Kamaal Khan (singer)",
+      "Kamaal Khan",
       "Rekha Bhardwaj"
     ],
     "composer": null,
@@ -3146,9 +3140,7 @@
     "title": "Jhonka Hawa Ka",
     "film": "Hum Dil De Chuke Sanam",
     "isFilm": true,
-    "singers": [
-      "{{hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 1999,
     "videoId": "GibRJVMtzPg",
@@ -3605,7 +3597,7 @@
     "isFilm": true,
     "singers": [
       "Abhijeet Bhattacharya",
-      "[[Sushma Shrestha"
+      "Sushma Shrestha"
     ],
     "composer": null,
     "year": 1999,
@@ -3675,7 +3667,7 @@
     "singers": [
       "Asha Bhosle",
       "Aditya Narayan",
-      "[[Richa Sharma (singer)"
+      "Richa Sharma"
     ],
     "composer": null,
     "year": 1999,
@@ -3722,9 +3714,7 @@
     "title": "Albela Sajan Aayo Re",
     "film": "Hum Dil De Chuke Sanam",
     "isFilm": true,
-    "singers": [
-      "{{hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 1999,
     "videoId": "MCXQXuKpgKE",
@@ -4090,7 +4080,7 @@
     "isFilm": true,
     "singers": [
       "Abhijeet Bhattacharya",
-      "[[Shah Rukh Khan"
+      "Shah Rukh Khan"
     ],
     "composer": null,
     "year": 1999,
@@ -4196,7 +4186,7 @@
     "isFilm": true,
     "singers": [
       "Sonu Nigam",
-      "[[Poornima (singer)"
+      "Poornima"
     ],
     "composer": null,
     "year": 1999,
@@ -4470,7 +4460,7 @@
     "film": "Taal",
     "isFilm": true,
     "singers": [
-      "[[Hariharan (singer)"
+      "Hariharan"
     ],
     "composer": null,
     "year": 1999,
@@ -4606,7 +4596,7 @@
     "isFilm": true,
     "singers": [
       "Sanjay Dutt",
-      "[[Govinda (actor)"
+      "Govinda"
     ],
     "composer": null,
     "year": 1999,
@@ -5006,7 +4996,7 @@
     "isFilm": true,
     "singers": [
       "Shankar Mahadevan",
-      "[[Ehsaan Noorani"
+      "Ehsaan Noorani"
     ],
     "composer": null,
     "year": 1999,
@@ -5323,9 +5313,7 @@
     "title": "Kaipoche",
     "film": "Hum Dil De Chuke Sanam",
     "isFilm": true,
-    "singers": [
-      "{{hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 1999,
     "videoId": "qrqhJQV27RU",

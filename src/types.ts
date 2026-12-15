@@ -8,11 +8,12 @@ export interface Song {
   /** YouTube video id of the canonical (most-viewed official) upload. null = no clip. */
   videoId: string | null
   channel?: string | null
-  /** YouTube statistics.viewCount at the snapshot date. */
+  /** Views at the snapshot date: the biggest upload's viewCount, times 1.5 when a second upload of the
+   *  same song is within 20% of it (songViews in scripts/pipeline.ts). */
   views: number
   /** Snapshot date, YYYY-MM-DD. Every record in one dataset shares it. */
   viewsAsOf: string
-  /** Second where the 3 second clip starts (the hook, not the intro). */
+  /** Second where the clip starts (the hook, not the intro). Clips run CLIP_SECONDS (src/youtube.ts). */
   clipStart: number
   /** Set only on the made-up sample dataset. */
   sample?: boolean
@@ -25,7 +26,7 @@ export interface RoundResult {
   year: number
   /** Song index (within the year's list) each player picked, by player index. */
   picks: number[]
-  /** Song indexes accepted as correct (the top song, plus any within 1% of it). */
+  /** Song indexes accepted as correct: the top song, or every song tied on exactly the top view count. */
   winners: number[]
 }
 

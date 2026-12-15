@@ -1,62 +1,101 @@
 # pickone
 
-A pass-and-play party game. Each round is one year. The year's top 10 Hindi songs flip onto
-the board one at a time, each with a 3 second clip, then every player secretly predicts which
-one has the **most YouTube views today**.
+pickone is a pass-and-play party game about Hindi film songs. Each round is one year. The year's
+ten songs flip onto the board one at a time, each playing a 7 second clip from its official
+YouTube upload, and then every player, in turn on the same device, secretly picks the song they
+think has the **most YouTube views today**. Picking the top song scores a point.
 
 ```bash
 npm install
 npm run dev        # http://localhost:5173
-npm test           # game logic tests
-npm run build      # static site in dist/, deploy to Vercel or Netlify as-is
+npm run lint       # oxlint
+npm test           # game logic and dataset tests (vitest)
+npm run build      # static site in dist/
 ```
+
+Pushes to `main` deploy to GitHub Pages through `.github/workflows/pages.yml`, which runs the
+tests and the build first. Every pull request runs lint, tests and the build through
+`.github/workflows/ci.yml`.
+
+## How a game works
+
+- **Players:** 1 to 8 on one device. Each player has a name and, in games with more than one
+  player, a cat avatar in its own colour. The player count and cats from the last game are
+  remembered; names start blank.
+- **Rounds:** pick a start year and the game plays every year from there to the last one. You can
+  end the game at any time from the header, and an unfinished game can be resumed from the start
+  screen.
+- **Reveal:** after a 3-2-1 countdown the cards flip in a random order, each playing its clip
+  (Next skips ahead). Once every card is up, Start picking hands the device round: players pick one
+  at a time, and the lock button shows whose turn it is.
+- **Answer:** the board re-sorts by views, shows who picked what, and the winning song plays for
+  15 seconds. Tapping any card on the answer screen plays 10 seconds of it.
+- **Scoring:** 1 point for picking the song with the most views. Only an exact tie on the top view
+  count shares the win (the datasets have no such ties today). There is no partial credit.
+
+### Modes
+
+| Mode | Songs | Years |
+|---|---|---|
+| Classic | The year's top 10 songs by views | 1981–2025 |
+| Cult classic | Ten cult classics of the year, none of them in that year's top 10 | 1997–2014 |
+| Head to head | Two songs from any year, at most 2x apart in views; 8 rounds | Any |
+
+Head to head is hidden: five taps on the pickone logo on the start screen show it (and hide it
+again). It ignores the start year and deals fresh pairs every game from all 630 classic and cult
+songs, never pairing two songs with the same views and never using a song twice in one game.
+
+### Saved data on the device
+
+Games in progress, player names, players and cats, the chosen mode, the head to head switch and
+the volume are kept in `localStorage`. The game and names keys still use the project's old name
+(`save-one-hindi:game:v1`, `save-one-hindi:names:v1`) so saves made before the rename keep working.
 
 ## Data
 
-The game reads `data/songs.json` (one array, sorted by year then views). Until that file
-exists it falls back to `data/songs.sample.json`, which is **made up** (titles, views, no
-video ids) so the game can be played end to end. The app shows a striped "Sample data"
-banner whenever the sample is in use.
+The game reads `data/songs.json` (classic, sorted by year then views) and `data/cult/songs.json`
+(cult classic). Every record in a dataset shares one snapshot date. If
+`data/songs.json` is missing, the app falls back to `data/songs.sample.json`, which is made up so
+the game can be played end to end, and shows a striped "Sample data" banner.
 
-Real data comes only from the YouTube Data API v3, through `scripts/pipeline.ts` (see the top of
-that file for every option). It is built to spend as little quota as possible:
+Real data comes only from the YouTube Data API v3, through `scripts/pipeline.ts` (the top of that
+file lists every option). It is built to spend as little quota as possible:
 
 1. `npm run pipeline -- index` lists every upload of the label channels in `data/channels.json`
    (1 unit per 50 videos, about 2,000 units once; later runs only read new uploads). The list is
    cached in `data/cache/channels/`.
 2. Write `data/candidates/<year>.json`: `films` (the year's top-grossing films plus films with hit
    soundtracks, with lead `cast` to rule out same-name films) and `songs` (non-film songs and any
-   film songs worth naming). See `1996.json`.
+   film songs worth naming). See `1996.json`. `node scripts/tracklists.mjs <year>` fetches each
+   film's track list from English Wikipedia into `data/tracklists/`, which the resolver uses for
+   song names and singers (`--refresh` fetches films that already have one again).
 3. `npm run pipeline -- resolve 1996` matches films and songs against the cached uploads offline,
    looks up views for the matches (1 unit per 50), and only searches YouTube (100 units) for songs
    it can't find. Every lookup and search is cached in `data/cache/`, so re-running costs nothing.
-   When a song is on several channels, the single most-viewed upload wins; views are never summed.
 4. **Human check** in `data/review/<year>.json`: fix song titles and wrong matches, add singers,
    set `clipStart` (the hook, in seconds; 60 until set), and set `"approved": true`.
 5. `npm run pipeline -- snapshot` refetches views for every approved song in one run, keeps the
    top 10 per year, and writes `data/songs.json` plus a frozen copy in `data/snapshots/`.
+   `npm run pipeline -- cult` builds `data/cult/songs.json` from the picks in `data/cult/picks.json`
+   and refuses any pick that is in that year's top 10.
+
+A song's views are those of its most-viewed upload on any channel. When the second-biggest upload
+of the same song is within 20% of the biggest, the count is multiplied by 1.5 (two real uploads,
+for example 72M and 65M, give 108M); otherwise the biggest upload counts alone. Views are never
+summed, and remixes, covers and jukeboxes never count (`songViews` in `scripts/pipeline.ts`).
 
 Each run prints the units it used and logs them to `data/cache/quota-log.jsonl`. The key goes in
 `YOUTUBE_API_KEY`; never commit it.
 
 ## Clips
 
-Clips play through the YouTube IFrame Player API from the official upload (`start`/`end`
-plus our own 3 second timer). Nothing is downloaded or re-hosted. The player is shown as a
-200×200 corner dock while a clip plays, because YouTube's Required Minimum Functionality
-rules require embedded players of at least 200×200 and do not allow hiding them. If a clip
-can't play (embedding off, region block, offline, no video id), the card says "Clip
-unavailable" and the round keeps going.
+Clips play through the YouTube IFrame Player API from the official upload. Nothing is downloaded
+or re-hosted. YouTube's Required Minimum Functionality rules require embedded players of at least
+200×200 that are never hidden or muted, so the player sits exactly over the artwork of the card
+that is playing while its clip is on. To start the next clip faster, a spare player only cues the
+next video off screen, which plays nothing and shows no ad. If a clip can't play (embedding off,
+region block, offline, no video id), the card is marked "Clip unavailable", tapping it does
+nothing, and the round carries on.
 
-## Decisions taken from the spec's open questions
-
-| # | Choice |
-|---|---|
-| Q1 | 10 songs per year, 5×2 grid (2×5 on phones) |
-| Q2 | Player count stepper (1–8), then one name per player; names are remembered |
-| Q3 | Hindi non-film songs (indipop, singles) are included |
-| Q4 | Start year, then play on and stop any time; presets for 10 and 5 years |
-| Q5 | Random reveal order each round |
-| Q6 | 1 point for the top song, no partial credit |
-| Q7 | Songs within 1% of the top song's views also count as correct |
-| Q8 | 3 second clips; after the answer, ▶ plays 10 seconds |
+Artwork is the film's poster from Wikipedia (`scripts/posters.mjs` writes `data/posters.json`), or
+the YouTube thumbnail of the clip's video when there is no poster.

@@ -18,7 +18,9 @@
 //       3. only if nothing matches, search YouTube (100 units, cached forever).
 //     The same song is often on several channels (label, film channel,
 //     re-uploads). All matching uploads are compared and the single most-viewed
-//     one is kept as the canonical upload; views are never summed.
+//     one is kept as the canonical upload. Views are never summed: the song's
+//     count is that upload's, times 1.5 when the second-biggest upload is
+//     within 20% of it (see songViews).
 //     Writes data/review/<year>.json for a person to check and approve.
 //     Approved entries are left alone unless --force.
 //
@@ -39,6 +41,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync, appendFileSync } from 'node:fs'
 import { join } from 'node:path'
 import { gunzipSync, gzipSync } from 'node:zlib'
+import { cleanSingers } from './tracklists.mjs'
 
 const ROOT = new URL('..', import.meta.url).pathname
 const DATA = join(ROOT, 'data')
@@ -475,7 +478,7 @@ export function songTitleOf(f: FilmCandidate, title: string) {
 /**
  * Group a film's uploads by song. The same song is often on several channels
  * or under slightly different titles; each group is sorted most-viewed first,
- * so group[0] is the canonical upload. Views are never summed.
+ * so group[0] is the canonical upload. songViews turns the group into the song's views.
  */
 function groupBySong(f: FilmCandidate, vids: VideoInfo[]) {
   const groups: { key: string[]; vids: VideoInfo[] }[] = []
@@ -530,7 +533,7 @@ export function cleanTracks(tracks: Track[]) {
     const k = words(title).join(' ')
     if (!k || seen.has(k)) continue
     seen.add(k)
-    out.push({ title, singers: t.singers })
+    out.push({ title, singers: cleanSingers(t.singers) })
   }
   // "Taal Se Taal" and "Taal Se Taal Mila" are one song: keep the longer name.
   const ws = out.map((t) => words(t.title))
@@ -899,7 +902,7 @@ async function snapshot() {
       title: e.title,
       film: e.film,
       isFilm: e.isFilm,
-      singers: e.singers,
+      singers: cleanSingers(e.singers),
       composer: e.composer ?? null,
       videoId: v.videoId,
       channel: v.channel,
@@ -960,7 +963,7 @@ async function cult() {
         title: e.title,
         film: e.film,
         isFilm: e.isFilm,
-        singers: e.singers,
+        singers: cleanSingers(e.singers),
         composer: e.composer ?? null,
         videoId,
         channel: top?.channel ?? e.channel ?? null,
