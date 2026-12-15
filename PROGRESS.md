@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 08:30 UTC.
+Last updated: 15 Dec 2026, 08:25 UTC.
 
 ## What this project is
 
@@ -107,10 +107,8 @@ GitHub Pages for it.
   names) is separate; the site lives under `/pickone/`, so code that builds URLs (for example
   room links in PR 4) must use `import.meta.env.BASE_URL`; and online rooms, once they exist, need
   the companion Worker to allow the `github.io` origin if they should work there.
-- **One-time setting:** GitHub only lets the `github-pages` environment deploy from allowed branches
-  (by default just the default branch). If the first `staging` deploy fails with a branch
-  protection error, add `staging` under Settings > Environments > github-pages > Deployment
-  branches and tags.
+- **Environment rule:** the `github-pages` environment only deploys from allowed branches. Pranjal
+  added `staging` on 15 Dec. To deploy another branch with "Run workflow", allow it there too.
 
 ## PR plan and status
 
@@ -130,13 +128,11 @@ GitHub Pages for it.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** merge the testing-site PR, and if its first `staging` deploy is refused, allow
-   `staging` in the `github-pages` environment (see "Testing site").
-2. **Pranjal:** decide the package and tool choice for online rooms that PR 3 depends on: whether
+1. **Pranjal:** decide the package and tool choice for online rooms that PR 3 depends on: whether
    to approve `@cloudflare/vitest-pool-workers` for Worker tests, and `partyserver` + `partysocket`
    versus the raw Durable Object hibernation API with no extra runtime packages. Claude can lay
    out the trade-offs if asked.
-3. **Claude:** start PR 3 (`GameRoom` Durable Object in the companion Worker, which also brings
+2. **Claude:** start PR 3 (`GameRoom` Durable Object in the companion Worker, which also brings
    back a Worker deploy step) once those are decided. Test it on the testing site before merging.
 
 Pranjal's own housekeeping, any time: delete the stale `claude/*` branches (the default branch is
@@ -188,6 +184,12 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** #57 merged on Pranjal's word. The `main` deploy without the Worker step
+  succeeded (run 49496009044). The first `staging` deploy was refused by the `github-pages`
+  environment's branch rule; Pranjal allowed `staging`, the re-run (run 49495266905) succeeded,
+  and GitHub reports the deployment live at `https://pranjalparashar1.github.io/pickone/`. The
+  page itself wasn't opened from here (this workspace can't reach `github.io`).
 
 - **15 Dec 2026:** Approval Gate 1 passed (Pranjal). On his word, `pages.yml` no longer deploys to
   the Worker `pickone` (workers.dev keeps its last build; the Worker is not deleted). GitHub Pages
