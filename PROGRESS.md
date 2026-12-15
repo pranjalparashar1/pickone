@@ -21,7 +21,7 @@ these files. GitHub is the source of truth, so check this file against it before
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 06:55 UTC.
+Last updated: 15 Dec 2026, 07:10 UTC.
 
 ## What this project is
 
@@ -47,13 +47,15 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
 
 ## Current state
 
-- **`main`** is at `0fee7e9` (PR #51, this file and the handover). Lint passes with 13 pre-existing warnings, 48 tests pass,
-  and the build passes.
-- **Live site:** GitHub Pages, deployed from `main` by `.github/workflows/pages.yml`, presumably at
-  `https://pranjalparashar1.github.io/pickone/` (not checked from here). It keeps serving its last
-  deploy until Pranjal turns Pages off.
-- **Cloudflare:** nothing is deployed yet. The Worker deploy starts once PR #50 merges with the
-  secrets in place.
+- **`main`** has PR #50 (Cloudflare Worker hosting) merged on top of #52. Lint passes with 13
+  pre-existing warnings, 48 tests pass, and the build passes.
+- **Deploy:** `.github/workflows/pages.yml` (now named "Deploy to Cloudflare") deploys every push to
+  `main` to the Worker `pickone` with `wrangler deploy`, after lint, tests and build. Pranjal added
+  the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` on 15 Dec. The expected address is
+  `https://pickone.pranjalparashar1.workers.dev`; the Changelog says whether the first deploy
+  succeeded. The Cloudflare account has one other Worker, `harveys-send`, which pickone must never touch.
+- **Old site:** GitHub Pages at `https://pranjalparashar1.github.io/pickone/` no longer gets
+  deploys but keeps serving its last one until Pranjal turns Pages off.
 - **GitHub default branch:** still `claude/project-thread-5lbbqu` (the stale v1 commit `64b920d`).
   A plain `git clone` gets v1. Always fetch and branch from `origin/main`.
 
@@ -64,7 +66,7 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
 | 0. Housekeeping | CI on pull requests (`ci.yml`), clean singer data, data tests, docs, short-phone answer screen fit | Merged as #47 (`bc9575c`). The 375x548 answer screen fit was worked out by hand and still needs a real iPhone SE check. |
 | 1. Shared game core | `src/game/`: seeded `deal()`, scoring by song id, head to head rounds keyed by index, `pickOnline` action, v1 save migration | Merged as #48 (`a8143a7`) on Pranjal's word, without a browser check. |
 | (data fix) Co-singers | Restored co-singers lost with the Wikipedia markup in 19 songs; Sachin-Jigar kept as singers | Merged as #49 (`1088b5c`). |
-| 2. Host on a Cloudflare Worker | Static Assets Worker with SPA fallback, `base: '/'`, `@cloudflare/vite-plugin`, deploy with `cloudflare/wrangler-action` on push to `main` | **Open as #50**, branch `cloudflare-worker-hosting`, CI passed. Waits on Pranjal (see next steps). Approval Gate 1 follows the deploy. |
+| 2. Host on a Cloudflare Worker | Static Assets Worker with SPA fallback, `base: '/'`, `@cloudflare/vite-plugin`, deploy with `cloudflare/wrangler-action` on push to `main` | Merged as #50 on Pranjal's word, 15 Dec. Approval Gate 1 (Pranjal plays on the new address) is next. |
 | 3. `GameRoom` Durable Object | `worker/index.ts`, `worker/room.ts`: WebSocket hibernation, SQLite storage, alarm deadlines (150 s, 45 s, 15 s), host handover after 30 s, 30 minute room expiry, reconnect tokens, same-origin check, message rate caps, no `views` in round-start messages | Not started. Needs `@cloudflare/vitest-pool-workers` approved first. |
 | 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | Not started. Approval Gate 2 (three-device playtest) after it. |
 | 5. Random head to head | `worker/matchmaker.ts` singleton, Quick H2H queue, 60 s forfeit, 15 s fallback to an invite link (and optionally a ghost opponent) | Not started. |
@@ -74,22 +76,18 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** add the repo secrets `CLOUDFLARE_API_TOKEN` (with the "Edit Cloudflare Workers"
-   permission) and `CLOUDFLARE_ACCOUNT_ID` under Settings > Secrets and variables > Actions. If
-   they are missing when #50 merges, the deploy job stops with an error naming both.
-2. **Pranjal:** say "merge" for #50. **Claude** then squash-merges it (the repo uses squash
-   merges) and watches the deploy run.
-3. **Claude:** after the deploy, confirm the `pickone` Worker exists through Pranjal's Cloudflare
-   connector (it can read Workers but cannot deploy) and pass on the `workers.dev` address that the
-   deploy step prints.
-4. **Pranjal:** Approval Gate 1. Play Classic, Cult and head to head with audio on the
+1. **Claude:** if the Changelog doesn't yet record the first Cloudflare deploy, check the latest
+   "Deploy to Cloudflare" run on `main`, confirm the `pickone` Worker through Pranjal's Cloudflare
+   connector (it can read Workers but cannot deploy), and fetch the `workers.dev` address,
+   including a deep path such as `/r/TEST`, which should get the app's `index.html`.
+2. **Pranjal:** Approval Gate 1. Play Classic, Cult and head to head with audio on the
    `workers.dev` address, on desktop and on a real iPhone in Safari. Saved games from the GitHub
    Pages address won't appear there, because `localStorage` belongs to one address; nothing is
    lost on either address.
-5. **Pranjal:** turn off GitHub Pages in the repo settings once Gate 1 passes.
-6. **Pranjal:** decide the open questions below that PR 3 depends on (at least the test package
+3. **Pranjal:** turn off GitHub Pages in the repo settings once Gate 1 passes.
+4. **Pranjal:** decide the open questions below that PR 3 depends on (at least the test package
    and the WebSocket library).
-7. **Claude:** start PR 3 once Gate 1 has passed and the PR 3 packages are approved.
+5. **Claude:** start PR 3 once Gate 1 has passed and the PR 3 packages are approved.
 
 Pranjal's own housekeeping, any time: set the GitHub default branch to `main` (until then, an
 assistant that clones the repo or opens it on GitHub lands on v1 and won't see this file or
@@ -102,7 +100,7 @@ As far as the record shows, none of these is settled yet unless marked:
 
 - Default branch and stale branches: Pranjal's to do (see above).
 - Cloudflare account: he has one and has connected it to Claude for reading. Still open:
-  `workers.dev` or a custom domain (PR #50 assumes `workers.dev`), and the two secrets.
+  `workers.dev` or a custom domain (PR #50 uses `workers.dev`). The two secrets are in place.
 - Packages: `wrangler` and `@cloudflare/vite-plugin` are approved. `@cloudflare/vitest-pool-workers`
   is not yet approved. Still open: `partyserver` and `partysocket`, or the raw Durable Object
   hibernation API with no extra runtime packages.
@@ -139,6 +137,9 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** Pranjal added the two Cloudflare secrets and said "merge". PR #50 rebased onto
+  `main` (no conflicts) and squash-merged; the push to `main` starts the first Worker deploy.
 
 - **15 Dec 2026:** Added the "Read this first" block above, plus `CLAUDE.md` and `AGENTS.md`
   at the repo root, so any assistant that opens the repo reads this file first and keeps it updated.
