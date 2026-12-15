@@ -36,6 +36,9 @@ interface Props {
   onExit: (forget: boolean) => void
 }
 
+/** The winning song plays by itself for this long when the answer comes up (as in pass-and-play). */
+const WINNER_SECONDS = 15
+
 const clipOf = (s: Song, seconds = CLIP_SECONDS, fade = false): Clip => ({ key: songKey(s), videoId: s.videoId, start: s.clipStart, seconds, fade })
 
 /** A dealt song as this device shows it: the bundled song when it has it (for posters and singers). Views stay
@@ -279,7 +282,10 @@ function Round({ v, round, media, send }: RoundProps) {
 
   // Cue the clip that plays next, so a tap starts it without a fresh load.
   useEffect(() => {
-    media.player.current?.prepare(revealed < songs.length ? clipOf(songs[revealed]) : null)
+    // Once every card is up, cue the likely winner (by this device's copy of the views), so the answer's
+    // winner starts without a fresh load.
+    const likely = songs.reduce((best, s) => ((catalog.byId(songKey(s))?.views ?? 0) > (catalog.byId(songKey(best))?.views ?? 0) ? s : best), songs[0])
+    media.player.current?.prepare(revealed < songs.length ? clipOf(songs[revealed]) : likely ? clipOf(likely, WINNER_SECONDS, true) : null)
   }, [revealed, songs, media.player])
 
   /** Flip the next card and play its clip; when it ends, flip the next. The first one starts inside a tap,
@@ -367,10 +373,13 @@ function Reveal({ v, round, media, send, onResults }: RoundProps & { onResults: 
     const t = window.setTimeout(() => setSettled(true), 1500)
     return () => window.clearTimeout(t)
   }, [])
-  // The winner is ready to play on one tap (a reveal that arrives over the network can't start sound by itself
-  // on iPhone Safari).
+  // The winner plays by itself as the answer comes up, as in pass-and-play. This device's player has already
+  // been started by taps this round, so browsers (iPhone Safari included) let it play; if one still refuses,
+  // a tap on the winner's card starts it.
   useEffect(() => {
-    if (ranked.length) media.player.current?.prepare(clipOf(songs[ranked[0]], 10))
+    const player = media.player.current
+    if (ranked.length) player?.play(clipOf(songs[ranked[0]], WINNER_SECONDS, true))
+    return () => player?.halt()
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [songs])
   const toggle = useToggle(media)

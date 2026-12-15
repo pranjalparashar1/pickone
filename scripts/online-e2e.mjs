@@ -17,7 +17,7 @@ const host = await (await browser.newContext(phone)).newPage()
 const guest = await (await browser.newContext({ viewport: { width: 1280, height: 800 } })).newPage()
 for (const [who, p] of [['host', host], ['guest', guest]]) {
   p.on('pageerror', (e) => console.log(`${who} page error: ${e.message}`))
-  p.on('console', (m) => m.type() === 'error' && console.log(`${who} console: ${m.text()}`))
+  p.on('console', (m) => m.type() === 'error' && !m.text().includes('ERR_TUNNEL') && console.log(`${who} console: ${m.text()}`))
 }
 let failures = 0
 const check = (ok, what) => {

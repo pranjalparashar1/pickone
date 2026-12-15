@@ -194,6 +194,16 @@ As far as the record shows, none of these is settled yet unless marked:
 
 Newest first. One dated line or short paragraph per change.
 
+- **15 Dec 2026:** PR 4 (#61) after Pranjal's first test ("it works"): the online answer now plays the
+  winner by itself for 15 s, as pass-and-play does (it was only cued, following the handover's
+  tap-to-play rule; this device's player has already been started by taps that round, so browsers
+  allow it, and a tap still starts it if one refuses). The likely winner is cued once all cards are
+  up. Losing songs on every answer screen fade further (unpicked 0.3 to 0.22 opacity, picked 0.55 to
+  0.4). Data checked, unchanged: "Main Nikla Gaddi Leke" in 2023 is the Gadar 2 recreation (Udit and
+  Aditya Narayan, its own Zee Music upload, 391M views, on Gadar 2's Wikipedia track list); the 2001
+  original (156M) is below 2001's #10 (173M), so it isn't in 2001. Checked: two-window e2e passes;
+  clips not checked here (YouTube blocked).
+
 - **15 Dec 2026:** PR 4 opened: the online client for private rooms. `src/online/` (`net.ts`: rooms
   address, `pickone:online:v1` storage with a client id, name, cat and one reconnect token per room;
   `room.ts`: the socket with reconnects and a pure `applyMsg` view reducer; `Online.tsx`: join, lobby,

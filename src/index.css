@@ -323,8 +323,8 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .board.answer .slot { animation: rise 0.4s var(--d, 0s) backwards; }
 .slot.win .plaster { background: var(--accent); color: var(--accent-ink); }
 .slot.win .plaster .views .raw, .slot.win .plaster .film { color: var(--accent-dim); }
-.board.answer.settled .slot:not(.win) { opacity: 0.3; filter: grayscale(0.8); }
-.board.answer.settled .slot.picked:not(.win) { opacity: 0.55; filter: grayscale(0.4); }
+.board.answer.settled .slot:not(.win) { opacity: 0.22; filter: grayscale(0.85); }
+.board.answer.settled .slot.picked:not(.win) { opacity: 0.4; filter: grayscale(0.6); }
 .board.answer.settled .slot:not(.win):hover,
 .board.answer.settled .slot.live-loading,
 .board.answer.settled .slot.live-playing,
@@ -344,9 +344,9 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .board.answer.settled .slot.ringed:not(.win) { opacity: 1; filter: none; }
 /* faded like other picked losers (0.55), except the player tags, which fade half as much (0.775) so picks stay readable */
 .board.answer.settled .slot.ringed:not(.win) .art,
-.board.answer.settled .slot.ringed:not(.win) .plaster > :not(.pickers) { opacity: 0.55; filter: grayscale(0.4); transition: opacity 0.25s ease, filter 0.25s ease; }
+.board.answer.settled .slot.ringed:not(.win) .plaster > :not(.pickers) { opacity: 0.4; filter: grayscale(0.6); transition: opacity 0.25s ease, filter 0.25s ease; }
 .board.answer.settled .slot.ringed:not(.win) .plaster { background: color-mix(in srgb, var(--surface) 55%, var(--bg)); transition: background 0.25s ease; }
-.board.answer.settled .slot.ringed:not(.win) .pickers { opacity: 0.775; filter: grayscale(0.2); transition: opacity 0.25s ease, filter 0.25s ease; }
+.board.answer.settled .slot.ringed:not(.win) .pickers { opacity: 0.7; filter: grayscale(0.3); transition: opacity 0.25s ease, filter 0.25s ease; }
 .board.answer.settled .slot.ringed:not(.win):is(:hover, .live-loading, .live-playing, .live-paused) :is(.art, .plaster > *) { opacity: 1; filter: none; }
 .board.answer.settled .slot.ringed:not(.win):is(:hover, .live-loading, .live-playing, .live-paused) .plaster { background: var(--surface); }
 
