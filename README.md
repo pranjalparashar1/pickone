@@ -50,6 +50,20 @@ songs, never pairing two songs with the same views and never using a song twice 
 Games in progress, player names, players and cats, the chosen mode, the head to head switch and
 the volume are kept in `localStorage`. The game and names keys still use the project's old name
 (`save-one-hindi:game:v1`, `save-one-hindi:names:v1`) so saves made before the rename keep working.
+A saved game now records every round as dealt (each round's song ids and reveal order); games saved
+in the older shape are converted when they load, so a game in progress carries over.
+
+## Game logic
+
+All game rules live in `src/game/`, which imports nothing from the rest of the app, so the same files can
+run in the browser and, later, on a server for online rooms:
+
+- `deal.ts` deals a whole game up front from one 32-bit seed (a seeded PRNG plus the head to head pair
+  picker), so the same seed and data always give the same game. The app's only randomness is the seed.
+- `scoring.ts` scores a round from the catalog's views, looked up by song id; a pick never carries views.
+- `reducer.ts` is the game's state machine: `lock` for pass-and-play turns, and `pickOnline` for online
+  picks keyed by player id, which can arrive in any order.
+- `catalog.ts` builds the song lookup from the two datasets; `migrate.ts` converts older saves.
 
 ## Data
 

@@ -15,7 +15,7 @@ interface Props {
 export function Answer({ game, songs, clip, unavailable, onToggle, onNext }: Props) {
   const result = game.results[game.results.length - 1]
   const ranked = songs.map((_, i) => i).sort((a, b) => songs[b].views - songs[a].views)
-  const last = game.round + 1 >= game.years.length
+  const last = game.round + 1 >= game.rounds.length
   const [settled, setSettled] = useState(false)
   useEffect(() => {
     const t = window.setTimeout(() => setSettled(true), 1500)
@@ -39,7 +39,7 @@ export function Answer({ game, songs, clip, unavailable, onToggle, onNext }: Pro
       />
       <footer className="actions">
         <button className="btn primary big" onClick={onNext}>
-          {last ? 'Finish' : game.mode === 'h2h' ? 'Next' : `Next · ${game.years[game.round + 1]}`}
+          {last ? 'Finish' : game.mode === 'h2h' ? 'Next' : `Next · ${game.rounds[game.round + 1].year}`}
         </button>
       </footer>
     </main>

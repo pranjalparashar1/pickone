@@ -1,3 +1,4 @@
+import { makeCatalog } from './game/catalog'
 import type { Mode, Song } from './types'
 
 // data/songs.json is the real, API-sourced snapshot. Until it exists, the app
@@ -12,28 +13,18 @@ export const isSample = all.length > 0 && all.some((s) => s.sample)
 // Cult classic mode: ten cult classics per year, 1997-2014 (data/cult/songs.json, built by `pipeline.ts cult`).
 const cultAll: Song[] = Object.values(import.meta.glob<Song[]>('../data/cult/songs.json', { eager: true, import: 'default' }))[0] ?? []
 
-function byYear(list: Song[]) {
-  const m = new Map<number, Song[]>()
-  for (const s of list) m.set(s.year, [...(m.get(s.year) ?? []), s])
-  for (const l of m.values()) l.sort((a, b) => b.views - a.views)
-  return m
-}
-const maps: Record<Mode, Map<number, Song[]>> = {
-  classic: byYear(all),
-  cult: byYear(isSample ? [] : cultAll),
-  // Head to head: one round per year of the game, but each pair comes from the whole pool below.
-  h2h: byYear(isSample ? all : [...all, ...cultAll]),
-}
-/** Head to head draws its pairs from every song of every year (top 10s plus cult classics), most views first. */
-const h2hPool = [...maps.h2h.values()].flat().sort((a, b) => b.views - a.views)
+/** All song lookups go through this catalog (src/game/catalog.ts), the same one the game core scores against. */
+export const catalog = makeCatalog(all, isSample ? [] : cultAll)
 
-export const yearsFor = (mode: Mode) => [...maps[mode].keys()].sort((a, b) => a - b)
+export const yearsFor = (mode: Mode) => catalog.years(mode)
 export const years = yearsFor('classic')
 /** Modes shown on the start screen (cult needs the real dataset). Head to head is hidden: 5 taps on the logo show it. */
-export const modes: Mode[] = (['classic', 'cult'] as const).filter((m) => maps[m].size > 0)
+export const modes: Mode[] = (['classic', 'cult'] as const).filter((m) => catalog.years(m).length > 0)
 
+/** A year's songs, most views first. Head to head draws its pairs from every song of every year (top 10s plus
+ *  cult classics), so it returns that whole pool, most views first. */
 export function songsFor(year: number, mode: Mode = 'classic'): Song[] {
-  return mode === 'h2h' ? h2hPool : maps[mode].get(year) ?? []
+  return mode === 'h2h' ? catalog.h2hPool() : catalog.songs(year, mode)
 }
 
 export const viewsAsOf = all[0]?.viewsAsOf ?? ''
