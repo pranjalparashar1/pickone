@@ -68,7 +68,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 47
   },
   {
     "title": "Tu Jaane Na",
@@ -139,7 +140,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 68
   },
   {
     "title": "Saiyyan",
@@ -284,7 +286,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 147,
+    "clipStart": 76,
     "approved": true,
     "resolveNote": null
   },
@@ -340,7 +342,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 42
   },
   {
     "title": "Dil Ibaadat Kar Raha Hai",
@@ -408,7 +411,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 153,
+    "clipStart": 52,
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
@@ -474,7 +477,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 69,
+    "clipStart": 26,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -582,7 +585,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 205,
+    "clipStart": 64,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -633,7 +636,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 36
   },
   {
     "title": "Le Le Mazaa Le",
@@ -675,7 +679,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 162,
+    "clipStart": 168,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -719,7 +723,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 96
+    "clipStart": 27
   },
   {
     "title": "Twist",
@@ -791,7 +795,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 147
+    "clipStart": 71
   },
   {
     "title": "Aa Jao Meri Tamanna",
@@ -907,7 +911,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 94
+    "clipStart": 79
   },
   {
     "title": "Iktara",
@@ -1001,7 +1005,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 42,
+    "clipStart": 73,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -1210,7 +1214,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 40
+    "clipStart": 91
   },
   {
     "title": "Chor Bazaari",
@@ -1308,7 +1312,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 106
+    "clipStart": 70
   },
   {
     "title": "Dooriyaan",
@@ -1446,7 +1450,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 163
+    "clipStart": 19
   },
   {
     "title": "Love Me Love Me",
@@ -1592,7 +1596,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 186
+    "clipStart": 42
   },
   {
     "title": "Marjaani",
@@ -1626,7 +1630,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 223
+    "clipStart": 69
   },
   {
     "title": "Dhan Te Nan",
@@ -1698,7 +1702,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 157
+    "clipStart": 45
   },
   {
     "title": "Soniyo",

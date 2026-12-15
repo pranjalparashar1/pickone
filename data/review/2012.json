@@ -66,7 +66,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 29,
+    "clipStart": 83,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -121,7 +121,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 54,
+    "clipStart": 60,
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
@@ -173,7 +173,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 52,
+    "clipStart": 79,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -245,7 +245,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 33,
+    "clipStart": 37,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -294,7 +294,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 278,
+    "clipStart": 59,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -411,7 +411,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 89,
+    "clipStart": 60,
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
@@ -466,7 +466,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 286,
+    "clipStart": 87,
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
@@ -508,7 +508,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 56,
+    "clipStart": 62,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -730,7 +730,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 34
   },
   {
     "title": "Deewana Kar Raha Hai",
@@ -779,7 +780,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 55
   },
   {
     "title": "Dagabaaz Re",
@@ -851,7 +852,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 158
+    "clipStart": 33
   },
   {
     "title": "Jhallah Wallah",
@@ -900,7 +901,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 96
+    "clipStart": 103
   },
   {
     "title": "Tujhe Sochta Hoon",
@@ -973,7 +974,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 12
   },
   {
     "title": "Abhi Mujh Mein Kahin",
@@ -1038,7 +1039,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 65
+    "clipStart": 32
   },
   {
     "title": "Chokra Jawaan",
@@ -1080,7 +1081,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 28
+    "clipStart": 53
   },
   {
     "title": "Chinta Ta Ta Chita Chita",
@@ -1225,7 +1226,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 39
+    "clipStart": 49
   },
   {
     "title": "Ishq Shava",
@@ -1409,7 +1410,7 @@
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "clipStart": 142
+    "clipStart": 52
   },
   {
     "title": "Vele",
@@ -1526,7 +1527,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 176
+    "clipStart": 45
   },
   {
     "title": "Laapata",
@@ -1565,7 +1566,7 @@
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "clipStart": 133
+    "clipStart": 61
   },
   {
     "title": "Chamak Challo Chel Chabeli",

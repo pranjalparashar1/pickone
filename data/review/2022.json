@@ -67,7 +67,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 49
   },
   {
     "title": "Apna Bana Le",
@@ -130,7 +131,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 42,
+    "clipStart": 57,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -206,7 +207,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 98
   },
   {
     "title": "Manike",
@@ -275,7 +277,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 76,
+    "clipStart": 43,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -421,7 +423,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 111,
+    "clipStart": 115,
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
@@ -488,7 +490,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 51
   },
   {
     "title": "Dholida",
@@ -551,7 +554,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 28,
+    "clipStart": 36,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -624,7 +627,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 64
   },
   {
     "title": "Thumkeshwari",
@@ -657,7 +661,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 149,
+    "clipStart": 73,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."

@@ -69,7 +69,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 169,
+    "clipStart": 59,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -102,7 +102,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 45
   },
   {
     "title": "Tu Hain Toh",
@@ -132,7 +133,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 32
   },
   {
     "title": "Kisi Nazar Ko Tera Intezar Aaj Bhi Hai",
@@ -165,7 +167,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 30
   },
   {
     "title": "Teri Meherbaniyan",
@@ -197,7 +200,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 33
   },
   {
     "title": "Maa Sherawaali",
@@ -219,7 +223,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 45
   },
   {
     "title": "Dil Bekraar Tha Dil Bekraar Hai",
@@ -242,7 +247,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 32
   },
   {
     "title": "Chahe Lakh Toofan Ayen",
@@ -284,7 +290,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 54
   },
   {
     "title": "Aai Jawani Mori Chunariya",
@@ -306,7 +313,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 22
   },
   {
     "title": "Yaar Bina Chain Kahan Re",
@@ -379,7 +387,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 55
   },
   {
     "title": "Tumhe Apna Saathi Banane",

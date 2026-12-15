@@ -110,7 +110,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 120
   },
   {
     "title": "Main Hoon Hero Tera",
@@ -251,7 +252,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 65,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -325,7 +326,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 50
   },
   {
     "title": "Deewani Mastani",
@@ -400,7 +402,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 265,
+    "clipStart": 112,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -516,7 +518,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 19,
+    "clipStart": 21,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -566,7 +568,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 47,
+    "clipStart": 97,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -807,7 +809,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 17,
+    "clipStart": 23,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."

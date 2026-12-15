@@ -46,7 +46,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 21
   },
   {
     "title": "Sona Kitna Sona Hai",
@@ -93,7 +94,7 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "clipStart": 234,
+    "clipStart": 237,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -259,7 +260,7 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "clipStart": 177,
+    "clipStart": 79,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -300,7 +301,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 344,
+    "clipStart": 83,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -350,7 +351,7 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "clipStart": 132,
+    "clipStart": 51,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -408,7 +409,7 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "clipStart": 255,
+    "clipStart": 61,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -460,7 +461,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 214
+    "clipStart": 46
   },
   {
     "title": "Bholi Si Surat",
@@ -491,7 +492,7 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "clipStart": 103,
+    "clipStart": 27,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -557,7 +558,7 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "clipStart": 227,
+    "clipStart": 42,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -640,7 +641,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 145
+    "clipStart": 43
   },
   {
     "title": "Main Tujhko Bhaga Laya",
@@ -664,7 +665,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 141
+    "clipStart": 41
   },
   {
     "title": "To Chalun",
@@ -713,7 +714,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 263
+    "clipStart": 42
   },
   {
     "title": "Na Na Na Na Re",
@@ -747,7 +748,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 189
+    "clipStart": 27
   },
   {
     "title": "Nahin Hona Tha",
@@ -791,7 +792,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 195
+    "clipStart": 93
   },
   {
     "title": "Chaand Taare",
@@ -856,7 +857,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 127
+    "clipStart": 71
   },
   {
     "title": "Humko Tumse Pyaar Hai",
@@ -955,7 +956,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 147
+    "clipStart": 86
   },
   {
     "title": "Pyar Kar",
@@ -1061,7 +1062,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 115
+    "clipStart": 38
   },
   {
     "title": "Mere Khwaabon Me Tu",
@@ -1111,7 +1112,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 120
+    "clipStart": 13
   },
   {
     "title": "Neend Churayee Meri",

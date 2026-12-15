@@ -38,7 +38,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 51
   },
   {
     "title": "Banjaara",
@@ -108,7 +109,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 52
   },
   {
     "title": "Galliyan",
@@ -177,7 +179,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 135,
+    "clipStart": 76,
     "approved": true,
     "resolveNote": null
   },
@@ -248,7 +250,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 17,
+    "clipStart": 14,
     "approved": true,
     "resolveNote": null
   },
@@ -278,7 +280,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 93,
+    "clipStart": 27,
     "approved": true,
     "resolveNote": null
   },
@@ -316,7 +318,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 25,
+    "clipStart": 43,
     "approved": true,
     "resolveNote": null
   },
@@ -387,7 +389,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 135,
+    "clipStart": 46,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -460,7 +462,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 31
   },
   {
     "title": "Aaj Phir",
@@ -623,7 +626,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 119,
+    "clipStart": 12,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -701,7 +704,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 37
+    "clipStart": 42
   },
   {
     "title": "Rabba",
@@ -733,7 +736,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 44
   },
   {
     "title": "Palat - Tera Hero Idhar Hai",
@@ -761,7 +765,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 53,
+    "clipStart": 55,
     "approved": true,
     "resolveNote": null
   },
@@ -835,7 +839,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 41
   },
   {
     "title": "Hangover",
@@ -907,7 +911,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 137
+    "clipStart": 62
   },
   {
     "title": "Bang Bang",
@@ -1053,7 +1057,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 183
+    "clipStart": 53
   },
   {
     "title": "Tu Meri",
@@ -1126,7 +1130,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 25
+    "clipStart": 29
   },
   {
     "title": "India Waale",
@@ -1405,7 +1409,7 @@
     "approved": true,
     "resolveNote": "From the Wikipedia track list.",
     "note": "From the Wikipedia track list.",
-    "clipStart": 103
+    "clipStart": 106
   },
   {
     "title": "Stree 2",
@@ -1509,7 +1513,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 158
+    "clipStart": 16
   },
   {
     "title": "Whistle Baja",
@@ -1552,7 +1556,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 23
+    "clipStart": 47
   },
   {
     "title": "Muskurane",

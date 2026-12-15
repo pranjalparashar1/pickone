@@ -30,7 +30,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 33
   },
   {
     "title": "Chitthi Aayi Hai",
@@ -101,7 +102,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 162,
+    "clipStart": 26,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -150,7 +151,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 68
   },
   {
     "title": "Main Teri Dushman",
@@ -221,7 +223,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 93,
+    "clipStart": 162,
     "approved": true,
     "resolveNote": null
   },
@@ -261,7 +263,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 30
   },
   {
     "title": "Veriya Ve Kiya Kya Kasoor Maine",
@@ -293,7 +296,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 47
   },
   {
     "title": "Tune Bechain Itna Ziada Kiya",
@@ -331,7 +335,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 31
   },
   {
     "title": "Balma Tum Balma Ho Mere Khali",
@@ -402,7 +407,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 119,
+    "clipStart": 28,
     "approved": true,
     "resolveNote": null
   },
@@ -427,7 +432,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 22
   },
   {
     "title": "Na Jaiyo Pardes",
@@ -499,7 +505,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 43
   },
   {
     "title": "Tere Dil Ki Tu Jaane",

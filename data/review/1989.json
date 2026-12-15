@@ -30,7 +30,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 36
   },
   {
     "title": "Mitwa",
@@ -58,7 +59,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 18,
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
@@ -83,7 +84,8 @@
     "alternatives": [],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 33
   },
   {
     "title": "Tera Naam Liya",
@@ -122,7 +124,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 47,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -155,7 +157,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 5,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -199,7 +201,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 4,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -240,7 +242,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 23,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -263,7 +265,8 @@
     "alternatives": [],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 33
   },
   {
     "title": "Dil Deewana",
@@ -375,7 +378,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 35,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -432,7 +435,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 105
   },
   {
     "title": "Kabootar Ja Ja Ja",

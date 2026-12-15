@@ -28,7 +28,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 183,
+    "clipStart": 22,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -100,7 +100,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 172,
+    "clipStart": 52,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -143,7 +143,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 34
   },
   {
     "title": "Munni Badnaam Hui",
@@ -212,7 +213,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 202,
+    "clipStart": 12,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -287,7 +288,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 27
   },
   {
     "title": "Tujhe Bhula Diya",
@@ -356,7 +358,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 85,
+    "clipStart": 59,
     "approved": true,
     "resolveNote": null
   },
@@ -407,7 +409,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 52
   },
   {
     "title": "Dum Dum",
@@ -438,7 +441,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 70,
+    "clipStart": 29,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -511,7 +514,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 48
   },
   {
     "title": "Tere Mast Mast Do Nain",
@@ -582,7 +586,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 50
   },
   {
     "title": "I Hate Luv Storys",
@@ -653,7 +658,7 @@
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "clipStart": 56
+    "clipStart": 60
   },
   {
     "title": "Bin Tere",
@@ -755,7 +760,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 90,
+    "clipStart": 110,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -792,7 +797,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 166
+    "clipStart": 80
   },
   {
     "title": "Sajda",
@@ -891,7 +896,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 54
+    "clipStart": 71
   },
   {
     "title": "Tere Naina",
@@ -1093,7 +1098,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 119
+    "clipStart": 55
   },
   {
     "title": "Ale",
@@ -1175,7 +1180,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 21
+    "clipStart": 35
   },
   {
     "title": "Apna Har Din",
@@ -1262,7 +1267,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 197
+    "clipStart": 53
   },
   {
     "title": "Challa",
@@ -1328,7 +1333,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 215
+    "clipStart": 30
   },
   {
     "title": "Suno Aisha",
@@ -1387,7 +1392,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 75
+    "clipStart": 78
   },
   {
     "title": "Mora Piya",
@@ -1706,7 +1711,7 @@
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "clipStart": 141
+    "clipStart": 65
   },
   {
     "title": "Aas Paas Hai Khuda",

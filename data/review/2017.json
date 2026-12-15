@@ -55,7 +55,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 37
   },
   {
     "title": "Laila Main Laila",
@@ -109,7 +110,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 40
   },
   {
     "title": "Badri Ki Dulhania",
@@ -178,7 +180,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 13,
+    "clipStart": 53,
     "approved": true,
     "resolveNote": null
   },
@@ -253,7 +255,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 30
   },
   {
     "title": "Zaalima",
@@ -321,7 +324,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 104,
+    "clipStart": 26,
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
@@ -394,7 +397,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 26,
+    "clipStart": 64,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -461,7 +464,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 53
   },
   {
     "title": "Nazm Nazm",
@@ -533,7 +537,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 23
   },
   {
     "title": "Tu Hi Hai",
@@ -587,7 +592,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 185,
+    "clipStart": 59,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -639,7 +644,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 45
   },
   {
     "title": "Thodi Der",

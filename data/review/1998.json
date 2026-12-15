@@ -53,7 +53,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 33,
+    "clipStart": 57,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -129,7 +129,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 96
   },
   {
     "title": "O O Jaane Jaana",
@@ -296,7 +297,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 137,
+    "clipStart": 34,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -363,7 +364,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 96,
+    "clipStart": 106,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -424,7 +425,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 123
   },
   {
     "title": "Pyar Kiya To Nibhana",
@@ -457,7 +459,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 28
   },
   {
     "title": "Tum Par Hum Hai Atke Yaara",
@@ -490,7 +493,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 44
   },
   {
     "title": "Teri Jawani Badi Mast Mast Hai",
@@ -582,7 +586,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 53
   },
   {
     "title": "Akeli Na Bazar Jaya Karo",
@@ -694,7 +699,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 175,
+    "clipStart": 172,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -849,7 +854,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 21
+    "clipStart": 51
   },
   {
     "title": "Chamma Chamma",
@@ -896,7 +901,7 @@
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "clipStart": 239
+    "clipStart": 40
   },
   {
     "title": "Chal Pyar Karegi",
@@ -946,7 +951,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 160
+    "clipStart": 24
   },
   {
     "title": "Chaiyya Chaiyya",
@@ -1024,7 +1029,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 210
+    "clipStart": 52
   },
   {
     "title": "Sapne Mein",
@@ -1096,7 +1101,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 137
+    "clipStart": 36
   },
   {
     "title": "Deewana Main Chala",
@@ -1208,7 +1213,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 169
+    "clipStart": 30
   },
   {
     "title": "Pehli Pehli Baar Jab",
@@ -1249,7 +1254,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 100
+    "clipStart": 32
   },
   {
     "title": "Kya Kehna",
@@ -1303,7 +1308,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 47
+    "clipStart": 46
   },
   {
     "title": "Tere Naina Mere Naino Ki",
@@ -1521,7 +1526,7 @@
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "clipStart": 154
+    "clipStart": 24
   },
   {
     "title": "Mere Mehboob Mere Sanam",

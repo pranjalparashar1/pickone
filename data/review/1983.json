@@ -66,7 +66,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 32,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -139,7 +139,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 47
   },
   {
     "title": "Shayad Meri Shaadi",
@@ -212,7 +213,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 32
   },
   {
     "title": "Tu Mera Hero Hai",
@@ -243,7 +245,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 382,
+    "clipStart": 55,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -288,7 +290,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 52
   },
   {
     "title": "Tujhse Naraz Nahi Zindagi",
@@ -356,7 +359,7 @@
         "fetchedAt": "2026-12-08"
       }
     ],
-    "clipStart": 118,
+    "clipStart": 34,
     "approved": true,
     "resolveNote": null
   },
@@ -402,7 +405,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 148,
+    "clipStart": 42,
     "approved": true,
     "resolveNote": null
   },
@@ -464,7 +467,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 16
   },
   {
     "title": "Tum Itna Jo Muskura Rahe Ho",
@@ -601,7 +605,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 17
   },
   {
     "title": "Din Mahine...Dekhenge Dekh Lena",

@@ -41,7 +41,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 139,
+    "clipStart": 54,
     "approved": true,
     "resolveNote": null
   },
@@ -64,7 +64,7 @@
     ],
     "source": "index",
     "alternatives": [],
-    "clipStart": 282,
+    "clipStart": 114,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -139,7 +139,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 1
   },
   {
     "title": "Tere Mere Beech Mein",
@@ -186,7 +187,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 16,
     "approved": true,
     "resolveNote": null
   },
@@ -248,7 +249,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 55,
     "approved": true,
     "resolveNote": null
   },
@@ -271,7 +272,7 @@
     ],
     "source": "index",
     "alternatives": [],
-    "clipStart": 131,
+    "clipStart": 36,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -302,7 +303,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 60,
+    "clipStart": 12,
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
@@ -374,7 +375,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 45,
+    "clipStart": 40,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -416,7 +417,7 @@
         "fetchedAt": "2026-12-11"
       }
     ],
-    "clipStart": 203,
+    "clipStart": 97,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -465,7 +466,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 66
   },
   {
     "title": "Tune O Rangeele",

@@ -53,7 +53,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 27,
+    "clipStart": 57,
     "approved": true,
     "resolveNote": null
   },
@@ -115,7 +115,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 364,
+    "clipStart": 108,
     "approved": true,
     "resolveNote": null
   },
@@ -150,7 +150,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 36
   },
   {
     "title": "Dilnashin Dilnashin",
@@ -180,7 +181,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 92
   },
   {
     "title": "Ek Dilruba Hai",
@@ -210,7 +212,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 252,
+    "clipStart": 66,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -259,7 +261,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 331,
+    "clipStart": 61,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -320,7 +322,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 54
   },
   {
     "title": "Aadat",
@@ -389,7 +392,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 223,
+    "clipStart": 87,
     "approved": true,
     "resolveNote": null
   },
@@ -411,7 +414,8 @@
     "alternatives": [],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 36
   },
   {
     "title": "Woh Lamhe",
@@ -630,7 +634,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 30
   },
   {
     "title": "Aaja Aaja",
@@ -744,7 +749,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 189
+    "clipStart": 28
   },
   {
     "title": "Jiya Dhadak Dhadak",
@@ -813,7 +818,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 33,
+    "clipStart": 58,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -850,7 +855,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 285
+    "clipStart": 51
   },
   {
     "title": "Ishq Di Galli",
@@ -949,7 +954,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 72,
+    "clipStart": 50,
     "approved": true,
     "resolveNote": null
   },
@@ -992,7 +997,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 163
+    "clipStart": 51
   },
   {
     "title": "Agar Tum Mil Jao",
@@ -1106,7 +1111,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 125
+    "clipStart": 35
   },
   {
     "title": "Piyu Bole",
@@ -1144,7 +1149,7 @@
     ],
     "approved": true,
     "resolveNote": null,
-    "clipStart": 133
+    "clipStart": 70
   },
   {
     "title": "Ek Bewafaa Hai",
@@ -1266,7 +1271,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 140
+    "clipStart": 29
   },
   {
     "title": "Falak Dekhun",
@@ -1307,7 +1312,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 96
+    "clipStart": 34
   },
   {
     "title": "Humko Sirf Tumse Pyaar Hai",
@@ -1446,7 +1451,7 @@
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "clipStart": 143
+    "clipStart": 62
   },
   {
     "title": "Maine Dil Se Kaha",

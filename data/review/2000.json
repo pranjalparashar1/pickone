@@ -51,7 +51,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 407,
+    "clipStart": 76,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -84,7 +84,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 62
   },
   {
     "title": "Oye Raaju Pyaar Na Kariyo",
@@ -124,7 +125,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 48
   },
   {
     "title": "Humko Humise Chura Lo",
@@ -176,7 +178,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 149,
+    "clipStart": 32,
     "approved": true,
     "resolveNote": null
   },
@@ -247,7 +249,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 38
   },
   {
     "title": "Dil Ne Yeh Kaha Hai Dil Se",
@@ -315,7 +318,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 246,
+    "clipStart": 37,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -359,7 +362,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 47
   },
   {
     "title": "Tujhe Dekh Ke Dil",
@@ -392,7 +396,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 59
   },
   {
     "title": "Pairon Mein Bandhan Hai",
@@ -481,7 +486,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 88
   },
   {
     "title": "Soni Soni",
@@ -751,7 +757,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 134,
+    "clipStart": 40,
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
@@ -936,7 +942,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 17
+    "clipStart": 31
   },
   {
     "title": "Mujhse Shaadi Karogi",
@@ -985,7 +991,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 143,
+    "clipStart": 36,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -1030,7 +1036,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 193
+    "clipStart": 14
   },
   {
     "title": "Na Na Karte Pyar",
@@ -1104,7 +1110,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 137
+    "clipStart": 41
   },
   {
     "title": "Ek Pal Ka Jeena",
@@ -1301,7 +1307,7 @@
     ],
     "approved": true,
     "resolveNote": null,
-    "clipStart": 115
+    "clipStart": 83
   },
   {
     "title": "Pyaara Bhaiya Mera",
@@ -1582,7 +1588,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 95
+    "clipStart": 41
   },
   {
     "title": "Aye Dil Laya Hai Bahaar",
@@ -1953,7 +1959,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 100
+    "clipStart": 35
   },
   {
     "title": "Dil Ne Dil Ko Pukara",

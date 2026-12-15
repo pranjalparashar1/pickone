@@ -52,7 +52,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 54,
+    "clipStart": 89,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -124,7 +124,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 236,
+    "clipStart": 67,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -196,7 +196,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 14,
+    "clipStart": 33,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -270,7 +270,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 117,
+    "clipStart": 55,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -329,7 +329,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 70
   },
   {
     "title": "Tum Ho Toh",
@@ -368,7 +369,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 149,
+    "clipStart": 58,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -411,7 +412,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 44
   },
   {
     "title": "Lutt Le Gaya",
@@ -473,7 +475,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 61,
+    "clipStart": 50,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -543,7 +545,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 65
   },
   {
     "title": "Dhurandhar",
@@ -595,7 +598,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 39,
+    "clipStart": 42,
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."

@@ -55,7 +55,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 115
   },
   {
     "title": "Tum Se Hi",
@@ -197,7 +198,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 74
   },
   {
     "title": "Dupatta Tera Nau Rang Da",
@@ -248,7 +250,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 80
   },
   {
     "title": "Soni De Nakhre",
@@ -298,7 +301,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 55
   },
   {
     "title": "O Re Piya",
@@ -362,7 +366,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 24
   },
   {
     "title": "Deewangi Deewangi",
@@ -414,7 +419,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 216
   },
   {
     "title": "Tere Bina",
@@ -487,7 +493,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 195,
+    "clipStart": 49,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -530,7 +536,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 72
   },
   {
     "title": "Yeh Ishq Hai",
@@ -649,7 +656,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 64
   },
   {
     "title": "Main Jahaan Rahoon",
@@ -723,7 +731,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 184
+    "clipStart": 60
   },
   {
     "title": "Tera Mera Rishta",
@@ -772,7 +780,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 261
+    "clipStart": 134
   },
   {
     "title": "Ucha Lamba Kad",
@@ -952,7 +960,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 104,
+    "clipStart": 115,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -1010,7 +1018,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 22,
+    "clipStart": 34,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -1099,7 +1107,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 122
+    "clipStart": 38
   },
   {
     "title": "Ajab Si",
@@ -1355,7 +1363,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 88
+    "clipStart": 106
   },
   {
     "title": "Maria Maria",
@@ -1486,7 +1494,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 63
   },
   {
     "title": "Ab To Forever",
@@ -1529,7 +1537,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 65
   },
   {
     "title": "Dastaan-E-Om Shanti Om",
@@ -1603,7 +1611,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 31
+    "clipStart": 81
   },
   {
     "title": "Chak De! India",
@@ -1646,7 +1654,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 53
+    "clipStart": 59
   },
   {
     "title": "Bhool Bhulaiyaa",

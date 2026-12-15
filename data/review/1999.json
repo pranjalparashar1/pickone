@@ -70,7 +70,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 32
   },
   {
     "title": "Pehli Pehli Baar Mohabbat Ki",
@@ -142,7 +143,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 200,
+    "clipStart": 94,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -193,7 +194,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 25
   },
   {
     "title": "Panchi Sur Main Gaate Hai",
@@ -233,7 +235,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 55
   },
   {
     "title": "Maiya Yashoda",
@@ -283,7 +286,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 13
   },
   {
     "title": "Tujhko Na Dekhun To Ji Ghabrata",
@@ -329,7 +333,8 @@
     ],
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film."
+    "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
+    "clipStart": 16
   },
   {
     "title": "Dil Pardesi Ho Gaya",
@@ -367,7 +372,8 @@
     ],
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it."
+    "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
+    "clipStart": 47
   },
   {
     "isFilm": true,
@@ -438,7 +444,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 88
   },
   {
     "title": "Baadshah, O Baadshah",
@@ -484,7 +491,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 202,
+    "clipStart": 90,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -720,7 +727,7 @@
         "fetchedAt": "2026-12-14"
       }
     ],
-    "clipStart": 123,
+    "clipStart": 33,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -846,7 +853,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 141
+    "clipStart": 80
   },
   {
     "title": "Kasam Se",
@@ -904,7 +911,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 118
+    "clipStart": 18
   },
   {
     "title": "Rishta Dilon Ka",
@@ -944,7 +951,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 16
   },
   {
     "title": "Mera Yaar Dildaar",
@@ -1169,7 +1177,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 38
+    "clipStart": 70
   },
   {
     "title": "Chunnari Chunnari",
@@ -1249,7 +1257,7 @@
         "fetchedAt": "2026-12-09"
       }
     ],
-    "clipStart": 43,
+    "clipStart": 95,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -1561,7 +1569,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 13
   },
   {
     "title": "Sajan Sajan Teri Dulhan",
@@ -1988,7 +1996,7 @@
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list.",
-    "clipStart": 139
+    "clipStart": 35
   },
   {
     "title": "Mhare Hiwada Mein",
@@ -2041,7 +2049,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 249
+    "clipStart": 56
   },
   {
     "title": "Chupke Se Koi",
@@ -2230,7 +2238,7 @@
     "approved": true,
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "clipStart": 95
+    "clipStart": 97
   },
   {
     "title": "Jai Mata Di",

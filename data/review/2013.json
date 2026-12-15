@@ -66,7 +66,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 180,
+    "clipStart": 78,
     "approved": true,
     "resolveNote": null
   },
@@ -137,7 +137,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 170,
+    "clipStart": 48,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -189,7 +189,8 @@
     ],
     "approved": true,
     "note": "From the Wikipedia track list.",
-    "resolveNote": "From the Wikipedia track list."
+    "resolveNote": "From the Wikipedia track list.",
+    "clipStart": 37
   },
   {
     "title": "Lungi Dance",
@@ -260,7 +261,8 @@
     ],
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
-    "resolveNote": "Matched to the Wikipedia track list."
+    "resolveNote": "Matched to the Wikipedia track list.",
+    "clipStart": 45
   },
   {
     "title": "Kabira",
@@ -333,7 +335,8 @@
       }
     ],
     "approved": true,
-    "resolveNote": null
+    "resolveNote": null,
+    "clipStart": 67
   },
   {
     "title": "Chahun Main Ya Naa",
@@ -402,7 +405,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 69,
+    "clipStart": 87,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -477,7 +480,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 48,
+    "clipStart": 116,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -552,7 +555,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 72,
+    "clipStart": 76,
     "approved": true,
     "note": "Matched to the Wikipedia track list.",
     "resolveNote": "Matched to the Wikipedia track list."
@@ -624,7 +627,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 187,
+    "clipStart": 45,
     "approved": true,
     "resolveNote": null
   },
@@ -815,7 +818,7 @@
         "fetchedAt": "2026-12-10"
       }
     ],
-    "clipStart": 49,
+    "clipStart": 56,
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list."
@@ -876,7 +879,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 97
+    "clipStart": 49
   },
   {
     "title": "Nagada Sang Dhol",
@@ -926,7 +929,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 34
+    "clipStart": 44
   },
   {
     "title": "Yeh Tune Kya Kiya",
@@ -1207,7 +1210,7 @@
     ],
     "approved": true,
     "resolveNote": null,
-    "clipStart": 107
+    "clipStart": 49
   },
   {
     "title": "O Rangrez",
@@ -1273,7 +1276,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 85
+    "clipStart": 24
   },
   {
     "title": "Tum Tak",
@@ -1489,7 +1492,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 189
+    "clipStart": 56
   },
   {
     "title": "Mat Aazma Re",
@@ -1552,7 +1555,7 @@
     "approved": true,
     "note": "No Wikipedia track list: song name read from the upload title. Check it.",
     "resolveNote": "No Wikipedia track list: song name read from the upload title. Check it.",
-    "clipStart": 107
+    "clipStart": 44
   },
   {
     "title": "Maston Ka Jhund",
@@ -1617,7 +1620,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 60
+    "clipStart": 31
   },
   {
     "title": "Tattad Tattad",
@@ -1692,7 +1695,7 @@
     "approved": true,
     "note": "From the Wikipedia track list.",
     "resolveNote": "From the Wikipedia track list.",
-    "clipStart": 37
+    "clipStart": 46
   },
   {
     "title": "Raanjhanaa",
@@ -1801,7 +1804,7 @@
     "approved": true,
     "note": "Not in the Wikipedia track list. Check it is a real song of this film.",
     "resolveNote": "Not in the Wikipedia track list. Check it is a real song of this film.",
-    "clipStart": 41
+    "clipStart": 64
   },
   {
     "title": "Raghupati Raghav",
