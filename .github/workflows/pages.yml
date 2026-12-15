@@ -70,6 +70,9 @@ jobs:
             code=$(curl -sS -o project.json -w '%{http_code}' -X POST -H "$auth" \
               -H 'Content-Type: application/json' \
               --data "{\"name\":\"$PROJECT\",\"production_branch\":\"main\"}" "$api")
+            # A brand-new project isn't visible to wrangler for a few seconds (the first deploy
+            # on 15 Dec failed with "Project not found" one second after creating it).
+            sleep 15
           fi
           if [ "$code" != "200" ]; then
             echo "::error title=Pages project::Cloudflare answered HTTP $code. If it is 403, add Account > Cloudflare Pages > Edit to the API token."
