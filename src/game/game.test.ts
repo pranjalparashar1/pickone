@@ -297,6 +297,15 @@ describe('online picks', () => {
     expect(run([{ type: 'pickOnline', playerId: 'p-ana', songId: songOf(g, 0) }], tiny, g)).toBe(g)
   })
 
+  it('closes a round early with no pick (-1) for players who did not pick', () => {
+    let g = online()
+    g = run([{ type: 'pickOnline', playerId: 'p-bo', songId: songOf(g, 0) }, { type: 'closeRound' }], tiny, g)!
+    expect(g.phase).toBe('answer')
+    expect(g.results[0].picks).toEqual([-1, 0, -1])
+    expect(scores(g)).toEqual([0, 1, 0])
+    expect(run([{ type: 'closeRound' }], tiny, g)).toBe(g)
+  })
+
   it('clears picks for the next round', () => {
     let g = online()
     g = run(ids.map((id) => ({ type: 'pickOnline', playerId: id, songId: songOf(g, 0) })), tiny, g)!

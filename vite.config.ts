@@ -6,8 +6,8 @@ import { defineConfig } from 'vite'
 // The GitHub Pages testing site lives at /pickone/, so its workflow (staging.yml) builds with
 // BASE_PATH=/pickone/. Anything that builds a URL by hand must start from import.meta.env.BASE_URL.
 // The Cloudflare plugin runs the Worker locally for `npm run dev` and `npm run preview`,
-// and writes the deploy config next to the build in dist/.
+// and writes the deploy config next to the build in dist/. Vitest runs without it: the tests are plain Node tests.
 export default defineConfig({
   base: process.env.BASE_PATH || '/',
-  plugins: [react(), cloudflare()],
+  plugins: [react(), ...(process.env.VITEST ? [] : [cloudflare()])],
 })
