@@ -9,6 +9,7 @@ import { Icon } from '../components/Icon'
 import { ModePicker, YearPicker } from '../components/Pickers'
 import { Logo, Setup } from '../components/Setup'
 import { catalog, modes, preloadArt, yearsFor } from '../data'
+import { MODES } from '../modes'
 import { H2H_ROUNDS, planYears } from '../game'
 import type { Mode, RoundResult, Song } from '../types'
 import { CLIP_SECONDS, type Clip, type ClipPlayer, type ClipState } from '../youtube'
@@ -185,6 +186,7 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
   const host = v.hostId === v.you
   const ready = v.players.filter((p) => p.connected).length >= 2
   const [copied, setCopied] = useState<'code' | 'link' | null>(null)
+  const [editSettings, setEditSettings] = useState(false)
   const copyTimer = useRef<number | null>(null)
   useEffect(() => () => { if (copyTimer.current != null) window.clearTimeout(copyTimer.current) }, [])
   const copy = async (kind: 'code' | 'link') => {
@@ -217,21 +219,21 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
             <div className="invite-acts">
               <button
                 type="button"
-                className={'invite-act' + (copied === 'code' ? ' done' : '')}
-                onClick={() => copy('code')}
-                aria-label={`Copy room code ${v.code}`}
-              >
-                <Icon name={copied === 'code' ? 'check' : 'copy'} size={17} />
-                {copied === 'code' ? 'Copied' : 'Copy code'}
-              </button>
-              <button
-                type="button"
                 className={'invite-act' + (copied === 'link' ? ' done' : '')}
                 onClick={() => copy('link')}
                 aria-label="Copy room link"
               >
-                <Icon name={copied === 'link' ? 'check' : 'link'} size={17} />
+                <Icon name={copied === 'link' ? 'check' : 'link'} size={18} />
                 {copied === 'link' ? 'Copied' : 'Copy link'}
+              </button>
+              <button
+                type="button"
+                className={'invite-act secondary' + (copied === 'code' ? ' done' : '')}
+                onClick={() => copy('code')}
+                aria-label={`Copy room code ${v.code}`}
+              >
+                <Icon name={copied === 'code' ? 'check' : 'copy'} size={18} />
+                {copied === 'code' ? 'Copied' : 'Copy code'}
               </button>
             </div>
           </div>
@@ -245,11 +247,32 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
             ))}
           </ul>
 
-          {(() => {
-            const visible = modes.filter((m) => m !== 'h2h')
-            return visible.length > 1 ? <ModePicker modes={visible} mode={v.mode} disabled={!host} onMode={(m) => send({ type: 'CONFIG', mode: m })} /> : null
-          })()}
-          <YearPicker years={yearsFor(v.mode)} value={v.startYear} disabled={!host} placeholder={v.mode === 'h2h'} onChange={(y) => send({ type: 'CONFIG', mode: v.mode, startYear: y })} />
+          <div className="lobby-settings">
+            {host ? (
+              <button
+                type="button"
+                className={'lobby-summary' + (editSettings ? ' open' : '')}
+                aria-expanded={editSettings}
+                onClick={() => setEditSettings((x) => !x)}
+              >
+                <span>{MODES[v.mode].name}{v.mode !== 'h2h' ? ` · ${v.startYear}` : ''}</span>
+                <Icon name="chevron" size={18} />
+              </button>
+            ) : (
+              <div className="lobby-summary static">
+                <span>{MODES[v.mode].name}{v.mode !== 'h2h' ? ` · ${v.startYear}` : ''}</span>
+              </div>
+            )}
+            {host && editSettings && (
+              <div className="lobby-settings-body">
+                {(() => {
+                  const visible = modes.filter((m) => m !== 'h2h')
+                  return visible.length > 1 ? <ModePicker modes={visible} mode={v.mode} onMode={(m) => send({ type: 'CONFIG', mode: m })} /> : null
+                })()}
+                <YearPicker years={yearsFor(v.mode)} value={v.startYear} placeholder={v.mode === 'h2h'} onChange={(y) => send({ type: 'CONFIG', mode: v.mode, startYear: y })} />
+              </div>
+            )}
+          </div>
 
           {/* Start waits for someone to play against: a game started alone shuts the door on them. */}
           <button type="button" className="btn primary big" disabled={!host || !ready} onClick={() => send({ type: 'START' })}>
