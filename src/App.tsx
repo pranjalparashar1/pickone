@@ -428,7 +428,7 @@ export default function App() {
     const m = room ? look.mode : g ? g.mode : online ? 'h2h' : setupMode
     const phase = room ? look.phase : (g?.phase ?? 'setup')
     return (
-      <div className={'app phase-' + phase + (m === 'cult' ? ' cult' : '') + ((room || g) && m === 'h2h' ? ' h2h' : '') + (room ? ' online' : '')}>
+      <div className={'app phase-' + phase + (m === 'cult' ? ' cult' : '') + ((room || g) && m === 'h2h' ? ' h2h' : '') + (m === 'h2h' ? ' theme-h2h' : '') + (room ? ' online' : '')}>
         {isSample && <div className="sample-banner">Sample data</div>}
         <div className="screen">{content}</div>
         {g && count != null && (

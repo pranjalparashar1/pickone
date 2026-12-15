@@ -4,6 +4,8 @@
    Non-combo shades are marked "(not in #298)".
    v2 cult classic mode (.app.cult) uses Wada combination #313, Carmine as primary:
      Yellow #fff200, Carmine #cc1236, Diamine Green #1a7444, Black #111314.
+   v3 head to head and Online (.app.theme-h2h) use Wada combination #255, Calamine Blue as primary:
+     Calamine Blue #78cdd0, Pyrite Yellow #cab356, Raw Sienna #bb7125, Black #111314.
    v1.5 cat avatars use Wada combination #299 (see components/Cat.tsx):
      Vinaceous Cinnamon #eea78c, Oil Green #819238, Indian Lake #c53c69, Antwarp Blue #007190. */
 :root {
@@ -40,6 +42,22 @@
   --sienna-ink: #fff200;         /* Yellow */
   --line: rgba(255, 242, 0, 0.08);
   --line2: rgba(255, 242, 0, 0.16);
+}
+/* v3 head to head theme, shared by Online (online is head to head only): Wada #255. Calamine Blue is the
+   primary (buttons, winner, Pick) with Black text, like classic's yellow; Pyrite Yellow takes the rank badges
+   and selected chips, Raw Sienna the Next button and picker chips (both with Black text). Every pair is from
+   #255, which includes Black, so the page stays black like every mode. */
+.app.theme-h2h {
+  --accent: #78cdd0;             /* Calamine Blue */
+  --accent-ink: #111314;         /* Black */
+  --accent-dim: rgba(17, 19, 20, 0.66);
+  --yellow: #78cdd0;             /* volume slider follows the primary */
+  --peach: #cab356;              /* Pyrite Yellow */
+  --peach-ink: #111314;
+  --sienna: #bb7125;             /* Raw Sienna */
+  --sienna-ink: #111314;
+  --line: rgba(120, 205, 208, 0.08);
+  --line2: rgba(120, 205, 208, 0.16);
 }
 /* switching mode on the start screen eases one theme into the other */
 @property --accent { syntax: '<color>'; inherits: true; initial-value: #f8ed43; }
@@ -483,8 +501,10 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .app.h2h .board { --cw: 1000px; grid-template-columns: minmax(0, 1fr); grid-template-rows: repeat(2, minmax(0, 1fr)); }
 .app.h2h .board .slot, .app.h2h .board.answer .slot { --live: 0px; }
 @media (min-width: 720px) {
-  .app.h2h .board { --cw: min(360px, 40vw, calc(100vh - 260px)); grid-template-columns: repeat(2, var(--cw)); grid-template-rows: minmax(auto, 1fr); gap: 32px; }
+  .app.h2h .board { --cw: min(360px, 40vw, calc(100vh - 260px)); grid-template-columns: repeat(2, var(--cw)); grid-template-rows: minmax(auto, 1fr); align-items: center; gap: 32px; }
   .app.h2h .board .slot, .app.h2h .board.answer .slot { --live: var(--cw); }
+  /* square art and cards only as tall as their content, so a player's ring hugs the card instead of the whole board height */
+  .app.h2h .board .slot .art { flex: 0 0 auto; height: var(--cw); }
 }
 
 /* ---------- online rooms (src/online/) ---------- */
