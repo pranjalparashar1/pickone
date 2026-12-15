@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 17:47 UTC.
+Last updated: 15 Dec 2026, 18:17 UTC.
 
 ## What this project is
 
@@ -190,6 +190,8 @@ As far as the record shows, none of these is settled yet unless marked:
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
+
+- **15 Dec 2026:** Online reveal auto-advance (`worker/core.ts`, `src/online/Online.tsx`): let the winning song play its full `10 s` before auto-advancing (host sends `NEXT` when the 10 s clip finishes, manual `Next` remains available at any time) and raised the server `ANSWER_MS` safety net from `10 s` to `15 s` so audio load/reveal latency never cuts the song short.
 
 - **15 Dec 2026:** Landing screen tweaks (`Setup.tsx`, `storage.ts`): default local player count starts at `1` instead of `2`, and renamed `Pass & play` to `Play here`.
 

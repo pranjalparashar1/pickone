@@ -431,19 +431,28 @@ function Reveal({ v, round, media, send, onResults }: RoundProps & { onResults: 
     const t = window.setTimeout(() => setSettled(true), 1500)
     return () => window.clearTimeout(t)
   }, [])
-  // The winner plays by itself as the answer comes up, as in pass-and-play. This device's player has already
-  // been started by taps this round, so browsers (iPhone Safari included) let it play; if one still refuses,
-  // a tap on the winner's card starts it.
-  useEffect(() => {
-    const player = media.player.current
-    if (ranked.length) player?.play(clipOf(songs[ranked[0]], WINNER_SECONDS, true))
-    return () => player?.halt()
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [songs])
   const toggle = useToggle(media)
   const left = useSecondsLeft(r.nextAtMs)
   const host = v.hostId === v.you
   const last = r.nextAtMs == null
+  const hostRef = useRef(host)
+  hostRef.current = host
+  // The winner plays for 10 s as the answer comes up, then auto-advances once the clip finishes
+  // (server ANSWER_MS is a 15 s safety net so load/reveal time never cuts the song short).
+  useEffect(() => {
+    let alive = true
+    const player = media.player.current
+    if (ranked.length) {
+      player?.play(clipOf(songs[ranked[0]], WINNER_SECONDS, true), () => {
+        if (alive && hostRef.current && !last) send({ type: 'NEXT' })
+      })
+    }
+    return () => {
+      alive = false
+      player?.halt()
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [songs])
   const nextYear = round.year != null && v.mode !== 'h2h' ? yearsFor(v.mode).find((y) => y > round.year!) : undefined
 
   return (
