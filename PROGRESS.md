@@ -129,7 +129,7 @@ GitHub Pages for it.
 | 2b. Short address | Also deploy to Cloudflare Pages project `pickonesong` (`pickonesong.pages.dev`); rooms will live in the companion Worker (see "Hosting") | Merged as #55 on Pranjal's word, 15 Dec. Live. |
 | 3. `GameRoom` Durable Object | In the companion Worker `pickone` (see "Hosting"). `worker/index.ts` (routes, origin check), `worker/room.ts` (the Durable Object: WebSocket hibernation, SQLite-backed storage, one alarm), `worker/core.ts` (the room rules as pure functions): deadlines 150 s / 45 s / 15 s, host handover after 30 s, 30 minute expiry, reconnect tokens, 10 messages/s cap, no `views` before the reveal. Raw Durable Object API, no new packages. | Merged as #59 on Pranjal's word, 15 Dec. |
 | 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | Merged as #61 on Pranjal's word, 15 Dec. Online is head to head only. Approval Gate 2 (three-device playtest) still to do. |
-| 4b. Join by room code | Lobby shows the 5-letter code (Copy copies the code); Online start screen gets a Room code field + Join. `/r/CODE` links still work. Client only. | Open as #62 (branch `claude/project-thread-au0odd`), on `staging`; waiting on Pranjal's test and merge word. |
+| 4b. Join by room code | Lobby shows the 5-letter code (Copy copies the code); Online start screen gets a Room code field + Join. `/r/CODE` links still work. Client only. | Merged as #62 on Pranjal's word, 15 Dec (also: Start needs two players). |
 | 5. Random head to head | `worker/matchmaker.ts` singleton, Quick H2H queue, 60 s forfeit, 15 s fallback to an invite link (and optionally a ghost opponent) | Not started. |
 | 6. Hardening | Join throttling by IP, name blocklist for random matches, offline banner, 50-room load script; optional daily head to head | Not started. Approval Gate 3 (load test and public launch) after it. |
 
@@ -137,8 +137,7 @@ GitHub Pages for it.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** try join by room code (#62) on the testing site and say merge or what to change.
-   Claude merges only on his word.
+1. **Pranjal:** try room codes on https://pickonesong.pages.dev (live since #62).
 2. **Pranjal:** Approval Gate 2 (three devices, real iPhone, a mid-round refresh).
 3. **Claude:** PR 5, random head to head (`Matchmaker`), after that.
 
@@ -192,6 +191,9 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** #62 (join by room code, Start needs two players) merged on Pranjal's word
+  ("merge what's needed"). The push to `main` deployed the Worker (with the `need-players` rule) and Pages (run 49521619832, success).
 
 - **15 Dec 2026:** #62, bug from Pranjal's test: joining by code from a second device said "Game
   already started". Cause: the host could press Start alone, which starts a one-player game, and the
