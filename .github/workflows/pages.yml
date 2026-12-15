@@ -1,10 +1,15 @@
 name: Deploy to Cloudflare
 
-# Pushes to main deploy the site to the Cloudflare Worker named in wrangler.jsonc.
+# Pushes to main deploy the same build to two places:
+#   1. the Cloudflare Pages project `pickonesong` (https://pickonesong.pages.dev), the address to share;
+#   2. the Cloudflare Worker named in wrangler.jsonc (https://pickone.pranjalparashar1.workers.dev),
+#      kept until pickonesong.pages.dev is verified. Online rooms will live in this Worker later
+#      (see PROGRESS.md, "Hosting").
 # Lint, tests and the build must pass first, in the same job, before anything is uploaded.
 # Pull requests never deploy; ci.yml checks them.
 #
 # The deploy needs two repository secrets: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+# The token needs "Account > Cloudflare Pages > Edit" as well as the Workers permissions.
 # Until both exist the job stops at the first step with an error that names them.
 #
 # This file used to deploy to GitHub Pages. That deploy is gone because the build now uses
@@ -46,6 +51,45 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      - name: Create the Pages project if it doesn't exist
+        env:
+          CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          PROJECT: pickonesong
+        run: |
+          api="https://api.cloudflare.com/client/v4/accounts/$CF_ACCOUNT/pages/projects"
+          auth="Authorization: Bearer $CF_TOKEN"
+          code=$(curl -sS -o project.json -w '%{http_code}' -H "$auth" "$api/$PROJECT")
+          if [ "$code" = "404" ]; then
+            code=$(curl -sS -o project.json -w '%{http_code}' -X POST -H "$auth" \
+              -H 'Content-Type: application/json' \
+              --data "{\"name\":\"$PROJECT\",\"production_branch\":\"main\"}" "$api")
+          fi
+          if [ "$code" != "200" ]; then
+            echo "::error title=Pages project::Cloudflare answered HTTP $code. If it is 403, add Account > Cloudflare Pages > Edit to the API token."
+            jq -c '.errors' project.json || cat project.json
+            exit 1
+          fi
+          subdomain=$(jq -r '.result.subdomain' project.json)
+          echo "Pages project $PROJECT serves $subdomain"
+          # If someone else owned the name, Cloudflare adds a random suffix. Stop rather than
+          # publish to an address nobody chose.
+          if [ "$subdomain" != "$PROJECT.pages.dev" ]; then
+            echo "::error title=Pages address::Got $subdomain instead of $PROJECT.pages.dev. Delete the project in the Cloudflare dashboard and pick another name."
+            exit 1
+          fi
+      - name: Deploy to Cloudflare Pages
+        # Upload a copy of dist/ without the Worker-only files the Vite plugin writes there.
+        run: |
+          site="$RUNNER_TEMP/pages-site"
+          mkdir -p "$site"
+          cp -a dist/. "$site/"
+          rm -f "$site/wrangler.json" "$site/.assetsignore"
+          cd "$site"
+          "$GITHUB_WORKSPACE/node_modules/.bin/wrangler" pages deploy . --project-name pickonesong --branch main --commit-dirty=true
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       - name: Deploy to Cloudflare Workers
         uses: cloudflare/wrangler-action@v3
         with:
