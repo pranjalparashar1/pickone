@@ -38,14 +38,22 @@ const link = host.url()
 check(true, `room created: ${link}`)
 await host.getByText('Ana').waitFor()
 
-// Guest: opens the link, picks a name, joins.
-await guest.goto(link)
-await guest.getByRole('button', { name: 'Join' }).waitFor()
-await shot(guest, '03-join')
+const code = link.slice(-5)
+check(await host.getByRole('button', { name: 'Waiting for a player' }).isDisabled(), 'the host can\'t start alone')
+check((await host.locator('.invite-code').textContent()) === code, `the lobby shows the room code ${code}`)
+
+// Guest: Online, a name, types the code in lower case, Join.
+await guest.goto(base)
+await guest.getByRole('radio', { name: 'Online' }).click()
 await guest.getByPlaceholder('Your name').fill('Bo')
+check(await guest.getByRole('button', { name: 'Join' }).isDisabled(), 'Join waits for a full code')
+await guest.getByPlaceholder('Room code').fill(code.toLowerCase())
+check((await guest.getByPlaceholder('Room code').inputValue()) === code, 'the code field upper-cases what was typed')
+await shot(guest, '03-join-by-code')
 await guest.getByRole('button', { name: 'Join' }).click()
 await host.getByText('Bo').waitFor()
 check(true, 'host sees the guest in the lobby')
+check(guest.url().endsWith('/r/' + code), 'the guest is in the same room')
 
 // Online rooms are head to head only: no mode or year to choose.
 check((await host.locator('.mode-btn, .year-pick').count()) === 0, 'the lobby has no mode or year pickers')
@@ -96,11 +104,17 @@ await guest.reload()
 await guest.getByRole('button', { name: 'Waiting for host' }).waitFor()
 check((await host.locator('.lobby-players li').count()) === 2, 'guest is back in the lobby after a refresh, without a second seat')
 
-// A made-up room code.
-await guest.goto(base + '/r/AAAAA')
+// A made-up room code, typed, then as an old-style link.
+await guest.goto(base)
+await guest.getByRole('radio', { name: 'Online' }).click()
+await guest.getByPlaceholder('Room code').fill('aaaaa')
+await guest.getByRole('button', { name: 'Join' }).click()
 await guest.getByText('Room not found').waitFor({ timeout: 15000 })
 await shot(guest, '11-not-found')
-check(true, 'unknown room shows Room not found')
+check(true, 'a typed unknown code shows Room not found')
+await guest.goto(base + '/r/AAAAA')
+await guest.getByText('Room not found').waitFor({ timeout: 15000 })
+check(true, 'an unknown room link shows Room not found')
 
 await browser.close()
 console.log(failures ? `${failures} failed` : 'all passed')

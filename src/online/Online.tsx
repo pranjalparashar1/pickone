@@ -11,7 +11,7 @@ import { catalog, preloadArt, yearsFor } from '../data'
 import { H2H_ROUNDS, planYears } from '../game'
 import type { Mode, RoundResult, Song } from '../types'
 import { CLIP_SECONDS, type Clip, type ClipPlayer, type ClipState } from '../youtube'
-import { me, roomLink, saveMe } from './net'
+import { me, saveMe } from './net'
 import { type ClientMsg, RoomConn, type RoomConnState, type RoomView, type RoundStartMsg } from './room'
 
 export interface Media {
@@ -25,7 +25,8 @@ export interface Media {
 interface Props {
   code: string
   /** Set when this device just made the room: who it is and the settings it chose. */
-  create: { name: string; cat: number; mode: Mode } | null
+  /** Who this device is, when it just made the room (`host`) or typed its code: it takes a seat straight away. */
+  create: { name: string; cat: number; mode: Mode; host: boolean } | null
   media: Media
   /** Tells App the room's mode and screen, for the theme and layout. */
   onLook: (mode: Mode, phase: string) => void
@@ -62,7 +63,7 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
   useEffect(() => {
     const c = new RoomConn(code, setConn)
     connRef.current = c
-    if (create) c.join(create.name, create.cat, [{ type: 'CONFIG', mode: create.mode }])
+    if (create) c.join(create.name, create.cat, create.host ? [{ type: 'CONFIG', mode: create.mode }] : [])
     c.connect()
     return () => c.close()
     // `create` only matters for the first connection to a room.
@@ -158,24 +159,16 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
 
 function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: ClientMsg) => void; banner: React.ReactNode; onHome: () => void; onLeave: () => void }) {
   const host = v.hostId === v.you
-  const link = roomLink(v.code)
+  const ready = v.players.filter((p) => p.connected).length >= 2
+  // The other player types this code on their start screen (pranjal: a code, not a link).
   const [copied, setCopied] = useState(false)
-  const share = !!navigator.share && matchMedia('(pointer: coarse)').matches
-  const invite = async () => {
-    if (share) {
-      try {
-        await navigator.share({ url: link, title: 'pickone' })
-        return
-      } catch {
-        // Closed the share sheet, or sharing failed: fall back to copying.
-      }
-    }
+  const copy = async () => {
     try {
-      await navigator.clipboard.writeText(link)
+      await navigator.clipboard.writeText(v.code)
       setCopied(true)
       window.setTimeout(() => setCopied(false), 1800)
     } catch {
-      window.prompt('Copy this link', link)
+      window.prompt('Copy this code', v.code)
     }
   }
   return (
@@ -192,11 +185,11 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
           </button>
         </header>
         <div className="card-panel setup-form">
-          <button type="button" className={'invite' + (copied ? ' done' : '')} onClick={invite} aria-label={share ? 'Share the room link' : 'Copy the room link'}>
-            <span className="invite-link">{link.replace(/^https?:\/\//, '')}</span>
+          <button type="button" className={'invite' + (copied ? ' done' : '')} onClick={copy} aria-label={`Room code ${v.code}, copy`}>
+            <span className="invite-code">{v.code}</span>
             <span className="invite-act">
-              <Icon name={copied ? 'check' : share ? 'share' : 'copy'} size={18} />
-              {copied ? 'Copied' : share ? 'Share' : 'Copy'}
+              <Icon name={copied ? 'check' : 'copy'} size={18} />
+              {copied ? 'Copied' : 'Copy'}
             </span>
           </button>
 
@@ -210,8 +203,9 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
           </ul>
 
 
-          <button type="button" className="btn primary big" disabled={!host} onClick={() => send({ type: 'START' })}>
-            {host ? 'Start' : 'Waiting for host'}
+          {/* Start waits for someone to play against: a game started alone shuts the door on them. */}
+          <button type="button" className="btn primary big" disabled={!host || !ready} onClick={() => send({ type: 'START' })}>
+            {!ready ? 'Waiting for a player' : host ? 'Start' : 'Waiting for host'}
           </button>
         </div>
       </main>
@@ -449,7 +443,7 @@ function Results({ v, send, onLeave }: { v: RoomView; send: (m: ClientMsg) => vo
 
 const PROBLEMS: Record<string, string> = {
   'not-found': 'Room not found',
-  'in-progress': 'Game already started',
+  'in-progress': 'That game has already started',
   full: 'Room is full',
   kicked: 'Removed from room',
   expired: 'Room closed',

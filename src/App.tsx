@@ -47,7 +47,7 @@ export default function App() {
   // A room link (/r/CODE) opens that room; the start screen's Online switch makes one.
   const [room, setRoom] = useState<string | null>(() => roomFromPath())
   const [online, setOnline] = useState(() => roomFromPath() != null)
-  const [create, setCreate] = useState<{ name: string; cat: number; mode: Mode } | null>(null)
+  const [create, setCreate] = useState<{ name: string; cat: number; mode: Mode; host: boolean } | null>(null)
   const [creating, setCreating] = useState(false)
   const [createError, setCreateError] = useState<string | null>(null)
   const [look, setLook] = useState<{ mode: Mode; phase: string }>({ mode: 'classic', phase: 'setup' })
@@ -72,13 +72,20 @@ export default function App() {
     try {
       const code = await createRoom()
       // Online rooms are head to head only.
-      setCreate({ name, cat, mode: 'h2h' })
+      setCreate({ name, cat, mode: 'h2h', host: true })
       goRoom(code)
     } catch {
       setCreateError("Can't reach the server")
     } finally {
       setCreating(false)
     }
+  }
+
+  const joinRoom = (code: string, name: string, cat: number) => {
+    saveMe(name, cat)
+    setCreateError(null)
+    setCreate({ name, cat, mode: 'h2h', host: false })
+    goRoom(code)
   }
 
   // --- clip player -------------------------------------------------------
@@ -231,6 +238,7 @@ export default function App() {
           onOnline={setOnline}
           me={(({ name, cat }) => ({ name, cat }))(me())}
           onCreate={makeRoom}
+          onJoinCode={joinRoom}
           busy={creating}
           error={online ? createError : null}
           mode={setupMode}
