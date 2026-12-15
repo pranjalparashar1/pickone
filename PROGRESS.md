@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 10:15 UTC.
+Last updated: 15 Dec 2026, 10:50 UTC.
 
 ## What this project is
 
@@ -129,6 +129,7 @@ GitHub Pages for it.
 | 2b. Short address | Also deploy to Cloudflare Pages project `pickonesong` (`pickonesong.pages.dev`); rooms will live in the companion Worker (see "Hosting") | Merged as #55 on Pranjal's word, 15 Dec. Live. |
 | 3. `GameRoom` Durable Object | In the companion Worker `pickone` (see "Hosting"). `worker/index.ts` (routes, origin check), `worker/room.ts` (the Durable Object: WebSocket hibernation, SQLite-backed storage, one alarm), `worker/core.ts` (the room rules as pure functions): deadlines 150 s / 45 s / 15 s, host handover after 30 s, 30 minute expiry, reconnect tokens, 10 messages/s cap, no `views` before the reveal. Raw Durable Object API, no new packages. | Merged as #59 on Pranjal's word, 15 Dec. |
 | 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | Merged as #61 on Pranjal's word, 15 Dec. Online is head to head only. Approval Gate 2 (three-device playtest) still to do. |
+| 4b. Join by room code | Lobby shows the 5-letter code (Copy copies the code); Online start screen gets a Room code field + Join. `/r/CODE` links still work. Client only. | Open as #62 (branch `claude/project-thread-au0odd`), on `staging`; waiting on Pranjal's test and merge word. |
 | 5. Random head to head | `worker/matchmaker.ts` singleton, Quick H2H queue, 60 s forfeit, 15 s fallback to an invite link (and optionally a ghost opponent) | Not started. |
 | 6. Hardening | Join throttling by IP, name blocklist for random matches, offline banner, 50-room load script; optional daily head to head | Not started. Approval Gate 3 (load test and public launch) after it. |
 
@@ -136,8 +137,8 @@ GitHub Pages for it.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Claude:** join by room code: Create room shows a short code to read out or copy; the other
-   player types or pastes it into a code field on the start screen to join (links keep working).
+1. **Pranjal:** try join by room code (#62) on the testing site and say merge or what to change.
+   Claude merges only on his word.
 2. **Pranjal:** Approval Gate 2 (three devices, real iPhone, a mid-round refresh).
 3. **Claude:** PR 5, random head to head (`Matchmaker`), after that.
 
@@ -191,6 +192,20 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** PR 4b (join by room code) opened as #62 and put on `staging`. Pranjal's ask: rooms
+  are a code, not a link; random matches come later (no placeholder for them). The server already
+  made 5-character codes from `ABCDEFGHJKLMNPQRSTUVWXYZ23456789` (no I, O, 0 or 1) and upper-cases
+  them, so no server change. Lobby: "Room code K7M2P" with Copy (copies the code only; the link and
+  Share sheet are gone). Online start screen: under Create room, a Room code field and Join (enabled
+  at 5 characters; `cleanCode` in `src/online/net.ts` upper-cases, drops spaces and dashes, and takes
+  the code out of a pasted old link). Join takes the seat at once with the name and cat above it
+  (`create.host: false`, so it sends no CONFIG). `/r/CODE` links and refresh-to-rejoin still work
+  (the address bar still shows `/r/CODE` in a room). Checked: 80 tests pass (3 new), build passes,
+  lint 16 warnings (unchanged), `scripts/online-e2e.mjs` (guest now joins by typing the code in
+  lower case) plays a full 8-round game against `npm run dev`, and a typed unknown code shows "Room
+  not found". Not checked: iPhone Safari, the live Worker. Staging note: auto mode refused a force
+  push to `staging`, so it was updated with a merge commit whose tree is exactly #62's branch.
 
 - **15 Dec 2026:** #61 (PR 4) merged on Pranjal's word; the push to `main` deploys the Worker (with the
   new room expiry rules) and Pages. Pranjal's next ask: rooms joined by typing or pasting a short
