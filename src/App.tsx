@@ -5,8 +5,8 @@ import { Cat, catColor } from './components/Cat'
 import { EndScreen } from './components/EndScreen'
 import { Header } from './components/Header'
 import { Setup } from './components/Setup'
-import { dataVersionFor, isSample, preloadArt, songsFor as songsForMode, yearsFor } from './data'
-import { type Action, H2H_ROUNDS, pickPair, planYears, reduce, scores, shuffled } from './game'
+import { catalog, dataVersionFor, isSample, preloadArt } from './data'
+import { type Action, randomSeed, reduce, roundSongs, scores } from './game'
 import { loadGame, loadH2H, loadMode, loadVolume, saveGame, saveH2H, saveMode, saveVolume } from './storage'
 import type { GameState, Mode } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
@@ -17,7 +17,7 @@ const WINNER_SECONDS = 15
 const topSong = (songs: { views: number }[]) => songs.reduce((best, s, i) => (s.views > songs[best].views ? i : best), 0)
 
 export default function App() {
-  const [saved, setSaved] = useState(() => loadGame(dataVersionFor))
+  const [saved, setSaved] = useState(() => loadGame(dataVersionFor, catalog))
   const [game, setGame] = useState<GameState | null>(null)
   const ref = useRef<GameState | null>(null)
   // Mode chosen on the start screen (it themes the start screen live); a game keeps its own.
@@ -35,12 +35,8 @@ export default function App() {
     if (!on && setupMode === 'h2h') setSetupMode('classic')
     if (on) setSetupMode('h2h')
   }
-  /** Songs of a year in the current game's mode (head to head: the round's two songs). */
-  const songsFor = (year: number, g: GameState | null) => {
-    const list = songsForMode(year, g?.mode ?? 'classic')
-    const pair = g?.pairs?.[g.years.indexOf(year)]
-    return pair ? pair.map((i) => list[i]) : list
-  }
+  /** Songs of a round of the game (the current round by default): a year's list, or a head to head pair. */
+  const songsOf = (g: GameState, round = g.round) => roundSongs(g, catalog, round)
   const [needsTap, setNeedsTap] = useState(false)
   // 3-2-1 veneer before each year; 0 = fading out. The board, art and first
   // clip warm up underneath it.
@@ -60,7 +56,7 @@ export default function App() {
   const [clip, setClip] = useState<ClipState>(IDLE)
   useEffect(() => {
     if (!playerRef.current && layerRef.current) {
-      playerRef.current = new ClipPlayer(layerRef.current, (key) => document.querySelector<HTMLElement>(`[data-art="${key}"]`))
+      playerRef.current = new ClipPlayer(layerRef.current, (key) => document.querySelector<HTMLElement>(`[data-art="${CSS.escape(key)}"]`))
       playerRef.current.setVolume(loadVolume())
     }
     return playerRef.current?.subscribe(setClip)
@@ -73,65 +69,57 @@ export default function App() {
 
   // --- state ------------------------------------------------------------
   const act = useCallback((a: Action) => {
-    const next = reduce(ref.current, a)
+    const next = reduce(ref.current, a, catalog)
     ref.current = next
     setGame(next)
     saveGame(next)
   }, [])
 
-  const clipOf = (year: number, idx: number, seconds = CLIP_SECONDS, fade = false): Clip => {
-    const s = songsFor(year, ref.current)[idx]
-    return { key: songKey(year, idx), videoId: s.videoId, start: s.clipStart, seconds, fade }
+  // Clips are keyed by song, so a key always means the same video, across rounds and games.
+  const clipOf = (round: number, idx: number, seconds = CLIP_SECONDS, fade = false): Clip => {
+    const s = songsOf(ref.current!, round)[idx]
+    return { key: songKey(s), videoId: s.videoId, start: s.clipStart, seconds, fade }
   }
 
   // Clips that carry on by themselves (onEnd set, or `fade`) fade out at the end.
-  const playSong = useCallback((year: number, idx: number, onEnd?: () => void, seconds = CLIP_SECONDS, fade = !!onEnd) => {
-    playerRef.current?.play(clipOf(year, idx, seconds, fade), onEnd)
+  const playSong = useCallback((round: number, idx: number, onEnd?: () => void, seconds = CLIP_SECONDS, fade = !!onEnd) => {
+    playerRef.current?.play(clipOf(round, idx, seconds, fade), onEnd)
   }, [])
 
   /** Tap on a card: pause or resume its clip if it is the one on, else play it. */
-  const toggle = (year: number, idx: number, onEnd?: () => void, seconds?: number) => {
+  const toggle = (round: number, idx: number, onEnd?: () => void, seconds?: number) => {
     const p = playerRef.current
-    if (!p) return
-    if (p.state.key === songKey(year, idx)) {
+    if (!p || !ref.current) return
+    if (p.state.key === songKey(songsOf(ref.current, round)[idx])) {
       if (p.state.status === 'paused') return p.resume()
       if (p.state.status === 'playing') return p.pause()
       // Still loading means it hasn't started: maybe the browser refused to start it without a tap (Safari on
       // iPhone, first clip after the countdown). A tap starts it afresh, inside the tap, instead of stopping it.
     }
-    playSong(year, idx, onEnd, seconds)
-  }
-
-  // Order of the next year, drawn early so its first clip can be cued while
-  // the answer is on screen.
-  const nextOrderRef = useRef<{ round: number; order: number[] } | null>(null)
-  const nextOrder = (g: GameState) => {
-    const ny = g.years[g.round + 1]
-    if (ny == null) return []
-    if (nextOrderRef.current?.round !== g.round) nextOrderRef.current = { round: g.round, order: newOrder(ny) }
-    return nextOrderRef.current.order
+    playSong(round, idx, onEnd, seconds)
   }
 
   // Pre-warm: cue whatever clip the game will auto-play next, and decode art.
   useEffect(() => {
     const p = playerRef.current
     if (!p || !game) return
-    const y = game.years[game.round]
-    if (game.phase === 'reveal' && game.revealed < game.order.length) {
-      p.prepare(clipOf(y, game.order[game.revealed]))
+    const r = game.round
+    const order = game.rounds[r].order
+    if (game.phase === 'reveal' && game.revealed < order.length) {
+      p.prepare(clipOf(r, order[game.revealed]))
     } else if (game.phase === 'pick') {
       // The answer opens on the winner: cue it now, like the reveal's next clip (cue only, nothing plays).
-      p.prepare(clipOf(y, topSong(songsFor(y, game))))
-    } else if (game.phase === 'answer' && game.years[game.round + 1] != null) {
-      const ny = game.years[game.round + 1]
-      p.prepare(clipOf(ny, nextOrder(game)[0]))
-      preloadArt(songsFor(ny, game))
+      p.prepare(clipOf(r, topSong(songsOf(game))))
+    } else if (game.phase === 'answer' && game.rounds[r + 1]) {
+      // Every round is dealt up front, so the next round's first clip can be cued while the answer is on screen.
+      p.prepare(clipOf(r + 1, game.rounds[r + 1].order[0]))
+      preloadArt(songsOf(game, r + 1))
     } else p.prepare(null)
   }, [game])
 
   useEffect(() => {
-    if (game) preloadArt(songsFor(game.years[game.round], game))
-  }, [game?.years, game?.round])
+    if (game) preloadArt(songsOf(game))
+  }, [game?.rounds, game?.round])
 
 
   // Keep the card that just flipped in on screen (phones scroll the board).
@@ -145,10 +133,11 @@ export default function App() {
     const g = ref.current
     if (!g || g.phase !== 'reveal') return
     setNeedsTap(false)
-    if (g.revealed >= g.order.length) return
-    const idx = g.order[g.revealed]
+    const order = g.rounds[g.round].order
+    if (g.revealed >= order.length) return
+    const idx = order[g.revealed]
     act({ type: 'reveal' })
-    playSong(g.years[g.round], idx, revealNext)
+    playSong(g.round, idx, revealNext)
   }, [act, playSong])
 
   useEffect(() => {
@@ -168,17 +157,10 @@ export default function App() {
 
   const halt = () => playerRef.current?.halt()
 
-  function newOrder(year: number, mode: Mode = ref.current?.mode ?? 'classic') {
-    return shuffled(mode === 'h2h' ? 2 : songsForMode(year, mode).length)
-  }
-
   const start = (players: string[], avatars: number[] | null, startYear: number, mode: Mode) => {
-    // Head to head ignores the start year: its round slots span every year, so a game always has all its rounds.
-    const ys = mode === 'h2h' ? yearsFor(mode).slice(0, H2H_ROUNDS) : planYears(yearsFor(mode), startYear)
-    const used = new Set<number>()
-    const pool = songsForMode(ys[0], mode).map((s) => s.views)
-    const pairs = mode === 'h2h' ? ys.map(() => { const p = pickPair(pool, Math.random, used); p.forEach((i) => used.add(i)); return p }) : undefined
-    act({ type: 'start', mode, players, ...(avatars ? { avatars } : {}), years: ys, order: newOrder(ys[0], mode), dataVersion: dataVersionFor(mode), ...(pairs ? { pairs } : {}) })
+    // The whole game is dealt from one seed by the game core (src/game/deal.ts): this is the only randomness here.
+    // Head to head ignores the start year: its pairs come from any years.
+    act({ type: 'start', mode, players, ...(avatars ? { avatars } : {}), startYear, seed: randomSeed(), dataVersion: dataVersionFor(mode) })
     setSaved(null)
     setUnavailable(new Set())
     setCount(3)
@@ -211,8 +193,10 @@ export default function App() {
     )
   }
 
-  const year = game.years[game.round]
-  const songs = songsFor(year, game)
+  const round = game.round
+  const dealt = game.rounds[round]
+  const year = dealt.year
+  const songs = songsOf(game)
   const sc = scores(game)
   // Home keeps the game: setup offers to resume it.
   const goHome = () => {
@@ -232,18 +216,18 @@ export default function App() {
   let body
   switch (game.phase) {
     case 'reveal': {
-      const done = game.revealed >= game.order.length
+      const done = game.revealed >= dealt.order.length
       body = (
         <main className="round-main">
           <Board
             year={year}
             songs={songs}
-            order={game.order}
+            order={dealt.order}
             revealed={game.revealed}
             clip={clip}
             unavailable={unavailable}
             animateLast
-            onToggle={(i) => toggle(year, i, () => ref.current?.phase === 'reveal' && revealNext())}
+            onToggle={(i) => toggle(round, i, () => ref.current?.phase === 'reveal' && revealNext())}
           />
           <footer className="actions">
             {needsTap ? (
@@ -280,13 +264,13 @@ export default function App() {
           <Board
             year={year}
             songs={songs}
-            order={game.order}
-            revealed={game.order.length}
+            order={dealt.order}
+            revealed={dealt.order.length}
             clip={clip}
             unavailable={unavailable}
             selected={selected}
             onSelect={setSelected}
-            onToggle={(i) => toggle(year, i)}
+            onToggle={(i) => toggle(round, i)}
           />
           <footer className="actions">
             {/* Whose turn it is lives on the lock button: their cat + "now picking", then "Lock in" once they pick.
@@ -300,12 +284,13 @@ export default function App() {
               onClick={() => {
                 if (selected == null) return
                 halt()
-                act({ type: 'lock', song: selected, views: songs.map((s) => s.views) })
+                // Scoring looks the views up itself, by song id: the lock carries only the pick.
+                act({ type: 'lock', song: selected })
                 setSelected(null)
                 // Last pick: the answer comes up and its winner plays by itself (inside this tap, so autoplay is allowed).
                 const g = ref.current
                 if (g?.phase === 'answer') {
-                  playSong(year, topSong(songs), undefined, WINNER_SECONDS, true)
+                  playSong(round, topSong(songs), undefined, WINNER_SECONDS, true)
                 }
               }}
             >
@@ -330,11 +315,10 @@ export default function App() {
           songs={songs}
           clip={clip}
           unavailable={unavailable}
-          onToggle={(i) => toggle(year, i, undefined, 10)}
+          onToggle={(i) => toggle(round, i, undefined, 10)}
           onNext={() => {
             halt()
-            const g = ref.current!
-            act({ type: 'nextYear', order: nextOrder(g) })
+            act({ type: 'nextRound' })
             if (ref.current?.phase === 'reveal') setCount(3)
           }}
         />
@@ -344,7 +328,7 @@ export default function App() {
       body = (
         <EndScreen
           game={game}
-          onAgain={() => start(game.players, game.avatars ?? null, game.years[0], game.mode ?? 'classic')}
+          onAgain={() => start(game.players, game.avatars ?? null, game.rounds[0]?.year ?? 0, game.mode ?? 'classic')}
           onSetup={() => {
             ref.current = null
             setGame(null)
@@ -359,10 +343,10 @@ export default function App() {
     <>
       {game.phase !== 'end' && (
         <Header
-          year={year}
+          year={year ?? 0}
           byRound={game.mode === 'h2h'}
           round={game.round}
-          totalRounds={game.years.length}
+          totalRounds={game.rounds.length}
           players={game.players}
           avatars={game.players.length > 1 ? (game.avatars ?? game.players.map((_, i) => i)) : undefined}
           picker={game.phase === 'pick' ? game.picker : null}
@@ -386,7 +370,7 @@ export default function App() {
         <div className="screen">{content}</div>
         {g && count != null && (
           <div className={'countdown' + (count === 0 ? ' out' : '')} aria-live="polite">
-            <span className={'cd-year' + (g.mode === 'h2h' ? ' cd-round' : '')}>{g.mode === 'h2h' ? `Round ${g.round + 1}` : g.years[g.round]}</span>
+            <span className={'cd-year' + (g.mode === 'h2h' ? ' cd-round' : '')}>{g.mode === 'h2h' ? `Round ${g.round + 1}` : g.rounds[g.round]?.year}</span>
             {count > 0 && (
               <span key={count} className="cd-num">
                 {count}

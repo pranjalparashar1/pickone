@@ -1,11 +1,13 @@
 import { artFor, formatViews } from '../data'
+import { songId } from '../game/catalog'
 import type { RoundResult, Song } from '../types'
 import type { ClipState } from '../youtube'
 import { Cat, catColor } from './Cat'
 import { Icon } from './Icon'
 
 interface Props {
-  year: number
+  /** The round's year; absent in head to head, whose songs come from any years. */
+  year?: number
   songs: Song[]
   /** Song index shown in each slot, in slot order. */
   order: number[]
@@ -27,7 +29,8 @@ interface Props {
   animateLast?: boolean
 }
 
-export const songKey = (year: number, i: number) => `${year}:${i}`
+/** A card's clip key: the song's id, so a key always means the same video, in any round of any game. */
+export const songKey = (s: Song) => songId(s)
 
 export function Board(p: Props) {
   const { year, songs, order, revealed, clip, unavailable, selected, onSelect, onToggle, result, players, avatars, animateLast, settled } = p
@@ -37,7 +40,7 @@ export function Board(p: Props) {
   return (
     <ol
       className={'board ' + mode + (settled ? ' settled' : '')}
-      aria-label={`Songs of ${year}`}
+      aria-label={year != null ? `Songs of ${year}` : 'Songs'}
       // phones lay cards out two per row: count the rows that carry a picker tag, so CSS can size the playing card to fit
       style={result ? ({ '--tagrows': new Set(order.flatMap((songIdx, slot) => (result.picks.includes(songIdx) ? [slot >> 1] : []))).size } as React.CSSProperties) : undefined}
     >
@@ -51,7 +54,7 @@ export function Board(p: Props) {
           )
         }
         const s = songs[songIdx]
-        const key = songKey(year, songIdx)
+        const key = songKey(s)
         const live = clip.key === key ? clip.status : 'idle'
         const on = live === 'playing' || live === 'loading'
         const noClip = unavailable.has(key) || live === 'unavailable'
