@@ -6,9 +6,8 @@ import { Board, songKey } from '../components/Board'
 import { Cat, catColor } from '../components/Cat'
 import { Header } from '../components/Header'
 import { Icon } from '../components/Icon'
-import { ModePicker, YearPicker } from '../components/Pickers'
 import { Logo, Setup } from '../components/Setup'
-import { catalog, modes, preloadArt, yearsFor } from '../data'
+import { catalog, preloadArt, yearsFor } from '../data'
 import { H2H_ROUNDS, planYears } from '../game'
 import type { Mode, RoundResult, Song } from '../types'
 import { CLIP_SECONDS, type Clip, type ClipPlayer, type ClipState } from '../youtube'
@@ -26,14 +25,12 @@ export interface Media {
 interface Props {
   code: string
   /** Set when this device just made the room: who it is and the settings it chose. */
-  create: { name: string; cat: number; mode: Mode; startYear: number } | null
+  create: { name: string; cat: number; mode: Mode } | null
   media: Media
-  h2h: boolean
-  onUnlockH2H: () => void
   /** Tells App the room's mode and screen, for the theme and layout. */
   onLook: (mode: Mode, phase: string) => void
-  /** Home: `forget` drops this device's seat (Leave), otherwise the room stays one tap away. */
-  onExit: (forget: boolean) => void
+  /** Home or Leave: this device gives up its seat (a room everyone has left is deleted). */
+  onExit: () => void
 }
 
 /** The winning song plays by itself for this long when the answer comes up (as in pass-and-play). */
@@ -59,13 +56,13 @@ function useSecondsLeft(deadline: number | null) {
   return deadline == null ? null : Math.max(0, Math.ceil((deadline - now) / 1000))
 }
 
-export function OnlineRoom({ code, create, media, h2h, onUnlockH2H, onLook, onExit }: Props) {
+export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
   const [conn, setConn] = useState<RoomConnState>({ status: 'connecting', live: false, view: null })
   const connRef = useRef<RoomConn | null>(null)
   useEffect(() => {
     const c = new RoomConn(code, setConn)
     connRef.current = c
-    if (create) c.join(create.name, create.cat, [{ type: 'CONFIG', mode: create.mode, startYear: create.startYear }])
+    if (create) c.join(create.name, create.cat, [{ type: 'CONFIG', mode: create.mode }])
     c.connect()
     return () => c.close()
     // `create` only matters for the first connection to a room.
@@ -78,15 +75,10 @@ export function OnlineRoom({ code, create, media, h2h, onUnlockH2H, onLook, onEx
   const [finished, setFinished] = useState<object | null>(null)
   const results = v?.phase === 'ended' && !!v.reveal && finished === v.reveal
 
-  // An invite to a head to head room unlocks head to head on this device.
-  useEffect(() => {
-    if (v?.mode === 'h2h' && !h2h) onUnlockH2H()
-  }, [v?.mode, h2h, onUnlockH2H])
-
   const screen = conn.status === 'joined' && v ? (v.phase === 'lobby' ? 'setup' : v.phase === 'playing' ? 'pick' : results ? 'end' : 'answer') : 'setup'
   useEffect(() => onLook(v?.mode ?? create?.mode ?? 'classic', screen), [v?.mode, screen, create?.mode, onLook])
 
-  if (conn.status === 'error') return <Problem error={conn.error} onHome={() => onExit(true)} />
+  if (conn.status === 'error') return <Problem error={conn.error} onHome={onExit} />
   if (conn.status === 'need-name') {
     const self = me()
     return (
@@ -117,16 +109,15 @@ export function OnlineRoom({ code, create, media, h2h, onUnlockH2H, onLook, onEx
   }
 
   const away = !conn.live && <div className="net-banner">Reconnecting</div>
+  // Home and Leave both give the seat up: the server drops it at once, and deletes the room once it's empty.
   const leave = () => {
     media.player.current?.halt()
-    onExit(true)
+    connRef.current?.leave()
+    onExit()
   }
-  const home = () => {
-    media.player.current?.halt()
-    onExit(false)
-  }
+  const home = leave
 
-  if (v.phase === 'lobby') return <Lobby v={v} send={send} h2h={h2h} banner={away} onHome={home} onLeave={leave} />
+  if (v.phase === 'lobby') return <Lobby v={v} send={send} banner={away} onHome={home} onLeave={leave} />
   if (results) return <Results v={v} send={send} onLeave={leave} />
 
   const totalRounds = v.rounds || (v.mode === 'h2h' ? H2H_ROUNDS : planYears(yearsFor(v.mode), v.startYear).length)
@@ -165,9 +156,8 @@ export function OnlineRoom({ code, create, media, h2h, onUnlockH2H, onLook, onEx
 
 // --- lobby -------------------------------------------------------------------------
 
-function Lobby({ v, send, h2h, banner, onHome, onLeave }: { v: RoomView; send: (m: ClientMsg) => void; h2h: boolean; banner: React.ReactNode; onHome: () => void; onLeave: () => void }) {
+function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: ClientMsg) => void; banner: React.ReactNode; onHome: () => void; onLeave: () => void }) {
   const host = v.hostId === v.you
-  const shown: Mode[] = h2h || v.mode === 'h2h' ? [...modes, 'h2h'] : modes
   const link = roomLink(v.code)
   const [copied, setCopied] = useState(false)
   const share = !!navigator.share && matchMedia('(pointer: coarse)').matches
@@ -219,8 +209,6 @@ function Lobby({ v, send, h2h, banner, onHome, onLeave }: { v: RoomView; send: (
             ))}
           </ul>
 
-          {shown.length > 1 && <ModePicker modes={shown} mode={v.mode} disabled={!host} onMode={(mode) => send({ type: 'CONFIG', mode, startYear: v.startYear })} />}
-          {v.mode !== 'h2h' && <YearPicker years={yearsFor(v.mode)} value={v.startYear} disabled={!host} onChange={(startYear) => send({ type: 'CONFIG', mode: v.mode, startYear })} />}
 
           <button type="button" className="btn primary big" disabled={!host} onClick={() => send({ type: 'START' })}>
             {host ? 'Start' : 'Waiting for host'}

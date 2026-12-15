@@ -152,6 +152,13 @@ export class RoomConn {
     if (this.ws?.readyState === WebSocket.OPEN) this.ws.send(JSON.stringify(m))
   }
 
+  /** Give the seat up (Home or Leave), then close. */
+  leave() {
+    this.send({ type: 'LEAVE' })
+    forgetRoom(this.code)
+    this.close()
+  }
+
   /** Leave for good (unmount, or the player left). */
   close() {
     this.done = true

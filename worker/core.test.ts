@@ -8,6 +8,8 @@ import {
   H2H_PICK_MS,
   HOST_GRACE_MS,
   PICK_MS,
+  EMPTY_MS,
+  LONELY_MS,
   ROOM_TTL_MS,
   type RoomState,
   type ServerMsg,
@@ -311,10 +313,56 @@ describe('expiry', () => {
   it('expires 30 minutes after the last activity', () => {
     const r = room()
     r.join('Ana')
+    r.join('Bo')
     r.tick(ROOM_TTL_MS - 1)
     expect(r.fire().expired).toBe(false)
     r.tick(1)
     expect(nextAlarm(r.state)).toBe(r.now())
     expect(r.fire().expired).toBe(true)
+  })
+
+  it('expires 5 minutes after it was made if nobody else joins', () => {
+    const r = room()
+    r.join('Ana')
+    r.tick(LONELY_MS - 1)
+    expect(r.fire().expired).toBe(false)
+    r.tick(1)
+    expect(nextAlarm(r.state)).toBe(r.now())
+    expect(r.fire().expired).toBe(true)
+  })
+
+  it('keeps a lobby someone joined, even if they refresh after 5 minutes', () => {
+    const r = room()
+    r.join('Ana')
+    r.join('Bo')
+    r.tick(LONELY_MS + 1000)
+    r.drop('Bo')
+    expect(r.fire().expired).toBe(false)
+    expect(typeof r.join('Bo')).toBe('string')
+  })
+
+  it('expires a minute after everyone has left, but a quick refresh keeps it', () => {
+    const r = room()
+    r.join('Ana')
+    r.join('Bo')
+    r.send('Ana', { type: 'START' })
+    r.drop('Ana')
+    r.drop('Bo')
+    r.tick(EMPTY_MS - 1)
+    expect(r.fire().expired).toBe(false)
+    expect(r.join('Ana')).toBe(r.id('Ana'))
+    r.drop('Ana')
+    r.tick(EMPTY_MS)
+    expect(r.fire().expired).toBe(true)
+  })
+
+  it('LEAVE gives up the seat and hands the host over at once', () => {
+    const r = room()
+    r.join('Ana')
+    r.join('Bo')
+    const res = r.send('Ana', { type: 'LEAVE' })
+    expect(res.close).toEqual([r.id('Ana')])
+    expect(r.state.seats.map((p) => p.name)).toEqual(['Bo'])
+    expect(r.state.hostId).toBe(r.id('Bo'))
   })
 })

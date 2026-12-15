@@ -15,6 +15,10 @@ export const ANSWER_MS = 15_000
 export const HOST_GRACE_MS = 30_000
 /** A room with no activity this long is wiped and its sockets closed. */
 export const ROOM_TTL_MS = 30 * 60_000
+/** A room everyone has left is wiped this long after the last player went (time enough for a refresh). */
+export const EMPTY_MS = 60_000
+/** A lobby nobody else has joined is wiped this long after the room was made. */
+export const LONELY_MS = 5 * 60_000
 
 export type RoomPhase = 'lobby' | 'playing' | 'reveal' | 'ended'
 
@@ -45,6 +49,8 @@ export interface RoomState {
   game: GameState | null
   /** When the current pick or answer ends (ms), or null in the lobby and at the end. */
   deadlineMs: number | null
+  /** Someone besides the room's first player has joined at some point. */
+  hadGuests?: boolean
 }
 
 /** A song as sent while picking: everything but its views. */
@@ -76,6 +82,7 @@ export type ClientMsg =
   | { type: 'NEXT' }
   | { type: 'REMATCH' }
   | { type: 'KICK'; playerId: string }
+  | { type: 'LEAVE' }
   | { type: 'PICK'; roundIndex: number; songId: string }
 
 export type ServerMsg =
@@ -293,7 +300,7 @@ export function join(s: RoomState, m: Extract<ClientMsg, { type: 'JOIN' }>, now:
   // The first player in, or anyone joining a room whose host has gone, becomes host.
   const hostSeat = s.hostId ? seats.find((p) => p.id === s.hostId) : undefined
   const hostId = hostSeat ? hostSeat.id : seat.id
-  const state: RoomState = { ...s, seats, hostId, lastActivity: now }
+  const state: RoomState = { ...s, seats, hostId, lastActivity: now, ...(seats.length > 1 ? { hadGuests: true } : {}) }
   return {
     state,
     playerId: seat.id,
@@ -337,6 +344,14 @@ export function message(s0: RoomState, from: string, m: ClientMsg, now: number, 
       const state = { ...s, seats: s.seats.filter((p) => p.id !== m.playerId) }
       return { state, out: [{ to: m.playerId, msg: { type: 'KICKED' } }, ...snapshots(state, catalog)], close: [m.playerId] }
     }
+    case 'LEAVE': {
+      // Gone for good: out of the lobby, or away for the rest of the game; a host hands over at once.
+      const left = disconnect(s, from, now, catalog)
+      let state = left.state
+      if (state.phase === 'lobby') state = { ...state, seats: state.seats.filter((p) => p.id !== from) }
+      if (state.hostId === from) state = { ...state, hostId: connected(state).find((p) => p.id !== from)?.id ?? null }
+      return { state, out: [...left.out.filter((o) => o.msg.type !== 'ROOM_STATE'), ...snapshots(state, catalog)], close: [from] }
+    }
     case 'PICK': {
       const g = s.game
       if (s.phase !== 'playing' || !g || m.roundIndex !== g.round || s.deadlineMs == null || now >= s.deadlineMs) return err(s, from, 'late')
@@ -360,15 +375,27 @@ export function disconnect(s: RoomState, id: string, now: number, catalog: Catal
   if (!seat || !seat.connected) return { state: s, out: [] }
   // In the lobby a player who leaves simply goes, unless they are the host (who may just be refreshing).
   const seats = s.phase === 'lobby' && s.hostId !== id ? s.seats.filter((p) => p.id !== id) : s.seats.map((p) => (p.id === id ? { ...p, connected: false, awaySince: now } : p))
-  const state = { ...s, seats }
+  const state = { ...s, seats, lastActivity: now }
   const closed = maybeClose(state, now, catalog)
   if (closed) return { ...closed, out: [...snapshots(closed.state, catalog), ...closed.out] }
   return { state, out: snapshots(state, catalog) }
 }
 
+/** When the room is wiped: 30 minutes idle, a minute after everyone has left (enough for a refresh), or five
+ *  minutes after it was made if nobody else has joined. */
+export function expiresAt(s: RoomState): number {
+  const times = [s.lastActivity + ROOM_TTL_MS]
+  if (!connected(s).length) {
+    const lastGone = Math.max(s.lastActivity, ...s.seats.map((p) => p.awaySince ?? 0))
+    times.push(lastGone + EMPTY_MS)
+  }
+  if (s.phase === 'lobby' && !s.hadGuests) times.push(s.createdAt + LONELY_MS)
+  return Math.min(...times)
+}
+
 /** When the room next needs waking: a deadline, a host handover, or its expiry. */
 export function nextAlarm(s: RoomState): number {
-  const times = [s.lastActivity + ROOM_TTL_MS]
+  const times = [expiresAt(s)]
   if (s.deadlineMs != null) times.push(s.deadlineMs)
   const host = s.hostId ? seatOf(s, s.hostId) : undefined
   if (host && !host.connected && host.awaySince != null && connected(s).length) times.push(host.awaySince + HOST_GRACE_MS)
@@ -377,7 +404,7 @@ export function nextAlarm(s: RoomState): number {
 
 /** The alarm fired. `expired` means: wipe the room and close every socket. */
 export function alarm(s0: RoomState, now: number, catalog: Catalog): Result & { expired: boolean } {
-  if (now >= s0.lastActivity + ROOM_TTL_MS) return { state: s0, out: [], expired: true }
+  if (now >= expiresAt(s0)) return { state: s0, out: [], expired: true }
   let s = s0
   const out: Out[] = []
   const host = s.hostId ? seatOf(s, s.hostId) : undefined

@@ -137,7 +137,8 @@ GitHub Pages for it.
 In order. Each line says who does it and what it waits on.
 
 1. **Pranjal:** try PR 4 (online rooms) on the testing site `https://pranjalparashar1.github.io/pickone/`:
-   start screen > Online > Create room, open the link on a second device, play a round. Then
+   start screen > Online > Create room, open the link on a second device, play a round (online is
+   head to head only). Then
    Approval Gate 2 (three devices, real iPhone, a mid-round refresh) and his word to merge.
 2. **Claude:** fix whatever that test turns up. If rooms can't connect from the testing site, first
    check the live Worker with `node scripts/room-smoke.mjs https://pickone.pranjalparashar1.workers.dev https://pranjalparashar1.github.io`.
@@ -193,6 +194,17 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** PR 4 (#61), Pranjal's second round of changes. **Online rooms are head to head only**
+  (no mode or year on the Online form or in the lobby; keep it simple). **Head to head is a
+  permanent mode** in pass-and-play (the 5-tap logo secret and `pickone:h2h:v1` are gone). **Rooms
+  go away when people leave:** Home and Leave both send a new `LEAVE` message (seat dropped at
+  once, host handed over at once) and forget the seat; the "Back to room" button is gone. Server
+  (`worker/core.ts` `expiresAt`): a room is wiped a minute after its last connected player left
+  (`EMPTY_MS`, time for a refresh), 5 minutes after it was made if nobody else ever joined
+  (`LONELY_MS`), or after 30 idle minutes as before. These server rules reach workers.dev only when
+  #61 merges (the testing site uses the live Worker). Checked: 77 tests pass (5 new room tests),
+  the two-window e2e plays a full 8-round head to head game against `npm run dev`.
 
 - **15 Dec 2026:** PR 4 (#61) after Pranjal's first test ("it works"): the online answer now plays the
   winner by itself for 15 s, as pass-and-play does (it was only cued, following the handover's

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { modes, yearsFor } from '../data'
 import { loadPlayers, savePlayers } from '../storage'
 import { CATS, Cat, catColor } from './Cat'
@@ -11,9 +11,6 @@ export const MAX_PLAYERS = 8
 interface Props {
   mode: Mode
   onMode: (m: Mode) => void
-  /** Head to head unlocked (5 taps on the logo toggle it via onSecret). */
-  h2h?: boolean
-  onSecret?: () => void
   saved: GameState | null
   onResume: () => void
   onDiscard: () => void
@@ -24,15 +21,12 @@ interface Props {
   /** Online: this device's player, remembered from the last room. */
   me?: { name: string; cat: number }
   /** Online: make a room (start screen) or take a seat in one (a room link: `join`). */
-  onCreate?: (name: string, cat: number, startYear: number) => void
+  onCreate?: (name: string, cat: number) => void
   join?: boolean
   onJoin?: (name: string, cat: number) => void
   /** Online: waiting on the server, and what went wrong if it failed. */
   busy?: boolean
   error?: string | null
-  /** Online: a room this device is still seated in, to go back to. */
-  room?: string | null
-  onRoom?: () => void
 }
 
 /** Default cats: each player gets the first cat nobody else has (repeats only past four players). */
@@ -46,8 +40,8 @@ function fillCats(n: number, prev: number[]): number[] {
   return out
 }
 
-export function Setup({ mode, onMode, h2h, onSecret, saved, onResume, onDiscard, onStart, online, onOnline, me, onCreate, join, onJoin, busy, error, room, onRoom }: Props) {
-  const shown: Mode[] = h2h ? [...modes, 'h2h'] : modes
+export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, online, onOnline, me, onCreate, join, onJoin, busy, error }: Props) {
+  const shown: Mode[] = modes
   const years = yearsFor(mode)
   // Online (or joining by a link) there is one player on this device: you.
   const single = !!(online || join)
@@ -181,27 +175,17 @@ export function Setup({ mode, onMode, h2h, onSecret, saved, onResume, onDiscard,
   return (
     <main className="setup">
       <header className="setup-head">
-        <Logo onSecret={join ? undefined : onSecret} />
+        <Logo />
       </header>
 
-      {!join && (saved || room) && (
+      {!join && saved && (
         <div className="resume row">
-          {room && onRoom ? (
-            <button className="btn primary" onClick={onRoom}>
-              Back to room
-            </button>
-          ) : (
-            saved && (
-              <>
-                <button className="btn primary" onClick={onResume} title={saved.players.join(', ')}>
-                  Resume {saved.mode === 'h2h' ? `round ${saved.round + 1}` : saved.rounds[saved.round]?.year}
-                </button>
-                <button className="btn ghost" onClick={onDiscard}>
-                  New game
-                </button>
-              </>
-            )
-          )}
+          <button className="btn primary" onClick={onResume} title={saved.players.join(', ')}>
+            Resume {saved.mode === 'h2h' ? `round ${saved.round + 1}` : saved.rounds[saved.round]?.year}
+          </button>
+          <button className="btn ghost" onClick={onDiscard}>
+            New game
+          </button>
         </div>
       )}
 
@@ -213,7 +197,7 @@ export function Setup({ mode, onMode, h2h, onSecret, saved, onResume, onDiscard,
           // A blank name online becomes the cat's name, so nobody has to type to play.
           const mine = myName.trim() || CATS[myCat].name
           if (join) return onJoin?.(mine, myCat)
-          if (online) return onCreate?.(mine, myCat, start)
+          if (online) return onCreate?.(mine, myCat)
           savePlayers(names.length, cats)
           onStart(
             names.map((n, i) => n.trim() || `Player ${i + 1}`),
@@ -272,10 +256,11 @@ export function Setup({ mode, onMode, h2h, onSecret, saved, onResume, onDiscard,
           )
         )}
 
-        {!join && shown.length > 1 && <ModePicker modes={shown} mode={mode} onMode={onMode} />}
+        {/* online rooms are head to head only (pranjal: keep it simple) */}
+        {!single && shown.length > 1 && <ModePicker modes={shown} mode={mode} onMode={onMode} />}
 
         {/* head to head draws pairs from every year, so it has no start year */}
-        {!join && mode !== 'h2h' && <YearPicker years={years} value={start} onChange={setStartYear} />}
+        {!single && mode !== 'h2h' && <YearPicker years={years} value={start} onChange={setStartYear} />}
 
         <button type="submit" className="btn primary big" disabled={busy}>
           {join ? 'Join' : online ? 'Create room' : 'Start'}
@@ -290,23 +275,9 @@ export function Setup({ mode, onMode, h2h, onSecret, saved, onResume, onDiscard,
   )
 }
 
-/** Taps on the logo within this long of each other count toward the 5 that toggle head to head. */
-const SECRET_GAP_MS = 1500
-
-export function Logo({ onSecret }: { onSecret?: () => void }) {
-  const taps = useRef({ n: 0, at: 0 })
-  const tap = () => {
-    const t = taps.current
-    const now = Date.now()
-    t.n = now - t.at < SECRET_GAP_MS ? t.n + 1 : 1
-    t.at = now
-    if (t.n >= 5) {
-      t.n = 0
-      onSecret?.()
-    }
-  }
+export function Logo() {
   return (
-    <h1 className="logo" aria-label="pickone" onClick={onSecret ? tap : undefined}>
+    <h1 className="logo" aria-label="pickone">
       pick<span>one</span>
     </h1>
   )

@@ -18,8 +18,8 @@ export const catalog = makeCatalog(all, isSample ? [] : cultAll)
 
 export const yearsFor = (mode: Mode) => catalog.years(mode)
 export const years = yearsFor('classic')
-/** Modes shown on the start screen (cult needs the real dataset). Head to head is hidden: 5 taps on the logo show it. */
-export const modes: Mode[] = (['classic', 'cult'] as const).filter((m) => catalog.years(m).length > 0)
+/** Modes shown on the start screen (cult needs the real dataset). */
+export const modes: Mode[] = (['classic', 'cult', 'h2h'] as const).filter((m) => (m === 'h2h' ? catalog.h2hPool().length >= 2 : catalog.years(m).length > 0))
 
 /** A year's songs, most views first. Head to head draws its pairs from every song of every year (top 10s plus
  *  cult classics), so it returns that whole pool, most views first. */

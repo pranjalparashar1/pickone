@@ -47,11 +47,8 @@ await guest.getByRole('button', { name: 'Join' }).click()
 await host.getByText('Bo').waitFor()
 check(true, 'host sees the guest in the lobby')
 
-// Host picks the year 2024 (two rounds) and starts.
-await host.getByRole('button', { name: /Start year/ }).click()
-await host.getByRole('radio', { name: '2024' }).click()
-await guest.getByRole('button', { name: 'Start year 2024' }).waitFor()
-check(true, "guest's lobby follows the host's settings")
+// Online rooms are head to head only: no mode or year to choose.
+check((await host.locator('.mode-btn, .year-pick').count()) === 0, 'the lobby has no mode or year pickers')
 await shot(host, '04-lobby-host')
 await shot(guest, '05-lobby-guest')
 check(await guest.getByRole('button', { name: 'Waiting for host' }).isDisabled(), 'only the host can start')
@@ -72,7 +69,9 @@ async function playRound(p, who, round, last) {
   if (!last) await p.getByRole('button', { name: 'Locked in' }).waitFor()
 }
 
-for (let round = 0; round < 2; round++) {
+// Head to head: 8 rounds of two songs.
+const ROUNDS = 8
+for (let round = 0; round < ROUNDS; round++) {
   await playRound(host, 'host', round, false)
   if (round === 0) await shot(host, '07-locked-host')
   await playRound(guest, 'guest', round, true)
@@ -83,8 +82,8 @@ for (let round = 0; round < 2; round++) {
     await host.waitForTimeout(1600)
     await shot(host, '08-answer-host')
     await shot(guest, '09-answer-guest')
-    await host.getByRole('button', { name: /^Next/ }).click()
   }
+  if (round < ROUNDS - 1) await host.getByRole('button', { name: /^Next/ }).click()
 }
 await host.getByRole('button', { name: 'Finish' }).click()
 await host.locator('.end').waitFor()

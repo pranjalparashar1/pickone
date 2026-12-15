@@ -7,10 +7,10 @@ import { Header } from './components/Header'
 import { Setup } from './components/Setup'
 import { catalog, dataVersionFor, isSample, preloadArt } from './data'
 import { type Action, randomSeed, reduce, roundSongs, scores } from './game'
-import { loadGame, loadH2H, loadMode, loadVolume, saveGame, saveH2H, saveMode, saveVolume } from './storage'
+import { loadGame, loadMode, loadVolume, saveGame, saveMode, saveVolume } from './storage'
 import type { GameState, Mode } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
-import { createRoom, forgetRoom, lastRoom, me, roomFromPath, roomPath, saveMe } from './online/net'
+import { createRoom, forgetRoom, me, roomFromPath, roomPath, saveMe } from './online/net'
 import { OnlineRoom } from './online/Online'
 
 const IDLE: ClipState = { key: null, status: 'idle' }
@@ -27,15 +27,6 @@ export default function App() {
   const setSetupMode = (m: Mode) => {
     setSetupModeState(m)
     saveMode(m)
-  }
-  // Head to head: hidden mode, shown by 5 taps on the logo.
-  const [h2h, setH2H] = useState(loadH2H)
-  const toggleH2H = () => {
-    const on = !h2h
-    setH2H(on)
-    saveH2H(on)
-    if (!on && setupMode === 'h2h') setSetupMode('classic')
-    if (on) setSetupMode('h2h')
   }
   /** Songs of a round of the game (the current round by default): a year's list, or a head to head pair. */
   const songsOf = (g: GameState, round = g.round) => roundSongs(g, catalog, round)
@@ -56,7 +47,7 @@ export default function App() {
   // A room link (/r/CODE) opens that room; the start screen's Online switch makes one.
   const [room, setRoom] = useState<string | null>(() => roomFromPath())
   const [online, setOnline] = useState(() => roomFromPath() != null)
-  const [create, setCreate] = useState<{ name: string; cat: number; mode: Mode; startYear: number } | null>(null)
+  const [create, setCreate] = useState<{ name: string; cat: number; mode: Mode } | null>(null)
   const [creating, setCreating] = useState(false)
   const [createError, setCreateError] = useState<string | null>(null)
   const [look, setLook] = useState<{ mode: Mode; phase: string }>({ mode: 'classic', phase: 'setup' })
@@ -74,13 +65,14 @@ export default function App() {
     if (location.pathname !== roomPath(code)) history.pushState(null, '', roomPath(code))
     setRoom(code)
   }
-  const makeRoom = async (name: string, cat: number, startYear: number) => {
+  const makeRoom = async (name: string, cat: number) => {
     saveMe(name, cat)
     setCreating(true)
     setCreateError(null)
     try {
       const code = await createRoom()
-      setCreate({ name, cat, mode: setupMode, startYear })
+      // Online rooms are head to head only.
+      setCreate({ name, cat, mode: 'h2h' })
       goRoom(code)
     } catch {
       setCreateError("Can't reach the server")
@@ -221,11 +213,9 @@ export default function App() {
         code={room}
         create={create}
         media={{ player: playerRef, clip, unavailable, volume, setVolume }}
-        h2h={h2h}
-        onUnlockH2H={() => (setH2H(true), saveH2H(true))}
         onLook={onLook}
-        onExit={(forget) => {
-          if (forget) forgetRoom(room)
+        onExit={() => {
+          forgetRoom(room)
           setCreate(null)
           goRoom(null)
         }}
@@ -234,7 +224,6 @@ export default function App() {
   }
 
   if (!game) {
-    const back = lastRoom()
     return shell(
       null,
         <Setup
@@ -244,12 +233,8 @@ export default function App() {
           onCreate={makeRoom}
           busy={creating}
           error={online ? createError : null}
-          room={back}
-          onRoom={() => back && goRoom(back)}
           mode={setupMode}
           onMode={setSetupMode}
-          h2h={h2h}
-          onSecret={toggleH2H}
           saved={saved}
           onResume={resume}
           onDiscard={() => {
@@ -432,7 +417,7 @@ export default function App() {
 
   // One stable tree so the YouTube player's mount point never remounts.
   function shell(g: GameState | null, content: React.ReactNode) {
-    const m = room ? look.mode : g ? g.mode : setupMode
+    const m = room ? look.mode : g ? g.mode : online ? 'h2h' : setupMode
     const phase = room ? look.phase : (g?.phase ?? 'setup')
     return (
       <div className={'app phase-' + phase + (m === 'cult' ? ' cult' : '') + ((room || g) && m === 'h2h' ? ' h2h' : '') + (room ? ' online' : '')}>

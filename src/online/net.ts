@@ -105,10 +105,3 @@ export function forgetRoom(code: string) {
   delete rooms[code]
   save({ ...s, rooms })
 }
-
-/** The room this device sat in most recently, while it may still be open. */
-export function lastRoom(): string | null {
-  const rooms = Object.entries(load().rooms)
-  if (!rooms.length) return null
-  return rooms.sort((a, b) => b[1].at - a[1].at)[0][0]
-}
