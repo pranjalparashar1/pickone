@@ -29,15 +29,17 @@ export function shuffled(n: number, rand: () => number = Math.random): number[] 
 }
 
 /** Head to head: the most views one song of a pair may have over the other, so the pick is never a giveaway. */
-export const H2H_MAX_RATIO = 4
+export const H2H_MAX_RATIO = 2
 
-/** Two different songs of a year (indexes into `views`) for a head to head round: never an exact tie,
- *  and within H2H_MAX_RATIO of each other when the year has such a pair. */
-export function pickPair(views: number[], rand: () => number = Math.random): number[] {
+/** Two different songs (indexes into `views`, the whole pool, any years) for a head to head round: never an
+ *  exact tie, within H2H_MAX_RATIO of each other when the pool has such a pair, and not in `used` when avoidable. */
+export function pickPair(views: number[], rand: () => number = Math.random, used: Set<number> = new Set()): number[] {
   const n = views.length
   if (n < 2) return n ? [0] : []
-  const a = Math.floor(rand() * n)
-  const others = views.flatMap((v, i) => (i !== a && v !== views[a] ? [i] : []))
+  const fresh = views.flatMap((_, i) => (used.has(i) ? [] : [i]))
+  const pool = fresh.length >= 2 ? fresh : views.map((_, i) => i)
+  const a = pool[Math.floor(rand() * pool.length)]
+  const others = pool.filter((i) => i !== a && views[i] !== views[a])
   const fair = others.filter((i) => Math.max(views[i], views[a]) <= H2H_MAX_RATIO * Math.min(views[i], views[a]))
   const from = fair.length ? fair : others.length ? others : views.flatMap((_, i) => (i !== a ? [i] : []))
   return [a, from[Math.floor(rand() * from.length)]]

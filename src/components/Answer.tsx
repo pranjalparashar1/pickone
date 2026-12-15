@@ -39,7 +39,7 @@ export function Answer({ game, songs, clip, unavailable, onToggle, onNext }: Pro
       />
       <footer className="actions">
         <button className="btn primary big" onClick={onNext}>
-          {last ? 'Finish' : `Next · ${game.years[game.round + 1]}`}
+          {last ? 'Finish' : game.mode === 'h2h' ? 'Next' : `Next · ${game.years[game.round + 1]}`}
         </button>
       </footer>
     </main>

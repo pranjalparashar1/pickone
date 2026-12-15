@@ -4,6 +4,8 @@ import { Icon } from './Icon'
 
 interface Props {
   year: number
+  /** Head to head: show the round, not a year (pairs come from any years). */
+  byRound?: boolean
   round: number
   totalRounds: number
   players: string[]
@@ -19,7 +21,7 @@ interface Props {
   onHome: () => void
 }
 
-export function Header({ year, round, totalRounds, players, avatars, picker, scores, played, volume, onVolume, onEnd, onHome }: Props) {
+export function Header({ year, byRound, round, totalRounds, players, avatars, picker, scores, played, volume, onVolume, onEnd, onHome }: Props) {
   const [confirm, setConfirm] = useState(false)
   const [lastOn, setLastOn] = useState(volume || 80)
   const solo = players.length === 1
@@ -28,8 +30,8 @@ export function Header({ year, round, totalRounds, players, avatars, picker, sco
       <button className="home-btn" aria-label="Home" title="Home" onClick={onHome}>
         <Icon name="home" size={22} />
       </button>
-      <span className="year" aria-label={`Year ${year}, round ${round + 1} of ${totalRounds}`} title={`Round ${round + 1} of ${totalRounds}`}>
-        {year}
+      <span className="year" aria-label={byRound ? `Round ${round + 1} of ${totalRounds}` : `Year ${year}, round ${round + 1} of ${totalRounds}`} title={`Round ${round + 1} of ${totalRounds}`}>
+        {byRound ? `${round + 1}/${totalRounds}` : year}
       </span>
       <div className="head-right">
         <ul className="strip" aria-label="Scores">

@@ -174,7 +174,9 @@ export default function App() {
 
   const start = (players: string[], avatars: number[] | null, startYear: number, mode: Mode) => {
     const ys = planYears(yearsFor(mode), startYear)
-    const pairs = mode === 'h2h' ? ys.map((y) => pickPair(songsForMode(y, 'h2h').map((s) => s.views))) : undefined
+    const used = new Set<number>()
+    const pool = songsForMode(ys[0], mode).map((s) => s.views)
+    const pairs = mode === 'h2h' ? ys.map(() => { const p = pickPair(pool, Math.random, used); p.forEach((i) => used.add(i)); return p }) : undefined
     act({ type: 'start', mode, players, ...(avatars ? { avatars } : {}), years: ys, order: newOrder(ys[0], mode), dataVersion: dataVersionFor(mode), ...(pairs ? { pairs } : {}) })
     setSaved(null)
     setUnavailable(new Set())
@@ -357,6 +359,7 @@ export default function App() {
       {game.phase !== 'end' && (
         <Header
           year={year}
+          byRound={game.mode === 'h2h'}
           round={game.round}
           totalRounds={game.years.length}
           players={game.players}
