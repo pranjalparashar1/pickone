@@ -1,3 +1,5 @@
+> **Amended 15 Dec 2026:** the static site is hosted on Cloudflare Pages at `pickonesong.pages.dev`, and the Durable Objects live in a companion Worker. See "Hosting" in [`PROGRESS.md`](../PROGRESS.md). The rest of this document is unchanged.
+
 # pickone: Combined Audit & Multiplayer Migration Handover
 
 **Date:** 15 December 2026
