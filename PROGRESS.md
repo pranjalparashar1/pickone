@@ -193,6 +193,7 @@ As far as the record shows, none of these is settled yet unless marked:
 
 Newest first. One dated line or short paragraph per change.
 
+- **15 Dec 2026:** Expanded ad-free audio coverage to 622/630 songs (98.7%; 100% of Cult): added 11 recovered Apple Music `previewUrl`s (incl. 4 DDLJ tracks, Kaho Naa Pyaar Hai, Dil Ibaadat) and 10 Deezer `deezerId`s resolved on demand via a new `GET /api/preview/deezer/:id` endpoint on the `pickone` Cloudflare Worker (5-minute edge cache, CORS-enabled for Web Audio fade-out). Only 8 songs remain on YouTube fallback.
 - **15 Dec 2026:** Start screen, Pranjal's ask: switching to Head to head should look like a pure
   colour change. It moved every line down 31 px because the hidden Start year row (44 px plus the
   form's 18 px gap) left the vertically centred form shorter. Now head to head keeps that row in

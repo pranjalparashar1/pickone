@@ -1,3 +1,5 @@
+import { roomsUrl } from './online/net'
+
 // Plays short clips via native <audio> when a verified Apple Music / iTunes
 // preview URL is available (instant, ad-free on iPhone Safari and desktop), and
 // falls back to the canonical YouTube upload through the IFrame Player API when
@@ -85,6 +87,8 @@ export interface Clip {
   videoId: string | null
   /** Direct 30-second audio preview URL (Apple Music / iTunes). Played via <audio> when present. */
   previewUrl?: string | null
+  /** Optional Deezer track id resolved on demand via the Worker proxy when previewUrl is absent. */
+  deezerId?: number | null
   /** Optional start offset in seconds inside previewUrl (default 0). */
   previewStart?: number
   start: number
@@ -167,6 +171,7 @@ export class ClipPlayer {
   private audioCtx: AudioContext | null = null
   private gainNode: GainNode | null = null
   private audioUnlocked = false
+  private deezerCache = new Map<number, { url: string; at: number }>()
   state: ClipState = { key: null, status: 'idle' }
 
   /**
@@ -405,6 +410,15 @@ export class ClipPlayer {
       }
       return
     }
+    if (clip.deezerId) {
+      void this.resolveDeezer(clip.deezerId).then((url) => {
+        if (url && this.pending?.key === clip.key && this.preloadAudio.src !== url) {
+          this.preloadAudio.src = url
+          this.preloadAudio.load()
+        }
+      })
+      return
+    }
     if (!clip.videoId) return
     if (this.cur?.key === clip.key) return
     this.ensureYouTube()
@@ -430,9 +444,44 @@ export class ClipPlayer {
    * never fires. onEnd fires when this clip finishes, or shortly after it
    * turns out to be unavailable, so the reveal keeps moving either way.
    */
+  private cachedDeezer(id: number): string | null {
+    const hit = this.deezerCache.get(id)
+    if (hit && Date.now() - hit.at < 240_000) return hit.url
+    return null
+  }
+
+  private async resolveDeezer(id: number): Promise<string | null> {
+    const hit = this.cachedDeezer(id)
+    if (hit) return hit
+    try {
+      const res = await fetch(`${roomsUrl()}/api/preview/deezer/${id}`)
+      if (!res.ok) return null
+      const { previewUrl } = (await res.json()) as { previewUrl?: string }
+      if (!previewUrl) return null
+      this.deezerCache.set(id, { url: previewUrl, at: Date.now() })
+      return previewUrl
+    } catch {
+      return null
+    }
+  }
+
   play(clip: Clip, onEnd?: () => void) {
     if (clip.previewUrl) {
       this.playAudio(clip, onEnd)
+    } else if (clip.deezerId) {
+      const cached = this.cachedDeezer(clip.deezerId)
+      if (cached) {
+        this.playAudio({ ...clip, previewUrl: cached }, onEnd)
+        return
+      }
+      this.halt(false)
+      const token = ++this.token
+      this.set({ key: clip.key, status: 'loading', source: 'audio' })
+      void this.resolveDeezer(clip.deezerId).then((url) => {
+        if (this.token !== token) return
+        if (url) this.playAudio({ ...clip, previewUrl: url }, onEnd)
+        else this.playYouTube(clip, onEnd)
+      })
     } else {
       this.playYouTube(clip, onEnd)
     }
