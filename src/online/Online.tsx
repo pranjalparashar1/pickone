@@ -11,7 +11,7 @@ import { catalog, preloadArt, yearsFor } from '../data'
 import { H2H_ROUNDS, planYears } from '../game'
 import type { Mode, RoundResult, Song } from '../types'
 import { CLIP_SECONDS, type Clip, type ClipPlayer, type ClipState } from '../youtube'
-import { me, saveMe } from './net'
+import { me, roomPath, saveMe } from './net'
 import { type ClientMsg, RoomConn, type RoomConnState, type RoomView, type RoundStartMsg } from './room'
 
 export interface Media {
@@ -160,15 +160,18 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
 function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: ClientMsg) => void; banner: React.ReactNode; onHome: () => void; onLeave: () => void }) {
   const host = v.hostId === v.you
   const ready = v.players.filter((p) => p.connected).length >= 2
-  // The other player types this code on their start screen (pranjal: a code, not a link).
-  const [copied, setCopied] = useState(false)
-  const copy = async () => {
+  const [copied, setCopied] = useState<'code' | 'link' | null>(null)
+  const copyTimer = useRef<number | null>(null)
+  useEffect(() => () => { if (copyTimer.current != null) window.clearTimeout(copyTimer.current) }, [])
+  const copy = async (kind: 'code' | 'link') => {
+    const text = kind === 'code' ? v.code : `${location.origin}${roomPath(v.code)}`
     try {
-      await navigator.clipboard.writeText(v.code)
-      setCopied(true)
-      window.setTimeout(() => setCopied(false), 1800)
+      await navigator.clipboard.writeText(text)
+      setCopied(kind)
+      if (copyTimer.current != null) window.clearTimeout(copyTimer.current)
+      copyTimer.current = window.setTimeout(() => setCopied(null), 1800)
     } catch {
-      window.prompt('Copy this code', v.code)
+      window.prompt(kind === 'code' ? 'Copy this code' : 'Copy this link', text)
     }
   }
   return (
@@ -185,13 +188,29 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
           </button>
         </header>
         <div className="card-panel setup-form">
-          <button type="button" className={'invite' + (copied ? ' done' : '')} onClick={copy} aria-label={`Room code ${v.code}, copy`}>
+          <div className="invite" role="group" aria-label={`Room code ${v.code}`}>
             <span className="invite-code">{v.code}</span>
-            <span className="invite-act">
-              <Icon name={copied ? 'check' : 'copy'} size={18} />
-              {copied ? 'Copied' : 'Copy'}
-            </span>
-          </button>
+            <div className="invite-acts">
+              <button
+                type="button"
+                className={'invite-act' + (copied === 'code' ? ' done' : '')}
+                onClick={() => copy('code')}
+                aria-label={`Copy room code ${v.code}`}
+              >
+                <Icon name={copied === 'code' ? 'check' : 'copy'} size={17} />
+                {copied === 'code' ? 'Copied' : 'Copy code'}
+              </button>
+              <button
+                type="button"
+                className={'invite-act' + (copied === 'link' ? ' done' : '')}
+                onClick={() => copy('link')}
+                aria-label="Copy room link"
+              >
+                <Icon name={copied === 'link' ? 'check' : 'link'} size={17} />
+                {copied === 'link' ? 'Copied' : 'Copy link'}
+              </button>
+            </div>
+          </div>
 
           <ul className={'players lobby-players' + (v.players.length > 4 ? ' two' : '')} aria-label="Players">
             {v.players.map((p) => (

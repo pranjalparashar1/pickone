@@ -1,5 +1,5 @@
 /** Stroke/fill icons drawn on a 24px grid, so they sit at the exact centre of any button. */
-type Name = 'minus' | 'plus' | 'play' | 'pause' | 'volume' | 'mute' | 'home' | 'chevron' | 'check' | 'star' | 'disc' | 'copy' | 'share'
+type Name = 'minus' | 'plus' | 'play' | 'pause' | 'volume' | 'mute' | 'home' | 'chevron' | 'check' | 'star' | 'disc' | 'copy' | 'link' | 'share'
 
 export function Icon({ name, size = 20 }: { name: Name; size?: number }) {
   return (
@@ -19,6 +19,8 @@ export function Icon({ name, size = 20 }: { name: Name; size?: number }) {
           <rect x="8.5" y="8.5" width="11" height="11" rx="2.2" stroke="currentColor" strokeWidth="2" fill="none" />
           <path d="M15.5 5.6A1.8 1.8 0 0 0 13.8 4.5H6.3a1.8 1.8 0 0 0-1.8 1.8v7.5a1.8 1.8 0 0 0 1.1 1.7" stroke="currentColor" strokeWidth="2" strokeLinecap="round" fill="none" />
         </>
+      ) : name === 'link' ? (
+        <path d="M10.5 13.5a4 4 0 0 0 5.66 0l2.34-2.34a4 4 0 0 0-5.66-5.66L11.5 6.84M13.5 10.5a4 4 0 0 0-5.66 0L5.5 12.84a4 4 0 1 0 5.66 5.66l1.34-1.34" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       ) : name === 'share' ? (
         <path d="M12 14.5V4m0 0L8 8m4-4 4 4M6.5 11.5v6.8a1.7 1.7 0 0 0 1.7 1.7h7.6a1.7 1.7 0 0 0 1.7-1.7v-6.8" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       ) : name === 'check' ? (
