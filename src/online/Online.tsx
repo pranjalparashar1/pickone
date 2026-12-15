@@ -245,7 +245,10 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
             ))}
           </ul>
 
-          {modes.length > 1 && <ModePicker modes={modes} mode={v.mode} disabled={!host} onMode={(m) => send({ type: 'CONFIG', mode: m })} />}
+          {(() => {
+            const visible = modes.filter((m) => m !== 'h2h')
+            return visible.length > 1 ? <ModePicker modes={visible} mode={v.mode} disabled={!host} onMode={(m) => send({ type: 'CONFIG', mode: m })} /> : null
+          })()}
           <YearPicker years={yearsFor(v.mode)} value={v.startYear} disabled={!host} placeholder={v.mode === 'h2h'} onChange={(y) => send({ type: 'CONFIG', mode: v.mode, startYear: y })} />
 
           {/* Start waits for someone to play against: a game started alone shuts the door on them. */}

@@ -48,7 +48,7 @@ function fillCats(n: number, prev: number[]): number[] {
 }
 
 export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, online, onOnline, me, onCreate, join, onJoin, onJoinCode, onRandom, waiting = 0, busy, error }: Props) {
-  const shown: Mode[] = modes
+  const shown: Mode[] = modes.filter((m) => m !== 'h2h')
   const years = yearsFor(mode)
   // Online (or joining by a link) there is one player on this device: you.
   const single = !!(online || join)
