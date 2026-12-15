@@ -81,19 +81,7 @@ const MODE = 'pickone:mode:v1'
 
 export function loadMode(): Mode {
   const m = localStorage.getItem(MODE)
-  return m === 'cult' || (m === 'h2h' && loadH2H()) ? m : 'classic'
-}
-
-// Head to head stays hidden until 5 taps on the logo unlock it on this device (5 more hide it again).
-const H2H = 'pickone:h2h:v1'
-export const loadH2H = () => localStorage.getItem(H2H) === '1'
-export function saveH2H(on: boolean) {
-  try {
-    if (on) localStorage.setItem(H2H, '1')
-    else localStorage.removeItem(H2H)
-  } catch {
-    /* ignore */
-  }
+  return m === 'cult' || m === 'h2h' ? m : 'classic'
 }
 
 export function saveMode(m: Mode) {

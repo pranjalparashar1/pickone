@@ -323,8 +323,8 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .board.answer .slot { animation: rise 0.4s var(--d, 0s) backwards; }
 .slot.win .plaster { background: var(--accent); color: var(--accent-ink); }
 .slot.win .plaster .views .raw, .slot.win .plaster .film { color: var(--accent-dim); }
-.board.answer.settled .slot:not(.win) { opacity: 0.3; filter: grayscale(0.8); }
-.board.answer.settled .slot.picked:not(.win) { opacity: 0.55; filter: grayscale(0.4); }
+.board.answer.settled .slot:not(.win) { opacity: 0.22; filter: grayscale(0.85); }
+.board.answer.settled .slot.picked:not(.win) { opacity: 0.4; filter: grayscale(0.6); }
 .board.answer.settled .slot:not(.win):hover,
 .board.answer.settled .slot.live-loading,
 .board.answer.settled .slot.live-playing,
@@ -344,9 +344,9 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .board.answer.settled .slot.ringed:not(.win) { opacity: 1; filter: none; }
 /* faded like other picked losers (0.55), except the player tags, which fade half as much (0.775) so picks stay readable */
 .board.answer.settled .slot.ringed:not(.win) .art,
-.board.answer.settled .slot.ringed:not(.win) .plaster > :not(.pickers) { opacity: 0.55; filter: grayscale(0.4); transition: opacity 0.25s ease, filter 0.25s ease; }
+.board.answer.settled .slot.ringed:not(.win) .plaster > :not(.pickers) { opacity: 0.4; filter: grayscale(0.6); transition: opacity 0.25s ease, filter 0.25s ease; }
 .board.answer.settled .slot.ringed:not(.win) .plaster { background: color-mix(in srgb, var(--surface) 55%, var(--bg)); transition: background 0.25s ease; }
-.board.answer.settled .slot.ringed:not(.win) .pickers { opacity: 0.775; filter: grayscale(0.2); transition: opacity 0.25s ease, filter 0.25s ease; }
+.board.answer.settled .slot.ringed:not(.win) .pickers { opacity: 0.7; filter: grayscale(0.3); transition: opacity 0.25s ease, filter 0.25s ease; }
 .board.answer.settled .slot.ringed:not(.win):is(:hover, .live-loading, .live-playing, .live-paused) :is(.art, .plaster > *) { opacity: 1; filter: none; }
 .board.answer.settled .slot.ringed:not(.win):is(:hover, .live-loading, .live-playing, .live-paused) .plaster { background: var(--surface); }
 
@@ -486,3 +486,35 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   .app.h2h .board { --cw: min(360px, 40vw, calc(100vh - 260px)); grid-template-columns: repeat(2, var(--cw)); grid-template-rows: minmax(auto, 1fr); gap: 32px; }
   .app.h2h .board .slot, .app.h2h .board.answer .slot { --live: var(--cw); }
 }
+
+/* ---------- online rooms (src/online/) ---------- */
+/* Pass & play / Online: a flat two-way switch in the Players row */
+.where { display: inline-flex; padding: 3px; gap: 2px; border-radius: 12px; background: var(--surface2); }
+.where button { min-height: 34px; padding: 0 14px; border: 0; border-radius: 9px; background: none; color: var(--muted); font-weight: 600; cursor: pointer; transition: background 0.15s, color 0.15s; }
+.where button.on { background: var(--peach); color: var(--peach-ink); }
+.form-error, .problem { margin: 0; text-align: center; color: var(--peach); font-weight: 600; }
+.problem { margin: 12px 0 8px; font-size: 1.1rem; color: var(--ink); }
+.net-banner { position: fixed; top: 0; left: 0; right: 0; z-index: 6; background: var(--peach); color: var(--peach-ink); font-weight: 600; font-size: 12px; text-align: center; padding: 3px 8px; }
+/* lobby: home | logo | leave, then the link, the players, the room's settings and Start */
+.lobby-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+.lobby-head .btn { justify-self: end; }
+.invite { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 8px 0 16px; border: 0; border-radius: 12px; background: var(--surface2); color: var(--ink); cursor: pointer; text-align: left; }
+.invite:active { transform: scale(0.99); }
+.invite-link { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; font-variant-numeric: tabular-nums; }
+.invite-act { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 12px; border-radius: 9px; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: 0.9rem; }
+.invite.done .invite-act { background: var(--peach); color: var(--peach-ink); }
+.lobby-players li { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 4px 12px 4px 6px; border-radius: 10px; background: color-mix(in srgb, var(--cat) 14%, var(--surface2)); animation: fade 0.25s both; }
+.lobby-players li.me { box-shadow: inset 0 0 0 1.5px var(--cat); }
+.lobby-players li.away { opacity: 0.45; }
+.lobby-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; }
+.mode-btn:disabled { opacity: 1; cursor: default; }
+.mode-btn:disabled:not(.on) { opacity: 0.4; }
+.year-pick:disabled { cursor: default; opacity: 1; }
+/* header: who has locked in (lit, as a turn) and who is still picking (dimmed); away players fade further */
+.strip li.dim { opacity: 0.5; }
+.strip li.away { opacity: 0.3; }
+.btn.lock .lock-time { min-width: 2ch; font-variant-numeric: tabular-nums; opacity: 0.8; }
+.leader.final li .cat { margin: -4px 0; }
+.field.where-row { flex-wrap: nowrap; }
+.where-row .where button { padding: 0 12px; white-space: nowrap; }
+.where-row .stepper { gap: 10px; }

@@ -4,7 +4,7 @@ import { MODES } from './modes'
 
 describe('cult classic data', () => {
   it('covers 1997-2014 with ten songs a year', () => {
-    expect(modes).toEqual(['classic', 'cult'])
+    expect(modes).toEqual(['classic', 'cult', 'h2h'])
     const ys = yearsFor('cult')
     expect(ys[0]).toBe(1997)
     expect(ys[ys.length - 1]).toBe(2014)
