@@ -169,9 +169,6 @@ export class ClipPlayer {
   private audio: HTMLAudioElement
   private preloadAudio: HTMLAudioElement
   private preloadAudio2: HTMLAudioElement
-  private audioCtx: AudioContext | null = null
-  private gainNode: GainNode | null = null
-  private audioSourceConnected = false
   private audioUnlocked = false
   private unlockingAudio = false
   private blockedAudio: AudioCurrent | null = null
@@ -191,7 +188,6 @@ export class ClipPlayer {
     this.anchorFor = anchorFor
 
     this.audio = document.createElement('audio')
-    this.audio.crossOrigin = 'anonymous'
     this.audio.preload = 'auto'
     this.audio.setAttribute('playsinline', '')
     this.audio.addEventListener('playing', () => this.onAudioPlaying())
@@ -204,26 +200,12 @@ export class ClipPlayer {
     this.preloadAudio2 = document.createElement('audio')
     this.preloadAudio2.preload = 'auto'
 
-    // Unlock the single <audio> element and Web Audio context on real user-activation
-    // gestures (click / touchend / keydown — not pointerdown/touchstart, which iOS Safari
-    // often rejects for media activation). Keep listeners active so a failed unlock, a
-    // suspended AudioContext, or an autoplay-blocked clip recovers on the next tap.
+    // Unlock the single native <audio> element on real user-activation gestures
+    // (click / touchend / keydown — not pointerdown/touchstart, which iOS Safari often rejects).
+    // Never route <audio> through Web Audio createMediaElementSource: on iOS Safari Web Audio
+    // is muted by the Silent switch, outputs silence on non-CORS CDNs, and breaks after SILENT_WAV.
     const onGesture = () => {
-      if (this.audioCtx?.state === 'suspended') {
-        void this.audioCtx
-          .resume()
-          .then(() => {
-            if (!this.curAudio) this.connectAudioGraph()
-          })
-          .catch(() => {
-            /* retry on next gesture */
-          })
-      } else if (!this.audioCtx) {
-        this.ensureAudioContext(true)
-      }
-
       if (this.blockedAudio) return
-
       if (this.audioUnlocked || this.unlockingAudio || this.curAudio) return
       this.unlockingAudio = true
       try {
@@ -234,10 +216,7 @@ export class ClipPlayer {
             .then(() => {
               this.audioUnlocked = true
               this.unlockingAudio = false
-              if (!this.curAudio) {
-                this.audio.pause()
-                this.connectAudioGraph()
-              }
+              if (!this.curAudio) this.audio.pause()
             })
             .catch(() => {
               this.unlockingAudio = false
@@ -265,63 +244,12 @@ export class ClipPlayer {
 
   private volume = 100
 
-  /** Create/resume AudioContext; only connect MediaElementSource once the context is running
-   *  so a suspended iOS Safari AudioContext can never mute direct <audio> playback. */
-  private ensureAudioContext(inGesture = false) {
-    try {
-      if (!this.audioCtx) {
-        const Ctx = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
-        if (Ctx) this.audioCtx = new Ctx()
-      }
-      if (!this.audioCtx) return
-      if (this.audioCtx.state === 'running') {
-        this.connectAudioGraph()
-      } else if (this.audioCtx.state === 'suspended') {
-        void this.audioCtx
-          .resume()
-          .then(() => {
-            if (inGesture && !this.curAudio) this.connectAudioGraph()
-          })
-          .catch(() => {
-            /* ignore; direct <audio> playback remains audible */
-          })
-      }
-    } catch {
-      /* fall back to direct HTMLAudioElement playback */
-    }
-  }
-
-  private connectAudioGraph() {
-    if (this.audioSourceConnected || !this.audioCtx || this.audioCtx.state !== 'running') return
-    try {
-      const src = this.audioCtx.createMediaElementSource(this.audio)
-      this.gainNode = this.audioCtx.createGain()
-      this.gainNode.gain.value = Math.max(0, Math.min(1, this.volume / 100))
-      src.connect(this.gainNode)
-      this.gainNode.connect(this.audioCtx.destination)
-      this.audioSourceConnected = true
-    } catch {
-      /* fall back to direct HTMLAudioElement playback */
-    }
-  }
-
-  private ensureAudioGraph() {
-    this.ensureAudioContext(false)
-    this.connectAudioGraph()
-  }
-
   private setAudioGain(v01: number) {
     const clamped = Math.max(0, Math.min(1, v01))
-    if (this.gainNode && this.audioCtx) {
-      const now = this.audioCtx.currentTime
-      this.gainNode.gain.cancelScheduledValues(now)
-      this.gainNode.gain.setValueAtTime(clamped, now)
-    } else {
-      try {
-        this.audio.volume = clamped
-      } catch {
-        /* iOS Safari treats audio.volume as read-only */
-      }
+    try {
+      this.audio.volume = clamped
+    } catch {
+      /* iOS Safari treats audio.volume as read-only */
     }
   }
 
@@ -560,7 +488,6 @@ export class ClipPlayer {
     const cur: AudioCurrent = { token, key: clip.key, clip, started: false, remaining: ms, since: 0, fade: !!clip.fade, onEnd }
     this.curAudio = cur
     this.set({ key: clip.key, status: 'loading', source: 'audio' })
-    this.ensureAudioGraph()
     this.setAudioGain(this.volume / 100)
     const url = clip.previewUrl!
     const clipSec = clip.seconds ?? CLIP_SECONDS
@@ -675,14 +602,6 @@ export class ClipPlayer {
     const ms = Math.max(50, Math.min(FADE_MS, cur.remaining - (performance.now() - cur.since)))
     cur.fading = true
     this.set({ key: cur.key, status: 'playing', source: 'audio', fading: true })
-    if (this.gainNode && this.audioCtx) {
-      const now = this.audioCtx.currentTime
-      const curVol = Math.max(0, Math.min(1, this.volume / 100))
-      this.gainNode.gain.cancelScheduledValues(now)
-      this.gainNode.gain.setValueAtTime(curVol, now)
-      this.gainNode.gain.linearRampToValueAtTime(0, now + ms / 1000)
-      return
-    }
     const t0 = performance.now()
     const step = () => {
       if (this.curAudio !== cur || !cur.fading) return
@@ -787,8 +706,7 @@ export class ClipPlayer {
     if (this.curAudio) {
       if (this.state.status !== 'paused') return
       this.blockedAudio = null
-      this.ensureAudioGraph()
-      this.setAudioGain(this.volume / 100)
+        this.setAudioGain(this.volume / 100)
       void this.audio.play().catch(() => {
         /* ignore */
       })
