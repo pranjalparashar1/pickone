@@ -47,8 +47,8 @@ export default function App() {
   // A room link (/r/CODE) opens that room; the start screen's Online switch makes one.
   const [room, setRoom] = useState<string | null>(() => roomFromPath())
   const [online, setOnline] = useState(() => roomFromPath() != null)
-  const [create, setCreate] = useState<{ name: string; cat: number; mode: Mode; host: boolean } | null>(null)
-  const [matching, setMatching] = useState<{ name: string; cat: number } | null>(null)
+  const [create, setCreate] = useState<{ name: string; cat: number; mode: Mode; startYear?: number; host: boolean } | null>(null)
+  const [matching, setMatching] = useState<{ name: string; cat: number; mode: Mode; startYear: number } | null>(null)
   const [waiting, setWaiting] = useState(0)
   const [creating, setCreating] = useState(false)
   const [createError, setCreateError] = useState<string | null>(null)
@@ -78,14 +78,13 @@ export default function App() {
     if (location.pathname !== roomPath(code)) history.pushState(null, '', roomPath(code))
     setRoom(code)
   }
-  const makeRoom = async (name: string, cat: number) => {
+  const makeRoom = async (name: string, cat: number, mode: Mode, startYear: number) => {
     saveMe(name, cat)
     setCreating(true)
     setCreateError(null)
     try {
       const code = await createRoom()
-      // Online rooms are head to head only.
-      setCreate({ name, cat, mode: 'h2h', host: true })
+      setCreate({ name, cat, mode, startYear, host: true })
       goRoom(code)
     } catch {
       setCreateError("Can't reach the server")
@@ -101,10 +100,10 @@ export default function App() {
     goRoom(code)
   }
 
-  const startRandom = (name: string, cat: number) => {
+  const startRandom = (name: string, cat: number, mode: Mode, startYear: number) => {
     saveMe(name, cat)
     setCreateError(null)
-    setMatching({ name, cat })
+    setMatching({ name, cat, mode, startYear })
   }
 
   // --- clip player -------------------------------------------------------
@@ -237,15 +236,17 @@ export default function App() {
       <QuickMatch
         name={matching.name}
         cat={matching.cat}
+        mode={matching.mode}
+        startYear={matching.startYear}
         onMatched={(code) => {
           setMatching(null)
           setCreate(null)
           goRoom(code)
         }}
         onPrivateRoom={() => {
-          const { name, cat } = matching
+          const { name, cat, mode, startYear } = matching
           setMatching(null)
-          void makeRoom(name, cat)
+          void makeRoom(name || 'Player', cat, mode, startYear)
         }}
         onCancel={() => setMatching(null)}
       />,
@@ -467,7 +468,7 @@ export default function App() {
 
   // One stable tree so the YouTube player's mount point never remounts.
   function shell(g: GameState | null, content: React.ReactNode) {
-    const m = room ? look.mode : g ? g.mode : online ? 'h2h' : setupMode
+    const m = room ? look.mode : matching ? matching.mode : g ? g.mode : setupMode
     const phase = room ? look.phase : (g?.phase ?? 'setup')
     return (
       <div className={'app phase-' + phase + (m === 'cult' ? ' cult' : '') + ((room || g) && m === 'h2h' ? ' h2h' : '') + (m === 'h2h' ? ' theme-h2h' : '') + (room ? ' online' : '')}>

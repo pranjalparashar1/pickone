@@ -1,5 +1,6 @@
 // WebSocket client for /api/matchmake (random head-to-head matchmaking).
 import type { MatchServerMsg } from '../../worker/matchmaker-core'
+import type { Mode } from '../types'
 import { matchmakeWsUrl, me } from './net'
 
 const PING_MS = 25_000
@@ -17,12 +18,16 @@ export class MatchConn {
   private done = false
   private readonly name: string
   private readonly cat: number
+  private readonly mode: Mode
+  private readonly startYear: number
   private readonly onState: (s: MatchState) => void
   private readonly onMatched: (code: string, reconnectToken: string) => void
 
-  constructor(name: string, cat: number, onState: (s: MatchState) => void, onMatched: (code: string, reconnectToken: string) => void) {
+  constructor(name: string, cat: number, mode: Mode, startYear: number, onState: (s: MatchState) => void, onMatched: (code: string, reconnectToken: string) => void) {
     this.name = name
     this.cat = cat
+    this.mode = mode
+    this.startYear = startYear
     this.onState = onState
     this.onMatched = onMatched
   }
@@ -37,7 +42,7 @@ export class MatchConn {
       if (ws !== this.ws) return
       this.tries = 0
       const self = me()
-      ws.send(JSON.stringify({ type: 'QUEUE', clientId: self.clientId, name: this.name, cat: this.cat }))
+      ws.send(JSON.stringify({ type: 'QUEUE', clientId: self.clientId, name: this.name, cat: this.cat, mode: this.mode, startYear: this.startYear }))
       window.clearInterval(this.ping)
       this.ping = window.setInterval(() => ws.readyState === WebSocket.OPEN && ws.send('ping'), PING_MS)
     }

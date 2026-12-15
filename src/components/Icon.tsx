@@ -1,5 +1,5 @@
 /** Stroke/fill icons drawn on a 24px grid, so they sit at the exact centre of any button. */
-type Name = 'minus' | 'plus' | 'play' | 'pause' | 'volume' | 'mute' | 'home' | 'chevron' | 'check' | 'star' | 'disc' | 'copy' | 'link' | 'share'
+type Name = 'minus' | 'plus' | 'play' | 'pause' | 'volume' | 'mute' | 'home' | 'chevron' | 'check' | 'star' | 'disc' | 'copy' | 'link' | 'share' | 'chat' | 'close'
 
 export function Icon({ name, size = 20 }: { name: Name; size?: number }) {
   return (
@@ -21,6 +21,10 @@ export function Icon({ name, size = 20 }: { name: Name; size?: number }) {
         </>
       ) : name === 'link' ? (
         <path d="M10.5 13.5a4 4 0 0 0 5.66 0l2.34-2.34a4 4 0 0 0-5.66-5.66L11.5 6.84M13.5 10.5a4 4 0 0 0-5.66 0L5.5 12.84a4 4 0 1 0 5.66 5.66l1.34-1.34" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
+      ) : name === 'chat' ? (
+        <path d="M5 6.8A2.3 2.3 0 0 1 7.3 4.5h9.4A2.3 2.3 0 0 1 19 6.8v7.4a2.3 2.3 0 0 1-2.3 2.3H10l-4 3v-3a2.3 2.3 0 0 1-1-1.9V6.8z" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" fill="none" />
+      ) : name === 'close' ? (
+        <path d="M6.5 6.5l11 11M17.5 6.5l-11 11" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" fill="none" />
       ) : name === 'share' ? (
         <path d="M12 14.5V4m0 0L8 8m4-4 4 4M6.5 11.5v6.8a1.7 1.7 0 0 0 1.7 1.7h7.6a1.7 1.7 0 0 0 1.7-1.7v-6.8" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" fill="none" />
       ) : name === 'check' ? (

@@ -101,10 +101,15 @@ export class Matchmaker extends DurableObject<Env> {
     // Create a fresh H2H room pre-seated with both players and already in Round 1.
     for (let i = 0; i < 5; i++) {
       const code = newRoomCode()
-      const tokens = await this.env.GAME_ROOM.get(this.env.GAME_ROOM.idFromName(code)).initMatch(code, [
-        { clientId: first.clientId, name: first.name, cat: first.cat },
-        { clientId: second.clientId, name: second.name, cat: second.cat },
-      ])
+      const tokens = await this.env.GAME_ROOM.get(this.env.GAME_ROOM.idFromName(code)).initMatch(
+        code,
+        [
+          { clientId: first.clientId, name: first.name, cat: first.cat },
+          { clientId: second.clientId, name: second.name, cat: second.cat },
+        ],
+        first.mode,
+        first.startYear,
+      )
       if (tokens) {
         trySend(firstWs, { type: 'MATCHED', code, reconnectToken: tokens[first.clientId] })
         trySend(ws, { type: 'MATCHED', code, reconnectToken: tokens[second.clientId] })

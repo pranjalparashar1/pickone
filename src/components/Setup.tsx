@@ -22,13 +22,13 @@ interface Props {
   /** Online: this device's player, remembered from the last room. */
   me?: { name: string; cat: number }
   /** Online: make a room (start screen) or take a seat in one (a room link: `join`). */
-  onCreate?: (name: string, cat: number) => void
+  onCreate?: (name: string, cat: number, mode: Mode, startYear: number) => void
   join?: boolean
   onJoin?: (name: string, cat: number) => void
   /** Online: join a friend's room by its code (start screen). */
   onJoinCode?: (code: string, name: string, cat: number) => void
-  /** Online: jump into the random H2H matchmaking queue. */
-  onRandom?: (name: string, cat: number) => void
+  /** Online: jump into the random matchmaking queue for the selected mode. */
+  onRandom?: (name: string, cat: number, mode: Mode, startYear: number) => void
   /** Number of players currently waiting in the random queue (for the live badge). */
   waiting?: number
   /** Online: waiting on the server, and what went wrong if it failed. */
@@ -209,7 +209,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
           // A blank name online becomes the cat's name, so nobody has to type to play.
           const mine = myName.trim() || CATS[myCat].name
           if (join) return onJoin?.(mine, myCat)
-          if (online) return (onRandom ?? onCreate)?.(mine, myCat)
+          if (online) return onRandom ? onRandom(myName.trim(), myCat, mode, start) : onCreate?.(mine, myCat, mode, start)
           savePlayers(names.length, cats)
           onStart(
             names.map((n, i) => n.trim() || `Player ${i + 1}`),
@@ -268,12 +268,11 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
           )
         )}
 
-        {/* online rooms are head to head only (pranjal: keep it simple) */}
-        {!single && shown.length > 1 && <ModePicker modes={shown} mode={mode} onMode={onMode} />}
+        {!join && shown.length > 1 && <ModePicker modes={shown} mode={mode} onMode={onMode} />}
 
         {/* head to head draws pairs from every year, so it has no start year; the row keeps its space
             (hidden) so switching modes only changes colours, never moves the text */}
-        {!single && <YearPicker years={years} value={start} onChange={setStartYear} placeholder={mode === 'h2h'} />}
+        {!join && <YearPicker years={years} value={start} onChange={setStartYear} placeholder={mode === 'h2h'} />}
 
         {online && !join && onRandom ? (
           <>
@@ -285,7 +284,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
               type="button"
               className="btn secondary big"
               disabled={busy}
-              onClick={() => onCreate?.(myName.trim() || CATS[myCat].name, myCat)}
+              onClick={() => onCreate?.(myName.trim() || CATS[myCat].name, myCat, mode, start)}
             >
               Create private room
             </button>

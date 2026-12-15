@@ -2,7 +2,7 @@
 // idle room costs nothing), saves the room in its SQLite-backed storage after every change, and keeps one
 // alarm set for the next deadline. The rules themselves live in worker/core.ts.
 import { DurableObject } from 'cloudflare:workers'
-import { makeCatalog, type Song } from '../src/game'
+import { makeCatalog, type Mode, type Song } from '../src/game'
 import classic from '../data/songs.json'
 import cult from '../data/cult/songs.json'
 import { type ClientMsg, type Out, type RoomState, type ServerMsg, alarm, createMatchRoom, createRoom, disconnect, join, message, nextAlarm, parse } from './core'
@@ -40,9 +40,11 @@ export class GameRoom extends DurableObject<Env> {
   async initMatch(
     code: string,
     pair: [{ clientId: string; name: string; cat: number }, { clientId: string; name: string; cat: number }],
+    mode: Mode = 'h2h',
+    startYear = 1981,
   ): Promise<Record<string, string> | null> {
     if (this.state) return null
-    const { state, tokens } = createMatchRoom(code, pair, Date.now(), catalog)
+    const { state, tokens } = createMatchRoom(code, pair, Date.now(), catalog, undefined, mode, startYear)
     await this.save(state)
     return tokens
   }

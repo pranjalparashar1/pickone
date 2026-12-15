@@ -5,6 +5,8 @@ import { type Catalog, type GameState, type Mode, randomSeed, reduce, roundPoint
 
 export const MAX_PLAYERS = 8
 export const NAME_MAX = 16
+export const CHAT_MAX = 160
+const CHAT_HISTORY_MAX = 60
 /** Pick deadline for a 10-song round: ten 9 s ad-free clips plus 30 s to decide. */
 export const PICK_MS = 120_000
 /** Pick deadline for a head to head round (2 songs: 18 s of clips plus 12 s to decide). */
@@ -55,6 +57,17 @@ export interface RoomState {
   paused?: { leftName: string; remainingMs: number }
   /** Ended early via END_GAME while paused (skip round reveal and show final scores). */
   endedEarly?: boolean
+  /** Recent room chat messages (persisted across rounds and after the game ends). */
+  chat?: ChatMsg[]
+}
+
+export interface ChatMsg {
+  id: string
+  playerId: string
+  name: string
+  cat: number
+  text: string
+  at: number
 }
 
 /** A song as sent while picking: everything but its views. */
@@ -88,13 +101,15 @@ export type ClientMsg =
   | { type: 'KICK'; playerId: string }
   | { type: 'LEAVE' }
   | { type: 'END_GAME' }
+  | { type: 'CHAT'; text: string }
   | { type: 'PICK'; roundIndex: number; songId: string }
 
 export type ServerMsg =
   | { type: 'WELCOME'; playerId: string; reconnectToken: string }
-  | { type: 'ROOM_STATE'; roomCode: string; phase: RoomPhase; hostId: string | null; mode: Mode; startYear: number; players: PublicPlayer[]; roundIndex: number; rounds: number; deadlineMs: number | null; paused?: { leftName: string }; round?: RoundStartMsg; reveal?: RevealMsg; myPick?: string; you: string }
+  | { type: 'ROOM_STATE'; roomCode: string; phase: RoomPhase; hostId: string | null; mode: Mode; startYear: number; players: PublicPlayer[]; roundIndex: number; rounds: number; deadlineMs: number | null; paused?: { leftName: string }; chat?: ChatMsg[]; round?: RoundStartMsg; reveal?: RevealMsg; myPick?: string; you: string }
   | RoundStartMsg
   | { type: 'PLAYER_LOCKED'; playerId: string; lockedCount: number; totalConnected: number }
+  | { type: 'CHAT'; msg: ChatMsg }
   | RevealMsg
   | { type: 'GAME_OVER'; finalScores: Record<string, number> }
   | { type: 'KICKED' }
@@ -157,6 +172,14 @@ export function cleanName(raw: unknown): string {
   return [...s].slice(0, NAME_MAX).join('').trim()
 }
 
+/** Trims a chat message, drops control and zero-width characters, and caps it at CHAT_MAX characters. */
+export function cleanChat(raw: unknown): string {
+  if (typeof raw !== 'string') return ''
+  // eslint-disable-next-line no-control-regex
+  const s = raw.replace(/[\r\n\t]+/g, ' ').replace(/[\u0000-\u001f\u007f-\u009f\u200b-\u200f\u2028-\u202e\u2060-\u206f\ufeff]/g, '').replace(/\s+/g, ' ').trim()
+  return [...s].slice(0, CHAT_MAX).join('').trim()
+}
+
 export function createRoom(code: string, now: number): RoomState {
   return { code, createdAt: now, lastActivity: now, hostId: null, phase: 'lobby', mode: 'classic', startYear: 1981, seats: [], game: null, deadlineMs: null }
 }
@@ -168,15 +191,19 @@ export function createMatchRoom(
   now: number,
   catalog: Catalog,
   seed = randomSeed(),
+  mode: Mode = 'h2h',
+  rawStartYear = 1981,
 ): { state: RoomState; tokens: Record<string, string> } {
   const [p1, p2] = pair
   const cat1 = Number.isInteger(p1.cat) && p1.cat >= 0 && p1.cat < 64 ? p1.cat : 0
   let cat2 = Number.isInteger(p2.cat) && p2.cat >= 0 && p2.cat < 64 ? p2.cat : 1
   if (cat2 === cat1) cat2 = (cat1 + 1) % 8
-  const seat1: Seat = { id: newId(), clientId: p1.clientId, token: newToken(), name: cleanName(p1.name) || 'Player 1', cat: cat1, connected: false, awaySince: now }
-  const seat2: Seat = { id: newId(), clientId: p2.clientId, token: newToken(), name: cleanName(p2.name) || 'Player 2', cat: cat2, connected: false, awaySince: now }
+  const years = catalog.years(mode)
+  const startYear = mode !== 'h2h' && !years.includes(rawStartYear) ? (years[0] ?? rawStartYear) : rawStartYear
+  const seat1: Seat = { id: newId(), clientId: p1.clientId, token: newToken(), name: cleanName(p1.name) || 'Stranger 1', cat: cat1, connected: false, awaySince: now }
+  const seat2: Seat = { id: newId(), clientId: p2.clientId, token: newToken(), name: cleanName(p2.name) || 'Stranger 2', cat: cat2, connected: false, awaySince: now }
   const seats = [seat1, seat2]
-  const started = reduce(null, { type: 'start', mode: 'h2h', players: seats.map((s) => s.name), avatars: seats.map((s) => s.cat), playerIds: seats.map((s) => s.id), startYear: 1981, seed, dataVersion: 'online' }, catalog)!
+  const started = reduce(null, { type: 'start', mode, players: seats.map((s) => s.name), avatars: seats.map((s) => s.cat), playerIds: seats.map((s) => s.id), startYear, seed, dataVersion: 'online' }, catalog)!
   const game = reduce(started, { type: 'startPredictions' }, catalog)!
   const state: RoomState = {
     code,
@@ -184,12 +211,12 @@ export function createMatchRoom(
     lastActivity: now,
     hostId: seat1.id,
     phase: 'playing',
-    mode: 'h2h',
-    startYear: 1981,
+    mode,
+    startYear,
     seats,
     game,
     // Small 5 s buffer on Round 1 so neither player loses pick time during the redirect from Matchmaker.
-    deadlineMs: now + H2H_PICK_MS + 5_000,
+    deadlineMs: now + (mode === 'h2h' ? H2H_PICK_MS : PICK_MS) + 5_000,
     hadGuests: true,
   }
   return { state, tokens: { [seat1.clientId]: seat1.token, [seat2.clientId]: seat2.token } }
@@ -258,6 +285,7 @@ export function snapshot(s: RoomState, forId: string, catalog: Catalog): ServerM
     rounds: g?.rounds.length ?? 0,
     deadlineMs: s.deadlineMs,
     ...(s.paused ? { paused: { leftName: s.paused.leftName } } : {}),
+    ...(s.chat?.length ? { chat: s.chat } : {}),
     ...(s.phase === 'playing' ? { round: roundStart(s, catalog) } : {}),
     ...((s.phase === 'reveal' || (s.phase === 'ended' && !s.endedEarly)) && g?.results.length ? { reveal: reveal(s, catalog) } : {}),
     ...(myPick ? { myPick } : {}),
@@ -429,6 +457,16 @@ export function message(s0: RoomState, from: string, m: ClientMsg, now: number, 
         state,
         out: [{ to: '*', msg: { type: 'GAME_OVER', finalScores: scoresById(state) } }, ...snapshots(state, catalog)],
       }
+    }
+    case 'CHAT': {
+      const seat = seatOf(s, from)
+      if (!seat) return err(s, from, 'no-seat')
+      const text = cleanChat(m.text)
+      if (!text) return { state: s, out: [] }
+      const msg: ChatMsg = { id: newId(), playerId: seat.id, name: seat.name, cat: seat.cat, text, at: now }
+      const chat = [...(s.chat ?? []), msg].slice(-CHAT_HISTORY_MAX)
+      const state: RoomState = { ...s, chat }
+      return { state, out: [{ to: '*', msg: { type: 'CHAT', msg } }] }
     }
     case 'PICK': {
       const g = s.game

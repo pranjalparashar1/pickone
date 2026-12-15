@@ -7,11 +7,13 @@ import { dequeue, enqueue, normalizeEntry, type QueueEntry } from './matchmaker-
 
 const catalog = makeCatalog(classic as Song[], cult as Song[])
 
-const entry = (id: string, clientId: string, name: string, joinedAt: number, cat = 0): QueueEntry => ({
+const entry = (id: string, clientId: string, name: string, joinedAt: number, cat = 0, mode: QueueEntry['mode'] = 'h2h'): QueueEntry => ({
   id,
   clientId,
   name,
   cat,
+  mode,
+  startYear: 1981,
   joinedAt,
 })
 
@@ -54,10 +56,25 @@ describe('matchmaker queue', () => {
     expect(normalizeEntry('s1', { clientId: 'client-12345678', name: '   ', cat: 999 }, 1000)).toEqual({
       id: 's1',
       clientId: 'client-12345678',
-      name: 'Player',
+      name: '',
       cat: 0,
+      mode: 'h2h',
+      startYear: 1981,
       joinedAt: 1000,
     })
+  })
+
+  it('pairs only players in the same mode (classic, cult, h2h)', () => {
+    const a = entry('s1', 'client-aaaaaaaa', 'Ana', 1000, 0, 'classic')
+    const b = entry('s2', 'client-bbbbbbbb', 'Bo', 2000, 1, 'h2h')
+    const c = entry('s3', 'client-cccccccc', 'Cy', 3000, 2, 'classic')
+    const r1 = enqueue([], a)
+    const r2 = enqueue(r1.queue, b)
+    expect(r2.pair).toBeNull()
+    expect(r2.queue).toHaveLength(2)
+    const r3 = enqueue(r2.queue, c)
+    expect(r3.pair).toEqual([a, c])
+    expect(r3.queue).toEqual([b])
   })
 
   it('createMatchRoom starts directly in H2H Round 1 with distinct cats and valid reconnect tokens', () => {

@@ -1,10 +1,10 @@
 // One online room, seen from this device: the socket (with reconnects), and the room as the server last
 // described it. The messages are defined by the rooms server in worker/core.ts.
-import type { ClientMsg, PublicPlayer, RevealMsg, RoomPhase, RoundStartMsg, ServerMsg } from '../../worker/core'
+import type { ChatMsg, ClientMsg, PublicPlayer, RevealMsg, RoomPhase, RoundStartMsg, ServerMsg } from '../../worker/core'
 import type { Mode } from '../types'
 import { forgetRoom, me, saveToken, tokenFor, touchRoom, wsUrl } from './net'
 
-export type { ClientMsg, PublicPlayer, RevealMsg, RoundStartMsg, ServerMsg }
+export type { ChatMsg, ClientMsg, PublicPlayer, RevealMsg, RoundStartMsg, ServerMsg }
 
 /** The room as this device knows it. */
 export interface RoomView {
@@ -21,6 +21,7 @@ export interface RoomView {
   rounds: number
   deadlineMs: number | null
   paused?: { leftName: string }
+  chat: ChatMsg[]
   round?: RoundStartMsg
   reveal?: RevealMsg
   /** The song this device locked in this round. */
@@ -43,6 +44,7 @@ export function applyMsg(v: RoomView | null, m: ServerMsg): RoomView | null {
         rounds: m.rounds || v?.rounds || 0,
         deadlineMs: m.deadlineMs,
         paused: m.paused,
+        chat: m.chat ?? v?.chat ?? [],
         round: m.round ?? (m.phase === 'lobby' ? undefined : v?.round),
         reveal: m.reveal,
         myPick: m.myPick,
@@ -53,6 +55,9 @@ export function applyMsg(v: RoomView | null, m: ServerMsg): RoomView | null {
     case 'PLAYER_LOCKED':
       if (!v) return v
       return { ...v, players: v.players.map((p) => (p.id === m.playerId ? { ...p, locked: true } : p)) }
+    case 'CHAT':
+      if (!v) return v
+      return { ...v, chat: [...v.chat, m.msg].slice(-60) }
     case 'ROUND_REVEAL':
       if (!v) return v
       return {

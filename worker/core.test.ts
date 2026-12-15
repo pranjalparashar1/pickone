@@ -420,3 +420,33 @@ describe('player leaves mid-game (pause / resume / end)', () => {
     expect(snap.type === 'ROOM_STATE' && snap.reveal).toBeUndefined()
   })
 })
+
+describe('room chat', () => {
+  it('broadcasts sanitized chat messages during play and after the game ends', () => {
+    const r = room()
+    r.join('Ana')
+    r.join('Bo')
+    r.send('Ana', { type: 'CONFIG', mode: 'h2h' })
+    r.send('Ana', { type: 'START' })
+    r.send('Ana', { type: 'CHAT', text: '  hello\nworld  ' })
+    const sent = r.last('Bo', 'CHAT')
+    expect(sent?.type).toBe('CHAT')
+    if (sent?.type === 'CHAT') {
+      expect(sent.msg).toMatchObject({ name: 'Ana', text: 'hello world' })
+    }
+    // Blank messages are ignored.
+    r.send('Bo', { type: 'CHAT', text: '   ' })
+    expect(r.state.chat).toHaveLength(1)
+    // Post-game chat still works after END_GAME.
+    r.send('Ana', { type: 'END_GAME' })
+    expect(r.state.phase).toBe('ended')
+    r.send('Bo', { type: 'CHAT', text: 'gg!' })
+    expect(r.state.chat).toHaveLength(2)
+    expect(r.state.chat![1].text).toBe('gg!')
+    // Reconnecting player receives chat history in ROOM_STATE.
+    r.drop('Ana')
+    r.join('Ana')
+    const snap = r.last('Ana', 'ROOM_STATE')
+    expect(snap?.type === 'ROOM_STATE' && snap.chat?.map((c) => c.text)).toEqual(['hello world', 'gg!'])
+  })
+})

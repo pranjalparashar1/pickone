@@ -6,14 +6,15 @@ import { Board, songKey } from '../components/Board'
 import { Cat, catColor } from '../components/Cat'
 import { Header } from '../components/Header'
 import { Icon } from '../components/Icon'
+import { ModePicker, YearPicker } from '../components/Pickers'
 import { Logo, Setup } from '../components/Setup'
-import { catalog, preloadArt, yearsFor } from '../data'
+import { catalog, modes, preloadArt, yearsFor } from '../data'
 import { H2H_ROUNDS, planYears } from '../game'
 import type { Mode, RoundResult, Song } from '../types'
 import { CLIP_SECONDS, type Clip, type ClipPlayer, type ClipState } from '../youtube'
 import { me, roomPath, saveMe, saveToken } from './net'
 import { MatchConn, type MatchState } from './match'
-import { type ClientMsg, RoomConn, type RoomConnState, type RoomView, type RoundStartMsg } from './room'
+import { type ChatMsg, type ClientMsg, RoomConn, type RoomConnState, type RoomView, type RoundStartMsg } from './room'
 
 export interface Media {
   player: React.RefObject<ClipPlayer | null>
@@ -27,7 +28,7 @@ interface Props {
   code: string
   /** Set when this device just made the room: who it is and the settings it chose. */
   /** Who this device is, when it just made the room (`host`) or typed its code: it takes a seat straight away. */
-  create: { name: string; cat: number; mode: Mode; host: boolean } | null
+  create: { name: string; cat: number; mode: Mode; startYear?: number; host: boolean } | null
   media: Media
   /** Tells App the room's mode and screen, for the theme and layout. */
   onLook: (mode: Mode, phase: string) => void
@@ -64,7 +65,7 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
   useEffect(() => {
     const c = new RoomConn(code, setConn)
     connRef.current = c
-    if (create) c.join(create.name, create.cat, create.host ? [{ type: 'CONFIG', mode: create.mode }] : [])
+    if (create) c.join(create.name, create.cat, create.host ? [{ type: 'CONFIG', mode: create.mode, startYear: create.startYear }] : [])
     c.connect()
     return () => c.close()
     // `create` only matters for the first connection to a room.
@@ -130,8 +131,9 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
   }
   const home = leave
 
-  if (v.phase === 'lobby') return <Lobby v={v} send={send} banner={away} onHome={home} onLeave={leave} />
-  if (results) return <Results v={v} send={send} onLeave={leave} />
+  const chatDock = <ChatDock messages={v.chat} you={v.you} onSend={(text) => send({ type: 'CHAT', text })} />
+  if (v.phase === 'lobby') return <><Lobby v={v} send={send} banner={away} onHome={home} onLeave={leave} />{chatDock}</>
+  if (results) return <><Results v={v} send={send} onLeave={leave} />{chatDock}</>
 
   const totalRounds = v.rounds || (v.mode === 'h2h' ? H2H_ROUNDS : planYears(yearsFor(v.mode), v.startYear).length)
   const head = (
@@ -172,6 +174,7 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
           }}
         />
       )}
+      {chatDock}
     </>
   )
 }
@@ -242,6 +245,8 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
             ))}
           </ul>
 
+          {modes.length > 1 && <ModePicker modes={modes} mode={v.mode} disabled={!host} onMode={(m) => send({ type: 'CONFIG', mode: m })} />}
+          <YearPicker years={yearsFor(v.mode)} value={v.startYear} disabled={!host} placeholder={v.mode === 'h2h'} onChange={(y) => send({ type: 'CONFIG', mode: v.mode, startYear: y })} />
 
           {/* Start waits for someone to play against: a game started alone shuts the door on them. */}
           <button type="button" className="btn primary big" disabled={!host || !ready} onClick={() => send({ type: 'START' })}>
@@ -539,12 +544,16 @@ function PauseOverlay({ leftName, onEnd }: { leftName: string; onEnd: () => void
 export function QuickMatch({
   name,
   cat,
+  mode,
+  startYear,
   onMatched,
   onPrivateRoom,
   onCancel,
 }: {
   name: string
   cat: number
+  mode: Mode
+  startYear: number
   onMatched: (code: string) => void
   onPrivateRoom: () => void
   onCancel: () => void
@@ -556,7 +565,7 @@ export function QuickMatch({
   onMatchedRef.current = onMatched
 
   useEffect(() => {
-    const conn = new MatchConn(name, cat, setState, (code, token) => {
+    const conn = new MatchConn(name, cat, mode, startYear, setState, (code, token) => {
       saveToken(code, token)
       onMatchedRef.current(code)
     })
@@ -567,7 +576,7 @@ export function QuickMatch({
       window.clearTimeout(slowTimer)
       conn.cancel()
     }
-  }, [name, cat])
+  }, [name, cat, mode, startYear])
 
   const cancel = () => {
     connRef.current?.cancel()
@@ -621,5 +630,120 @@ export function QuickMatch({
         )}
       </div>
     </main>
+  )
+}
+
+// --- side chat (persists across rounds and post-game Results) -----------------------
+
+function ChatDock({ messages, you, onSend }: { messages: ChatMsg[]; you: string; onSend: (text: string) => void }) {
+  const [open, setOpen] = useState(false)
+  const [text, setText] = useState('')
+  const [seen, setSeen] = useState(messages.length)
+  const listRef = useRef<HTMLDivElement>(null)
+  const inputRef = useRef<HTMLInputElement>(null)
+
+  useEffect(() => {
+    if (open) {
+      setSeen(messages.length)
+      const el = listRef.current
+      if (el) el.scrollTop = el.scrollHeight
+    }
+  }, [open, messages.length])
+
+  const unread = open ? 0 : Math.max(0, messages.slice(seen).filter((m) => m.playerId !== you).length)
+  const last = messages.length > 0 ? messages[messages.length - 1] : null
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault()
+    const trimmed = text.trim()
+    if (!trimmed) return
+    onSend(trimmed)
+    setText('')
+    inputRef.current?.focus()
+  }
+
+  return (
+    <>
+      <div className="chat-strip-wrap">
+        <button
+          type="button"
+          className={'chat-strip' + (unread > 0 ? ' fresh' : '')}
+          aria-label={unread ? `Open chat (${unread} unread)` : 'Open chat'}
+          aria-expanded={open}
+          onClick={() => {
+            setSeen(messages.length)
+            setOpen(true)
+          }}
+        >
+          {last ? (
+            <>
+              <Cat cat={last.cat} size={20} />
+              <span className="chat-preview">
+                <b>{last.playerId === you ? 'You' : last.name}:</b> {last.text}
+              </span>
+            </>
+          ) : (
+            <>
+              <Icon name="chat" size={17} />
+              <span className="chat-preview muted">Chat…</span>
+            </>
+          )}
+          {unread > 0 ? (
+            <span className="chat-strip-badge">{unread > 9 ? '9+' : unread}</span>
+          ) : (
+            last && <Icon name="chat" size={16} />
+          )}
+        </button>
+      </div>
+      {open && (
+        <div className="chat-backdrop" onClick={() => setOpen(false)}>
+          <div className="card-panel chat-drawer" role="dialog" aria-label="Chat" onClick={(e) => e.stopPropagation()}>
+            <header className="chat-head">
+              <span className="chat-title">Chat</span>
+              <button type="button" className="chat-close" aria-label="Close chat" onClick={() => setOpen(false)}>
+                <Icon name="close" size={18} />
+              </button>
+            </header>
+            <div className="chat-list" ref={listRef}>
+              {messages.length === 0 ? (
+                <p className="chat-empty">Say hi</p>
+              ) : (
+                messages.map((m) => {
+                  const mine = m.playerId === you
+                  return (
+                    <div key={m.id} className={'chat-msg' + (mine ? ' mine' : '')}>
+                      {!mine && (
+                        <span className="chat-who" style={{ '--cat': catColor(m.cat) } as React.CSSProperties}>
+                          <Cat cat={m.cat} size={18} />
+                          <span>{m.name}</span>
+                        </span>
+                      )}
+                      <p className="chat-bubble">{m.text}</p>
+                    </div>
+                  )
+                })
+              )}
+            </div>
+            <form className="chat-form" onSubmit={submit}>
+              <input
+                ref={inputRef}
+                type="text"
+                value={text}
+                maxLength={160}
+                placeholder="Message…"
+                aria-label="Chat message"
+                autoComplete="off"
+                autoFocus
+                onKeyDown={(e) => e.stopPropagation()}
+                onChange={(e) => setText(e.target.value)}
+              />
+              <button type="submit" className="btn primary tiny" disabled={!text.trim()}>
+                Send
+              </button>
+            </form>
+          </div>
+        </div>
+      )}
+    </>
   )
 }
