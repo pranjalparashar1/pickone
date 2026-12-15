@@ -1036,9 +1036,7 @@
     "title": "Na Na Karte Pyar",
     "film": "Dhadkan",
     "isFilm": true,
-    "singers": [
-      "{{hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 2000,
     "videoId": "z4H1eXbnkKw",
@@ -1589,7 +1587,7 @@
     "isFilm": true,
     "singers": [
       "Kavita Krishnamurthy",
-      "[[Hariharan (singer)"
+      "Hariharan"
     ],
     "composer": null,
     "year": 2000,
@@ -2615,7 +2613,7 @@
     "film": "Hera Pheri",
     "isFilm": true,
     "singers": [
-      "[[KK (singer)"
+      "KK"
     ],
     "composer": null,
     "year": 2000,
@@ -3718,7 +3716,7 @@
     "singers": [
       "Sonu Nigam",
       "Vinod Rathod",
-      "[[Sushma Shrestha"
+      "Sushma Shrestha"
     ],
     "composer": null,
     "year": 2000,
@@ -3807,7 +3805,7 @@
     "singers": [
       "Abhijeet Bhattacharya",
       "Vinod Rathod",
-      "[[Hariharan (singer)"
+      "Hariharan"
     ],
     "composer": null,
     "year": 2000,
@@ -3902,7 +3900,7 @@
     "film": "Hera Pheri",
     "isFilm": true,
     "singers": [
-      "[[Richa Sharma (singer)"
+      "Richa Sharma"
     ],
     "composer": null,
     "year": 2000,

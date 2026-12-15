@@ -4,8 +4,11 @@
 // The resolver uses these as the real song names, so upload titles that put a
 // singer or lyricist where the song name goes no longer leak into the game, and
 // tracks with no upload found are listed for searching.
-// Run: node scripts/tracklists.mjs [year...]   (needs en.wikipedia.org; no key)
+// Run: node scripts/tracklists.mjs [year...] [--refresh]   (needs en.wikipedia.org; no key)
+// --refresh re-fetches films that already have a track list (track lists fetched before the Dec 2026
+// parser fix have cut-off singer names and song titles).
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { pathToFileURL } from 'node:url'
 
 const API = 'https://en.wikipedia.org/w/api.php'
 const UA = { 'User-Agent': 'pickone-tracklists/1.0 (non-commercial party game)' }
@@ -57,6 +60,23 @@ const strip = (s) =>
     .replace(/\s+/g, ' ')
     .trim()
 
+/** A singer's name with no leftover markup: "[[KK (singer)" (a link cut off at its "|") becomes "KK (singer)"
+ *  minus the disambiguation, so "KK"; a cut-off template ("{{hlist") or a stray "}" goes. */
+export const cleanSinger = (s) =>
+  s
+    .replace(/\[\[|\]\]/g, '')
+    .replace(/\{\{.*$/, '')
+    .replace(/[{}]/g, '')
+    .replace(/^(?:rap|vocals|additional vocals|featuring)(?: by)?\s*:\s*/i, '')
+    .replace(/\s*\((?:singer|rapper|musician|composer|band|actor|actress|lyricist)\)\s*$/i, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+/** Clean names, dropping anything that isn't a name: empty strings and track lengths such as "04:41". */
+export const cleanSingers = (list) => list.map(cleanSinger).filter((x) => x && !/^\d{1,2}:\d{2}$/.test(x))
+
+const singersOf = (s) => cleanSingers(s.split(/,|&| and /))
+
 /** Tracks from {{Track listing}} templates and from song tables. */
 export function parseTracks(text) {
   const tracks = []
@@ -74,14 +94,17 @@ export function parseTracks(text) {
         }
       }
     }
-    const block = text.slice(m.index, end)
+    // end is the second brace of the closing }}: cut before both, so the last field doesn't end in "}".
+    const block = text.slice(m.index, end - 1)
     const field = {}
-    for (const f of block.matchAll(/\|\s*([a-z_]+)(\d+)\s*=\s*([^|]*(?:\{\{[^{}]*\}\}[^|]*|\[\[[^\]]*\]\][^|]*)*)/gi)) {
+    // A field's value runs to the next "|" that is not inside a [[link|text]] or {{template|...}}: links are
+    // tried first, so "[[KK (singer)|KK]], [[Shreya Ghoshal]]" is read whole instead of stopping at "[[KK (singer)".
+    for (const f of block.matchAll(/\|\s*([a-z_]+)(\d+)\s*=\s*((?:\[\[[^\]]*\]\]|\{\{[^{}]*\}\}|[^|])*)/gi)) {
       ;(field[f[2]] ??= {})[f[1].toLowerCase()] = strip(f[3])
     }
     for (const n of Object.keys(field).sort((a, b) => a - b)) {
       const t = field[n].title
-      if (t) tracks.push({ title: t, singers: (field[n].extra ?? '').split(/,|&| and /).map((x) => x.trim()).filter(Boolean) })
+      if (t) tracks.push({ title: t, singers: singersOf(field[n].extra ?? '') })
     }
   }
   if (tracks.length) return tracks
@@ -105,12 +128,14 @@ export function parseTracks(text) {
         .split(/\n[|!]|\|\||!!/)
         .map((c) => strip(c.replace(/^[^|[\]{}]*\|(?!\|)/, '')))
       const t = cells[col]
-      if (t && !/^total|^length/i.test(t)) tracks.push({ title: t.replace(/^"|"$/g, ''), singers: sing >= 0 ? (cells[sing] ?? '').split(/,|&| and /).map((x) => x.trim()).filter(Boolean) : [] })
+      if (t && !/^total|^length/i.test(t)) tracks.push({ title: t.replace(/^"|"$/g, ''), singers: sing >= 0 ? singersOf(cells[sing] ?? '') : [] })
     }
     if (tracks.length) return tracks
   }
   return tracks
 }
+
+const refresh = process.argv.includes('--refresh')
 
 const isFilmOf = (p, y) => p && /film/i.test(p.desc) && new RegExp(`\\b${y}\\b`).test(p.desc)
 const isFilmPage = (p, y) => p && (isFilmOf(p, y) || (/\{\{\s*infobox film/i.test(p.text) && new RegExp(`\\b${y}\\b`).test(p.text.slice(0, 4000))))
@@ -121,7 +146,8 @@ async function year(y) {
   const uniq = [...new Map(films.map((f) => [f.film, f])).values()]
   const path = `data/tracklists/${y}.json`
   const out = existsSync(path) ? JSON.parse(readFileSync(path, 'utf8')) : {}
-  const todo = uniq.filter((f) => !out[f.film]?.tracks?.length)
+  // --refresh fetches every film again, e.g. after a parser fix; otherwise only films with no track list yet.
+  const todo = uniq.filter((f) => refresh || !out[f.film]?.tracks?.length)
   if (!todo.length) return out
   const names = (f) => [f.film, ...(f.aliases ?? [])]
   // Pass 1: the film's page under its usual titles.
@@ -169,5 +195,8 @@ async function year(y) {
   return out
 }
 
-const ys = process.argv.slice(2).map(Number).filter(Boolean)
-for (const y of ys.length ? ys : Array.from({ length: 36 }, (_, i) => 1990 + i)) await year(y)
+// Only fetch when run as a script, so tests can import parseTracks without touching the network.
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
+  const ys = process.argv.slice(2).map(Number).filter(Boolean)
+  for (const y of ys.length ? ys : Array.from({ length: 36 }, (_, i) => 1990 + i)) await year(y)
+}

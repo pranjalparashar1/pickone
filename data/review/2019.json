@@ -573,7 +573,7 @@
     "film": "Luka Chuppi",
     "isFilm": true,
     "singers": [
-      "[[Akhil (singer)"
+      "Akhil"
     ],
     "composer": null,
     "year": 2019,
@@ -1296,9 +1296,7 @@
     "title": "Apna Time Aayega",
     "film": "Gully Boy",
     "isFilm": true,
-    "singers": [
-      "{{Hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 2019,
     "videoId": "jFGKJBPFdUA",
@@ -2770,9 +2768,7 @@
     "title": "Azadi",
     "film": "Gully Boy",
     "isFilm": true,
-    "singers": [
-      "{{Hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 2019,
     "videoId": "4nCshJBODT4",
@@ -2819,7 +2815,7 @@
     "film": "Dabangg 3",
     "isFilm": true,
     "singers": [
-      "[[Badshah (rapper)"
+      "Badshah"
     ],
     "composer": null,
     "year": 2019,
@@ -2866,9 +2862,7 @@
     "title": "Mere Gully Mein",
     "film": "Gully Boy",
     "isFilm": true,
-    "singers": [
-      "{{Hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 2019,
     "videoId": "pGmbUdf6lEM",
@@ -3152,7 +3146,7 @@
     "film": "Dabangg 3",
     "isFilm": true,
     "singers": [
-      "[[Divya Kumar (singer)"
+      "Divya Kumar"
     ],
     "composer": null,
     "year": 2019,
@@ -5006,9 +5000,7 @@
     "title": "India 91",
     "film": "Gully Boy",
     "isFilm": true,
-    "singers": [
-      "{{Hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 2019,
     "videoId": "chxAfHiePAA",
@@ -5121,7 +5113,7 @@
     "film": "Pagalpanti",
     "isFilm": true,
     "singers": [
-      "[[Sajid–Wajid"
+      "Sajid–Wajid"
     ],
     "composer": null,
     "year": 2019,
@@ -5218,9 +5210,7 @@
     "title": "Goriye",
     "film": "Gully Boy",
     "isFilm": true,
-    "singers": [
-      "{{Hlist"
-    ],
+    "singers": [],
     "composer": null,
     "year": 2019,
     "videoId": "zIOChMnQ3jQ",

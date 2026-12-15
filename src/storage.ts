@@ -1,5 +1,7 @@
 import type { GameState, Mode } from './types'
 
+// These two keys keep the game's old name (save-one-hindi) on purpose: renaming them would lose
+// saved games and remembered names on every device that already has them.
 const KEY = 'save-one-hindi:game:v1'
 const NAMES = 'save-one-hindi:names:v1'
 const PLAYERS = 'pickone:players:v1'
