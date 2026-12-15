@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 10:50 UTC.
+Last updated: 15 Dec 2026, 11:05 UTC.
 
 ## What this project is
 
@@ -191,6 +191,15 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** Head to head theme, #64, merged on Pranjal's word (no testing site; small UI tweak). Pranjal picked Wada #255 from mockups in the
+  project's `h2h-colours/round-2/` (his rule: the page background stays black in every mode; only
+  the accents change). `.app.theme-h2h` in `index.css`: Calamine Blue `#78cdd0` primary with black
+  text, Pyrite Yellow `#cab356` badges and selected chips, Raw Sienna `#bb7125` Next button and
+  picker chips. `App.tsx` adds `theme-h2h` whenever the mode is head to head, including the start
+  screen with Head to head selected and everything Online, so switching modes eases into it like
+  cult does. Also fixed: on desktop, a player's ring around the losing card stretched the full board
+  height; head to head art is now a fixed square and the cards are centred.
 
 - **15 Dec 2026:** #62 (join by room code, Start needs two players) merged on Pranjal's word
   ("merge what's needed"). The push to `main` deployed the Worker (with the `need-players` rule) and Pages (run 49521619832, success).
