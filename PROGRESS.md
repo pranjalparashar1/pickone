@@ -193,10 +193,13 @@ As far as the record shows, none of these is settled yet unless marked:
 
 Newest first. One dated line or short paragraph per change.
 
+- **15 Dec 2026:** #62, Pranjal: the lobby shows only the code and Copy, nothing else (dropped the
+  "Room code" label too). Copy copies just the code.
+
 - **15 Dec 2026:** PR 4b (join by room code) opened as #62 and put on `staging`. Pranjal's ask: rooms
   are a code, not a link; random matches come later (no placeholder for them). The server already
   made 5-character codes from `ABCDEFGHJKLMNPQRSTUVWXYZ23456789` (no I, O, 0 or 1) and upper-cases
-  them, so no server change. Lobby: "Room code K7M2P" with Copy (copies the code only; the link and
+  them, so no server change. Lobby: the code (K7M2P) with Copy (copies the code only; the link and
   Share sheet are gone). Online start screen: under Create room, a Room code field and Join (enabled
   at 5 characters; `cleanCode` in `src/online/net.ts` upper-cases, drops spaces and dashes, and takes
   the code out of a pasted old link). Join takes the seat at once with the name and cat above it

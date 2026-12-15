@@ -185,7 +185,6 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
         </header>
         <div className="card-panel setup-form">
           <button type="button" className={'invite' + (copied ? ' done' : '')} onClick={copy} aria-label={`Room code ${v.code}, copy`}>
-            <span className="invite-label">Room code</span>
             <span className="invite-code">{v.code}</span>
             <span className="invite-act">
               <Icon name={copied ? 'check' : 'copy'} size={18} />
