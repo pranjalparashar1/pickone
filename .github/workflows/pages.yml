@@ -1,20 +1,18 @@
 name: Deploy to Cloudflare
 
-# Pushes to main deploy the same build to two places:
-#   1. the Cloudflare Pages project `pickonesong` (https://pickonesong.pages.dev), the address to share;
-#   2. the Cloudflare Worker named in wrangler.jsonc (https://pickone.pranjalparashar1.workers.dev),
-#      kept until pickonesong.pages.dev is verified. Online rooms will live in this Worker later
-#      (see PROGRESS.md, "Hosting").
+# Pushes to main deploy the site to the Cloudflare Pages project `pickonesong`
+# (https://pickonesong.pages.dev), the address to share.
+# The Worker named in wrangler.jsonc (https://pickone.pranjalparashar1.workers.dev) no longer gets
+# deploys (stopped 15 Dec 2026 on Pranjal's word); it keeps serving its last build. Online rooms
+# will live in that Worker later (see PROGRESS.md, "Hosting"), and their PR adds its deploy back.
+# Test changes first on the GitHub Pages testing site (staging.yml).
 # Lint, tests and the build must pass first, in the same job, before anything is uploaded.
 # Pull requests never deploy; ci.yml checks them.
 #
 # The deploy needs two repository secrets: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
-# The token needs "Account > Cloudflare Pages > Edit" as well as the Workers permissions.
+# The token needs "Account > Cloudflare Pages > Edit".
 # Until both exist the job stops at the first step with an error that names them.
 #
-# This file used to deploy to GitHub Pages. That deploy is gone because the build now uses
-# base '/', which would break the Pages site at /pickone/. The last Pages deployment keeps
-# serving until Pages is turned off in the repository settings.
 on:
   push:
     branches: [main]
@@ -51,12 +49,6 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
-      - name: Deploy to Cloudflare Workers
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          command: deploy
       - name: Create the Pages project if it doesn't exist
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

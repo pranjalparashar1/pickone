@@ -1,0 +1,57 @@
+name: Deploy testing site to GitHub Pages
+
+# The testing ground: https://pranjalparashar1.github.io/pickone/
+# Pushes to the `staging` branch build the game with the /pickone/ base path and publish it to
+# GitHub Pages. Try a change there (desktop and iPhone), then merge its PR to main, which deploys
+# the real site at https://pickonesong.pages.dev (pages.yml). See PROGRESS.md, "Testing site".
+#
+# "Run workflow" on the Actions tab also deploys any branch you pick, if the github-pages
+# environment allows that branch (Settings > Environments > github-pages > Deployment branches).
+on:
+  push:
+    branches: [staging]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: staging-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm test
+      - run: npm run build
+        env:
+          BASE_PATH: /pickone/
+      - name: Prepare the GitHub Pages copy
+        # Drop the Worker-only files, and add 404.html so deep links such as /pickone/r/CODE
+        # load the app (GitHub Pages has no SPA fallback; Cloudflare Pages must NOT get this file).
+        run: |
+          rm -f dist/wrangler.json dist/.assetsignore
+          cp dist/index.html dist/404.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
