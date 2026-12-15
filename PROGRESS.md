@@ -55,8 +55,8 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
   **`https://pickonesong.pages.dev`**, the address to share (live since 15 Dec, PR #55). Pranjal
   added the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` on 15 Dec.
 - **Worker `pickone`:** on `main` it gets no deploys (stopped 15 Dec on Pranjal's word).
-  PR 3 (open, see the table) makes it the online rooms backend and brings its deploy back in
-  `pages.yml`, so once that merges workers.dev also serves the current static build again.
+  Since PR 3 (#59) it is the online rooms backend and `pages.yml` deploys it again, so workers.dev
+  also serves the current static build.
   Don't delete it without asking Pranjal. The Cloudflare account has one other Worker,
   `harveys-send`, which pickone must never touch.
 - **Testing site:** GitHub Pages at **`https://pranjalparashar1.github.io/pickone/`**, deployed from
@@ -127,7 +127,7 @@ GitHub Pages for it.
 | (data fix) Co-singers | Restored co-singers lost with the Wikipedia markup in 19 songs; Sachin-Jigar kept as singers | Merged as #49 (`1088b5c`). |
 | 2. Host on a Cloudflare Worker | Static Assets Worker with SPA fallback, `base: '/'`, `@cloudflare/vite-plugin`, deploy with `cloudflare/wrangler-action` on push to `main` | Merged as #50 on Pranjal's word, 15 Dec. Approval Gate 1 passed (Pranjal, 15 Dec). |
 | 2b. Short address | Also deploy to Cloudflare Pages project `pickonesong` (`pickonesong.pages.dev`); rooms will live in the companion Worker (see "Hosting") | Merged as #55 on Pranjal's word, 15 Dec. Live. |
-| 3. `GameRoom` Durable Object | In the companion Worker `pickone` (see "Hosting"). `worker/index.ts` (routes, origin check), `worker/room.ts` (the Durable Object: WebSocket hibernation, SQLite-backed storage, one alarm), `worker/core.ts` (the room rules as pure functions): deadlines 150 s / 45 s / 15 s, host handover after 30 s, 30 minute expiry, reconnect tokens, 10 messages/s cap, no `views` before the reveal. Raw Durable Object API, no new packages. | PR open (see Changelog), waiting on Pranjal's merge. |
+| 3. `GameRoom` Durable Object | In the companion Worker `pickone` (see "Hosting"). `worker/index.ts` (routes, origin check), `worker/room.ts` (the Durable Object: WebSocket hibernation, SQLite-backed storage, one alarm), `worker/core.ts` (the room rules as pure functions): deadlines 150 s / 45 s / 15 s, host handover after 30 s, 30 minute expiry, reconnect tokens, 10 messages/s cap, no `views` before the reveal. Raw Durable Object API, no new packages. | Merged as #59 on Pranjal's word, 15 Dec. |
 | 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | Not started. Approval Gate 2 (three-device playtest) after it. |
 | 5. Random head to head | `worker/matchmaker.ts` singleton, Quick H2H queue, 60 s forfeit, 15 s fallback to an invite link (and optionally a ghost opponent) | Not started. |
 | 6. Hardening | Join throttling by IP, name blocklist for random matches, offline banner, 50-room load script; optional daily head to head | Not started. Approval Gate 3 (load test and public launch) after it. |
@@ -136,10 +136,8 @@ GitHub Pages for it.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** review and merge PR 3 (the rooms server). It has no screen yet, so the testing
-   site looks the same; pass-and-play there should be unchanged. On merge, `pages.yml` deploys the
-   Worker `pickone` again (the API token needs Workers Scripts Edit, which it had for PR 50).
-   After that, `node scripts/room-smoke.mjs https://pickone.pranjalparashar1.workers.dev
+1. **Claude:** confirm the first deploy with the rooms Worker succeeded (the API token needs
+   Workers Scripts Edit, which it had for PR 50). Then `node scripts/room-smoke.mjs https://pickone.pranjalparashar1.workers.dev
    https://pickonesong.pages.dev` checks the live rooms server from any computer with Node 22.
 2. **Claude:** PR 4, the online client (private rooms), on top of PR 3.
 
@@ -193,6 +191,10 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** #59 (PR 3, rooms server) merged on Pranjal's word. The push to `main` deploys the
+  Worker `pickone` with `GameRoom`, then Pages. Next: check the deploy run, then run
+  `scripts/room-smoke.mjs` against workers.dev if reachable.
 
 - **15 Dec 2026:** PR 3 opened as #59: the `GameRoom` Durable Object in the companion Worker `pickone`
   (`worker/`), raw Durable Object API, no new packages. Adds a `closeRound` action to the shared
