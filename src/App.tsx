@@ -116,7 +116,7 @@ export default function App() {
   // Clips are keyed by song, so a key always means the same video, across rounds and games.
   const clipOf = (round: number, idx: number, seconds = CLIP_SECONDS, fade = false): Clip => {
     const s = songsOf(ref.current!, round)[idx]
-    return { key: songKey(s), videoId: s.videoId, start: s.clipStart, seconds, fade }
+    return { key: songKey(s), videoId: s.videoId, previewUrl: s.previewUrl, start: s.clipStart, seconds, fade }
   }
 
   // Clips that carry on by themselves (onEnd set, or `fade`) fade out at the end.

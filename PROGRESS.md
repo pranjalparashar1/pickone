@@ -193,6 +193,7 @@ As far as the record shows, none of these is settled yet unless marked:
 
 Newest first. One dated line or short paragraph per change.
 
+- **15 Dec 2026:** Ad-free audio previews on iPhone: matched 601/630 songs (425/450 Classic, 176/180 Cult; 95.4%) to verified Apple Music / iTunes 30-second `.m4a` `previewUrl`s (`data/songs.json`, `data/cult/songs.json`), filtering out remixes/Jhankar/covers. Updated `ClipPlayer` (`src/youtube.ts`) to play via a single iOS-unlocked native `<audio>` element with `<audio preload="auto">` pre-warming and lazy YouTube IFrame fallback for the remaining 29 songs or any playback error. All YouTube view counts, ranking, and winner logic stay untouched. Branch `itunes-audio-previews` pushed to `staging` for real iPhone testing.
 - **15 Dec 2026:** Slow song starts on iPhone Safari (both sites; laptop fine, no ads there). Player
   code unchanged since v1.5.5; desktop Chromium starts cued clips in 0.3-0.65 s. Suspect: on iPhone the
   cued clip's playVideo() doesn't move within `CUE_GRACE_MS` (900 ms), so `youtube.ts` falls back to a

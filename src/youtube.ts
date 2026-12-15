@@ -1,7 +1,10 @@
-// Plays short clips from the canonical YouTube upload through the IFrame
-// Player API. Audio is never downloaded or re-hosted.
+// Plays short clips via native <audio> when a verified Apple Music / iTunes
+// preview URL is available (instant, ad-free on iPhone Safari and desktop), and
+// falls back to the canonical YouTube upload through the IFrame Player API when
+// no preview URL is present or if audio playback fails. Audio is never downloaded
+// or re-hosted.
 //
-// YouTube's terms in practice:
+// YouTube's terms in practice (for fallback clips):
 // - A player that plays (including any ad) is always on screen and at least
 //   200x200 (Required Minimum Functionality). Here it sits exactly on the
 //   artwork of the card that is playing, so it reads as the card coming alive
@@ -50,6 +53,8 @@ export const FADE_MS = 500
 // Long enough to sit through a YouTube pre-roll ad, which plays on the card
 // before the clip. A shorter wait marked ad-led clips as unavailable.
 const LOAD_TIMEOUT_MS = 30000
+// Shorter timeout for direct <audio> previews before falling back to YouTube.
+const AUDIO_LOAD_TIMEOUT_MS = 8000
 const UNAVAILABLE_PAUSE_MS = 1200
 const MIN_SIZE = 200
 // How long a pre-cued clip gets to start moving (BUFFERING or PLAYING) after playVideo() before we give up
@@ -60,6 +65,9 @@ const CUE_GRACE_MS = 2500
 // Players kept alive: one on screen, one cueing the next clip, the rest holding
 // recently played clips paused so a replay is a seek, not a fresh load.
 const MAX_SLOTS = 5
+// Tiny 44-byte silent WAV used once on the first user tap to unlock the single
+// <audio> element on iOS Safari so auto-advancing reveal chains play with sound.
+const SILENT_WAV = 'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA'
 
 export type ClipStatus = 'idle' | 'loading' | 'playing' | 'paused' | 'unavailable'
 export interface ClipState {
@@ -73,6 +81,8 @@ export interface ClipState {
 export interface Clip {
   key: string
   videoId: string | null
+  /** Direct 30-second audio preview URL (Apple Music / iTunes). Played via <audio> when present. */
+  previewUrl?: string | null
   start: number
   seconds?: number
   /** Fade sound and picture out over the last FADE_MS (no fade-in). */
@@ -87,6 +97,19 @@ interface Current {
   /** YouTube reported BUFFERING or PLAYING (an ad counts), so the start request took. */
   moving?: boolean
   /** ms of the clip still to play; the timer only runs while YouTube says PLAYING. */
+  remaining: number
+  since: number
+  fade: boolean
+  fading?: boolean
+  onEnd?: () => void
+}
+
+interface AudioCurrent {
+  token: number
+  key: string
+  clip: Clip
+  started: boolean
+  /** ms of the clip still to play; the timer only runs while <audio> is playing. */
   remaining: number
   since: number
   fade: boolean
@@ -128,12 +151,16 @@ function loadApi(): Promise<boolean> {
 
 export class ClipPlayer {
   private slots: Slot[] = []
-  private api: Promise<boolean>
+  private api: Promise<boolean> | null = null
   private token = 0
   private cur: Current | null = null
+  private curAudio: AudioCurrent | null = null
   private timers: number[] = []
   private listeners = new Set<(s: ClipState) => void>()
   private raf = 0
+  private audio: HTMLAudioElement
+  private preloadAudio: HTMLAudioElement
+  private audioUnlocked = false
   state: ClipState = { key: null, status: 'idle' }
 
   /**
@@ -147,9 +174,46 @@ export class ClipPlayer {
   constructor(layer: HTMLElement, anchorFor: (key: string) => HTMLElement | null) {
     this.layer = layer
     this.anchorFor = anchorFor
-    this.api = loadApi()
-    this.addSlot()
-    this.addSlot()
+
+    this.audio = document.createElement('audio')
+    this.audio.preload = 'auto'
+    this.audio.setAttribute('playsinline', '')
+    this.audio.addEventListener('playing', () => this.onAudioPlaying())
+    this.audio.addEventListener('waiting', () => this.onAudioWaiting())
+    this.audio.addEventListener('ended', () => this.onAudioEnded())
+    this.audio.addEventListener('error', () => this.onAudioError())
+
+    this.preloadAudio = document.createElement('audio')
+    this.preloadAudio.preload = 'auto'
+
+    // Unlock the single <audio> element on the user's first gesture so iOS Safari
+    // allows subsequent auto-advancing clips in the reveal chain to play with sound.
+    const unlock = () => {
+      if (this.audioUnlocked) return
+      this.audioUnlocked = true
+      document.removeEventListener('pointerdown', unlock, true)
+      document.removeEventListener('touchstart', unlock, true)
+      document.removeEventListener('click', unlock, true)
+      if (this.curAudio) return
+      try {
+        this.audio.src = SILENT_WAV
+        const p = this.audio.play()
+        if (p) {
+          void p
+            .then(() => {
+              if (!this.curAudio) this.audio.pause()
+            })
+            .catch(() => {
+              this.audioUnlocked = false
+            })
+        }
+      } catch {
+        this.audioUnlocked = false
+      }
+    }
+    document.addEventListener('pointerdown', unlock, true)
+    document.addEventListener('touchstart', unlock, true)
+    document.addEventListener('click', unlock, true)
   }
 
   private volume = 100
@@ -157,7 +221,23 @@ export class ClipPlayer {
   setVolume(v: number) {
     this.volume = v
     // A clip in its closing fade keeps ramping down from where it is.
+    if (!this.curAudio?.fading) {
+      try {
+        this.audio.volume = Math.max(0, Math.min(1, v / 100))
+      } catch {
+        /* iOS Safari treats audio.volume as read-only */
+      }
+    }
     for (const s of this.slots) if (s.ready && !(this.cur?.fading && this.cur.slot === s)) s.player!.setVolume(v)
+  }
+
+  private ensureYouTube(): Promise<boolean> {
+    if (!this.api) {
+      this.api = loadApi()
+      this.addSlot()
+      this.addSlot()
+    }
+    return this.api
   }
 
   private addSlot(): Slot {
@@ -168,7 +248,7 @@ export class ClipPlayer {
     this.layer.appendChild(wrap)
     const slot: Slot = { player: null, ready: false, wrap, cued: null, held: null, used: 0 }
     this.slots.push(slot)
-    void this.api.then((ok) => {
+    void this.ensureYouTube().then((ok) => {
       if (!ok) return
       slot.player = new window.YT!.Player(el, {
         width: '100%',
@@ -222,7 +302,7 @@ export class ClipPlayer {
 
   // --- placement --------------------------------------------------------
 
-  /** Keep the active player glued to its card while a clip is on. */
+  /** Keep the active player glued to its card while a YouTube clip is on. */
   private track = () => {
     const cur = this.cur
     if (!cur) return
@@ -265,8 +345,9 @@ export class ClipPlayer {
   private pending: Clip | null = null
 
   /**
-   * Cue the clip that will most likely play next in the spare player, so it
-   * starts without a fresh metadata round trip. Plays nothing.
+   * Pre-warm the clip that will most likely play next. For direct audio previews,
+   * hints the browser cache via a dedicated preload element; for YouTube fallback
+   * clips, cues metadata in a spare player (plays nothing).
    */
   prepare(clip: Clip | null) {
     this.pending = clip
@@ -275,8 +356,17 @@ export class ClipPlayer {
 
   private flushPrepare() {
     const clip = this.pending
-    if (!clip?.videoId) return
+    if (!clip) return
+    if (clip.previewUrl) {
+      if (this.preloadAudio.src !== clip.previewUrl) {
+        this.preloadAudio.src = clip.previewUrl
+        this.preloadAudio.load()
+      }
+      return
+    }
+    if (!clip.videoId) return
     if (this.cur?.key === clip.key) return
+    this.ensureYouTube()
     // Already cued somewhere: don't cue it a second time into the player that
     // just stopped (v1.2 bug: that player's own PAUSED event then cancelled the
     // next clip's timers and the reveal stalled).
@@ -300,10 +390,151 @@ export class ClipPlayer {
    * turns out to be unavailable, so the reveal keeps moving either way.
    */
   play(clip: Clip, onEnd?: () => void) {
+    if (clip.previewUrl) {
+      this.playAudio(clip, onEnd)
+    } else {
+      this.playYouTube(clip, onEnd)
+    }
+  }
+
+  private playAudio(clip: Clip, onEnd?: () => void) {
+    this.halt(false)
+    const token = ++this.token
+    const ms = (clip.seconds ?? CLIP_SECONDS) * 1000
+    const cur: AudioCurrent = { token, key: clip.key, clip, started: false, remaining: ms, since: 0, fade: !!clip.fade, onEnd }
+    this.curAudio = cur
+    this.set({ key: clip.key, status: 'loading' })
+    try {
+      this.audio.volume = Math.max(0, Math.min(1, this.volume / 100))
+    } catch {
+      /* ignore */
+    }
+    const url = clip.previewUrl!
+    if (this.audio.src !== url) {
+      this.audio.src = url
+    }
+    try {
+      this.audio.currentTime = 0
+    } catch {
+      /* metadata not loaded yet; browser starts at 0 */
+    }
+    this.later(AUDIO_LOAD_TIMEOUT_MS, () => {
+      if (this.curAudio?.token === token && !this.curAudio.started) this.fallbackToYouTube(cur)
+    })
+    const p = this.audio.play()
+    if (p) {
+      void p.catch((err: unknown) => {
+        if (this.curAudio?.token !== token) return
+        if (err instanceof DOMException && err.name === 'AbortError') return
+        // If the browser refused autoplay before any tap, stay in 'loading' so a single tap
+        // on the card starts it cleanly inside the tap (same behaviour as YouTube on iOS).
+        if (err instanceof DOMException && err.name === 'NotAllowedError') return
+        this.fallbackToYouTube(cur)
+      })
+    }
+  }
+
+  private fallbackToYouTube(cur: AudioCurrent) {
+    if (this.curAudio !== cur) return
+    this.clearTimers()
+    try {
+      this.audio.pause()
+    } catch {
+      /* ignore */
+    }
+    this.curAudio = null
+    if (cur.clip.videoId) {
+      this.playYouTube({ ...cur.clip, previewUrl: null }, cur.onEnd)
+    } else {
+      this.failAudio(cur)
+    }
+  }
+
+  private failAudio(cur: AudioCurrent) {
+    this.clearTimers()
+    this.set({ key: cur.key, status: 'unavailable' })
+    const token = cur.token
+    this.later(UNAVAILABLE_PAUSE_MS, () => {
+      if (this.token !== token) return
+      this.set({ key: null, status: 'idle' })
+      cur.onEnd?.()
+      this.flushPrepare()
+    })
+  }
+
+  private onAudioPlaying() {
+    const cur = this.curAudio
+    if (!cur) return
+    cur.started = true
+    this.clearTimers()
+    cur.since = performance.now()
+    this.set({ key: cur.key, status: 'playing' })
+    const token = cur.token
+    this.later(Math.max(0, cur.remaining), () => {
+      if (this.curAudio?.token === token) this.finish()
+    })
+    if (cur.fade) {
+      this.later(Math.max(0, cur.remaining - FADE_MS), () => {
+        if (this.curAudio?.token === token) this.startAudioFade(cur)
+      })
+    }
+  }
+
+  private onAudioWaiting() {
+    const cur = this.curAudio
+    if (!cur || !cur.started || !cur.since) return
+    cur.remaining -= performance.now() - cur.since
+    cur.since = 0
+    this.clearTimers()
+    this.unfadeAudio(cur)
+    this.set({ key: cur.key, status: 'playing' })
+  }
+
+  private onAudioEnded() {
+    const cur = this.curAudio
+    if (cur && cur.started) this.finish()
+  }
+
+  private onAudioError() {
+    const cur = this.curAudio
+    if (!cur) return
+    this.fallbackToYouTube(cur)
+  }
+
+  private startAudioFade(cur: AudioCurrent) {
+    const ms = Math.max(50, Math.min(FADE_MS, cur.remaining - (performance.now() - cur.since)))
+    const t0 = performance.now()
+    cur.fading = true
+    this.set({ key: cur.key, status: 'playing', fading: true })
+    const step = () => {
+      if (this.curAudio !== cur || !cur.fading) return
+      const f = Math.max(0, 1 - (performance.now() - t0) / ms)
+      try {
+        this.audio.volume = Math.max(0, Math.min(1, (this.volume / 100) * f))
+      } catch {
+        /* ignore */
+      }
+      if (f > 0) this.later(40, step)
+    }
+    step()
+  }
+
+  private unfadeAudio(cur: AudioCurrent) {
+    if (!cur.fading) return
+    cur.fading = false
+    try {
+      this.audio.volume = Math.max(0, Math.min(1, this.volume / 100))
+    } catch {
+      /* ignore */
+    }
+  }
+
+  private playYouTube(clip: Clip, onEnd?: () => void) {
     const prev = this.cur?.slot
     this.halt(false)
     const token = ++this.token
     const ms = (clip.seconds ?? CLIP_SECONDS) * 1000
+    const api = this.ensureYouTube()
     // Prefer a player that holds this clip (replay) or has it cued, else a free one.
     const slot =
       this.slots.find((s) => s.ready && s.held === clip.key) ??
@@ -339,7 +570,7 @@ export class ClipPlayer {
     }
     // Call synchronously when ready so the first tap counts as a user gesture.
     if (slot.ready) go()
-    else void this.api.then((ok) => (ok ? this.whenReady(slot, token, go) : this.fail()))
+    else void api.then((ok) => (ok ? this.whenReady(slot, token, go) : this.fail()))
   }
 
   private whenReady(slot: Slot, token: number, go: () => void) {
@@ -350,6 +581,22 @@ export class ClipPlayer {
 
   /** Pause the current clip; its countdown (and any auto-advance) waits too. */
   pause() {
+    if (this.curAudio) {
+      const cur = this.curAudio
+      if (this.state.status === 'paused') return
+      if (!cur.started) return this.halt()
+      try {
+        this.audio.pause()
+      } catch {
+        /* ignore */
+      }
+      if (cur.since) cur.remaining -= performance.now() - cur.since
+      cur.since = 0
+      this.clearTimers()
+      this.unfadeAudio(cur)
+      this.set({ key: cur.key, status: 'paused' })
+      return
+    }
     const cur = this.cur
     if (!cur || this.state.status === 'paused') return
     // Nothing to hold yet (still loading or in an ad): just stop.
@@ -363,6 +610,18 @@ export class ClipPlayer {
   }
 
   resume() {
+    if (this.curAudio) {
+      if (this.state.status !== 'paused') return
+      try {
+        this.audio.volume = Math.max(0, Math.min(1, this.volume / 100))
+      } catch {
+        /* ignore */
+      }
+      void this.audio.play().catch(() => {
+        /* ignore */
+      })
+      return
+    }
     const cur = this.cur
     if (!cur || this.state.status !== 'paused') return
     cur.slot.player?.playVideo()
@@ -478,10 +737,10 @@ export class ClipPlayer {
   }
 
   private finish() {
-    const cur = this.cur
+    const onEnd = this.curAudio?.onEnd ?? this.cur?.onEnd
     // onEnd usually starts the next clip, which takes care of cueing.
-    this.halt(!cur?.onEnd)
-    cur?.onEnd?.()
+    this.halt(!onEnd)
+    onEnd?.()
   }
 
   /** Stop without firing onEnd. */
@@ -489,6 +748,16 @@ export class ClipPlayer {
     this.clearTimers()
     this.token++
     cancelAnimationFrame(this.raf)
+    const curAudio = this.curAudio
+    this.curAudio = null
+    if (curAudio) {
+      try {
+        this.audio.pause()
+      } catch {
+        /* ignore */
+      }
+      this.unfadeAudio(curAudio)
+    }
     const cur = this.cur
     this.cur = null
     if (cur) {
