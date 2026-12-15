@@ -1017,7 +1017,10 @@
     "film": "Hum Tum",
     "isFilm": true,
     "singers": [
-      "Shaan"
+      "Shaan",
+      "Saif Ali Khan",
+      "Alka Yagnik",
+      "Rani Mukerji"
     ],
     "composer": null,
     "year": 2004,
@@ -1099,7 +1102,8 @@
     "film": "Dhoom",
     "isFilm": true,
     "singers": [
-      "Abhijeet Bhattacharya"
+      "Abhijeet Bhattacharya",
+      "Sowmya Raoh"
     ],
     "composer": null,
     "year": 2004,
@@ -1465,7 +1469,8 @@
     "film": "Dhoom",
     "isFilm": true,
     "singers": [
-      "Shaan"
+      "Shaan",
+      "Shreya Ghoshal"
     ],
     "composer": null,
     "year": 2004,

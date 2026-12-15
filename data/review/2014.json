@@ -4,7 +4,8 @@
     "film": "Khoobsurat",
     "isFilm": true,
     "singers": [
-      "Badshah"
+      "Badshah",
+      "Aastha Gill"
     ],
     "composer": null,
     "year": 2014,
@@ -581,7 +582,9 @@
     "isFilm": true,
     "singers": [
       "Bappi Lahiri",
-      "KK"
+      "KK",
+      "Neeti Mohan",
+      "Vishal Dadlani"
     ],
     "composer": null,
     "year": 2014,
