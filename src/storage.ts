@@ -41,7 +41,7 @@ export function loadPlayers(): { count: number; avatars: number[] } {
   } catch {
     /* ignore */
   }
-  return { count: loadNames().length || 2, avatars: [] }
+  return { count: loadNames().length || 1, avatars: [] }
 }
 
 export function savePlayers(count: number, avatars: number[]) {

@@ -16,7 +16,7 @@ interface Props {
   onResume: () => void
   onDiscard: () => void
   onStart: (players: string[], avatars: number[] | null, startYear: number, mode: Mode) => void
-  /** Online: the Pass & play / Online switch is shown when onOnline is given. */
+  /** Online: the Play here / Online switch is shown when onOnline is given. */
   online?: boolean
   onOnline?: (on: boolean) => void
   /** Online: this device's player, remembered from the last room. */
@@ -224,7 +224,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
         {onOnline && !join && (
           <div className="where where-full" role="radiogroup" aria-label="Where you play">
             <button type="button" role="radio" aria-checked={!online} className={!online ? 'on' : undefined} onClick={() => onOnline(false)}>
-              Pass & play
+              Play here
             </button>
             <button type="button" role="radio" aria-checked={!!online} className={online ? 'on' : undefined} onClick={() => onOnline(true)}>
               Online
