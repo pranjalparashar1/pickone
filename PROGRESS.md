@@ -125,8 +125,8 @@ a quick pass-and-play round on a phone (PRs 0, 1 and 49 were merged without a br
 As far as the record shows, none of these is settled yet unless marked:
 
 - Default branch: settled, it is `main` (15 Dec). Stale branches: Pranjal's to delete (see above).
-- Cloudflare account: he has one and has connected it to Claude for reading. Still open:
-  `workers.dev` or a custom domain (PR #50 uses `workers.dev`). The two secrets are in place.
+- Cloudflare account: he has one and has connected it to Claude for reading. Address:
+  settled, `pickonesong.pages.dev` (15 Dec, see "Hosting"). The two secrets are in place.
 - Packages: `wrangler` and `@cloudflare/vite-plugin` are approved. `@cloudflare/vitest-pool-workers`
   is not yet approved. Still open: `partyserver` and `partysocket`, or the raw Durable Object
   hibernation API with no extra runtime packages.
