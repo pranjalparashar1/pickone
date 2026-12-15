@@ -57,6 +57,7 @@ export function Board(p: Props) {
         const key = songKey(s)
         const live = clip.key === key ? clip.status : 'idle'
         const on = live === 'playing' || live === 'loading'
+        const ytLive = live !== 'idle' && live !== 'unavailable' && clip.key === key && clip.source === 'youtube'
         const noClip = unavailable.has(key) || live === 'unavailable'
         const art = artFor(s)
         const win = result?.winners.includes(songIdx)
@@ -74,6 +75,7 @@ export function Board(p: Props) {
         if (pickers.length) cls.push('picked')
         if (noClip) cls.push('no-clip')
         if (rings) cls.push('ringed')
+        if (ytLive) cls.push('live-yt')
         if (live !== 'idle' && clip.key === key && clip.fading) cls.push('fading')
         return (
           <li key={result ? songIdx : slot} className={cls.join(' ')} style={result ? (style as React.CSSProperties) : undefined}>
@@ -103,9 +105,11 @@ export function Board(p: Props) {
                   }}
                 />
               )}
-              <span className="art-btn" aria-hidden>
-                {on ? <Eq /> : <Icon name="play" size={22} />}
-              </span>
+              {!on && (
+                <span className="art-btn" aria-hidden>
+                  <Icon name="play" size={22} />
+                </span>
+              )}
               {result && <span className="rank">{slot + 1}</span>}
             </button>
             <div className="plaster">
@@ -183,12 +187,3 @@ export function shareLabels(fs: number[]) {
   })
 }
 
-function Eq() {
-  return (
-    <span className="eq">
-      <i />
-      <i />
-      <i />
-    </span>
-  )
-}
