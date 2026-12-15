@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 11:05 UTC.
+Last updated: 15 Dec 2026, 14:00 UTC.
 
 ## What this project is
 
@@ -137,10 +137,12 @@ GitHub Pages for it.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** say if songs still spin on the iPhone after #65 (cued clips get 2.5 s before a fresh load); if so, send a `?debug` log.
-2. **Pranjal:** try room codes on https://pickonesong.pages.dev (live since #62).
-3. **Pranjal:** Approval Gate 2 (three devices, real iPhone, a mid-round refresh).
-4. **Claude:** PR 5, random head to head (`Matchmaker`), after that.
+1. **Pranjal:** look at the head to head start screen fix (PR from branch `claude/project-thread-l9et7u`)
+   and say if it can merge.
+2. **Pranjal:** say if songs still spin on the iPhone after #65 (cued clips get 2.5 s before a fresh load); if so, send a `?debug` log.
+3. **Pranjal:** try room codes on https://pickonesong.pages.dev (live since #62).
+4. **Pranjal:** Approval Gate 2 (three devices, real iPhone, a mid-round refresh).
+5. **Claude:** PR 5, random head to head (`Matchmaker`), after that.
 
 Pranjal's own housekeeping, any time: delete the stale `claude/*` branches (the default branch is
 already `main`). Also still open: a real iPhone SE check of the answer screen (PR 0) and
@@ -192,6 +194,16 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** Start screen, Pranjal's ask: switching to Head to head should look like a pure
+  colour change. It moved every line down 31 px because the hidden Start year row (44 px plus the
+  form's 18 px gap) left the vertically centred form shorter. Now head to head keeps that row in
+  place but invisible (`YearPicker`'s new `placeholder` prop: `.keep-space { visibility: hidden }`,
+  `inert`, `aria-hidden`). Checked in Chromium at 390x844 and 1280x800 with 1 and 4 players: the
+  logo, mode buttons, mode text and Start sit at the same pixel in all three modes. 81 tests pass,
+  lint unchanged (16 warnings). Screenshots in the project's `h2h-align/`. Opened as a PR, waiting
+  on Pranjal's word to merge. Not put on `staging` (small UI tweak; a force push there was refused
+  by auto mode).
 
 - **15 Dec 2026:** Slow song starts on iPhone Safari (both sites; laptop fine, no ads there). Player
   code unchanged since v1.5.5; desktop Chromium starts cued clips in 0.3-0.65 s. Suspect: on iPhone the

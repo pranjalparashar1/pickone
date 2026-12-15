@@ -33,7 +33,7 @@ export function ModePicker({ modes, mode, onMode, disabled }: { modes: Mode[]; m
   )
 }
 
-export function YearPicker({ years, value, onChange, disabled }: { years: number[]; value: number; onChange: (y: number) => void; disabled?: boolean }) {
+export function YearPicker({ years, value, onChange, disabled, placeholder }: { years: number[]; value: number; onChange: (y: number) => void; disabled?: boolean; placeholder?: boolean }) {
   // The year grid opens in a popup over the screen, so the screen itself never grows or scrolls.
   const [open, setOpen] = useState(false)
   const dlg = useRef<HTMLDialogElement>(null)
@@ -46,8 +46,10 @@ export function YearPicker({ years, value, onChange, disabled }: { years: number
     } else if (!open && d.open) d.close()
   }, [open])
 
+  // placeholder: invisible but still taking its space, so a mode without a start year (head to head)
+  // leaves every other line of the start screen exactly where it was.
   return (
-    <div className="field">
+    <div className={'field' + (placeholder ? ' keep-space' : '')} aria-hidden={placeholder || undefined} inert={placeholder || undefined}>
       <span className="label">Start year</span>
       <button
         type="button"
