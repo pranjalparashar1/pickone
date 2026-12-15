@@ -1,12 +1,27 @@
 # pickone: progress and next steps
 
-> **For any assistant (Claude or otherwise) working on this repo:** read this file before you
-> do anything else. Whenever your work changes the project's state (a PR opened, merged or
-> closed, a deploy, a decision made, a step finished), update this file in the same PR, including
-> the changelog at the bottom. Check what it says against GitHub before you rely on it, because
-> GitHub is the source of truth.
+## Read this first
 
-Last updated: 15 Dec 2026, 06:45 UTC.
+This file is the shared memory for whoever works on pickone, whether that is Claude in one app or
+another assistant somewhere else. Pranjal switches between assistants by saying "read the progress
+file, let's go", so read it from top to bottom before you do anything.
+
+- **What pickone is:** a pass-and-play party game about Hindi film songs, now being given online
+  multiplayer on Cloudflare (see "What this project is" below).
+- **Where things stand:** see "Current state" and the PR table.
+- **What to do next:** take the first item under "Next steps" that is yours. If the next step is
+  Pranjal's, tell him what it is and wait.
+- **The one rule:** every time you change something (code, config, a deploy, a PR opened, merged
+  or closed, a decision made), add a dated line or short paragraph to the Changelog at the bottom
+  and update "Current state" and "Next steps" to match, in the same PR or commit as the change.
+  The next assistant knows only what this file says.
+
+Work from `origin/main`: the GitHub default branch is still the old v1 commit, which has none of
+these files. GitHub is the source of truth, so check this file against it before you rely on it.
+The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
+pass-and-play working) apply to everyone.
+
+Last updated: 15 Dec 2026, 06:55 UTC.
 
 ## What this project is
 
@@ -32,7 +47,7 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
 
 ## Current state
 
-- **`main`** is at `1088b5c` (PR #49). Lint passes with 13 pre-existing warnings, 48 tests pass,
+- **`main`** is at `0fee7e9` (PR #51, this file and the handover). Lint passes with 13 pre-existing warnings, 48 tests pass,
   and the build passes.
 - **Live site:** GitHub Pages, deployed from `main` by `.github/workflows/pages.yml`, presumably at
   `https://pranjalparashar1.github.io/pickone/` (not checked from here). It keeps serving its last
@@ -76,8 +91,9 @@ In order. Each line says who does it and what it waits on.
    and the WebSocket library).
 7. **Claude:** start PR 3 once Gate 1 has passed and the PR 3 packages are approved.
 
-Pranjal's own housekeeping, any time: set the GitHub default branch to `main`, and delete the
-stale `claude/*` branches. Also still open: a real iPhone SE check of the answer screen (PR 0) and
+Pranjal's own housekeeping, any time: set the GitHub default branch to `main` (until then, an
+assistant that clones the repo or opens it on GitHub lands on v1 and won't see this file or
+`CLAUDE.md`), and delete the stale `claude/*` branches. Also still open: a real iPhone SE check of the answer screen (PR 0) and
 a quick pass-and-play round on a phone (PRs 0, 1 and 49 were merged without a browser run).
 
 ## Open decisions (from the handover's section 6)
@@ -122,6 +138,10 @@ As far as the record shows, none of these is settled yet unless marked:
 
 ## Changelog
 
+Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** Added the "Read this first" block above, plus `CLAUDE.md` and `AGENTS.md`
+  at the repo root, so any assistant that opens the repo reads this file first and keeps it updated.
 - **15 Dec 2026:** Added this file and committed the handover as `docs/multiplayer-handover.md`.
 - **15 Dec 2026:** PR 2 opened as #50 (Cloudflare Worker hosting); CI passed; waiting on secrets
   and Pranjal's merge.
