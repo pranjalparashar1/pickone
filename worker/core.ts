@@ -5,12 +5,12 @@ import { type Catalog, type GameState, type Mode, randomSeed, reduce, roundPoint
 
 export const MAX_PLAYERS = 8
 export const NAME_MAX = 16
-/** Pick deadline for a 10-song round: ten 7 s clips plus pre-roll ads. */
-export const PICK_MS = 150_000
-/** Pick deadline for a head to head round (2 songs). */
-export const H2H_PICK_MS = 45_000
+/** Pick deadline for a 10-song round: ten 9 s ad-free clips plus 30 s to decide. */
+export const PICK_MS = 120_000
+/** Pick deadline for a head to head round (2 songs: 18 s of clips plus 12 s to decide). */
+export const H2H_PICK_MS = 30_000
 /** How long the answer stays up before the next round starts (the host can tap Next sooner). */
-export const ANSWER_MS = 15_000
+export const ANSWER_MS = 10_000
 /** A host away this long hands the room to the next connected player. */
 export const HOST_GRACE_MS = 30_000
 /** A room with no activity this long is wiped and its sockets closed. */
