@@ -4,6 +4,7 @@
 //   GET  /api/status       -> { ok: true }
 //   POST /api/rooms        -> { code } : a new private room
 //   GET  /api/room/:code   -> WebSocket into that room (see worker/core.ts for the messages)
+//   GET  /api/preview/deezer/:id -> { previewUrl } : fresh 30s MP3 preview from Deezer (cached 5m)
 //
 // Browsers may only call /api from the allowed origins (ALLOWED_ORIGINS in wrangler.jsonc), this Worker's own
 // address, and localhost.
@@ -61,6 +62,23 @@ export default {
       if (!isRoomCode(code)) return new Response('No such room', { status: 404 })
       if (request.headers.get('Upgrade') !== 'websocket') return new Response('Expected a WebSocket', { status: 426 })
       return env.GAME_ROOM.get(env.GAME_ROOM.idFromName(code)).fetch(request)
+    }
+
+    const dz = url.pathname.match(/^\/api\/preview\/deezer\/(\d{1,15})$/)
+    if (dz) {
+      if (request.method !== 'GET') return json({ error: 'method' }, 405, origin)
+      try {
+        const res = await fetch(`https://api.deezer.com/track/${dz[1]}`, { cf: { cacheTtl: 300, cacheEverything: true } })
+        if (!res.ok) return json({ error: 'upstream' }, 502, origin)
+        const data = (await res.json()) as { preview?: string }
+        const previewUrl = typeof data.preview === 'string' && data.preview.startsWith('https://') ? data.preview : null
+        if (!previewUrl) return json({ error: 'no-preview' }, 404, origin)
+        const headers: Record<string, string> = { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300' }
+        if (origin) Object.assign(headers, { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' })
+        return new Response(JSON.stringify({ previewUrl }), { status: 200, headers })
+      } catch {
+        return json({ error: 'upstream' }, 502, origin)
+      }
     }
 
     return json({ error: 'not-found' }, 404, origin)

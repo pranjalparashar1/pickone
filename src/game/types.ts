@@ -24,6 +24,8 @@ export interface Song {
   previewStart?: number
   /** Apple Music / iTunes store URL for the previewed track. */
   appleMusicUrl?: string
+  /** Optional Deezer track id used via the Worker proxy when Apple Music has no preview. */
+  deezerId?: number
   /** Set only on the made-up sample dataset. */
   sample?: boolean
 }

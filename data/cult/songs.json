@@ -528,7 +528,8 @@
     "channel": "Tips Official",
     "views": 94104051,
     "viewsAsOf": "2026-12-14",
-    "clipStart": 97
+    "clipStart": 97,
+    "deezerId": 1195998592
   },
   {
     "year": 1999,
@@ -617,7 +618,9 @@
     "channel": "Tips Official",
     "views": 116685939,
     "viewsAsOf": "2026-12-14",
-    "clipStart": 14
+    "clipStart": 14,
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/f2/8f/67f28fac-e7d4-3681-d380-8acb5f48fcee/mzaf_11868130651982602215.plus.aac.p.m4a",
+    "appleMusicUrl": "https://music.apple.com/in/album/shukriya-shukriya/1536600463?i=1536601176&uo=4"
   },
   {
     "year": 2000,
@@ -651,7 +654,9 @@
     "channel": "Zee Music Company",
     "views": 109671035,
     "viewsAsOf": "2026-12-14",
-    "clipStart": 40
+    "clipStart": 40,
+    "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/16/e6/5816e667-17f1-3e47-9874-6e1116423cdc/mzaf_15186956745327238088.plus.aac.p.m4a",
+    "appleMusicUrl": "https://music.apple.com/in/album/kaho-naa-pyar-hai-pt-1/1364842850?i=1364843165&uo=4"
   },
   {
     "year": 2000,
@@ -1149,7 +1154,8 @@
     "channel": "Shemaroo Filmi Gaane",
     "views": 208245915,
     "viewsAsOf": "2026-12-14",
-    "clipStart": 13
+    "clipStart": 13,
+    "deezerId": 3350727831
   },
   {
     "year": 2003,
