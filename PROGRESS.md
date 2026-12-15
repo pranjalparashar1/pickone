@@ -16,12 +16,12 @@ file, let's go", so read it from top to bottom before you do anything.
   and update "Current state" and "Next steps" to match, in the same PR or commit as the change.
   The next assistant knows only what this file says.
 
-Work from `origin/main`: the GitHub default branch is still the old v1 commit, which has none of
-these files. GitHub is the source of truth, so check this file against it before you rely on it.
+Work from `origin/main`, which is also the GitHub default branch (since 15 Dec 2026), so a
+plain clone gets the current game. GitHub is the source of truth, so check this file against it before you rely on it.
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 07:20 UTC.
+Last updated: 15 Dec 2026, 07:25 UTC.
 
 ## What this project is
 
@@ -55,8 +55,8 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
   `https://pickone.pranjalparashar1.workers.dev` (first deploy 15 Dec, run 49485053909). The Cloudflare account has one other Worker, `harveys-send`, which pickone must never touch.
 - **Old site:** GitHub Pages at `https://pranjalparashar1.github.io/pickone/` no longer gets
   deploys but keeps serving its last one until Pranjal turns Pages off.
-- **GitHub default branch:** still `claude/project-thread-5lbbqu` (the stale v1 commit `64b920d`).
-  A plain `git clone` gets v1. Always fetch and branch from `origin/main`.
+- **GitHub default branch:** `main` (Pranjal switched it on 15 Dec 2026). The old default,
+  `claude/project-thread-5lbbqu` (the stale v1 commit `64b920d`), is just another stale branch now.
 
 ## PR plan and status
 
@@ -84,16 +84,15 @@ In order. Each line says who does it and what it waits on.
    and the WebSocket library).
 4. **Claude:** start PR 3 once Gate 1 has passed and the PR 3 packages are approved.
 
-Pranjal's own housekeeping, any time: set the GitHub default branch to `main` (until then, an
-assistant that clones the repo or opens it on GitHub lands on v1 and won't see this file or
-`CLAUDE.md`), and delete the stale `claude/*` branches. Also still open: a real iPhone SE check of the answer screen (PR 0) and
+Pranjal's own housekeeping, any time: delete the stale `claude/*` branches (the default branch is
+already `main`). Also still open: a real iPhone SE check of the answer screen (PR 0) and
 a quick pass-and-play round on a phone (PRs 0, 1 and 49 were merged without a browser run).
 
 ## Open decisions (from the handover's section 6)
 
 As far as the record shows, none of these is settled yet unless marked:
 
-- Default branch and stale branches: Pranjal's to do (see above).
+- Default branch: settled, it is `main` (15 Dec). Stale branches: Pranjal's to delete (see above).
 - Cloudflare account: he has one and has connected it to Claude for reading. Still open:
   `workers.dev` or a custom domain (PR #50 uses `workers.dev`). The two secrets are in place.
 - Packages: `wrangler` and `@cloudflare/vite-plugin` are approved. `@cloudflare/vitest-pool-workers`
@@ -114,10 +113,12 @@ As far as the record shows, none of these is settled yet unless marked:
 - **Packages:** approved are the repo's existing dependencies, `wrangler`, and
   `@cloudflare/vite-plugin` 1.x. The plugin's 2.x line needs a separate `cf` package that hasn't
   been approved, so stay on 1.x. Any other new package needs his yes first.
-- **Browsers:** the cloud workspaces Claude uses here block Playwright browser downloads, so no
-  browser or screenshot checks happen there. Say so in each PR, and leave device checks to
-  Pranjal. A Claude running on his own machine may be able to run them.
-- **Branches:** branch from `origin/main`, never from the default branch.
+- **Browsers:** Claude Code's cloud workspaces for this project come with Chromium and Playwright
+  preinstalled (don't run `playwright install`), so local builds (`npm run dev` / `preview`) can be
+  checked with screenshots there, as earlier releases were. Those workspaces may not reach the
+  live `workers.dev` address, and none of them is a real iPhone, so leave Safari and device checks
+  to Pranjal. Say in each PR what was and wasn't checked.
+- **Branches:** branch from `origin/main` (the default branch).
 - **Storage keys:** keep `save-one-hindi:game:v1` and `save-one-hindi:names:v1` as they are, so
   existing saved games keep working. Online play uses a new `pickone:online:v1` key.
 - **Pass-and-play:** every PR must leave it playing exactly as before.
@@ -132,6 +133,10 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** Pranjal made `main` the GitHub default branch. This file and `CLAUDE.md` no longer
+  say the default is v1. Also corrected the browser rule: this project's Claude Code cloud
+  workspace has Chromium preinstalled (checked by launching it), so local screenshot checks are possible.
 
 - **15 Dec 2026:** First Cloudflare deploy succeeded (Actions run 49485053909, version
   `999d88b1`). Pranjal's Cloudflare connector lists the `pickone` Worker beside `harveys-send`,

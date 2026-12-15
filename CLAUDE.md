@@ -7,4 +7,4 @@ Every time you make a change, add a dated line or short paragraph to the Changel
 of `PROGRESS.md` and update its "Current state" and "Next steps", in the same PR or commit as the
 change. The next assistant only knows what that file says.
 
-Work from `origin/main`, not the GitHub default branch, which is still the old v1 commit.
+Work from `origin/main`, which is the GitHub default branch.
