@@ -28,13 +28,28 @@ export function shuffled(n: number, rand: () => number = Math.random): number[] 
   return a
 }
 
+/** Head to head: the most views one song of a pair may have over the other, so the pick is never a giveaway. */
+export const H2H_MAX_RATIO = 4
+
+/** Two different songs of a year (indexes into `views`) for a head to head round: never an exact tie,
+ *  and within H2H_MAX_RATIO of each other when the year has such a pair. */
+export function pickPair(views: number[], rand: () => number = Math.random): number[] {
+  const n = views.length
+  if (n < 2) return n ? [0] : []
+  const a = Math.floor(rand() * n)
+  const others = views.flatMap((v, i) => (i !== a && v !== views[a] ? [i] : []))
+  const fair = others.filter((i) => Math.max(views[i], views[a]) <= H2H_MAX_RATIO * Math.min(views[i], views[a]))
+  const from = fair.length ? fair : others.length ? others : views.flatMap((_, i) => (i !== a ? [i] : []))
+  return [a, from[Math.floor(rand() * from.length)]]
+}
+
 /** Years to play from a start year: every year from there to the last. */
 export function planYears(available: number[], start: number): number[] {
   return available.filter((y) => y >= start)
 }
 
 export type Action =
-  | { type: 'start'; mode?: Mode; players: string[]; avatars?: number[]; years: number[]; order: number[]; dataVersion: string }
+  | { type: 'start'; mode?: Mode; players: string[]; avatars?: number[]; years: number[]; order: number[]; dataVersion: string; pairs?: number[][] }
   | { type: 'reveal' }
   | { type: 'startPredictions' }
   | { type: 'lock'; song: number; views: number[] }
@@ -49,6 +64,7 @@ export function reduce(state: GameState | null, action: Action): GameState | nul
       ...(action.mode && action.mode !== 'classic' ? { mode: action.mode } : {}),
       players: action.players,
       ...(action.avatars ? { avatars: action.avatars } : {}),
+      ...(action.pairs ? { pairs: action.pairs } : {}),
       years: action.years,
       round: 0,
       phase: 'reveal',

@@ -6,8 +6,8 @@ import { EndScreen } from './components/EndScreen'
 import { Header } from './components/Header'
 import { Setup } from './components/Setup'
 import { dataVersionFor, isSample, preloadArt, songsFor as songsForMode, yearsFor } from './data'
-import { type Action, planYears, reduce, scores, shuffled } from './game'
-import { loadGame, loadMode, loadVolume, saveGame, saveMode, saveVolume } from './storage'
+import { type Action, pickPair, planYears, reduce, scores, shuffled } from './game'
+import { loadGame, loadH2H, loadMode, loadVolume, saveGame, saveH2H, saveMode, saveVolume } from './storage'
 import type { GameState, Mode } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
 
@@ -26,8 +26,21 @@ export default function App() {
     setSetupModeState(m)
     saveMode(m)
   }
-  /** Songs of a year in the current game's mode. */
-  const songsFor = (year: number, g: GameState | null) => songsForMode(year, g?.mode ?? 'classic')
+  // Head to head: hidden mode, shown by 5 taps on the logo.
+  const [h2h, setH2H] = useState(loadH2H)
+  const toggleH2H = () => {
+    const on = !h2h
+    setH2H(on)
+    saveH2H(on)
+    if (!on && setupMode === 'h2h') setSetupMode('classic')
+    if (on) setSetupMode('h2h')
+  }
+  /** Songs of a year in the current game's mode (head to head: the round's two songs). */
+  const songsFor = (year: number, g: GameState | null) => {
+    const list = songsForMode(year, g?.mode ?? 'classic')
+    const pair = g?.pairs?.[g.years.indexOf(year)]
+    return pair ? pair.map((i) => list[i]) : list
+  }
   const [needsTap, setNeedsTap] = useState(false)
   // 3-2-1 veneer before each year; 0 = fading out. The board, art and first
   // clip warm up underneath it.
@@ -156,12 +169,13 @@ export default function App() {
   const halt = () => playerRef.current?.halt()
 
   function newOrder(year: number, mode: Mode = ref.current?.mode ?? 'classic') {
-    return shuffled(songsForMode(year, mode).length)
+    return shuffled(mode === 'h2h' ? 2 : songsForMode(year, mode).length)
   }
 
   const start = (players: string[], avatars: number[] | null, startYear: number, mode: Mode) => {
     const ys = planYears(yearsFor(mode), startYear)
-    act({ type: 'start', mode, players, ...(avatars ? { avatars } : {}), years: ys, order: newOrder(ys[0], mode), dataVersion: dataVersionFor(mode) })
+    const pairs = mode === 'h2h' ? ys.map((y) => pickPair(songsForMode(y, 'h2h').map((s) => s.views))) : undefined
+    act({ type: 'start', mode, players, ...(avatars ? { avatars } : {}), years: ys, order: newOrder(ys[0], mode), dataVersion: dataVersionFor(mode), ...(pairs ? { pairs } : {}) })
     setSaved(null)
     setUnavailable(new Set())
     setCount(3)
@@ -181,6 +195,8 @@ export default function App() {
         <Setup
           mode={setupMode}
           onMode={setSetupMode}
+          h2h={h2h}
+          onSecret={toggleH2H}
           saved={saved}
           onResume={resume}
           onDiscard={() => {
@@ -361,7 +377,7 @@ export default function App() {
   // One stable tree so the YouTube player's mount point never remounts.
   function shell(g: GameState | null, content: React.ReactNode) {
     return (
-      <div className={'app phase-' + (g?.phase ?? 'setup') + ((g ? g.mode : setupMode) === 'cult' ? ' cult' : '')}>
+      <div className={'app phase-' + (g?.phase ?? 'setup') + ((g ? g.mode : setupMode) === 'cult' ? ' cult' : '') + (g?.mode === 'h2h' ? ' h2h' : '')}>
         {isSample && <div className="sample-banner">Sample data</div>}
         <div className="screen">{content}</div>
         {g && count != null && (
