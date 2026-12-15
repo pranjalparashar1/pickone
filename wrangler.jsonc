@@ -1,0 +1,11 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "pickone",
+  "compatibility_date": "2026-12-15",
+  // Static Assets only for now. Unknown paths such as /r/K7M2P get index.html so the
+  // app can route them. A Worker entry ("main") and Durable Objects come with online rooms.
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
