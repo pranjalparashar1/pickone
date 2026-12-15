@@ -377,3 +377,46 @@ describe('expiry', () => {
     expect(r.state.hostId).toBe(r.id('Bo'))
   })
 })
+
+describe('player leaves mid-game (pause / resume / end)', () => {
+  it('freezes a 2-player game when one leaves, and resumes where it stopped if they rejoin', () => {
+    const r = room()
+    r.join('Ana')
+    r.join('Bo')
+    r.send('Ana', { type: 'CONFIG', mode: 'h2h' })
+    r.send('Ana', { type: 'START' })
+    r.tick(10_000)
+    r.drop('Bo')
+    expect(r.state.phase).toBe('playing')
+    expect(r.state.deadlineMs).toBeNull()
+    expect(r.state.paused).toEqual({ leftName: 'Bo', remainingMs: H2H_PICK_MS - 10_000 })
+    // Picks and alarms do nothing while paused.
+    r.send('Ana', { type: 'PICK', roundIndex: 0, songId: r.songs()[0] })
+    expect(r.last('Ana', 'ERROR')).toEqual({ type: 'ERROR', code: 'paused' })
+    r.tick(H2H_PICK_MS)
+    r.fire()
+    expect(r.state.phase).toBe('playing')
+    // Bo rejoins: unpauses and restores remaining time.
+    expect(r.join('Bo')).toBe(r.id('Bo'))
+    expect(r.state.paused).toBeUndefined()
+    expect(r.state.deadlineMs).toBe(r.now() + H2H_PICK_MS - 10_000)
+  })
+
+  it('lets the remaining player end a paused game immediately', () => {
+    const r = room()
+    r.join('Ana')
+    r.join('Bo')
+    r.send('Ana', { type: 'CONFIG', mode: 'h2h' })
+    r.send('Ana', { type: 'START' })
+    // Host disconnects; guest is the one remaining and can end the game.
+    r.drop('Ana')
+    expect(r.state.paused?.leftName).toBe('Ana')
+    r.send('Bo', { type: 'END_GAME' })
+    expect(r.state.phase).toBe('ended')
+    expect(r.state.paused).toBeUndefined()
+    expect(r.state.deadlineMs).toBeNull()
+    expect(r.last('Bo', 'GAME_OVER')).toBeDefined()
+    const snap = r.last('Bo', 'ROOM_STATE')!
+    expect(snap.type === 'ROOM_STATE' && snap.reveal).toBeUndefined()
+  })
+})

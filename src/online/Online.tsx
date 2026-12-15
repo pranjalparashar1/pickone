@@ -74,10 +74,21 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
   const v = conn.view
   // The results show after the last answer, once this device taps Finish.
   const [finished, setFinished] = useState<object | null>(null)
-  const results = v?.phase === 'ended' && !!v.reveal && finished === v.reveal
+  const results = v?.phase === 'ended' && (!v.reveal || finished === v.reveal)
 
   const screen = conn.status === 'joined' && v ? (v.phase === 'lobby' ? 'setup' : v.phase === 'playing' ? 'pick' : results ? 'end' : 'answer') : 'setup'
   useEffect(() => onLook(v?.mode ?? create?.mode ?? 'classic', screen), [v?.mode, screen, create?.mode, onLook])
+  const wasPaused = useRef(false)
+  const paused = !!(v?.paused && (v.phase === 'playing' || v.phase === 'reveal'))
+  useEffect(() => {
+    const p = media.player.current
+    if (paused && !wasPaused.current) {
+      p?.pause()
+    } else if (!paused && wasPaused.current) {
+      p?.resume()
+    }
+    wasPaused.current = paused
+  }, [paused, media.player])
 
   if (conn.status === 'error') return <Problem error={conn.error} onHome={onExit} />
   if (conn.status === 'need-name') {
@@ -151,6 +162,15 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
       ) : v.reveal && v.round ? (
         <Reveal key={v.reveal.roundIndex} v={v} round={v.round} media={media} send={send} onResults={() => (media.player.current?.halt(), setFinished(v.reveal ?? null))} />
       ) : null}
+      {paused && v.paused && (
+        <PauseOverlay
+          leftName={v.paused.leftName}
+          onEnd={() => {
+            media.player.current?.halt()
+            send({ type: 'END_GAME' })
+          }}
+        />
+      )}
     </>
   )
 }
@@ -306,8 +326,8 @@ function Round({ v, round, media, send }: RoundProps) {
   // Auto-start the first song immediately when the round begins (just like offline pass-and-play),
   // since the <audio> element was already unlocked on Start/Join/Next.
   useEffect(() => {
-    if (rev.current === 0 && songs.length > 0) revealNext()
-  }, [songs, revealNext])
+    if (!v.paused && rev.current === 0 && songs.length > 0) revealNext()
+  }, [v.paused, songs, revealNext])
 
   useEffect(() => {
     if (!revealed) return
@@ -486,5 +506,29 @@ function Problem({ error, onHome }: { error?: string; onHome: () => void }) {
         </button>
       </div>
     </main>
+  )
+}
+
+// --- paused when the other player leaves --------------------------------------------
+
+function PauseOverlay({ leftName, onEnd }: { leftName: string; onEnd: () => void }) {
+  const [waiting, setWaiting] = useState(false)
+  return (
+    <div className="pause-veil" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+      <div className="card-panel pause-card">
+        <h2 id="pause-title" className="pause-title">{leftName} left</h2>
+        <p className="pause-sub">{waiting ? `Waiting for ${leftName} to rejoin…` : 'Game paused'}</p>
+        <div className="pause-acts">
+          {!waiting && (
+            <button type="button" className="btn primary" onClick={() => setWaiting(true)}>
+              Wait for player
+            </button>
+          )}
+          <button type="button" className="btn ghost" onClick={onEnd}>
+            End game
+          </button>
+        </div>
+      </div>
+    </div>
   )
 }
