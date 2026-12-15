@@ -20,6 +20,8 @@ export interface Song {
   clipStart: number
   /** Direct 30-second audio preview URL (Apple Music / iTunes). Used for ad-free playback; YouTube is the fallback. */
   previewUrl?: string
+  /** Optional start second (0..22) inside the 30-second previewUrl to skip instrumental intros. */
+  previewStart?: number
   /** Apple Music / iTunes store URL for the previewed track. */
   appleMusicUrl?: string
   /** Set only on the made-up sample dataset. */

@@ -73,6 +73,8 @@ export type ClipStatus = 'idle' | 'loading' | 'playing' | 'paused' | 'unavailabl
 export interface ClipState {
   key: string | null
   status: ClipStatus
+  /** Active playback backend ('audio' keeps the card cover visible; 'youtube' overlays the iframe). */
+  source?: 'audio' | 'youtube'
   /** In its closing fade: the player and its sound are going away. */
   fading?: boolean
 }
@@ -83,6 +85,8 @@ export interface Clip {
   videoId: string | null
   /** Direct 30-second audio preview URL (Apple Music / iTunes). Played via <audio> when present. */
   previewUrl?: string | null
+  /** Optional start offset in seconds inside previewUrl (default 0). */
+  previewStart?: number
   start: number
   seconds?: number
   /** Fade sound and picture out over the last FADE_MS (no fade-in). */
@@ -403,21 +407,27 @@ export class ClipPlayer {
     const ms = (clip.seconds ?? CLIP_SECONDS) * 1000
     const cur: AudioCurrent = { token, key: clip.key, clip, started: false, remaining: ms, since: 0, fade: !!clip.fade, onEnd }
     this.curAudio = cur
-    this.set({ key: clip.key, status: 'loading' })
+    this.set({ key: clip.key, status: 'loading', source: 'audio' })
     try {
       this.audio.volume = Math.max(0, Math.min(1, this.volume / 100))
     } catch {
       /* ignore */
     }
     const url = clip.previewUrl!
+    const startSec = Math.max(0, clip.previewStart ?? 0)
+    const applyStart = () => {
+      if (this.curAudio?.token !== token) return
+      try {
+        this.audio.currentTime = startSec
+      } catch {
+        /* ignore */
+      }
+    }
     if (this.audio.src !== url) {
       this.audio.src = url
+      if (startSec > 0) this.audio.addEventListener('loadedmetadata', applyStart, { once: true })
     }
-    try {
-      this.audio.currentTime = 0
-    } catch {
-      /* metadata not loaded yet; browser starts at 0 */
-    }
+    applyStart()
     this.later(AUDIO_LOAD_TIMEOUT_MS, () => {
       if (this.curAudio?.token === token && !this.curAudio.started) this.fallbackToYouTube(cur)
     })
@@ -468,7 +478,7 @@ export class ClipPlayer {
     cur.started = true
     this.clearTimers()
     cur.since = performance.now()
-    this.set({ key: cur.key, status: 'playing' })
+    this.set({ key: cur.key, status: 'playing', source: 'audio' })
     const token = cur.token
     this.later(Math.max(0, cur.remaining), () => {
       if (this.curAudio?.token === token) this.finish()
@@ -487,7 +497,7 @@ export class ClipPlayer {
     cur.since = 0
     this.clearTimers()
     this.unfadeAudio(cur)
-    this.set({ key: cur.key, status: 'playing' })
+    this.set({ key: cur.key, status: 'playing', source: 'audio' })
   }
 
   private onAudioEnded() {
@@ -505,7 +515,7 @@ export class ClipPlayer {
     const ms = Math.max(50, Math.min(FADE_MS, cur.remaining - (performance.now() - cur.since)))
     const t0 = performance.now()
     cur.fading = true
-    this.set({ key: cur.key, status: 'playing', fading: true })
+    this.set({ key: cur.key, status: 'playing', source: 'audio', fading: true })
     const step = () => {
       if (this.curAudio !== cur || !cur.fading) return
       const f = Math.max(0, 1 - (performance.now() - t0) / ms)
@@ -543,7 +553,7 @@ export class ClipPlayer {
     slot.used = performance.now()
     this.cur = { token, key: clip.key, slot, started: false, remaining: ms, since: 0, fade: !!clip.fade, onEnd }
     if (!clip.videoId) return this.fail()
-    this.set({ key: clip.key, status: 'loading' })
+    this.set({ key: clip.key, status: 'loading', source: 'youtube' })
     cancelAnimationFrame(this.raf)
     this.track()
     const go = () => {
@@ -594,7 +604,7 @@ export class ClipPlayer {
       cur.since = 0
       this.clearTimers()
       this.unfadeAudio(cur)
-      this.set({ key: cur.key, status: 'paused' })
+      this.set({ key: cur.key, status: 'paused', source: 'audio' })
       return
     }
     const cur = this.cur
@@ -637,7 +647,7 @@ export class ClipPlayer {
     cur.fading = true
     cur.slot.wrap.style.transitionDuration = ms + 'ms'
     cur.slot.wrap.classList.add('fading')
-    this.set({ key: cur.key, status: 'playing', fading: true })
+    this.set({ key: cur.key, status: 'playing', source: 'youtube', fading: true })
     const step = () => {
       if (this.cur !== cur || !cur.fading) return
       const f = Math.max(0, 1 - (performance.now() - t0) / ms)
@@ -672,7 +682,7 @@ export class ClipPlayer {
     cur.since = 0
     this.clearTimers()
     this.unfade(cur)
-    if (cur.started) this.set({ key: cur.key, status: 'paused' })
+    if (cur.started) this.set({ key: cur.key, status: 'paused', source: 'youtube' })
   }
 
   private onStateChange(slot: Slot, s: number) {
@@ -687,7 +697,7 @@ export class ClipPlayer {
       cur.started = true
       this.clearTimers()
       cur.since = performance.now()
-      this.set({ key: cur.key, status: 'playing' })
+      this.set({ key: cur.key, status: 'playing', source: 'youtube' })
       const token = cur.token
       // `endSeconds` is not frame-exact, so stop it ourselves.
       this.later(Math.max(0, cur.remaining), () => {
@@ -705,7 +715,7 @@ export class ClipPlayer {
         cur.since = 0
         this.clearTimers()
         this.unfade(cur)
-        this.set({ key: cur.key, status: 'playing' })
+        this.set({ key: cur.key, status: 'playing', source: 'youtube' })
       }
     } else if (s === YT_STATE.ENDED && cur.started) {
       this.finish()

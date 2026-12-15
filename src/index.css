@@ -291,12 +291,11 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 }
 .slot .art:hover .art-btn { transform: scale(1.06); background: rgba(17, 19, 20, 0.9); }
 .slot .art:active { transform: scale(0.98); }
-.live-loading .art-btn, .live-playing .art-btn { background: var(--accent); color: var(--accent-ink); }
-/* while the player sits on a card, the art under it goes black, so no poster edge peeks out around the player;
-   during the closing fade the art shows again so the clip fades into it */
-.slot.live-loading .art, .slot.live-playing .art, .slot.live-paused .art { background: #000; min-height: var(--live); }
-.slot.live-loading .art img, .slot.live-playing .art img, .slot.live-paused .art img { visibility: hidden; }
-.slot.fading .art img { visibility: visible; }
+/* while a YouTube fallback player sits on a card, the art under it goes black so no poster edge peeks out;
+   native <audio> previews keep the album/movie cover visible directly. */
+.slot.live-yt .art { background: #000; min-height: var(--live); }
+.slot.live-yt .art img { visibility: hidden; }
+.slot.live-yt.fading .art img { visibility: visible; }
 .no-clip .art { cursor: default; }
 .no-clip .art-btn { opacity: 0.35; }
 .rank {
