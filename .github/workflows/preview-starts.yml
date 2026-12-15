@@ -1,0 +1,39 @@
+name: Detect preview start times
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - itunes-audio-previews
+    paths:
+      - scripts/preview-starts.py
+      - .github/workflows/preview-starts.yml
+
+permissions:
+  contents: write
+
+jobs:
+  detect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: itunes-audio-previews
+
+      - name: Install Python audio analysis dependencies
+        run: pip3 install --quiet numpy scipy
+
+      - name: Run vocal-chorus preview start detector
+        run: python3 scripts/preview-starts.py
+
+      - name: Commit and push updated previewStart times
+        run: |
+          if git diff --quiet data/songs.json data/cult/songs.json; then
+            echo "No changes to song data."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/songs.json data/cult/songs.json
+          git commit -m "Auto-set previewStart to vocal chorus across Apple Music previews"
+          git push origin HEAD:itunes-audio-previews
