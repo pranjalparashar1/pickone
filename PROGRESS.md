@@ -141,8 +141,6 @@ In order. Each line says who does it and what it waits on.
 2. **Pranjal:** Approval Gate 2 (three devices, real iPhone, a mid-round refresh).
 3. **Claude:** PR 5, random head to head (`Matchmaker`), after that.
 
-In parallel: **Pranjal** tries the aqua head to head theme (#255) and says merge.
-
 Pranjal's own housekeeping, any time: delete the stale `claude/*` branches (the default branch is
 already `main`). Also still open: a real iPhone SE check of the answer screen (PR 0) and
 a quick pass-and-play round on a phone (PRs 0, 1 and 49 were merged without a browser run).
@@ -194,7 +192,7 @@ As far as the record shows, none of these is settled yet unless marked:
 
 Newest first. One dated line or short paragraph per change.
 
-- **15 Dec 2026:** Head to head theme (PR open). Pranjal picked Wada #255 from mockups in the
+- **15 Dec 2026:** Head to head theme, #64, merged on Pranjal's word (no testing site; small UI tweak). Pranjal picked Wada #255 from mockups in the
   project's `h2h-colours/round-2/` (his rule: the page background stays black in every mode; only
   the accents change). `.app.theme-h2h` in `index.css`: Calamine Blue `#78cdd0` primary with black
   text, Pyrite Yellow `#cab356` badges and selected chips, Raw Sienna `#bb7125` Next button and
