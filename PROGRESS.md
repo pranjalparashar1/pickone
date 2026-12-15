@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 16:05 UTC.
+Last updated: 15 Dec 2026, 17:25 UTC.
 
 ## What this project is
 
@@ -191,7 +191,7 @@ As far as the record shows, none of these is settled yet unless marked:
 
 ## Changelog
 
-- **15 Dec 2026:** Tuned Apple Music `previewStart` offsets in `data/songs.json` by ear for `College Ki Ladkiyan` (2002 → `12`) and the 2004 Classic pool (`Rab Kare` `2`→`7`, `Mujhse Shaadi Karogi` `8`→`20`, `Do Pal` `22`→`4`, `Dil De Diya Hai` `21`→`20`, `Tumse Milke Dilka Jo Haal` `18`→`15`, `Dhoom Machale` `18`→`0`). Noted 2004 songs whose 30 s Apple preview lacks the chorus (`Main Yahaan Hoon`, `Woh Tassavur Ka Aalam`, `Dhoom Machale`, `Tumse Milke Dilka Jo Haal`).
+- **15 Dec 2026:** Audited all 310 Classic mode songs from **1995–2025** in `data/songs.json` by ear: tuned `previewStart` offsets to the chorus/hook across Apple Music previews (171 songs) and existing Deezer tracks (4 songs), switched **72 songs** whose Apple Music 30 s preview missed the chorus over to verified Deezer previews (`deezerId` + `previewStart`, keeping instant `<audio>` playback), kept 61 tracks where neither 30 s preview has the chorus on their best available `<audio>` preview (YouTube stays strictly last resort), and left 2 YouTube-only tracks untouched.
 Newest first. One dated line or short paragraph per change.
 
 - **15 Dec 2026:** Hid Head-to-Head (`h2h`) and random matchmaking (`Play random`) from the UI (`Setup.tsx`, `Online.tsx`, `App.tsx`, `storage.ts`): both Pass & play and Online now show only **Classic** and **Cult classic**, and Online offers **Create room** + **Room code** join. All `h2h` and `Matchmaker` code stays intact in the repo so either can be re-enabled later.
