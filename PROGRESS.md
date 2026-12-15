@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 07:50 UTC.
+Last updated: 15 Dec 2026, 08:30 UTC.
 
 ## What this project is
 
@@ -49,14 +49,17 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
 
 - **`main`** has PR #50 (Cloudflare Worker hosting) merged on top of #52. Lint passes with 13
   pre-existing warnings, 48 tests pass, and the build passes.
-- **Deploy:** `.github/workflows/pages.yml` (now named "Deploy to Cloudflare") deploys every push to
-  `main`, after lint, tests and build, to the Worker `pickone` with `wrangler deploy` and then to
-  the Cloudflare Pages project `pickonesong` at **`https://pickonesong.pages.dev`**, the address to
-  share (live since 15 Dec, PR #55). The Worker address still gets every deploy for now. Pranjal added
-  the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` on 15 Dec. The site is live at
-  `https://pickone.pranjalparashar1.workers.dev` (first deploy 15 Dec, run 49485053909). The Cloudflare account has one other Worker, `harveys-send`, which pickone must never touch.
-- **Old site:** GitHub Pages at `https://pranjalparashar1.github.io/pickone/` no longer gets
-  deploys but keeps serving its last one until Pranjal turns Pages off.
+- **Approval Gate 1:** passed (Pranjal, 15 Dec 2026).
+- **Deploy (production):** `.github/workflows/pages.yml` ("Deploy to Cloudflare") deploys every push
+  to `main`, after lint, tests and build, to the Cloudflare Pages project `pickonesong` at
+  **`https://pickonesong.pages.dev`**, the address to share (live since 15 Dec, PR #55). Pranjal
+  added the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` on 15 Dec.
+- **Worker `pickone`:** no longer gets deploys (stopped 15 Dec on Pranjal's word, as redundant).
+  `https://pickone.pranjalparashar1.workers.dev` keeps serving its last build; the Worker is not
+  deleted, because online rooms will live in it. Don't delete it without asking Pranjal. The
+  Cloudflare account has one other Worker, `harveys-send`, which pickone must never touch.
+- **Testing site:** GitHub Pages at **`https://pranjalparashar1.github.io/pickone/`**, deployed from
+  the `staging` branch by `.github/workflows/staging.yml` (see "Testing site" below).
 - **GitHub default branch:** `main` (Pranjal switched it on 15 Dec 2026). The old default,
   `claude/project-thread-5lbbqu` (the stale v1 commit `64b920d`), is just another stale branch now.
 
@@ -78,11 +81,36 @@ single-Worker plan (its sections 1 and 3) as follows:
   "pickone"`), so WebSockets stay same-origin on `pickonesong.pages.dev`. Fallback: the client opens
   `wss://pickone.pranjalparashar1.workers.dev/...` directly, and the Worker's origin check allows
   `https://pickonesong.pages.dev` and local dev instead of "same origin only". Decide in PR 3.
-- **workers.dev:** keeps getting the same build until Pranjal has checked `pickonesong.pages.dev`.
-  Then ask him before dropping its static assets (the Worker itself stays, for rooms).
+- **workers.dev:** deploys stopped 15 Dec on Pranjal's word; it serves its last build. The Worker
+  itself stays, for rooms; ask him before deleting it or removing its static assets.
 - **Local dev:** unchanged (`npm run dev` through `@cloudflare/vite-plugin`).
 - **Saved games:** `localStorage` belongs to one address, so games saved on `workers.dev` won't
   show on `pages.dev`. Nothing is deleted.
+
+## Testing site (from 15 Dec 2026)
+
+Pranjal wants a place to try changes before they reach `pickonesong.pages.dev`, and chose to keep
+GitHub Pages for it.
+
+- **Address:** `https://pranjalparashar1.github.io/pickone/`.
+- **How it deploys:** any push to the `staging` branch runs `staging.yml`: lint, tests, then a build
+  with `BASE_PATH=/pickone/` (`vite.config.ts` reads it; production stays at `/`), then a GitHub
+  Pages deploy. It adds `404.html` (a copy of `index.html`) so deep links like `/pickone/r/CODE`
+  load the app; that file must never go to Cloudflare Pages, where it would turn off the SPA
+  fallback. "Run workflow" on the Actions tab can also deploy any branch, if the `github-pages`
+  environment allows it.
+- **Flow:** Claude opens a PR to `main` as usual, then pushes the PR's branch to `staging`
+  (`git push -f origin HEAD:staging`; `staging` is a throwaway branch, so force pushes are fine)
+  and gives Pranjal the testing link. Pranjal tries it; on his word the PR merges to `main`, which
+  deploys production. Small UI tweaks can skip the testing site (Pranjal's preference).
+- **Things that differ from production:** a different address, so `localStorage` (saved games and
+  names) is separate; the site lives under `/pickone/`, so code that builds URLs (for example
+  room links in PR 4) must use `import.meta.env.BASE_URL`; and online rooms, once they exist, need
+  the companion Worker to allow the `github.io` origin if they should work there.
+- **One-time setting:** GitHub only lets the `github-pages` environment deploy from allowed branches
+  (by default just the default branch). If the first `staging` deploy fails with a branch
+  protection error, add `staging` under Settings > Environments > github-pages > Deployment
+  branches and tags.
 
 ## PR plan and status
 
@@ -91,7 +119,7 @@ single-Worker plan (its sections 1 and 3) as follows:
 | 0. Housekeeping | CI on pull requests (`ci.yml`), clean singer data, data tests, docs, short-phone answer screen fit | Merged as #47 (`bc9575c`). The 375x548 answer screen fit was worked out by hand and still needs a real iPhone SE check. |
 | 1. Shared game core | `src/game/`: seeded `deal()`, scoring by song id, head to head rounds keyed by index, `pickOnline` action, v1 save migration | Merged as #48 (`a8143a7`) on Pranjal's word, without a browser check. |
 | (data fix) Co-singers | Restored co-singers lost with the Wikipedia markup in 19 songs; Sachin-Jigar kept as singers | Merged as #49 (`1088b5c`). |
-| 2. Host on a Cloudflare Worker | Static Assets Worker with SPA fallback, `base: '/'`, `@cloudflare/vite-plugin`, deploy with `cloudflare/wrangler-action` on push to `main` | Merged as #50 on Pranjal's word, 15 Dec. Approval Gate 1 (Pranjal plays on the new address) is next. |
+| 2. Host on a Cloudflare Worker | Static Assets Worker with SPA fallback, `base: '/'`, `@cloudflare/vite-plugin`, deploy with `cloudflare/wrangler-action` on push to `main` | Merged as #50 on Pranjal's word, 15 Dec. Approval Gate 1 passed (Pranjal, 15 Dec). |
 | 2b. Short address | Also deploy to Cloudflare Pages project `pickonesong` (`pickonesong.pages.dev`); rooms will live in the companion Worker (see "Hosting") | Merged as #55 on Pranjal's word, 15 Dec. Live. |
 | 3. `GameRoom` Durable Object | In the companion Worker `pickone` (see "Hosting"). `worker/index.ts`, `worker/room.ts`: WebSocket hibernation, SQLite storage, alarm deadlines (150 s, 45 s, 15 s), host handover after 30 s, 30 minute room expiry, reconnect tokens, same-origin check, message rate caps, no `views` in round-start messages | Not started. Needs `@cloudflare/vitest-pool-workers` approved first. |
 | 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | Not started. Approval Gate 2 (three-device playtest) after it. |
@@ -102,15 +130,14 @@ single-Worker plan (its sections 1 and 3) as follows:
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** Approval Gate 1. Play Classic, Cult and head to head with audio on
-   `pickonesong.pages.dev` (instead of the `workers.dev` address), on desktop and on a real iPhone in Safari. Saved games from the GitHub
-   Pages address won't appear there, because `localStorage` belongs to one address; nothing is
-   lost on either address.
-2. **Pranjal:** turn off GitHub Pages in the repo settings once Gate 1 passes, and say whether
-   `workers.dev` can stop serving the site (Claude asks).
-3. **Pranjal:** decide the open questions below that PR 3 depends on (at least the test package
-   and the WebSocket library).
-4. **Claude:** start PR 3 once Gate 1 has passed and the PR 3 packages are approved.
+1. **Pranjal:** merge the testing-site PR, and if its first `staging` deploy is refused, allow
+   `staging` in the `github-pages` environment (see "Testing site").
+2. **Pranjal:** decide the package and tool choice for online rooms that PR 3 depends on: whether
+   to approve `@cloudflare/vitest-pool-workers` for Worker tests, and `partyserver` + `partysocket`
+   versus the raw Durable Object hibernation API with no extra runtime packages. Claude can lay
+   out the trade-offs if asked.
+3. **Claude:** start PR 3 (`GameRoom` Durable Object in the companion Worker, which also brings
+   back a Worker deploy step) once those are decided. Test it on the testing site before merging.
 
 Pranjal's own housekeeping, any time: delete the stale `claude/*` branches (the default branch is
 already `main`). Also still open: a real iPhone SE check of the answer screen (PR 0) and
@@ -161,6 +188,14 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** Approval Gate 1 passed (Pranjal). On his word, `pages.yml` no longer deploys to
+  the Worker `pickone` (workers.dev keeps its last build; the Worker is not deleted). GitHub Pages
+  is back as the testing site: new `staging.yml` deploys the `staging` branch to
+  `https://pranjalparashar1.github.io/pickone/`, built with `BASE_PATH=/pickone/`. Checked locally:
+  a `/pickone/` build served under `/pickone/` in Chromium loads the start screen with no page
+  errors or failed requests. Not yet checked: the Actions deploy itself and the environment's
+  branch rule (this workspace can't read the repo's Pages settings).
 
 - **15 Dec 2026:** #55 merged on Pranjal's word (the token already had Pages Edit). The first run
   (49489615515) deployed the Worker and created the Pages project at exactly
