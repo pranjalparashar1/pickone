@@ -10,11 +10,17 @@ npm install
 npm run dev        # http://localhost:5173
 npm run lint       # oxlint
 npm test           # game logic and dataset tests (vitest)
-npm run build      # static site in dist/
+npm run build      # site and Worker deploy config in dist/
+npm run preview    # serves dist/ through the Worker locally
 ```
 
-Pushes to `main` deploy to GitHub Pages through `.github/workflows/pages.yml`, which runs the
-tests and the build first. Every pull request runs lint, tests and the build through
+The site runs on a Cloudflare Worker that serves the build as static assets (`wrangler.jsonc`).
+`npm run dev` and `npm run preview` run that Worker locally through `@cloudflare/vite-plugin`, so
+links such as `/r/K7M2P` fall back to the app the same way they do in production.
+
+Pushes to `main` deploy to Cloudflare through `.github/workflows/pages.yml`, which runs lint, the
+tests and the build first. The deploy needs the repository secrets `CLOUDFLARE_API_TOKEN` and
+`CLOUDFLARE_ACCOUNT_ID`. Every pull request runs lint, tests and the build through
 `.github/workflows/ci.yml`.
 
 ## How a game works
