@@ -21,7 +21,7 @@ these files. GitHub is the source of truth, so check this file against it before
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 07:10 UTC.
+Last updated: 15 Dec 2026, 07:20 UTC.
 
 ## What this project is
 
@@ -51,9 +51,8 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
   pre-existing warnings, 48 tests pass, and the build passes.
 - **Deploy:** `.github/workflows/pages.yml` (now named "Deploy to Cloudflare") deploys every push to
   `main` to the Worker `pickone` with `wrangler deploy`, after lint, tests and build. Pranjal added
-  the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` on 15 Dec. The expected address is
-  `https://pickone.pranjalparashar1.workers.dev`; the Changelog says whether the first deploy
-  succeeded. The Cloudflare account has one other Worker, `harveys-send`, which pickone must never touch.
+  the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` on 15 Dec. The site is live at
+  `https://pickone.pranjalparashar1.workers.dev` (first deploy 15 Dec, run 49485053909). The Cloudflare account has one other Worker, `harveys-send`, which pickone must never touch.
 - **Old site:** GitHub Pages at `https://pranjalparashar1.github.io/pickone/` no longer gets
   deploys but keeps serving its last one until Pranjal turns Pages off.
 - **GitHub default branch:** still `claude/project-thread-5lbbqu` (the stale v1 commit `64b920d`).
@@ -76,18 +75,14 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Claude:** if the Changelog doesn't yet record the first Cloudflare deploy, check the latest
-   "Deploy to Cloudflare" run on `main`, confirm the `pickone` Worker through Pranjal's Cloudflare
-   connector (it can read Workers but cannot deploy), and fetch the `workers.dev` address,
-   including a deep path such as `/r/TEST`, which should get the app's `index.html`.
-2. **Pranjal:** Approval Gate 1. Play Classic, Cult and head to head with audio on the
+1. **Pranjal:** Approval Gate 1. Play Classic, Cult and head to head with audio on the
    `workers.dev` address, on desktop and on a real iPhone in Safari. Saved games from the GitHub
    Pages address won't appear there, because `localStorage` belongs to one address; nothing is
    lost on either address.
-3. **Pranjal:** turn off GitHub Pages in the repo settings once Gate 1 passes.
-4. **Pranjal:** decide the open questions below that PR 3 depends on (at least the test package
+2. **Pranjal:** turn off GitHub Pages in the repo settings once Gate 1 passes.
+3. **Pranjal:** decide the open questions below that PR 3 depends on (at least the test package
    and the WebSocket library).
-5. **Claude:** start PR 3 once Gate 1 has passed and the PR 3 packages are approved.
+4. **Claude:** start PR 3 once Gate 1 has passed and the PR 3 packages are approved.
 
 Pranjal's own housekeeping, any time: set the GitHub default branch to `main` (until then, an
 assistant that clones the repo or opens it on GitHub lands on v1 and won't see this file or
@@ -137,6 +132,13 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** First Cloudflare deploy succeeded (Actions run 49485053909, version
+  `999d88b1`). Pranjal's Cloudflare connector lists the `pickone` Worker beside `harveys-send`,
+  which was not touched. `/` and the deep path `/r/TEST` both return the app's `index.html`
+  (title "pickone", theme colour `#111314`). Only page text was checked from here: no browser run,
+  no status codes, and asset files were not fetched, because this cloud workspace can't reach
+  `workers.dev` directly.
 
 - **15 Dec 2026:** Pranjal added the two Cloudflare secrets and said "merge". PR #50 rebased onto
   `main` (no conflicts) and squash-merged; the push to `main` starts the first Worker deploy.
