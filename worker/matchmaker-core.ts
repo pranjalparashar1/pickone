@@ -23,7 +23,7 @@ export interface EnqueueResult {
 /** Validates and normalises a QUEUE payload. Returns null for malformed clientId. */
 export function normalizeEntry(id: string, raw: { clientId?: unknown; name?: unknown; cat?: unknown }, now: number): QueueEntry | null {
   if (typeof raw.clientId !== 'string' || raw.clientId.length < 8 || raw.clientId.length > 64) return null
-  const name = cleanName(raw.name) || 'Player'
+  const name = cleanName(raw.name)
   const cat = typeof raw.cat === 'number' && Number.isInteger(raw.cat) && raw.cat >= 0 && raw.cat < 64 ? raw.cat : 0
   return { id, clientId: raw.clientId, name, cat, joinedAt: now }
 }

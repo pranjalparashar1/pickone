@@ -13,7 +13,7 @@ import type { Mode, RoundResult, Song } from '../types'
 import { CLIP_SECONDS, type Clip, type ClipPlayer, type ClipState } from '../youtube'
 import { me, roomPath, saveMe, saveToken } from './net'
 import { MatchConn, type MatchState } from './match'
-import { type ClientMsg, RoomConn, type RoomConnState, type RoomView, type RoundStartMsg } from './room'
+import { type ChatMsg, type ClientMsg, RoomConn, type RoomConnState, type RoomView, type RoundStartMsg } from './room'
 
 export interface Media {
   player: React.RefObject<ClipPlayer | null>
@@ -130,8 +130,9 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
   }
   const home = leave
 
-  if (v.phase === 'lobby') return <Lobby v={v} send={send} banner={away} onHome={home} onLeave={leave} />
-  if (results) return <Results v={v} send={send} onLeave={leave} />
+  const chatDock = <ChatDock messages={v.chat} you={v.you} onSend={(text) => send({ type: 'CHAT', text })} />
+  if (v.phase === 'lobby') return <><Lobby v={v} send={send} banner={away} onHome={home} onLeave={leave} />{chatDock}</>
+  if (results) return <><Results v={v} send={send} onLeave={leave} />{chatDock}</>
 
   const totalRounds = v.rounds || (v.mode === 'h2h' ? H2H_ROUNDS : planYears(yearsFor(v.mode), v.startYear).length)
   const head = (
@@ -172,6 +173,7 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
           }}
         />
       )}
+      {chatDock}
     </>
   )
 }
@@ -621,5 +623,100 @@ export function QuickMatch({
         )}
       </div>
     </main>
+  )
+}
+
+// --- side chat (persists across rounds and post-game Results) -----------------------
+
+function ChatDock({ messages, you, onSend }: { messages: ChatMsg[]; you: string; onSend: (text: string) => void }) {
+  const [open, setOpen] = useState(false)
+  const [text, setText] = useState('')
+  const [seen, setSeen] = useState(messages.length)
+  const listRef = useRef<HTMLDivElement>(null)
+  const inputRef = useRef<HTMLInputElement>(null)
+
+  useEffect(() => {
+    if (open) {
+      setSeen(messages.length)
+      const el = listRef.current
+      if (el) el.scrollTop = el.scrollHeight
+    }
+  }, [open, messages.length])
+
+  const unread = open ? 0 : Math.max(0, messages.slice(seen).filter((m) => m.playerId !== you).length)
+
+  const submit = (e: React.FormEvent) => {
+    e.preventDefault()
+    const trimmed = text.trim()
+    if (!trimmed) return
+    onSend(trimmed)
+    setText('')
+    inputRef.current?.focus()
+  }
+
+  return (
+    <aside className={'chat-dock' + (open ? ' open' : '')} aria-label="Room chat">
+      {open && (
+        <div className="card-panel chat-drawer" role="region" aria-label="Chat">
+          <header className="chat-head">
+            <span className="chat-title">Chat</span>
+            <button type="button" className="chat-close" aria-label="Close chat" onClick={() => setOpen(false)}>
+              <Icon name="close" size={18} />
+            </button>
+          </header>
+          <div className="chat-list" ref={listRef}>
+            {messages.length === 0 ? (
+              <p className="chat-empty">Say hi</p>
+            ) : (
+              messages.map((m) => {
+                const mine = m.playerId === you
+                return (
+                  <div key={m.id} className={'chat-msg' + (mine ? ' mine' : '')}>
+                    {!mine && (
+                      <span className="chat-who" style={{ '--cat': catColor(m.cat) } as React.CSSProperties}>
+                        <Cat cat={m.cat} size={18} />
+                        <span>{m.name}</span>
+                      </span>
+                    )}
+                    <p className="chat-bubble">{m.text}</p>
+                  </div>
+                )
+              })
+            )}
+          </div>
+          <form className="chat-form" onSubmit={submit}>
+            <input
+              ref={inputRef}
+              type="text"
+              value={text}
+              maxLength={160}
+              placeholder="Message…"
+              aria-label="Chat message"
+              autoComplete="off"
+              onKeyDown={(e) => e.stopPropagation()}
+              onChange={(e) => setText(e.target.value)}
+            />
+            <button type="submit" className="btn primary tiny" disabled={!text.trim()}>
+              Send
+            </button>
+          </form>
+        </div>
+      )}
+      <button
+        type="button"
+        className={'chat-fab' + (open ? ' on' : '')}
+        aria-label={open ? 'Close chat' : unread ? `Open chat (${unread} unread)` : 'Open chat'}
+        aria-expanded={open}
+        onClick={() => {
+          setOpen((o) => {
+            if (!o) setSeen(messages.length)
+            return !o
+          })
+        }}
+      >
+        <Icon name={open ? 'close' : 'chat'} size={22} />
+        {unread > 0 && <span className="chat-badge">{unread > 9 ? '9+' : unread}</span>}
+      </button>
+    </aside>
   )
 }

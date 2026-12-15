@@ -209,7 +209,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
           // A blank name online becomes the cat's name, so nobody has to type to play.
           const mine = myName.trim() || CATS[myCat].name
           if (join) return onJoin?.(mine, myCat)
-          if (online) return (onRandom ?? onCreate)?.(mine, myCat)
+          if (online) return onRandom ? onRandom(myName.trim(), myCat) : onCreate?.(mine, myCat)
           savePlayers(names.length, cats)
           onStart(
             names.map((n, i) => n.trim() || `Player ${i + 1}`),

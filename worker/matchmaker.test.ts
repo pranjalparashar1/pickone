@@ -54,7 +54,7 @@ describe('matchmaker queue', () => {
     expect(normalizeEntry('s1', { clientId: 'client-12345678', name: '   ', cat: 999 }, 1000)).toEqual({
       id: 's1',
       clientId: 'client-12345678',
-      name: 'Player',
+      name: '',
       cat: 0,
       joinedAt: 1000,
     })
