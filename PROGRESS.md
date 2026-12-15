@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 07:40 UTC.
+Last updated: 15 Dec 2026, 07:50 UTC.
 
 ## What this project is
 
@@ -50,9 +50,9 @@ handover's plan, which moves hosting to a Worker and uses clean `/r/CODE` links.
 - **`main`** has PR #50 (Cloudflare Worker hosting) merged on top of #52. Lint passes with 13
   pre-existing warnings, 48 tests pass, and the build passes.
 - **Deploy:** `.github/workflows/pages.yml` (now named "Deploy to Cloudflare") deploys every push to
-  `main`, after lint, tests and build, to the Worker `pickone` with `wrangler deploy` and (once the
-  hosting PR below merges) to the Cloudflare Pages project `pickonesong` at
-  `https://pickonesong.pages.dev`, which becomes the address to share. Pranjal added
+  `main`, after lint, tests and build, to the Worker `pickone` with `wrangler deploy` and then to
+  the Cloudflare Pages project `pickonesong` at **`https://pickonesong.pages.dev`**, the address to
+  share (live since 15 Dec, PR #55). The Worker address still gets every deploy for now. Pranjal added
   the secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` on 15 Dec. The site is live at
   `https://pickone.pranjalparashar1.workers.dev` (first deploy 15 Dec, run 49485053909). The Cloudflare account has one other Worker, `harveys-send`, which pickone must never touch.
 - **Old site:** GitHub Pages at `https://pranjalparashar1.github.io/pickone/` no longer gets
@@ -92,7 +92,7 @@ single-Worker plan (its sections 1 and 3) as follows:
 | 1. Shared game core | `src/game/`: seeded `deal()`, scoring by song id, head to head rounds keyed by index, `pickOnline` action, v1 save migration | Merged as #48 (`a8143a7`) on Pranjal's word, without a browser check. |
 | (data fix) Co-singers | Restored co-singers lost with the Wikipedia markup in 19 songs; Sachin-Jigar kept as singers | Merged as #49 (`1088b5c`). |
 | 2. Host on a Cloudflare Worker | Static Assets Worker with SPA fallback, `base: '/'`, `@cloudflare/vite-plugin`, deploy with `cloudflare/wrangler-action` on push to `main` | Merged as #50 on Pranjal's word, 15 Dec. Approval Gate 1 (Pranjal plays on the new address) is next. |
-| 2b. Short address | Also deploy to Cloudflare Pages project `pickonesong` (`pickonesong.pages.dev`); rooms will live in the companion Worker (see "Hosting") | PR open, waiting on the API token's Pages permission and Pranjal's merge. |
+| 2b. Short address | Also deploy to Cloudflare Pages project `pickonesong` (`pickonesong.pages.dev`); rooms will live in the companion Worker (see "Hosting") | Merged as #55 on Pranjal's word, 15 Dec. Live. |
 | 3. `GameRoom` Durable Object | In the companion Worker `pickone` (see "Hosting"). `worker/index.ts`, `worker/room.ts`: WebSocket hibernation, SQLite storage, alarm deadlines (150 s, 45 s, 15 s), host handover after 30 s, 30 minute room expiry, reconnect tokens, same-origin check, message rate caps, no `views` in round-start messages | Not started. Needs `@cloudflare/vitest-pool-workers` approved first. |
 | 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | Not started. Approval Gate 2 (three-device playtest) after it. |
 | 5. Random head to head | `worker/matchmaker.ts` singleton, Quick H2H queue, 60 s forfeit, 15 s fallback to an invite link (and optionally a ghost opponent) | Not started. |
@@ -102,19 +102,15 @@ single-Worker plan (its sections 1 and 3) as follows:
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** add "Account > Cloudflare Pages > Edit" to the `CLOUDFLARE_API_TOKEN` token, then
-   merge the short-address PR. The deploy creates the `pickonesong` project itself.
-2. **Claude:** after that deploy, check `pickonesong.pages.dev` serves the app, including a deep
-   `/r/TEST` link, and update this file.
-3. **Pranjal:** Approval Gate 1. Play Classic, Cult and head to head with audio on
+1. **Pranjal:** Approval Gate 1. Play Classic, Cult and head to head with audio on
    `pickonesong.pages.dev` (instead of the `workers.dev` address), on desktop and on a real iPhone in Safari. Saved games from the GitHub
    Pages address won't appear there, because `localStorage` belongs to one address; nothing is
    lost on either address.
-4. **Pranjal:** turn off GitHub Pages in the repo settings once Gate 1 passes, and say whether
+2. **Pranjal:** turn off GitHub Pages in the repo settings once Gate 1 passes, and say whether
    `workers.dev` can stop serving the site (Claude asks).
-5. **Pranjal:** decide the open questions below that PR 3 depends on (at least the test package
+3. **Pranjal:** decide the open questions below that PR 3 depends on (at least the test package
    and the WebSocket library).
-6. **Claude:** start PR 3 once Gate 1 has passed and the PR 3 packages are approved.
+4. **Claude:** start PR 3 once Gate 1 has passed and the PR 3 packages are approved.
 
 Pranjal's own housekeeping, any time: delete the stale `claude/*` branches (the default branch is
 already `main`). Also still open: a real iPhone SE check of the answer screen (PR 0) and
@@ -165,6 +161,14 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** #55 merged on Pranjal's word (the token already had Pages Edit). The first run
+  (49489615515) deployed the Worker and created the Pages project at exactly
+  `pickonesong.pages.dev`, but `wrangler pages deploy` then got "Project not found" one second
+  later. A re-run of the failed job succeeded. `/` and `/r/TEST` on `pickonesong.pages.dev` both
+  return the app's `index.html` (title "pickone", theme colour `#111314`); only page text was
+  checked, through a web fetch, with no browser run. Added a 15 s wait after creating the project
+  so a fresh project can't hit that again.
 
 - **15 Dec 2026:** Pranjal chose a short pages.dev address. `pickone.pages.dev` belongs to an
   unrelated site, so he picked `pickonesong` (it looked unused from outside; Cloudflare confirms on
