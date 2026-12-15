@@ -52,7 +52,11 @@ export const FADE_MS = 500
 const LOAD_TIMEOUT_MS = 30000
 const UNAVAILABLE_PAUSE_MS = 1200
 const MIN_SIZE = 200
-const CUE_GRACE_MS = 900
+// How long a pre-cued clip gets to start moving (BUFFERING or PLAYING) after playVideo() before we give up
+// and load it afresh. A fresh load is when YouTube shows a pre-roll ad, so this must not be shorter than a
+// phone needs: at 900 ms iPhone Safari often fell back to a fresh load (and an ad) for clips that were about
+// to start anyway, while laptops start cued clips in about 0.5 s and never reached the fallback.
+const CUE_GRACE_MS = 2500
 // Players kept alive: one on screen, one cueing the next clip, the rest holding
 // recently played clips paused so a replay is a seek, not a fresh load.
 const MAX_SLOTS = 5

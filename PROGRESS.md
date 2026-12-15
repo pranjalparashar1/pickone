@@ -137,9 +137,10 @@ GitHub Pages for it.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** try room codes on https://pickonesong.pages.dev (live since #62).
-2. **Pranjal:** Approval Gate 2 (three devices, real iPhone, a mid-round refresh).
-3. **Claude:** PR 5, random head to head (`Matchmaker`), after that.
+1. **Pranjal:** say if songs still spin on the iPhone after #65 (cued clips get 2.5 s before a fresh load); if so, send a `?debug` log.
+2. **Pranjal:** try room codes on https://pickonesong.pages.dev (live since #62).
+3. **Pranjal:** Approval Gate 2 (three devices, real iPhone, a mid-round refresh).
+4. **Claude:** PR 5, random head to head (`Matchmaker`), after that.
 
 Pranjal's own housekeeping, any time: delete the stale `claude/*` branches (the default branch is
 already `main`). Also still open: a real iPhone SE check of the answer screen (PR 0) and
@@ -192,6 +193,15 @@ As far as the record shows, none of these is settled yet unless marked:
 
 Newest first. One dated line or short paragraph per change.
 
+- **15 Dec 2026:** Slow song starts on iPhone Safari (both sites; laptop fine, no ads there). Player
+  code unchanged since v1.5.5; desktop Chromium starts cued clips in 0.3-0.65 s. Suspect: on iPhone the
+  cued clip's playVideo() doesn't move within `CUE_GRACE_MS` (900 ms), so `youtube.ts` falls back to a
+  fresh `loadVideoById`, which brings a pre-roll ad. Added a logging-only `?debug` panel
+  (`src/debug.ts`, wraps the YouTube players from outside, `youtube.ts` untouched) on branch
+  `claude/project-thread-ffp01d`. On Pranjal's word ("make the fix") `CUE_GRACE_MS` went from 900 to
+  2500 ms in the same branch, #65, merged on Pranjal's word. If phones
+  still spin, open `/pickone/?debug` on the iPhone: "LOAD (fresh)" right after "playVideo" means the
+  fallback still fires.
 - **15 Dec 2026:** Head to head theme, #64, merged on Pranjal's word (no testing site; small UI tweak). Pranjal picked Wada #255 from mockups in the
   project's `h2h-colours/round-2/` (his rule: the page background stays black in every mode; only
   the accents change). `.app.theme-h2h` in `index.css`: Calamine Blue `#78cdd0` primary with black
