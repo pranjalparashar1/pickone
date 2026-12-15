@@ -243,21 +243,24 @@ export function Setup({ mode, onMode, h2h, onSecret, saved, onResume, onDiscard,
           </div>
         )}
 
-        <div className="field">
-          <span className="label">Start year</span>
-          <button
-            type="button"
-            className={'year-pick' + (yearsOpen ? ' open' : '')}
-            aria-expanded={yearsOpen}
-            aria-controls="year-grid"
-            aria-haspopup="dialog"
-            aria-label={`Start year ${start}`}
-            onClick={() => setYearsOpen(!yearsOpen)}
-          >
-            {start}
-            <Icon name="chevron" size={18} />
-          </button>
-        </div>
+        {/* head to head draws pairs from every year, so it has no start year */}
+        {mode !== 'h2h' && (
+          <div className="field">
+            <span className="label">Start year</span>
+            <button
+              type="button"
+              className={'year-pick' + (yearsOpen ? ' open' : '')}
+              aria-expanded={yearsOpen}
+              aria-controls="year-grid"
+              aria-haspopup="dialog"
+              aria-label={`Start year ${start}`}
+              onClick={() => setYearsOpen(!yearsOpen)}
+            >
+              {start}
+              <Icon name="chevron" size={18} />
+            </button>
+          </div>
+        )}
 
         <button type="submit" className="btn primary big">
           Start

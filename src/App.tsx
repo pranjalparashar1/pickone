@@ -173,8 +173,8 @@ export default function App() {
   }
 
   const start = (players: string[], avatars: number[] | null, startYear: number, mode: Mode) => {
-    const all = planYears(yearsFor(mode), startYear)
-    const ys = mode === 'h2h' ? all.slice(0, H2H_ROUNDS) : all
+    // Head to head ignores the start year: its round slots span every year, so a game always has all its rounds.
+    const ys = mode === 'h2h' ? yearsFor(mode).slice(0, H2H_ROUNDS) : planYears(yearsFor(mode), startYear)
     const used = new Set<number>()
     const pool = songsForMode(ys[0], mode).map((s) => s.views)
     const pairs = mode === 'h2h' ? ys.map(() => { const p = pickPair(pool, Math.random, used); p.forEach((i) => used.add(i)); return p }) : undefined
@@ -386,7 +386,7 @@ export default function App() {
         <div className="screen">{content}</div>
         {g && count != null && (
           <div className={'countdown' + (count === 0 ? ' out' : '')} aria-live="polite">
-            <span className="cd-year">{g.years[g.round]}</span>
+            <span className={'cd-year' + (g.mode === 'h2h' ? ' cd-round' : '')}>{g.mode === 'h2h' ? `Round ${g.round + 1}` : g.years[g.round]}</span>
             {count > 0 && (
               <span key={count} className="cd-num">
                 {count}
