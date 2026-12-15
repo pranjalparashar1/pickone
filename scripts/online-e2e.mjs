@@ -39,7 +39,7 @@ check(true, `room created: ${link}`)
 await host.getByText('Ana').waitFor()
 
 const code = link.slice(-5)
-check(await host.getByRole('button', { name: 'Waiting for a player' }).isDisabled(), 'the host can\'t start alone')
+check(await host.getByRole('button', { name: 'Share code to start' }).isDisabled(), 'the host can\'t start alone')
 check((await host.locator('.invite-code').textContent()) === code, `the lobby shows the room code ${code}`)
 
 // Guest: Online, a name, types the code in lower case, Join.
@@ -74,7 +74,7 @@ async function playRound(p, who, round, last) {
   if (round === 0) await shot(p, `06-pick-${who}`)
   await p.getByRole('button', { name: 'Lock in' }).click()
   // The last player's lock closes the round at once, straight to the answer.
-  if (!last) await p.getByRole('button', { name: 'Locked in' }).waitFor()
+  if (!last) await p.getByRole('button', { name: 'Waiting for Bo' }).waitFor()
 }
 
 // Head to head: 8 rounds of two songs.

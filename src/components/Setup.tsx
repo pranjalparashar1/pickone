@@ -271,13 +271,18 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
         {!single && mode !== 'h2h' && <YearPicker years={years} value={start} onChange={setStartYear} />}
 
         <button type="submit" className="btn primary big" disabled={busy}>
-          {join ? 'Join' : online ? 'Create room' : 'Start'}
+          {join ? (busy ? 'Joining…' : 'Join') : online ? (busy ? 'Creating…' : 'Create room') : 'Start'}
         </button>
         {online && !join && onJoinCode && (
-          <div className="join-code">
-            <input
-              value={code}
-              onChange={(e) => setCode(cleanCode(e.target.value))}
+          <>
+            <span className="join-or" aria-hidden="true">
+              or
+            </span>
+            <div className="join-code">
+              <input
+                value={code}
+                maxLength={5}
+                onChange={(e) => setCode(cleanCode(e.target.value))}
               onKeyDown={(e) => {
                 if (e.key === 'Enter') {
                   e.preventDefault()
@@ -292,10 +297,11 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
               spellCheck={false}
               enterKeyHint="go"
             />
-            <button type="button" className="btn primary" disabled={busy || !isRoomCode(code)} onClick={joinCode}>
-              Join
-            </button>
-          </div>
+              <button type="button" className="btn primary" disabled={busy || !isRoomCode(code)} onClick={joinCode}>
+                Join
+              </button>
+            </div>
+          </>
         )}
         {error && (
           <p className="form-error" role="alert">

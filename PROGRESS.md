@@ -137,7 +137,7 @@ GitHub Pages for it.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** try room codes on https://pickonesong.pages.dev (live since #62).
+1. **Pranjal:** try the simplified online UX on `https://pranjalparashar1.github.io/pickone/` (`staging`, branch `online-ux-simplify`) and confirm merge.
 2. **Pranjal:** Approval Gate 2 (three devices, real iPhone, a mid-round refresh).
 3. **Claude:** PR 5, random head to head (`Matchmaker`), after that.
 
@@ -191,6 +191,19 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** Online UX simplification opened on branch `online-ux-simplify` and pushed to
+  `staging` (`https://pranjalparashar1.github.io/pickone/`) for Pranjal to test before merging.
+  Scoped strictly to online UI (`src/online/Online.tsx`, online section of `src/components/Setup.tsx`,
+  online CSS in `src/index.css`, and `scripts/online-e2e.mjs`; pass-and-play untouched): added a
+  minimal `or` separator between Create room and Join by code, `Creating…`/`Joining…` busy labels,
+  `maxLength={5}` on the room code input, a `Connecting…`/`Joining…` + `Cancel` state instead of a
+  blank logo screen, dropped the duplicate `Leave` button in the lobby header, added a muted `Host`
+  tag on the host's lobby row, changed solo host prompt to `Share code to start`, extended the 20 s
+  countdown badge to `Play` and `Next` as well as `Lock in`, added `Pick a song` before selection,
+  changed post-lock label to `Waiting for <Name>` / `Waiting for N players`, and changed the guest
+  answer button to `Next round in N`. Local Node in this VM is v18 (below Vite 8/oxlint's v20+
+  requirement), so lint, tests, and build are verified by GitHub Actions (`ci.yml` and `staging.yml`).
 
 - **15 Dec 2026:** Head to head theme, #64, merged on Pranjal's word (no testing site; small UI tweak). Pranjal picked Wada #255 from mockups in the
   project's `h2h-colours/round-2/` (his rule: the page background stays black in every mode; only

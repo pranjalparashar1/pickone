@@ -101,10 +101,14 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
   }
   if (conn.status !== 'joined' || !v) {
     return (
-      <main className="setup">
-        <header className="setup-head">
-          <Logo />
-        </header>
+      <main className="end">
+        <Logo />
+        <p className="problem">{conn.status === 'joining' ? 'Joining…' : 'Connecting…'}</p>
+        <div className="actions">
+          <button className="btn ghost" onClick={onExit}>
+            Cancel
+          </button>
+        </div>
       </main>
     )
   }
@@ -118,7 +122,7 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
   }
   const home = leave
 
-  if (v.phase === 'lobby') return <Lobby v={v} send={send} banner={away} onHome={home} onLeave={leave} />
+  if (v.phase === 'lobby') return <Lobby v={v} send={send} banner={away} onHome={home} />
   if (results) return <Results v={v} send={send} onLeave={leave} />
 
   const totalRounds = v.rounds || (v.mode === 'h2h' ? H2H_ROUNDS : planYears(yearsFor(v.mode), v.startYear).length)
@@ -157,7 +161,7 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
 
 // --- lobby -------------------------------------------------------------------------
 
-function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: ClientMsg) => void; banner: React.ReactNode; onHome: () => void; onLeave: () => void }) {
+function Lobby({ v, send, banner, onHome }: { v: RoomView; send: (m: ClientMsg) => void; banner: React.ReactNode; onHome: () => void }) {
   const host = v.hostId === v.you
   const ready = v.players.filter((p) => p.connected).length >= 2
   // The other player types this code on their start screen (pranjal: a code, not a link).
@@ -180,9 +184,6 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
             <Icon name="home" size={22} />
           </button>
           <Logo />
-          <button className="btn tiny ghost" onClick={onLeave}>
-            Leave
-          </button>
         </header>
         <div className="card-panel setup-form">
           <button type="button" className={'invite' + (copied ? ' done' : '')} onClick={copy} aria-label={`Room code ${v.code}, copy`}>
@@ -198,14 +199,14 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
               <li key={p.id} className={(p.id === v.you ? 'me' : '') + (p.connected ? '' : ' away')} style={{ '--cat': catColor(p.cat) } as React.CSSProperties}>
                 <Cat cat={p.cat} size={36} />
                 <span className="lobby-name">{p.name}</span>
+                {p.id === v.hostId && <span className="lobby-role">Host</span>}
               </li>
             ))}
           </ul>
 
-
           {/* Start waits for someone to play against: a game started alone shuts the door on them. */}
           <button type="button" className="btn primary big" disabled={!host || !ready} onClick={() => send({ type: 'START' })}>
-            {!ready ? 'Waiting for a player' : host ? 'Start' : 'Waiting for host'}
+            {!ready ? 'Share code to start' : host ? 'Start' : 'Waiting for host'}
           </button>
         </div>
       </main>
@@ -290,6 +291,13 @@ function Round({ v, round, media, send }: RoundProps) {
   const done = revealed >= songs.length
   const urgent = left != null && left <= 20
   const cat = v.players.find((p) => p.id === v.you)?.cat ?? 0
+  const waiting = v.players.filter((p) => p.connected && !p.locked && p.id !== v.you)
+  const lockedLabel =
+    waiting.length === 1
+      ? `Waiting for ${waiting[0].name}`
+      : waiting.length > 1
+        ? `Waiting for ${waiting.length} players`
+        : 'Locked in'
 
   return (
     <main className="round-main">
@@ -309,11 +317,13 @@ function Round({ v, round, media, send }: RoundProps) {
       <footer className="actions">
         {revealed === 0 ? (
           <button className="btn primary big" onClick={(e) => (e.stopPropagation(), revealNext())}>
-            Play
+            <span>Play</span>
+            {urgent && <span className="lock-time">{left}</span>}
           </button>
         ) : !done ? (
           <button className="btn skip" onClick={(e) => (e.stopPropagation(), media.player.current?.halt(), revealNext())}>
-            Next
+            <span>Next</span>
+            {urgent && <span className="lock-time">{left}</span>}
           </button>
         ) : (
           <button
@@ -327,8 +337,8 @@ function Round({ v, round, media, send }: RoundProps) {
             }}
           >
             <Cat cat={cat} size={34} />
-            <span className="lock-txt">{locked ? 'Locked in' : 'Lock in'}</span>
-            {urgent && !locked && <span className="lock-time">{left}</span>}
+            <span className="lock-txt">{locked ? lockedLabel : selected == null ? 'Pick a song' : 'Lock in'}</span>
+            {urgent && <span className="lock-time">{left}</span>}
           </button>
         )}
       </footer>
@@ -392,7 +402,11 @@ function Reveal({ v, round, media, send, onResults }: RoundProps & { onResults: 
           </button>
         ) : (
           <button className="btn primary big" disabled={!host} onClick={() => (media.player.current?.halt(), send({ type: 'NEXT' }))}>
-            {(nextYear ? `Next · ${nextYear}` : 'Next') + (left != null ? ` · ${left}` : '')}
+            {host
+              ? (nextYear ? `Next · ${nextYear}` : 'Next') + (left != null ? ` · ${left}` : '')
+              : left != null
+                ? `Next round in ${left}`
+                : 'Next round'}
           </button>
         )}
       </footer>
