@@ -128,7 +128,7 @@ GitHub Pages for it.
 | 2. Host on a Cloudflare Worker | Static Assets Worker with SPA fallback, `base: '/'`, `@cloudflare/vite-plugin`, deploy with `cloudflare/wrangler-action` on push to `main` | Merged as #50 on Pranjal's word, 15 Dec. Approval Gate 1 passed (Pranjal, 15 Dec). |
 | 2b. Short address | Also deploy to Cloudflare Pages project `pickonesong` (`pickonesong.pages.dev`); rooms will live in the companion Worker (see "Hosting") | Merged as #55 on Pranjal's word, 15 Dec. Live. |
 | 3. `GameRoom` Durable Object | In the companion Worker `pickone` (see "Hosting"). `worker/index.ts` (routes, origin check), `worker/room.ts` (the Durable Object: WebSocket hibernation, SQLite-backed storage, one alarm), `worker/core.ts` (the room rules as pure functions): deadlines 150 s / 45 s / 15 s, host handover after 30 s, 30 minute expiry, reconnect tokens, 10 messages/s cap, no `views` before the reveal. Raw Durable Object API, no new packages. | Merged as #59 on Pranjal's word, 15 Dec. |
-| 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | PR opened 15 Dec (branch `claude/project-thread-vu4srn`), on `staging` for Pranjal to test. Approval Gate 2 (three-device playtest) after it. |
+| 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | Merged as #61 on Pranjal's word, 15 Dec. Online is head to head only. Approval Gate 2 (three-device playtest) still to do. |
 | 5. Random head to head | `worker/matchmaker.ts` singleton, Quick H2H queue, 60 s forfeit, 15 s fallback to an invite link (and optionally a ghost opponent) | Not started. |
 | 6. Hardening | Join throttling by IP, name blocklist for random matches, offline banner, 50-room load script; optional daily head to head | Not started. Approval Gate 3 (load test and public launch) after it. |
 
@@ -136,13 +136,10 @@ GitHub Pages for it.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Pranjal:** try PR 4 (online rooms) on the testing site `https://pranjalparashar1.github.io/pickone/`:
-   start screen > Online > Create room, open the link on a second device, play a round (online is
-   head to head only). Then
-   Approval Gate 2 (three devices, real iPhone, a mid-round refresh) and his word to merge.
-2. **Claude:** fix whatever that test turns up. If rooms can't connect from the testing site, first
-   check the live Worker with `node scripts/room-smoke.mjs https://pickone.pranjalparashar1.workers.dev https://pranjalparashar1.github.io`.
-3. **Claude:** PR 5, random head to head (`Matchmaker`), after Gate 2.
+1. **Claude:** join by room code: Create room shows a short code to read out or copy; the other
+   player types or pastes it into a code field on the start screen to join (links keep working).
+2. **Pranjal:** Approval Gate 2 (three devices, real iPhone, a mid-round refresh).
+3. **Claude:** PR 5, random head to head (`Matchmaker`), after that.
 
 Pranjal's own housekeeping, any time: delete the stale `claude/*` branches (the default branch is
 already `main`). Also still open: a real iPhone SE check of the answer screen (PR 0) and
@@ -194,6 +191,10 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** #61 (PR 4) merged on Pranjal's word; the push to `main` deploys the Worker (with the
+  new room expiry rules) and Pages. Pranjal's next ask: rooms joined by typing or pasting a short
+  code (a code field on the start screen) instead of only a link; random matches (PR 5) after that.
 
 - **15 Dec 2026:** PR 4 (#61), Pranjal's second round of changes. **Online rooms are head to head only**
   (no mode or year on the Online form or in the lobby; keep it simple). **Head to head is a
