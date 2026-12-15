@@ -6,7 +6,7 @@ import { EndScreen } from './components/EndScreen'
 import { Header } from './components/Header'
 import { Setup } from './components/Setup'
 import { dataVersionFor, isSample, preloadArt, songsFor as songsForMode, yearsFor } from './data'
-import { type Action, pickPair, planYears, reduce, scores, shuffled } from './game'
+import { type Action, H2H_ROUNDS, pickPair, planYears, reduce, scores, shuffled } from './game'
 import { loadGame, loadH2H, loadMode, loadVolume, saveGame, saveH2H, saveMode, saveVolume } from './storage'
 import type { GameState, Mode } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
@@ -173,7 +173,8 @@ export default function App() {
   }
 
   const start = (players: string[], avatars: number[] | null, startYear: number, mode: Mode) => {
-    const ys = planYears(yearsFor(mode), startYear)
+    const all = planYears(yearsFor(mode), startYear)
+    const ys = mode === 'h2h' ? all.slice(0, H2H_ROUNDS) : all
     const used = new Set<number>()
     const pool = songsForMode(ys[0], mode).map((s) => s.views)
     const pairs = mode === 'h2h' ? ys.map(() => { const p = pickPair(pool, Math.random, used); p.forEach((i) => used.add(i)); return p }) : undefined

@@ -30,6 +30,8 @@ export function shuffled(n: number, rand: () => number = Math.random): number[] 
 
 /** Head to head: the most views one song of a pair may have over the other, so the pick is never a giveaway. */
 export const H2H_MAX_RATIO = 2
+/** Rounds in a head to head game (fresh random pairs each game). */
+export const H2H_ROUNDS = 8
 
 /** Two different songs (indexes into `views`, the whole pool, any years) for a head to head round: never an
  *  exact tie, within H2H_MAX_RATIO of each other when the pool has such a pair, and not in `used` when avoidable. */
