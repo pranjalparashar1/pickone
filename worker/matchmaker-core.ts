@@ -52,3 +52,10 @@ export function enqueue(queue: QueueEntry[], entry: QueueEntry): EnqueueResult {
 export function dequeue(queue: QueueEntry[], id: string): QueueEntry[] {
   return queue.filter((q) => q.id !== id)
 }
+
+export type MatchClientMsg = { type: 'QUEUE'; clientId: string; name: string; cat: number } | { type: 'CANCEL' }
+
+export type MatchServerMsg =
+  | { type: 'WAITING'; waiting: number }
+  | { type: 'MATCHED'; code: string; reconnectToken: string }
+  | { type: 'ERROR'; code: string }

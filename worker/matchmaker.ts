@@ -3,19 +3,12 @@
 // attachments so disconnected players can never linger as ghost waiters.
 import { DurableObject } from 'cloudflare:workers'
 import { newRoomCode } from './core'
-import { type QueueEntry, enqueue, normalizeEntry } from './matchmaker-core'
+import { type MatchClientMsg, type MatchServerMsg, type QueueEntry, enqueue, normalizeEntry } from './matchmaker-core'
 
 interface Attachment {
   id: string
   entry: QueueEntry | null
 }
-
-type MatchClientMsg = { type: 'QUEUE'; clientId: string; name: string; cat: number } | { type: 'CANCEL' }
-
-export type MatchServerMsg =
-  | { type: 'WAITING'; waiting: number }
-  | { type: 'MATCHED'; code: string; reconnectToken: string }
-  | { type: 'ERROR'; code: string }
 
 function newSocketId(): string {
   const bytes = crypto.getRandomValues(new Uint8Array(8))

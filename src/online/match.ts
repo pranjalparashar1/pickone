@@ -1,5 +1,5 @@
 // WebSocket client for /api/matchmake (random head-to-head matchmaking).
-import type { MatchServerMsg } from '../../worker/matchmaker'
+import type { MatchServerMsg } from '../../worker/matchmaker-core'
 import { matchmakeWsUrl, me } from './net'
 
 const PING_MS = 25_000
