@@ -19,9 +19,15 @@ interface Props {
   onVolume: (v: number) => void
   onEnd: () => void
   onHome: () => void
+  /** Online: who has locked in this round (lit) and who hasn't (dimmed). */
+  lit?: boolean[]
+  /** Online: players whose device has dropped out. */
+  away?: boolean[]
+  /** Online: the End button leaves the room. */
+  endLabel?: string
 }
 
-export function Header({ year, byRound, round, totalRounds, players, avatars, picker, scores, played, volume, onVolume, onEnd, onHome }: Props) {
+export function Header({ year, byRound, round, totalRounds, players, avatars, picker, scores, played, volume, onVolume, onEnd, onHome, lit, away, endLabel = 'End' }: Props) {
   const [confirm, setConfirm] = useState(false)
   const [lastOn, setLastOn] = useState(volume || 80)
   const solo = players.length === 1
@@ -46,7 +52,7 @@ export function Header({ year, byRound, round, totalRounds, players, avatars, pi
               <li
                 key={i}
                 title={p}
-                className={picker === i ? 'turn' : undefined}
+                className={[picker === i || lit?.[i] ? 'turn' : '', lit && !lit[i] ? 'dim' : '', away?.[i] ? 'away' : ''].filter(Boolean).join(' ') || undefined}
                 style={avatars ? ({ '--cat': catColor(avatars[i]) } as React.CSSProperties) : undefined}
               >
                 {avatars && <Cat cat={avatars[i]} size={22} />}
@@ -84,7 +90,7 @@ export function Header({ year, byRound, round, totalRounds, players, avatars, pi
           onClick={() => (confirm ? onEnd() : setConfirm(true))}
           onBlur={() => setConfirm(false)}
         >
-          {confirm ? 'Yes, end' : 'End'}
+          {confirm ? `Yes, ${endLabel.toLowerCase()}` : endLabel}
         </button>
         </div>
       </div>

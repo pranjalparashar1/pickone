@@ -10,6 +10,8 @@ import { type Action, randomSeed, reduce, roundSongs, scores } from './game'
 import { loadGame, loadH2H, loadMode, loadVolume, saveGame, saveH2H, saveMode, saveVolume } from './storage'
 import type { GameState, Mode } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
+import { createRoom, forgetRoom, lastRoom, me, roomFromPath, roomPath, saveMe } from './online/net'
+import { OnlineRoom } from './online/Online'
 
 const IDLE: ClipState = { key: null, status: 'idle' }
 /** The winning song plays by itself for this long when the answer comes up. */
@@ -49,6 +51,43 @@ export default function App() {
   }
   const [selected, setSelected] = useState<number | null>(null)
   const [unavailable, setUnavailable] = useState<Set<string>>(() => new Set())
+
+  // --- online rooms (src/online/) -----------------------------------------
+  // A room link (/r/CODE) opens that room; the start screen's Online switch makes one.
+  const [room, setRoom] = useState<string | null>(() => roomFromPath())
+  const [online, setOnline] = useState(() => roomFromPath() != null)
+  const [create, setCreate] = useState<{ name: string; cat: number; mode: Mode; startYear: number } | null>(null)
+  const [creating, setCreating] = useState(false)
+  const [createError, setCreateError] = useState<string | null>(null)
+  const [look, setLook] = useState<{ mode: Mode; phase: string }>({ mode: 'classic', phase: 'setup' })
+  const onLook = useCallback((mode: Mode, phase: string) => setLook((l) => (l.mode === mode && l.phase === phase ? l : { mode, phase })), [])
+  useEffect(() => {
+    const pop = () => {
+      playerRef.current?.halt()
+      setCreate(null)
+      setRoom(roomFromPath())
+    }
+    window.addEventListener('popstate', pop)
+    return () => window.removeEventListener('popstate', pop)
+  }, [])
+  const goRoom = (code: string | null) => {
+    if (location.pathname !== roomPath(code)) history.pushState(null, '', roomPath(code))
+    setRoom(code)
+  }
+  const makeRoom = async (name: string, cat: number, startYear: number) => {
+    saveMe(name, cat)
+    setCreating(true)
+    setCreateError(null)
+    try {
+      const code = await createRoom()
+      setCreate({ name, cat, mode: setupMode, startYear })
+      goRoom(code)
+    } catch {
+      setCreateError("Can't reach the server")
+    } finally {
+      setCreating(false)
+    }
+  }
 
   // --- clip player -------------------------------------------------------
   const layerRef = useRef<HTMLDivElement>(null)
@@ -174,10 +213,39 @@ export default function App() {
     if (saved.phase === 'reveal') setNeedsTap(true)
   }
 
+  if (room) {
+    return shell(
+      null,
+      <OnlineRoom
+        key={room}
+        code={room}
+        create={create}
+        media={{ player: playerRef, clip, unavailable, volume, setVolume }}
+        h2h={h2h}
+        onUnlockH2H={() => (setH2H(true), saveH2H(true))}
+        onLook={onLook}
+        onExit={(forget) => {
+          if (forget) forgetRoom(room)
+          setCreate(null)
+          goRoom(null)
+        }}
+      />,
+    )
+  }
+
   if (!game) {
+    const back = lastRoom()
     return shell(
       null,
         <Setup
+          online={online}
+          onOnline={setOnline}
+          me={(({ name, cat }) => ({ name, cat }))(me())}
+          onCreate={makeRoom}
+          busy={creating}
+          error={online ? createError : null}
+          room={back}
+          onRoom={() => back && goRoom(back)}
           mode={setupMode}
           onMode={setSetupMode}
           h2h={h2h}
@@ -364,8 +432,10 @@ export default function App() {
 
   // One stable tree so the YouTube player's mount point never remounts.
   function shell(g: GameState | null, content: React.ReactNode) {
+    const m = room ? look.mode : g ? g.mode : setupMode
+    const phase = room ? look.phase : (g?.phase ?? 'setup')
     return (
-      <div className={'app phase-' + (g?.phase ?? 'setup') + ((g ? g.mode : setupMode) === 'cult' ? ' cult' : '') + (g?.mode === 'h2h' ? ' h2h' : '')}>
+      <div className={'app phase-' + phase + (m === 'cult' ? ' cult' : '') + ((room || g) && m === 'h2h' ? ' h2h' : '') + (room ? ' online' : '')}>
         {isSample && <div className="sample-banner">Sample data</div>}
         <div className="screen">{content}</div>
         {g && count != null && (

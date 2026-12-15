@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 09:00 UTC.
+Last updated: 15 Dec 2026, 10:15 UTC.
 
 ## What this project is
 
@@ -128,7 +128,7 @@ GitHub Pages for it.
 | 2. Host on a Cloudflare Worker | Static Assets Worker with SPA fallback, `base: '/'`, `@cloudflare/vite-plugin`, deploy with `cloudflare/wrangler-action` on push to `main` | Merged as #50 on Pranjal's word, 15 Dec. Approval Gate 1 passed (Pranjal, 15 Dec). |
 | 2b. Short address | Also deploy to Cloudflare Pages project `pickonesong` (`pickonesong.pages.dev`); rooms will live in the companion Worker (see "Hosting") | Merged as #55 on Pranjal's word, 15 Dec. Live. |
 | 3. `GameRoom` Durable Object | In the companion Worker `pickone` (see "Hosting"). `worker/index.ts` (routes, origin check), `worker/room.ts` (the Durable Object: WebSocket hibernation, SQLite-backed storage, one alarm), `worker/core.ts` (the room rules as pure functions): deadlines 150 s / 45 s / 15 s, host handover after 30 s, 30 minute expiry, reconnect tokens, 10 messages/s cap, no `views` before the reveal. Raw Durable Object API, no new packages. | Merged as #59 on Pranjal's word, 15 Dec. |
-| 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | Not started. Approval Gate 2 (three-device playtest) after it. |
+| 4. Online client (private rooms) | `src/online/`, `/r/:code` routing, `pickone:online:v1` storage, Pass & Play or Room toggle, lobby with copy link, per-round start tap, tap-to-play answer screen | PR opened 15 Dec (branch `claude/project-thread-vu4srn`), on `staging` for Pranjal to test. Approval Gate 2 (three-device playtest) after it. |
 | 5. Random head to head | `worker/matchmaker.ts` singleton, Quick H2H queue, 60 s forfeit, 15 s fallback to an invite link (and optionally a ghost opponent) | Not started. |
 | 6. Hardening | Join throttling by IP, name blocklist for random matches, offline banner, 50-room load script; optional daily head to head | Not started. Approval Gate 3 (load test and public launch) after it. |
 
@@ -136,10 +136,12 @@ GitHub Pages for it.
 
 In order. Each line says who does it and what it waits on.
 
-1. **Claude:** confirm the first deploy with the rooms Worker succeeded (the API token needs
-   Workers Scripts Edit, which it had for PR 50). Then `node scripts/room-smoke.mjs https://pickone.pranjalparashar1.workers.dev
-   https://pickonesong.pages.dev` checks the live rooms server from any computer with Node 22.
-2. **Claude:** PR 4, the online client (private rooms), on top of PR 3.
+1. **Pranjal:** try PR 4 (online rooms) on the testing site `https://pranjalparashar1.github.io/pickone/`:
+   start screen > Online > Create room, open the link on a second device, play a round. Then
+   Approval Gate 2 (three devices, real iPhone, a mid-round refresh) and his word to merge.
+2. **Claude:** fix whatever that test turns up. If rooms can't connect from the testing site, first
+   check the live Worker with `node scripts/room-smoke.mjs https://pickone.pranjalparashar1.workers.dev https://pranjalparashar1.github.io`.
+3. **Claude:** PR 5, random head to head (`Matchmaker`), after Gate 2.
 
 Pranjal's own housekeeping, any time: delete the stale `claude/*` branches (the default branch is
 already `main`). Also still open: a real iPhone SE check of the answer screen (PR 0) and
@@ -191,6 +193,31 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** PR 4 opened: the online client for private rooms. `src/online/` (`net.ts`: rooms
+  address, `pickone:online:v1` storage with a client id, name, cat and one reconnect token per room;
+  `room.ts`: the socket with reconnects and a pure `applyMsg` view reducer; `Online.tsx`: join, lobby,
+  round, answer, results screens). The start screen gets a Pass & play / Online switch in the
+  Players row (same height, so pass-and-play's layout is unchanged); Online shows one name row and
+  "Create room". `/r/CODE` (under `BASE_URL`, so `/pickone/r/CODE` on the testing site) opens a room:
+  a name and cat, then Join, or straight back in if this device already has the seat. Lobby: the
+  link with Copy (Share on phones), the players, mode and start year (host changes them, others
+  see them), Start. A round: Play (first clip starts inside the tap, for iPhone Safari), the reveal
+  chain as in pass-and-play, then pick and Lock in; the header lights each player's cat once they
+  lock in and dims the rest; seconds left show on the button in the last 20 s. The answer has the
+  winner cued, not autoplayed; the host taps Next, everyone sees the auto-advance count. Results:
+  Play again (host, back to the lobby) and Leave. Home keeps the seat ("Back to room" on the start
+  screen for 30 minutes); Leave drops it. Opening a head to head room unlocks head to head on that
+  device. Mode and year pickers moved to `src/components/Pickers.tsx` (shared with the lobby).
+  Server unchanged. Pages reach the rooms Worker on workers.dev except on localhost and
+  workers.dev itself (same address); `VITE_ROOMS_URL` overrides. Checked: 73 tests pass (3 new),
+  build passes (also with `BASE_PATH=/pickone/`), lint 16 warnings (was 15; React hooks lints, none
+  errors), and `scripts/online-e2e.mjs` (new) plays a two-window, two-round game against
+  `npm run dev` in Chromium: create, join by link, host settings reach the guest, only the host can
+  start, lock-ins, answers, results, Play again, a refresh in the lobby keeps one seat, unknown
+  code shows "Room not found". Pass-and-play's start screen with 8 players is as tall as before.
+  Not checked: clips (YouTube is blocked in the cloud workspace), the live Worker, iPhone Safari.
+  Also: #59's "confirm the deploy" step was done (run 49499412313 succeeded).
 
 - **15 Dec 2026:** #59 (PR 3, rooms server) merged on Pranjal's word. The push to `main` deploys the
   Worker `pickone` with `GameRoom`, then Pages. Next: check the deploy run, then run
