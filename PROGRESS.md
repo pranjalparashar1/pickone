@@ -193,6 +193,14 @@ As far as the record shows, none of these is settled yet unless marked:
 
 Newest first. One dated line or short paragraph per change.
 
+- **15 Dec 2026:** #62, bug from Pranjal's test: joining by code from a second device said "Game
+  already started". Cause: the host could press Start alone, which starts a one-player game, and the
+  server lets nobody new into a started game (`in-progress`). Fix: the lobby's Start stays disabled
+  ("Waiting for a player") until two players are connected, and the server refuses START with fewer
+  than two (`need-players`; live only once #62 merges, since staging uses the live Worker). The
+  error now reads "That game has already started". Checked: 81 tests pass (1 new), e2e passes with a
+  new "host can't start alone" check.
+
 - **15 Dec 2026:** #62, Pranjal: the lobby shows only the code and Copy, nothing else (dropped the
   "Room code" label too). Copy copies just the code.
 

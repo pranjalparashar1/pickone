@@ -356,6 +356,17 @@ describe('expiry', () => {
     expect(r.fire().expired).toBe(true)
   })
 
+  it('needs a second player before the host can start', () => {
+    const r = room()
+    r.join('Ana')
+    r.send('Ana', { type: 'START' })
+    expect(r.state.phase).toBe('lobby')
+    expect(r.last('Ana', 'ERROR')).toEqual({ type: 'ERROR', code: 'need-players' })
+    r.join('Bo')
+    r.send('Ana', { type: 'START' })
+    expect(r.state.phase).toBe('playing')
+  })
+
   it('LEAVE gives up the seat and hands the host over at once', () => {
     const r = room()
     r.join('Ana')

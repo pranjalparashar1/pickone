@@ -159,6 +159,7 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
 
 function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: ClientMsg) => void; banner: React.ReactNode; onHome: () => void; onLeave: () => void }) {
   const host = v.hostId === v.you
+  const ready = v.players.filter((p) => p.connected).length >= 2
   // The other player types this code on their start screen (pranjal: a code, not a link).
   const [copied, setCopied] = useState(false)
   const copy = async () => {
@@ -202,8 +203,9 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
           </ul>
 
 
-          <button type="button" className="btn primary big" disabled={!host} onClick={() => send({ type: 'START' })}>
-            {host ? 'Start' : 'Waiting for host'}
+          {/* Start waits for someone to play against: a game started alone shuts the door on them. */}
+          <button type="button" className="btn primary big" disabled={!host || !ready} onClick={() => send({ type: 'START' })}>
+            {!ready ? 'Waiting for a player' : host ? 'Start' : 'Waiting for host'}
           </button>
         </div>
       </main>
@@ -441,7 +443,7 @@ function Results({ v, send, onLeave }: { v: RoomView; send: (m: ClientMsg) => vo
 
 const PROBLEMS: Record<string, string> = {
   'not-found': 'Room not found',
-  'in-progress': 'Game already started',
+  'in-progress': 'That game has already started',
   full: 'Room is full',
   kicked: 'Removed from room',
   expired: 'Room closed',

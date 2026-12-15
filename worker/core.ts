@@ -326,6 +326,8 @@ export function message(s0: RoomState, from: string, m: ClientMsg, now: number, 
     case 'START':
       if (!isHost) return err(s, from, 'not-host')
       if (s.phase !== 'lobby') return err(s, from, 'not-lobby')
+      // Online is for playing someone else: a game started alone locks everyone else out (pranjal hit this).
+      if (connected(s).length < 2) return err(s, from, 'need-players')
       return startGame(s, now, catalog)
     case 'NEXT':
       if (!isHost) return err(s, from, 'not-host')
