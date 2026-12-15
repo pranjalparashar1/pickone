@@ -27,6 +27,10 @@ interface Props {
   onJoin?: (name: string, cat: number) => void
   /** Online: join a friend's room by its code (start screen). */
   onJoinCode?: (code: string, name: string, cat: number) => void
+  /** Online: jump into the random H2H matchmaking queue. */
+  onRandom?: (name: string, cat: number) => void
+  /** Number of players currently waiting in the random queue (for the live badge). */
+  waiting?: number
   /** Online: waiting on the server, and what went wrong if it failed. */
   busy?: boolean
   error?: string | null
@@ -43,7 +47,7 @@ function fillCats(n: number, prev: number[]): number[] {
   return out
 }
 
-export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, online, onOnline, me, onCreate, join, onJoin, onJoinCode, busy, error }: Props) {
+export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, online, onOnline, me, onCreate, join, onJoin, onJoinCode, onRandom, waiting = 0, busy, error }: Props) {
   const shown: Mode[] = modes
   const years = yearsFor(mode)
   // Online (or joining by a link) there is one player on this device: you.
@@ -205,7 +209,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
           // A blank name online becomes the cat's name, so nobody has to type to play.
           const mine = myName.trim() || CATS[myCat].name
           if (join) return onJoin?.(mine, myCat)
-          if (online) return onCreate?.(mine, myCat)
+          if (online) return (onRandom ?? onCreate)?.(mine, myCat)
           savePlayers(names.length, cats)
           onStart(
             names.map((n, i) => n.trim() || `Player ${i + 1}`),
@@ -271,9 +275,26 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
             (hidden) so switching modes only changes colours, never moves the text */}
         {!single && <YearPicker years={years} value={start} onChange={setStartYear} placeholder={mode === 'h2h'} />}
 
-        <button type="submit" className="btn primary big" disabled={busy}>
-          {join ? 'Join' : online ? 'Create room' : 'Start'}
-        </button>
+        {online && !join && onRandom ? (
+          <>
+            <button type="submit" className="btn primary big" disabled={busy}>
+              <span>Play random</span>
+              {waiting > 0 && <span className="waiting-pill">{waiting} waiting</span>}
+            </button>
+            <button
+              type="button"
+              className="btn secondary big"
+              disabled={busy}
+              onClick={() => onCreate?.(myName.trim() || CATS[myCat].name, myCat)}
+            >
+              Create private room
+            </button>
+          </>
+        ) : (
+          <button type="submit" className="btn primary big" disabled={busy}>
+            {join ? 'Join' : online ? 'Create room' : 'Start'}
+          </button>
+        )}
         {online && !join && onJoinCode && (
           <div className="join-code">
             <input

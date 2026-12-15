@@ -11,6 +11,7 @@
 import { isRoomCode, newRoomCode } from './core'
 
 export { GameRoom } from './room'
+export { Matchmaker } from './matchmaker'
 
 function allowedOrigin(origin: string | null, request: Request, env: Env): string | null {
   if (!origin) return null
@@ -38,7 +39,15 @@ export default {
 
     const origin = allowedOrigin(request.headers.get('Origin'), request, env)
 
-    if (url.pathname === '/api/status' && request.method === 'GET') return json({ ok: true }, 200, origin)
+    if (url.pathname === '/api/status' && request.method === 'GET') {
+      let waiting = 0
+      try {
+        waiting = await env.MATCHMAKER.get(env.MATCHMAKER.idFromName('global-h2h')).waitingCount()
+      } catch {
+        // Ignore if Matchmaker is temporarily unavailable.
+      }
+      return json({ ok: true, waiting }, 200, origin)
+    }
 
     // Everything else needs an allowed origin, which browsers always send on POST and WebSocket requests.
     if (!origin) return new Response('Forbidden', { status: 403 })
@@ -54,6 +63,11 @@ export default {
         if (await env.GAME_ROOM.get(env.GAME_ROOM.idFromName(code)).init(code)) return json({ code }, 201, origin)
       }
       return json({ error: 'busy' }, 503, origin)
+    }
+
+    if (url.pathname === '/api/matchmake') {
+      if (request.headers.get('Upgrade') !== 'websocket') return new Response('Expected a WebSocket', { status: 426 })
+      return env.MATCHMAKER.get(env.MATCHMAKER.idFromName('global-h2h')).fetch(request)
     }
 
     const m = url.pathname.match(/^\/api\/room\/([A-Za-z0-9]+)$/)

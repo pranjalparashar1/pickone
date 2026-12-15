@@ -11,7 +11,8 @@ import { catalog, preloadArt, yearsFor } from '../data'
 import { H2H_ROUNDS, planYears } from '../game'
 import type { Mode, RoundResult, Song } from '../types'
 import { CLIP_SECONDS, type Clip, type ClipPlayer, type ClipState } from '../youtube'
-import { me, roomPath, saveMe } from './net'
+import { me, roomPath, saveMe, saveToken } from './net'
+import { MatchConn, type MatchState } from './match'
 import { type ClientMsg, RoomConn, type RoomConnState, type RoomView, type RoundStartMsg } from './room'
 
 export interface Media {
@@ -530,5 +531,95 @@ function PauseOverlay({ leftName, onEnd }: { leftName: string; onEnd: () => void
         </div>
       </div>
     </div>
+  )
+}
+
+// --- random matchmaking -------------------------------------------------------------
+
+export function QuickMatch({
+  name,
+  cat,
+  onMatched,
+  onPrivateRoom,
+  onCancel,
+}: {
+  name: string
+  cat: number
+  onMatched: (code: string) => void
+  onPrivateRoom: () => void
+  onCancel: () => void
+}) {
+  const [state, setState] = useState<MatchState>({ status: 'connecting' })
+  const [slow, setSlow] = useState(false)
+  const connRef = useRef<MatchConn | null>(null)
+  const onMatchedRef = useRef(onMatched)
+  onMatchedRef.current = onMatched
+
+  useEffect(() => {
+    const conn = new MatchConn(name, cat, setState, (code, token) => {
+      saveToken(code, token)
+      onMatchedRef.current(code)
+    })
+    connRef.current = conn
+    conn.connect()
+    const slowTimer = window.setTimeout(() => setSlow(true), 15_000)
+    return () => {
+      window.clearTimeout(slowTimer)
+      conn.cancel()
+    }
+  }, [name, cat])
+
+  const cancel = () => {
+    connRef.current?.cancel()
+    onCancel()
+  }
+
+  return (
+    <main className="setup lobby">
+      <header className="setup-head lobby-head">
+        <button className="home-btn" aria-label="Home" title="Home" onClick={cancel}>
+          <Icon name="home" size={22} />
+        </button>
+        <Logo />
+        <button className="btn tiny ghost" onClick={cancel}>
+          Cancel
+        </button>
+      </header>
+      <div className="card-panel setup-form match-card">
+        <div className="match-cat" style={{ '--cat': catColor(cat) } as React.CSSProperties}>
+          <Cat cat={cat} size={56} />
+        </div>
+        {state.status === 'error' ? (
+          <>
+            <p className="problem">{state.error === 'replaced' ? 'Open in another tab' : "Can't reach the server"}</p>
+            <button type="button" className="btn primary big" onClick={cancel}>
+              Back
+            </button>
+          </>
+        ) : (
+          <>
+            <p className="match-status" role="status" aria-live="polite">
+              <span className="match-dot" aria-hidden />
+              {state.status === 'connecting' ? 'Connecting…' : 'Finding a player…'}
+            </p>
+            {slow && (
+              <div className="match-fallback">
+                <p className="match-sub">No one else in queue right now</p>
+                <button
+                  type="button"
+                  className="btn primary big"
+                  onClick={() => {
+                    connRef.current?.cancel()
+                    onPrivateRoom()
+                  }}
+                >
+                  Create private room
+                </button>
+              </div>
+            )}
+          </>
+        )}
+      </div>
+    </main>
   )
 }
