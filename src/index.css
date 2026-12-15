@@ -564,14 +564,16 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .match-fallback { width: 100%; display: flex; flex-direction: column; gap: 10px; margin-top: 4px; animation: fade 0.25s both; }
 .match-sub { margin: 0; font-size: 0.9rem; color: var(--muted); }
 
-/* multiplayer side chat (floating toggle + compact drawer, works across rounds & post-game) */
-.chat-dock { position: fixed; right: max(14px, env(safe-area-inset-right)); bottom: max(14px, env(safe-area-inset-bottom)); z-index: 25; display: flex; flex-direction: column; align-items: flex-end; gap: 10px; pointer-events: none; }
-.chat-fab, .chat-drawer { pointer-events: auto; }
-.chat-fab { position: relative; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: var(--surface2); color: var(--ink); cursor: pointer; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45); transition: background 0.15s, transform 0.12s; }
-.chat-fab:active { transform: scale(0.95); }
-.chat-fab.on { background: var(--accent); color: var(--accent-ink); }
-.chat-badge { position: absolute; top: -3px; right: -3px; min-width: 20px; height: 20px; padding: 0 5px; border-radius: 999px; background: var(--peach); color: var(--peach-ink); font-size: 11px; font-weight: 700; display: grid; place-items: center; }
-.chat-drawer { width: min(310px, calc(100vw - 28px)); height: min(380px, 54dvh); display: flex; flex-direction: column; padding: 0; overflow: hidden; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55); animation: fade 0.18s both; }
+/* multiplayer inline chat strip (always visible 1-line preview) + expandable chat drawer */
+.chat-strip-wrap { flex: none; width: 100%; padding: 0 12px max(8px, env(safe-area-inset-bottom)); display: flex; justify-content: center; }
+.chat-strip { width: min(480px, 100%); min-height: 40px; padding: 0 12px; border: 0; border-radius: 11px; background: var(--surface2); color: var(--ink); display: flex; align-items: center; gap: 8px; cursor: pointer; text-align: left; }
+.chat-strip:active { transform: scale(0.99); }
+.chat-strip.fresh { box-shadow: inset 0 0 0 1.5px var(--peach); }
+.chat-preview { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.88rem; }
+.chat-preview.muted { color: var(--muted); }
+.chat-strip-badge { flex: none; min-width: 20px; height: 20px; padding: 0 6px; border-radius: 999px; background: var(--peach); color: var(--peach-ink); font-size: 11px; font-weight: 700; display: grid; place-items: center; }
+.chat-backdrop { position: fixed; inset: 0; z-index: 25; display: flex; align-items: flex-end; justify-content: center; padding: 12px 12px max(12px, env(safe-area-inset-bottom)); background: rgba(17, 19, 20, 0.55); animation: fade 0.16s both; }
+.chat-drawer { width: min(420px, 100%); height: min(380px, 56dvh); display: flex; flex-direction: column; padding: 0; overflow: hidden; box-shadow: 0 8px 28px rgba(0, 0, 0, 0.55); }
 .chat-head { display: flex; align-items: center; justify-content: space-between; padding: 10px 10px 10px 14px; background: var(--surface2); }
 .chat-title { font-weight: 700; font-size: 0.95rem; color: var(--ink); }
 .chat-close { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; }
@@ -586,5 +588,6 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .chat-form input { flex: 1; min-width: 0; min-height: 36px; padding: 0 10px; border-radius: 9px; background: var(--surface); font-size: 0.92rem; }
 .chat-form .btn { flex: none; min-height: 36px; padding: 0 12px; }
 @media (min-width: 760px) {
-  .chat-drawer { width: 300px; height: min(460px, 68vh); }
+  .chat-backdrop { justify-content: flex-end; padding: 20px; background: transparent; }
+  .chat-drawer { width: 320px; height: min(460px, 68vh); }
 }
