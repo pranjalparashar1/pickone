@@ -21,9 +21,11 @@ function byYear(list: Song[]) {
 const maps: Record<Mode, Map<number, Song[]>> = {
   classic: byYear(all),
   cult: byYear(isSample ? [] : cultAll),
-  // Head to head draws its pairs from every song of the year: the top 10 plus the cult classics.
+  // Head to head: one round per year of the game, but each pair comes from the whole pool below.
   h2h: byYear(isSample ? all : [...all, ...cultAll]),
 }
+/** Head to head draws its pairs from every song of every year (top 10s plus cult classics), most views first. */
+const h2hPool = [...maps.h2h.values()].flat().sort((a, b) => b.views - a.views)
 
 export const yearsFor = (mode: Mode) => [...maps[mode].keys()].sort((a, b) => a - b)
 export const years = yearsFor('classic')
@@ -31,13 +33,13 @@ export const years = yearsFor('classic')
 export const modes: Mode[] = (['classic', 'cult'] as const).filter((m) => maps[m].size > 0)
 
 export function songsFor(year: number, mode: Mode = 'classic'): Song[] {
-  return maps[mode].get(year) ?? []
+  return mode === 'h2h' ? h2hPool : maps[mode].get(year) ?? []
 }
 
 export const viewsAsOf = all[0]?.viewsAsOf ?? ''
 export const dataVersion = `${viewsAsOf}:${all.length}:${isSample ? 'sample' : 'real'}`
 /** A saved game resumes only on the same data it started with. */
-export const dataVersionFor = (mode: Mode) => mode === 'cult' ? `cult:${cultAll[0]?.viewsAsOf ?? ''}:${cultAll.length}` : mode === 'h2h' ? `h2h:${dataVersion}:${cultAll.length}` : dataVersion
+export const dataVersionFor = (mode: Mode) => mode === 'cult' ? `cult:${cultAll[0]?.viewsAsOf ?? ''}:${cultAll.length}` : mode === 'h2h' ? `h2h2:${dataVersion}:${cultAll.length}` : dataVersion
 
 export function formatDate(iso: string): string {
   if (!iso) return ''

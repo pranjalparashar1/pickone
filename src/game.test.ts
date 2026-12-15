@@ -56,12 +56,12 @@ it('share labels never show two different counts as the same number', () => {
 
 import { pickPair } from './game'
 describe('head to head pairs', () => {
-  it('picks two different songs, never tied, within 4x when possible', () => {
-    const views = [1000, 900, 500, 300, 10]
+  it('picks two different songs, never tied, within 2x when possible', () => {
+    const views = [1000, 900, 600, 300, 10]
     for (let k = 0; k < 200; k++) {
       const [a, b] = pickPair(views)
       expect(a).not.toBe(b)
-      expect(Math.max(views[a], views[b]) <= 4 * Math.min(views[a], views[b]) || a === 4 || b === 4).toBe(true)
+      expect(Math.max(views[a], views[b]) <= 2 * Math.min(views[a], views[b]) || [3, 4].includes(a) || [3, 4].includes(b)).toBe(true)
     }
   })
 })

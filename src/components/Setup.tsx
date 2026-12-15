@@ -112,7 +112,7 @@ export function Setup({ mode, onMode, h2h, onSecret, saved, onResume, onDiscard,
       {saved && (
         <div className="resume row">
           <button className="btn primary" onClick={onResume} title={saved.players.join(', ')}>
-            Resume {saved.years[saved.round]}
+            Resume {saved.mode === 'h2h' ? `round ${saved.round + 1}` : saved.years[saved.round]}
           </button>
           <button className="btn ghost" onClick={onDiscard}>
             New game
