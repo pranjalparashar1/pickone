@@ -1036,7 +1036,10 @@
     "title": "Na Na Karte Pyar",
     "film": "Dhadkan",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "year": 2000,
     "videoId": "z4H1eXbnkKw",

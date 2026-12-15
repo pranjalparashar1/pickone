@@ -3905,7 +3905,9 @@
     "film": "Taare Zameen Par",
     "isFilm": true,
     "singers": [
-      "Shaan"
+      "Shaan",
+      "Aamir Khan",
+      "Armaan Malik"
     ],
     "composer": null,
     "videoId": "NJ1NIIdHhXs",
@@ -3968,7 +3970,11 @@
     "film": "Om Shanti Om",
     "isFilm": true,
     "singers": [
-      "Shaan"
+      "Shaan",
+      "Udit Narayan",
+      "Shreya Ghoshal",
+      "Sunidhi Chauhan",
+      "Rahul Saxena"
     ],
     "composer": null,
     "videoId": "VzLG6OqOcn8",
@@ -4027,7 +4033,9 @@
     "isFilm": true,
     "singers": [
       "A. R. Rahman",
-      "Chinmayi Sripada"
+      "Chinmayi Sripada",
+      "Murtuza Khan",
+      "Qadir Khan"
     ],
     "composer": null,
     "videoId": "9JDSGhhiOwI",
@@ -4559,7 +4567,9 @@
     "isFilm": true,
     "singers": [
       "Mika Singh",
-      "Bohemia"
+      "Bohemia",
+      "Yo Yo Honey Singh",
+      "Shefali Alvares"
     ],
     "composer": null,
     "videoId": "Y7G-tYRzwYY",
@@ -4913,7 +4923,8 @@
     "film": "Khoobsurat",
     "isFilm": true,
     "singers": [
-      "Badshah"
+      "Badshah",
+      "Aastha Gill"
     ],
     "composer": null,
     "videoId": "8LZgzAZ2lpQ",
@@ -5363,7 +5374,9 @@
     "film": "Jagga Jasoos",
     "isFilm": true,
     "singers": [
-      "Amit Mishra"
+      "Amit Mishra",
+      "Arijit Singh",
+      "Shubhanshu Kesharwani"
     ],
     "composer": null,
     "videoId": "05TA9jNnCdU",
@@ -6191,7 +6204,8 @@
     "singers": [
       "Rashmeet Kaur",
       "Ash King",
-      "Divya Kumar"
+      "Divya Kumar",
+      "Sachin-Jigar"
     ],
     "composer": null,
     "videoId": "UKA31XLzsNA",
@@ -6388,7 +6402,8 @@
     "isFilm": true,
     "singers": [
       "Madhubanti Bagchi",
-      "Divya Kumar"
+      "Divya Kumar",
+      "Sachin-Jigar"
     ],
     "composer": null,
     "videoId": "hxMNYkLN7tI",
@@ -6404,7 +6419,9 @@
     "isFilm": true,
     "singers": [
       "Pawan Singh",
-      "Divya Kumar"
+      "Divya Kumar",
+      "Simran Choudhary",
+      "Sachin-Jigar"
     ],
     "composer": null,
     "videoId": "nFgsBxw-zWQ",
@@ -6652,7 +6669,8 @@
     "singers": [
       "Jasmine Sandlas",
       "Sachet Tandon",
-      "Divya Kumar"
+      "Divya Kumar",
+      "Sumontho Mukherjee"
     ],
     "composer": null,
     "videoId": "QPSAjqjylTc",

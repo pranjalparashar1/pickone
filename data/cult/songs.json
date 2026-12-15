@@ -502,7 +502,10 @@
     "title": "Na Na Karte Pyar",
     "film": "Dhadkan",
     "isFilm": true,
-    "singers": [],
+    "singers": [
+      "Udit Narayan",
+      "Alka Yagnik"
+    ],
     "composer": null,
     "videoId": "z4H1eXbnkKw",
     "channel": "Ishtar Music",
@@ -911,7 +914,9 @@
     "film": "Saathiya",
     "isFilm": true,
     "singers": [
-      "KK"
+      "KK",
+      "Kunal Ganjawala",
+      "Shaan"
     ],
     "composer": null,
     "videoId": "_9geEbZIAJM",
@@ -1110,7 +1115,10 @@
     "film": "Hum Tum",
     "isFilm": true,
     "singers": [
-      "Shaan"
+      "Shaan",
+      "Saif Ali Khan",
+      "Alka Yagnik",
+      "Rani Mukerji"
     ],
     "composer": null,
     "videoId": "6WLugDJYXmM",
@@ -1125,7 +1133,8 @@
     "film": "Dhoom",
     "isFilm": true,
     "singers": [
-      "Abhijeet Bhattacharya"
+      "Abhijeet Bhattacharya",
+      "Sowmya Raoh"
     ],
     "composer": null,
     "videoId": "q0loWjfX0d8",
@@ -1206,7 +1215,8 @@
     "film": "Dhoom",
     "isFilm": true,
     "singers": [
-      "Shaan"
+      "Shaan",
+      "Shreya Ghoshal"
     ],
     "composer": null,
     "videoId": "7jhSVtC6Axs",
@@ -1295,7 +1305,8 @@
     "film": "Salaam Namaste",
     "isFilm": true,
     "singers": [
-      "Shaan"
+      "Shaan",
+      "Gayatri Iyer"
     ],
     "composer": null,
     "videoId": "fV4x7OCqFLA",
@@ -1705,7 +1716,9 @@
     "film": "Race",
     "isFilm": true,
     "singers": [
-      "Pritam Chakraborty"
+      "Pritam Chakraborty",
+      "Neeraj Shridhar",
+      "Monali Thakur"
     ],
     "composer": null,
     "videoId": "kCQ6zaHDXj4",
@@ -1897,7 +1910,8 @@
     "film": "Kambakkht Ishq",
     "isFilm": true,
     "singers": [
-      "Krishnakumar Kunnath"
+      "Krishnakumar Kunnath",
+      "Sunidhi Chauhan"
     ],
     "composer": null,
     "videoId": "bNBZbIeWy4U",
@@ -2553,7 +2567,9 @@
     "isFilm": true,
     "singers": [
       "Bappi Lahiri",
-      "KK"
+      "KK",
+      "Neeti Mohan",
+      "Vishal Dadlani"
     ],
     "composer": null,
     "videoId": "2I3NgxDAiqE",

@@ -4,7 +4,9 @@
     "film": "Taare Zameen Par",
     "isFilm": true,
     "singers": [
-      "Shaan"
+      "Shaan",
+      "Aamir Khan",
+      "Armaan Malik"
     ],
     "composer": null,
     "year": 2007,
@@ -367,7 +369,11 @@
     "film": "Om Shanti Om",
     "isFilm": true,
     "singers": [
-      "Shaan"
+      "Shaan",
+      "Udit Narayan",
+      "Shreya Ghoshal",
+      "Sunidhi Chauhan",
+      "Rahul Saxena"
     ],
     "composer": null,
     "year": 2007,
@@ -416,7 +422,9 @@
     "isFilm": true,
     "singers": [
       "A. R. Rahman",
-      "Chinmayi Sripada"
+      "Chinmayi Sripada",
+      "Murtuza Khan",
+      "Qadir Khan"
     ],
     "composer": null,
     "year": 2007,

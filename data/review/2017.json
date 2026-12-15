@@ -4,7 +4,9 @@
     "film": "Jagga Jasoos",
     "isFilm": true,
     "singers": [
-      "Amit Mishra"
+      "Amit Mishra",
+      "Arijit Singh",
+      "Shubhanshu Kesharwani"
     ],
     "composer": null,
     "year": 2017,
