@@ -5,6 +5,7 @@ import { CATS, Cat, catColor } from './Cat'
 import type { GameState, Mode } from '../types'
 import { Icon } from './Icon'
 import { ModePicker, YearPicker } from './Pickers'
+import { cleanCode, isRoomCode } from '../online/net'
 
 export const MAX_PLAYERS = 8
 
@@ -24,6 +25,8 @@ interface Props {
   onCreate?: (name: string, cat: number) => void
   join?: boolean
   onJoin?: (name: string, cat: number) => void
+  /** Online: join a friend's room by its code (start screen). */
+  onJoinCode?: (code: string, name: string, cat: number) => void
   /** Online: waiting on the server, and what went wrong if it failed. */
   busy?: boolean
   error?: string | null
@@ -40,13 +43,18 @@ function fillCats(n: number, prev: number[]): number[] {
   return out
 }
 
-export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, online, onOnline, me, onCreate, join, onJoin, busy, error }: Props) {
+export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, online, onOnline, me, onCreate, join, onJoin, onJoinCode, busy, error }: Props) {
   const shown: Mode[] = modes
   const years = yearsFor(mode)
   // Online (or joining by a link) there is one player on this device: you.
   const single = !!(online || join)
   const [myName, setMyName] = useState(me?.name ?? '')
   const [myCat, setMyCat] = useState(me?.cat ?? 0)
+  const [code, setCode] = useState('')
+  const joinCode = () => {
+    if (busy || !isRoomCode(code)) return
+    onJoinCode?.(code, myName.trim() || CATS[myCat].name, myCat)
+  }
   const [init] = useState(loadPlayers)
   // Names start blank (placeholders say Player 1, 2, ...): no name carries over from an earlier game.
   const [names, setNames] = useState<string[]>(() => Array(Math.max(1, Math.min(MAX_PLAYERS, init.count))).fill(''))
@@ -265,6 +273,30 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
         <button type="submit" className="btn primary big" disabled={busy}>
           {join ? 'Join' : online ? 'Create room' : 'Start'}
         </button>
+        {online && !join && onJoinCode && (
+          <div className="join-code">
+            <input
+              value={code}
+              onChange={(e) => setCode(cleanCode(e.target.value))}
+              onKeyDown={(e) => {
+                if (e.key === 'Enter') {
+                  e.preventDefault()
+                  joinCode()
+                }
+              }}
+              placeholder="Room code"
+              aria-label="Room code"
+              autoCapitalize="characters"
+              autoComplete="off"
+              autoCorrect="off"
+              spellCheck={false}
+              enterKeyHint="go"
+            />
+            <button type="button" className="btn primary" disabled={busy || !isRoomCode(code)} onClick={joinCode}>
+              Join
+            </button>
+          </div>
+        )}
         {error && (
           <p className="form-error" role="alert">
             {error}

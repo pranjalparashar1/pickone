@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { applyMsg, type RoomView, type ServerMsg } from './room'
+import { cleanCode, isRoomCode } from './net'
 
 const lobby: ServerMsg = {
   type: 'ROOM_STATE', roomCode: 'K7M2P', phase: 'lobby', hostId: 'a', mode: 'classic', startYear: 2024,
@@ -36,5 +37,20 @@ describe('applyMsg', () => {
 
   it('ignores game messages before it knows the room', () => {
     expect(applyMsg(null, { type: 'PLAYER_LOCKED', playerId: 'a', lockedCount: 1, totalConnected: 2 })).toBeNull()
+  })
+})
+
+describe('cleanCode', () => {
+  it('upper-cases a typed code and drops spaces and dashes', () => {
+    expect(cleanCode(' k7m-2p ')).toBe('K7M2P')
+  })
+  it('takes the code out of a pasted room link', () => {
+    expect(cleanCode('https://pickonesong.pages.dev/r/k7m2p')).toBe('K7M2P')
+    expect(cleanCode('join me https://pranjalparashar1.github.io/pickone/r/K7M2P/')).toBe('K7M2P')
+  })
+  it('keeps at most five characters, and only known ones count as a code', () => {
+    expect(cleanCode('ABCDEFG')).toBe('ABCDE')
+    expect(isRoomCode(cleanCode('k7m2p'))).toBe(true)
+    expect(isRoomCode(cleanCode('O0I1L'))).toBe(false)
   })
 })

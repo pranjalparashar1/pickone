@@ -21,7 +21,17 @@ export async function createRoom(): Promise<string> {
   return code
 }
 
-// --- links ------------------------------------------------------------------
+// --- codes and links ---------------------------------------------------------
+
+/** Room codes: 5 characters from an alphabet without look-alikes (no I, O, 0 or 1); see worker/core.ts. */
+export { isRoomCode } from '../../worker/core'
+
+/** What the code field keeps of what was typed or pasted: a pasted room link gives its code; otherwise
+ *  letters and digits, upper-cased, at most 5. */
+export function cleanCode(typed: string): string {
+  const link = typed.match(/\/r\/([A-Za-z0-9]{5})\b/)
+  return (link ? link[1] : typed).toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 5)
+}
 
 const BASE = import.meta.env.BASE_URL
 
@@ -33,7 +43,6 @@ export function roomFromPath(path = location.pathname): string | null {
 }
 
 export const roomPath = (code: string | null) => (code ? `${BASE}r/${code}` : BASE)
-export const roomLink = (code: string) => location.origin + roomPath(code)
 
 // --- this device -------------------------------------------------------------
 

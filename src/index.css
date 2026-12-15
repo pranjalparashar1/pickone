@@ -500,7 +500,12 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .lobby-head .btn { justify-self: end; }
 .invite { display: flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 8px 0 16px; border: 0; border-radius: 12px; background: var(--surface2); color: var(--ink); cursor: pointer; text-align: left; }
 .invite:active { transform: scale(0.99); }
-.invite-link { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 600; font-variant-numeric: tabular-nums; }
+.invite-label { color: var(--muted); font-weight: 600; font-size: 0.9rem; white-space: nowrap; }
+.invite-code { flex: 1; min-width: 0; text-align: center; font-size: 1.6rem; font-weight: 700; letter-spacing: 0.18em; font-variant-numeric: tabular-nums; }
+.join-code { display: flex; gap: 8px; }
+.join-code input { flex: 1; min-width: 0; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; }
+.join-code input::placeholder { text-transform: none; letter-spacing: normal; font-weight: 400; }
+.join-code .btn { flex: none; }
 .invite-act { display: inline-flex; align-items: center; gap: 6px; min-height: 38px; padding: 0 12px; border-radius: 9px; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: 0.9rem; }
 .invite.done .invite-act { background: var(--peach); color: var(--peach-ink); }
 .lobby-players li { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 4px 12px 4px 6px; border-radius: 10px; background: color-mix(in srgb, var(--cat) 14%, var(--surface2)); animation: fade 0.25s both; }
