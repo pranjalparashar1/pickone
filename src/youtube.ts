@@ -171,7 +171,10 @@ export class ClipPlayer {
   private preloadAudio2: HTMLAudioElement
   private audioCtx: AudioContext | null = null
   private gainNode: GainNode | null = null
+  private audioSourceConnected = false
   private audioUnlocked = false
+  private unlockingAudio = false
+  private blockedAudio: AudioCurrent | null = null
   private deezerCache = new Map<number, { url: string; at: number }>()
   state: ClipState = { key: null, status: 'idle' }
 
@@ -201,61 +204,110 @@ export class ClipPlayer {
     this.preloadAudio2 = document.createElement('audio')
     this.preloadAudio2.preload = 'auto'
 
-    // Unlock the single <audio> element on the user's first gesture so iOS Safari
-    // allows subsequent auto-advancing clips in the reveal chain to play with sound.
-    const unlock = () => {
-      if (this.audioUnlocked) return
-      this.audioUnlocked = true
-      document.removeEventListener('pointerdown', unlock, true)
-      document.removeEventListener('touchstart', unlock, true)
-      document.removeEventListener('click', unlock, true)
-      this.ensureAudioGraph()
-      if (this.curAudio) return
+    // Unlock the single <audio> element and Web Audio context on real user-activation
+    // gestures (click / touchend / keydown — not pointerdown/touchstart, which iOS Safari
+    // often rejects for media activation). Keep listeners active so a failed unlock, a
+    // suspended AudioContext, or an autoplay-blocked clip recovers on the next tap.
+    const onGesture = () => {
+      if (this.audioCtx?.state === 'suspended') {
+        void this.audioCtx
+          .resume()
+          .then(() => {
+            if (!this.curAudio) this.connectAudioGraph()
+          })
+          .catch(() => {
+            /* retry on next gesture */
+          })
+      } else if (!this.audioCtx) {
+        this.ensureAudioContext(true)
+      }
+
+      if (this.blockedAudio) return
+
+      if (this.audioUnlocked || this.unlockingAudio || this.curAudio) return
+      this.unlockingAudio = true
       try {
         this.audio.src = SILENT_WAV
         const p = this.audio.play()
         if (p) {
           void p
             .then(() => {
-              if (!this.curAudio) this.audio.pause()
+              this.audioUnlocked = true
+              this.unlockingAudio = false
+              if (!this.curAudio) {
+                this.audio.pause()
+                this.connectAudioGraph()
+              }
             })
             .catch(() => {
-              this.audioUnlocked = false
+              this.unlockingAudio = false
             })
+        } else {
+          this.audioUnlocked = true
+          this.unlockingAudio = false
         }
       } catch {
-        this.audioUnlocked = false
+        this.unlockingAudio = false
       }
     }
-    document.addEventListener('pointerdown', unlock, true)
-    document.addEventListener('touchstart', unlock, true)
-    document.addEventListener('click', unlock, true)
+    document.addEventListener('touchend', onGesture, true)
+    document.addEventListener('click', onGesture, true)
+    document.addEventListener('keydown', onGesture, true)
+    // Bubble-phase recovery: if autoplay was blocked and the user tapped anywhere other than
+    // the card's own play toggle, resume inside that tap gesture without double-toggling.
+    document.addEventListener('click', () => {
+      if (this.blockedAudio && this.curAudio === this.blockedAudio) {
+        this.blockedAudio = null
+        this.resume()
+      }
+    })
   }
 
   private volume = 100
 
-  /** Lazily attach Web Audio GainNode so smooth volume fade-outs work on iOS Safari (where audio.volume is read-only). */
-  private ensureAudioGraph() {
+  /** Create/resume AudioContext; only connect MediaElementSource once the context is running
+   *  so a suspended iOS Safari AudioContext can never mute direct <audio> playback. */
+  private ensureAudioContext(inGesture = false) {
     try {
       if (!this.audioCtx) {
         const Ctx = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
-        if (Ctx) {
-          this.audioCtx = new Ctx()
-          const src = this.audioCtx.createMediaElementSource(this.audio)
-          this.gainNode = this.audioCtx.createGain()
-          this.gainNode.gain.value = Math.max(0, Math.min(1, this.volume / 100))
-          src.connect(this.gainNode)
-          this.gainNode.connect(this.audioCtx.destination)
-        }
+        if (Ctx) this.audioCtx = new Ctx()
       }
-      if (this.audioCtx?.state === 'suspended') {
-        void this.audioCtx.resume().catch(() => {
-          /* ignore */
-        })
+      if (!this.audioCtx) return
+      if (this.audioCtx.state === 'running') {
+        this.connectAudioGraph()
+      } else if (this.audioCtx.state === 'suspended') {
+        void this.audioCtx
+          .resume()
+          .then(() => {
+            if (inGesture && !this.curAudio) this.connectAudioGraph()
+          })
+          .catch(() => {
+            /* ignore; direct <audio> playback remains audible */
+          })
       }
     } catch {
       /* fall back to direct HTMLAudioElement playback */
     }
+  }
+
+  private connectAudioGraph() {
+    if (this.audioSourceConnected || !this.audioCtx || this.audioCtx.state !== 'running') return
+    try {
+      const src = this.audioCtx.createMediaElementSource(this.audio)
+      this.gainNode = this.audioCtx.createGain()
+      this.gainNode.gain.value = Math.max(0, Math.min(1, this.volume / 100))
+      src.connect(this.gainNode)
+      this.gainNode.connect(this.audioCtx.destination)
+      this.audioSourceConnected = true
+    } catch {
+      /* fall back to direct HTMLAudioElement playback */
+    }
+  }
+
+  private ensureAudioGraph() {
+    this.ensureAudioContext(false)
+    this.connectAudioGraph()
   }
 
   private setAudioGain(v01: number) {
@@ -536,9 +588,15 @@ export class ClipPlayer {
       void p.catch((err: unknown) => {
         if (this.curAudio?.token !== token) return
         if (err instanceof DOMException && err.name === 'AbortError') return
-        // If the browser refused autoplay before any tap, stay in 'loading' so a single tap
-        // on the card starts it cleanly inside the tap (same behaviour as YouTube on iOS).
-        if (err instanceof DOMException && err.name === 'NotAllowedError') return
+        // If the browser refused autoplay before any tap (e.g. guest joined via link and host
+        // started before the guest tapped), cancel the YouTube fallback timer and pause on the
+        // card so any tap starts it cleanly inside the gesture.
+        if (err instanceof DOMException && err.name === 'NotAllowedError') {
+          this.clearTimers()
+          this.blockedAudio = cur
+          this.set({ key: cur.key, status: 'paused', source: 'audio' })
+          return
+        }
         this.fallbackToYouTube(cur)
       })
     }
@@ -575,6 +633,8 @@ export class ClipPlayer {
   private onAudioPlaying() {
     const cur = this.curAudio
     if (!cur) return
+    this.audioUnlocked = true
+    this.blockedAudio = null
     cur.started = true
     this.clearTimers()
     cur.since = performance.now()
@@ -726,6 +786,7 @@ export class ClipPlayer {
   resume() {
     if (this.curAudio) {
       if (this.state.status !== 'paused') return
+      this.blockedAudio = null
       this.ensureAudioGraph()
       this.setAudioGain(this.volume / 100)
       void this.audio.play().catch(() => {
@@ -859,6 +920,7 @@ export class ClipPlayer {
     this.clearTimers()
     this.token++
     cancelAnimationFrame(this.raf)
+    this.blockedAudio = null
     const curAudio = this.curAudio
     this.curAudio = null
     if (curAudio) {
