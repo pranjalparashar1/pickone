@@ -544,3 +544,11 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .field.where-row { flex-wrap: nowrap; }
 .where-row .where button { padding: 0 12px; white-space: nowrap; }
 .where-row .stepper { gap: 10px; }
+
+/* paused overlay when the other player leaves mid-game */
+.pause-veil { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 20px; background: rgba(17, 19, 20, 0.86); animation: fade 0.2s both; }
+.pause-card { width: min(340px, 100%); display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 24px 20px 20px; text-align: center; }
+.pause-title { margin: 0; font-size: 1.35rem; font-weight: 700; color: var(--ink); }
+.pause-sub { margin: 0; font-size: 0.95rem; color: var(--muted); }
+.pause-acts { width: 100%; display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+.pause-acts .btn { width: 100%; min-height: 46px; }

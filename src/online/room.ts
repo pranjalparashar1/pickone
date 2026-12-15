@@ -20,6 +20,7 @@ export interface RoomView {
   /** Rounds in the game, once one has started (0 in the lobby). */
   rounds: number
   deadlineMs: number | null
+  paused?: { leftName: string }
   round?: RoundStartMsg
   reveal?: RevealMsg
   /** The song this device locked in this round. */
@@ -41,13 +42,14 @@ export function applyMsg(v: RoomView | null, m: ServerMsg): RoomView | null {
         roundIndex: m.roundIndex,
         rounds: m.rounds || v?.rounds || 0,
         deadlineMs: m.deadlineMs,
+        paused: m.paused,
         round: m.round ?? (m.phase === 'lobby' ? undefined : v?.round),
         reveal: m.reveal,
         myPick: m.myPick,
       }
     case 'ROUND_START':
       if (!v) return v
-      return { ...v, phase: 'playing', roundIndex: m.roundIndex, deadlineMs: m.deadlineMs, round: m, reveal: undefined, myPick: undefined, players: v.players.map((p) => ({ ...p, locked: false })) }
+      return { ...v, phase: 'playing', roundIndex: m.roundIndex, deadlineMs: m.deadlineMs, paused: undefined, round: m, reveal: undefined, myPick: undefined, players: v.players.map((p) => ({ ...p, locked: false })) }
     case 'PLAYER_LOCKED':
       if (!v) return v
       return { ...v, players: v.players.map((p) => (p.id === m.playerId ? { ...p, locked: true } : p)) }
@@ -58,6 +60,7 @@ export function applyMsg(v: RoomView | null, m: ServerMsg): RoomView | null {
         phase: m.nextAtMs == null ? 'ended' : 'reveal',
         roundIndex: m.roundIndex,
         deadlineMs: m.nextAtMs,
+        paused: undefined,
         reveal: m,
         players: v.players.map((p) => ({ ...p, locked: false, score: m.scores[p.id] ?? p.score })),
       }

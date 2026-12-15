@@ -51,6 +51,10 @@ export interface RoomState {
   deadlineMs: number | null
   /** Someone besides the room's first player has joined at some point. */
   hadGuests?: boolean
+  /** Game is frozen because only one connected player remains. */
+  paused?: { leftName: string; remainingMs: number }
+  /** Ended early via END_GAME while paused (skip round reveal and show final scores). */
+  endedEarly?: boolean
 }
 
 /** A song as sent while picking: everything but its views. */
@@ -83,11 +87,12 @@ export type ClientMsg =
   | { type: 'REMATCH' }
   | { type: 'KICK'; playerId: string }
   | { type: 'LEAVE' }
+  | { type: 'END_GAME' }
   | { type: 'PICK'; roundIndex: number; songId: string }
 
 export type ServerMsg =
   | { type: 'WELCOME'; playerId: string; reconnectToken: string }
-  | { type: 'ROOM_STATE'; roomCode: string; phase: RoomPhase; hostId: string | null; mode: Mode; startYear: number; players: PublicPlayer[]; roundIndex: number; rounds: number; deadlineMs: number | null; round?: RoundStartMsg; reveal?: RevealMsg; myPick?: string; you: string }
+  | { type: 'ROOM_STATE'; roomCode: string; phase: RoomPhase; hostId: string | null; mode: Mode; startYear: number; players: PublicPlayer[]; roundIndex: number; rounds: number; deadlineMs: number | null; paused?: { leftName: string }; round?: RoundStartMsg; reveal?: RevealMsg; myPick?: string; you: string }
   | RoundStartMsg
   | { type: 'PLAYER_LOCKED'; playerId: string; lockedCount: number; totalConnected: number }
   | RevealMsg
@@ -218,8 +223,9 @@ export function snapshot(s: RoomState, forId: string, catalog: Catalog): ServerM
     roundIndex: g?.round ?? 0,
     rounds: g?.rounds.length ?? 0,
     deadlineMs: s.deadlineMs,
+    ...(s.paused ? { paused: { leftName: s.paused.leftName } } : {}),
     ...(s.phase === 'playing' ? { round: roundStart(s, catalog) } : {}),
-    ...((s.phase === 'reveal' || s.phase === 'ended') && g?.results.length ? { reveal: reveal(s, catalog) } : {}),
+    ...((s.phase === 'reveal' || (s.phase === 'ended' && !s.endedEarly)) && g?.results.length ? { reveal: reveal(s, catalog) } : {}),
     ...(myPick ? { myPick } : {}),
     you: forId,
   }
@@ -258,7 +264,7 @@ function nextRound(s: RoomState, now: number, catalog: Catalog): Result {
 
 /** Closes the pick early once everyone still connected has picked (away players never hold a round up). */
 function maybeClose(s: RoomState, now: number, catalog: Catalog): Result | null {
-  if (s.phase !== 'playing') return null
+  if (s.phase !== 'playing' || s.paused) return null
   const picked = s.game?.picksById ?? {}
   const live = connected(s)
   if (live.length && live.every((p) => Object.hasOwn(picked, p.id))) return closeRound(s, now, catalog)
@@ -270,7 +276,10 @@ function startGame(s: RoomState, now: number, catalog: Catalog, seed = randomSee
   const seats = connected(s)
   const game = reduce(null, { type: 'start', mode: s.mode, players: seats.map((p) => p.name), avatars: seats.map((p) => p.cat), playerIds: seats.map((p) => p.id), startYear: s.startYear, seed, dataVersion: 'online' }, catalog)!
   if (!game.rounds.length) return err(s, s.hostId ?? '*', 'no-rounds')
-  return beginRound({ ...s, seats, game }, now, catalog)
+  const fresh: RoomState = { ...s, seats, game }
+  delete fresh.paused
+  delete fresh.endedEarly
+  return beginRound(fresh, now, catalog)
 }
 
 // --- entry points ------------------------------------------------------------
@@ -300,7 +309,20 @@ export function join(s: RoomState, m: Extract<ClientMsg, { type: 'JOIN' }>, now:
   // The first player in, or anyone joining a room whose host has gone, becomes host.
   const hostSeat = s.hostId ? seats.find((p) => p.id === s.hostId) : undefined
   const hostId = hostSeat ? hostSeat.id : seat.id
-  const state: RoomState = { ...s, seats, hostId, lastActivity: now, ...(seats.length > 1 ? { hadGuests: true } : {}) }
+  let state: RoomState = { ...s, seats, hostId, lastActivity: now, ...(seats.length > 1 ? { hadGuests: true } : {}) }
+  if (state.paused && connected(state).length >= 2) {
+    const remainingMs = state.paused.remainingMs
+    state = { ...state, deadlineMs: state.phase === 'playing' || state.phase === 'reveal' ? now + remainingMs : null }
+    delete state.paused
+    const closed = maybeClose(state, now, catalog)
+    if (closed) {
+      return {
+        state: closed.state,
+        playerId: seat.id,
+        out: [{ to: seat.id, msg: { type: 'WELCOME', playerId: seat.id, reconnectToken: seat.token } }, ...snapshots(closed.state, catalog), ...closed.out],
+      }
+    }
+  }
   return {
     state,
     playerId: seat.id,
@@ -331,6 +353,7 @@ export function message(s0: RoomState, from: string, m: ClientMsg, now: number, 
       return startGame(s, now, catalog)
     case 'NEXT':
       if (!isHost) return err(s, from, 'not-host')
+      if (s.paused) return err(s, from, 'paused')
       if (s.phase !== 'reveal') return err(s, from, 'not-reveal')
       return nextRound(s, now, catalog)
     case 'REMATCH': {
@@ -338,6 +361,8 @@ export function message(s0: RoomState, from: string, m: ClientMsg, now: number, 
       if (s.phase !== 'ended') return err(s, from, 'not-ended')
       // Back to the lobby with the same seats; away players can rejoin before the host starts.
       const state: RoomState = { ...s, phase: 'lobby', game: null, deadlineMs: null }
+      delete state.paused
+      delete state.endedEarly
       return { state, out: snapshots(state, catalog) }
     }
     case 'KICK': {
@@ -354,8 +379,26 @@ export function message(s0: RoomState, from: string, m: ClientMsg, now: number, 
       if (state.hostId === from) state = { ...state, hostId: connected(state).find((p) => p.id !== from)?.id ?? null }
       return { state, out: [...left.out.filter((o) => o.msg.type !== 'ROOM_STATE'), ...snapshots(state, catalog)], close: [from] }
     }
+    case 'END_GAME': {
+      if (s.phase !== 'playing' && s.phase !== 'reveal') return err(s, from, 'not-playing')
+      if (!s.paused && !isHost) return err(s, from, 'not-host')
+      const hostSeat = s.hostId ? seatOf(s, s.hostId) : undefined
+      const state: RoomState = {
+        ...s,
+        phase: 'ended',
+        deadlineMs: null,
+        endedEarly: true,
+        hostId: hostSeat?.connected ? hostSeat.id : from,
+      }
+      delete state.paused
+      return {
+        state,
+        out: [{ to: '*', msg: { type: 'GAME_OVER', finalScores: scoresById(state) } }, ...snapshots(state, catalog)],
+      }
+    }
     case 'PICK': {
       const g = s.game
+      if (s.paused) return err(s, from, 'paused')
       if (s.phase !== 'playing' || !g || m.roundIndex !== g.round || s.deadlineMs == null || now >= s.deadlineMs) return err(s, from, 'late')
       const game = reduce(g, { type: 'pickOnline', playerId: from, songId: String(m.songId) }, catalog)!
       if (game === g) return err(s, from, 'bad-pick')
@@ -377,7 +420,13 @@ export function disconnect(s: RoomState, id: string, now: number, catalog: Catal
   if (!seat || !seat.connected) return { state: s, out: [] }
   // In the lobby a player who leaves simply goes, unless they are the host (who may just be refreshing).
   const seats = s.phase === 'lobby' && s.hostId !== id ? s.seats.filter((p) => p.id !== id) : s.seats.map((p) => (p.id === id ? { ...p, connected: false, awaySince: now } : p))
-  const state = { ...s, seats, lastActivity: now }
+  let state: RoomState = { ...s, seats, lastActivity: now }
+  // Freeze an active game when only one connected player remains so they can wait or end it.
+  if ((state.phase === 'playing' || state.phase === 'reveal') && connected(state).length === 1) {
+    const remainingMs = state.paused?.remainingMs ?? (state.deadlineMs != null ? Math.max(1000, state.deadlineMs - now) : 0)
+    state = { ...state, deadlineMs: null, paused: { leftName: seat.name, remainingMs } }
+    return { state, out: snapshots(state, catalog) }
+  }
   const closed = maybeClose(state, now, catalog)
   if (closed) return { ...closed, out: [...snapshots(closed.state, catalog), ...closed.out] }
   return { state, out: snapshots(state, catalog) }
