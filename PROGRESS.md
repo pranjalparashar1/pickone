@@ -192,6 +192,12 @@ As far as the record shows, none of these is settled yet unless marked:
 
 Newest first. One dated line or short paragraph per change.
 
+- **15 Dec 2026:** Slow song starts on iPhone Safari (both sites; laptop fine, no ads there). Player
+  code unchanged since v1.5.5; desktop Chromium starts cued clips in 0.3-0.65 s. Suspect: on iPhone the
+  cued clip's playVideo() doesn't move within `CUE_GRACE_MS` (900 ms), so `youtube.ts` falls back to a
+  fresh `loadVideoById`, which brings a pre-roll ad. Added a logging-only `?debug` panel
+  (`src/debug.ts`, wraps the YouTube players from outside, `youtube.ts` untouched) on branch
+  `claude/project-thread-ffp01d`, pushed to `staging` only, for Pranjal to capture an iPhone log.
 - **15 Dec 2026:** Head to head theme, #64, merged on Pranjal's word (no testing site; small UI tweak). Pranjal picked Wada #255 from mockups in the
   project's `h2h-colours/round-2/` (his rule: the page background stays black in every mode; only
   the accents change). `.app.theme-h2h` in `index.css`: Calamine Blue `#78cdd0` primary with black
