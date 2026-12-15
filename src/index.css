@@ -451,6 +451,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .countdown.out { animation: veil-out 0.3s both; pointer-events: none; }
 @keyframes veil-out { to { opacity: 0; } }
 .countdown .cd-year { font-size: clamp(3.5rem, 18vw, 8rem); font-weight: 700; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.countdown .cd-round { font-size: clamp(2.8rem, 13vw, 6.5rem); }
 .countdown .cd-num { margin-top: 16px; font-size: 1.6rem; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; animation: tick 1s ease both; }
 @keyframes tick { from { opacity: 0; transform: translateY(4px); } 25% { opacity: 1; transform: none; } to { opacity: 1; } }
 
