@@ -47,9 +47,9 @@ declare global {
   }
 }
 
-export const CLIP_SECONDS = 7
+export const CLIP_SECONDS = 9
 /** Clips that play by themselves (reveal chain, the answer's winner) fade out over their last half second. */
-export const FADE_MS = 500
+export const FADE_MS = 1000
 // Long enough to sit through a YouTube pre-roll ad, which plays on the card
 // before the clip. A shorter wait marked ad-led clips as unavailable.
 const LOAD_TIMEOUT_MS = 30000
@@ -164,6 +164,8 @@ export class ClipPlayer {
   private raf = 0
   private audio: HTMLAudioElement
   private preloadAudio: HTMLAudioElement
+  private audioCtx: AudioContext | null = null
+  private gainNode: GainNode | null = null
   private audioUnlocked = false
   state: ClipState = { key: null, status: 'idle' }
 
@@ -180,6 +182,7 @@ export class ClipPlayer {
     this.anchorFor = anchorFor
 
     this.audio = document.createElement('audio')
+    this.audio.crossOrigin = 'anonymous'
     this.audio.preload = 'auto'
     this.audio.setAttribute('playsinline', '')
     this.audio.addEventListener('playing', () => this.onAudioPlaying())
@@ -198,6 +201,7 @@ export class ClipPlayer {
       document.removeEventListener('pointerdown', unlock, true)
       document.removeEventListener('touchstart', unlock, true)
       document.removeEventListener('click', unlock, true)
+      this.ensureAudioGraph()
       if (this.curAudio) return
       try {
         this.audio.src = SILENT_WAV
@@ -222,16 +226,49 @@ export class ClipPlayer {
 
   private volume = 100
 
-  setVolume(v: number) {
-    this.volume = v
-    // A clip in its closing fade keeps ramping down from where it is.
-    if (!this.curAudio?.fading) {
+  /** Lazily attach Web Audio GainNode so smooth volume fade-outs work on iOS Safari (where audio.volume is read-only). */
+  private ensureAudioGraph() {
+    try {
+      if (!this.audioCtx) {
+        const Ctx = window.AudioContext ?? (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext
+        if (Ctx) {
+          this.audioCtx = new Ctx()
+          const src = this.audioCtx.createMediaElementSource(this.audio)
+          this.gainNode = this.audioCtx.createGain()
+          this.gainNode.gain.value = Math.max(0, Math.min(1, this.volume / 100))
+          src.connect(this.gainNode)
+          this.gainNode.connect(this.audioCtx.destination)
+        }
+      }
+      if (this.audioCtx?.state === 'suspended') {
+        void this.audioCtx.resume().catch(() => {
+          /* ignore */
+        })
+      }
+    } catch {
+      /* fall back to direct HTMLAudioElement playback */
+    }
+  }
+
+  private setAudioGain(v01: number) {
+    const clamped = Math.max(0, Math.min(1, v01))
+    if (this.gainNode && this.audioCtx) {
+      const now = this.audioCtx.currentTime
+      this.gainNode.gain.cancelScheduledValues(now)
+      this.gainNode.gain.setValueAtTime(clamped, now)
+    } else {
       try {
-        this.audio.volume = Math.max(0, Math.min(1, v / 100))
+        this.audio.volume = clamped
       } catch {
         /* iOS Safari treats audio.volume as read-only */
       }
     }
+  }
+
+  setVolume(v: number) {
+    this.volume = v
+    // A clip in its closing fade keeps ramping down from where it is.
+    if (!this.curAudio?.fading) this.setAudioGain(v / 100)
     for (const s of this.slots) if (s.ready && !(this.cur?.fading && this.cur.slot === s)) s.player!.setVolume(v)
   }
 
@@ -408,15 +445,15 @@ export class ClipPlayer {
     const cur: AudioCurrent = { token, key: clip.key, clip, started: false, remaining: ms, since: 0, fade: !!clip.fade, onEnd }
     this.curAudio = cur
     this.set({ key: clip.key, status: 'loading', source: 'audio' })
-    try {
-      this.audio.volume = Math.max(0, Math.min(1, this.volume / 100))
-    } catch {
-      /* ignore */
-    }
+    this.ensureAudioGraph()
+    this.setAudioGain(this.volume / 100)
     const url = clip.previewUrl!
-    const startSec = Math.max(0, clip.previewStart ?? 0)
+    const clipSec = clip.seconds ?? CLIP_SECONDS
+    const rawStart = Math.max(0, clip.previewStart ?? 0)
     const applyStart = () => {
       if (this.curAudio?.token !== token) return
+      const dur = Number.isFinite(this.audio.duration) && this.audio.duration > 0 ? this.audio.duration : 30
+      const startSec = Math.min(rawStart, Math.max(0, dur - clipSec - 0.25))
       try {
         this.audio.currentTime = startSec
       } catch {
@@ -425,7 +462,7 @@ export class ClipPlayer {
     }
     if (this.audio.src !== url) {
       this.audio.src = url
-      if (startSec > 0) this.audio.addEventListener('loadedmetadata', applyStart, { once: true })
+      if (rawStart > 0) this.audio.addEventListener('loadedmetadata', applyStart, { once: true })
     }
     applyStart()
     this.later(AUDIO_LOAD_TIMEOUT_MS, () => {
@@ -513,9 +550,17 @@ export class ClipPlayer {
 
   private startAudioFade(cur: AudioCurrent) {
     const ms = Math.max(50, Math.min(FADE_MS, cur.remaining - (performance.now() - cur.since)))
-    const t0 = performance.now()
     cur.fading = true
     this.set({ key: cur.key, status: 'playing', source: 'audio', fading: true })
+    if (this.gainNode && this.audioCtx) {
+      const now = this.audioCtx.currentTime
+      const curVol = Math.max(0, Math.min(1, this.volume / 100))
+      this.gainNode.gain.cancelScheduledValues(now)
+      this.gainNode.gain.setValueAtTime(curVol, now)
+      this.gainNode.gain.linearRampToValueAtTime(0, now + ms / 1000)
+      return
+    }
+    const t0 = performance.now()
     const step = () => {
       if (this.curAudio !== cur || !cur.fading) return
       const f = Math.max(0, 1 - (performance.now() - t0) / ms)
@@ -532,11 +577,7 @@ export class ClipPlayer {
   private unfadeAudio(cur: AudioCurrent) {
     if (!cur.fading) return
     cur.fading = false
-    try {
-      this.audio.volume = Math.max(0, Math.min(1, this.volume / 100))
-    } catch {
-      /* ignore */
-    }
+    this.setAudioGain(this.volume / 100)
   }
 
   private playYouTube(clip: Clip, onEnd?: () => void) {
@@ -622,11 +663,8 @@ export class ClipPlayer {
   resume() {
     if (this.curAudio) {
       if (this.state.status !== 'paused') return
-      try {
-        this.audio.volume = Math.max(0, Math.min(1, this.volume / 100))
-      } catch {
-        /* ignore */
-      }
+      this.ensureAudioGraph()
+      this.setAudioGain(this.volume / 100)
       void this.audio.play().catch(() => {
         /* ignore */
       })

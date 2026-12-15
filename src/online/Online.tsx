@@ -37,7 +37,7 @@ interface Props {
 /** The winning song plays by itself for this long when the answer comes up (as in pass-and-play). */
 const WINNER_SECONDS = 15
 
-const clipOf = (s: Song, seconds = CLIP_SECONDS, fade = false): Clip => ({ key: songKey(s), videoId: s.videoId, previewUrl: s.previewUrl, previewStart: s.previewStart, start: s.clipStart, seconds, fade })
+const clipOf = (s: Song, seconds = CLIP_SECONDS, fade = true): Clip => ({ key: songKey(s), videoId: s.videoId, previewUrl: s.previewUrl, previewStart: s.previewStart, start: s.clipStart, seconds, fade })
 
 /** A dealt song as this device shows it: the bundled song when it has it (for posters and singers). Views stay
  *  0 until the reveal brings the real numbers. */
