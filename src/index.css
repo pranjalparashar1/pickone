@@ -124,7 +124,7 @@ button, input, select { font: inherit; color: inherit; }
 .resume .btn { flex: 1; }
 .setup-form { display: flex; flex-direction: column; gap: 18px; }
 .field { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
-.label { font-weight: 600; color: var(--ink); }
+.label { font-size: 1.05rem; font-weight: 600; color: var(--ink); }
 .stepper { display: flex; align-items: center; gap: 14px; }
 .stepper output { font-size: 1.4rem; font-weight: 600; min-width: 1.4ch; text-align: center; font-variant-numeric: tabular-nums; }
 .players { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
@@ -152,8 +152,8 @@ button, input, select { font: inherit; color: inherit; }
 .cat-choice.on { background: color-mix(in srgb, var(--cat) 28%, var(--surface2)); }
 /* start year: a compact button like the old dropdown; the grid of years opens under it on tap */
 .year-pick {
-  display: inline-flex; align-items: center; gap: 10px; min-height: 44px; min-width: 110px; padding: 0 12px 0 14px; justify-content: space-between;
-  border-radius: 10px; border: 1px solid var(--line2); background: var(--bg); font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 10px; min-height: 46px; min-width: 116px; padding: 0 14px 0 16px; justify-content: space-between;
+  border-radius: 10px; border: 1px solid var(--line2); background: var(--bg); font-size: 1.05rem; font-weight: 600; font-variant-numeric: tabular-nums; cursor: pointer;
 }
 .year-pick .icon { transition: transform 0.15s; color: var(--muted); }
 .year-pick.open .icon { transform: rotate(180deg); }
@@ -175,12 +175,12 @@ button, input, select { font: inherit; color: inherit; }
 .year-chip:hover { background: #2c2f31; }  /* (not in #298) surface2 lifted for hover */
 .year-chip:active { transform: scale(0.95); }
 .year-chip.on { background: var(--peach); color: var(--peach-ink); }
-input, select { min-height: 44px; border-radius: 10px; border: 1px solid var(--line2); background: var(--bg); padding: 0 12px; width: 100%; }
+input, select { min-height: 48px; border-radius: 10px; border: 1px solid var(--line2); background: var(--bg); padding: 0 14px; width: 100%; font-size: 1.02rem; }
 select { width: auto; min-width: 110px; font-weight: 600; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { min-height: 40px; min-width: 52px; padding: 0 14px; font-weight: 600; border-radius: 10px; border: 1px solid var(--line2); background: none; cursor: pointer; }
 .chip.on { background: var(--peach); border-color: var(--peach); color: var(--peach-ink); }
-.setup .btn.big { align-self: center; }
+.setup .btn.big { width: 100%; min-height: 52px; font-size: 1.08rem; }
 /* a row kept only for its height (head to head's start year), so switching modes never shifts the screen */
 .keep-space { visibility: hidden; }
 
@@ -188,8 +188,8 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .mode-field { display: block; }
 .modes { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .mode-btn {
-  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 12px;
-  border: 0; border-radius: 12px; background: var(--surface2); color: var(--ink); font-weight: 600; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 14px;
+  border: 0; border-radius: 12px; background: var(--surface2); color: var(--ink); font-size: 1.04rem; font-weight: 600; cursor: pointer;
   transition: background 0.2s, color 0.2s, transform 0.12s;
 }
 .mode-btn .icon { color: var(--muted); transition: color 0.2s, transform 0.4s cubic-bezier(0.2, 0.9, 0.3, 1.3); }
@@ -202,7 +202,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 @keyframes spin { to { transform: rotate(360deg); } }
 /* the chosen mode's description sits under the options, always readable; room for three lines so switching never shifts the screen */
 .mode-desc {
-  margin: 10px 2px 0; min-height: calc(3 * 1.4em); font-size: 0.86rem; line-height: 1.4; color: var(--ink); text-align: center;
+  margin: 12px 2px 0; min-height: calc(3 * 1.45em); font-size: 1rem; line-height: 1.45; color: var(--ink); text-align: center;
   animation: fade 0.25s both;
 }
 
@@ -510,23 +510,26 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 
 /* ---------- online rooms (src/online/) ---------- */
 /* Pass & play / Online: a flat two-way switch in the Players row */
-.where { display: inline-flex; padding: 3px; gap: 2px; border-radius: 12px; background: var(--surface2); }
-.where button { min-height: 34px; padding: 0 14px; border: 0; border-radius: 9px; background: none; color: var(--muted); font-weight: 600; cursor: pointer; transition: background 0.15s, color 0.15s; }
+.where { display: inline-flex; padding: 4px; gap: 4px; border-radius: 12px; background: var(--surface2); }
+.where.where-full, .where.where-sub { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+.where button { min-height: 40px; padding: 0 14px; border: 0; border-radius: 9px; background: none; color: var(--muted); font-size: 0.98rem; font-weight: 600; cursor: pointer; transition: background 0.15s, color 0.15s; }
 .where button.on { background: var(--peach); color: var(--peach-ink); }
+.where.where-sub button.on { background: var(--accent); color: var(--accent-ink); }
 .form-error, .problem { margin: 0; text-align: center; color: var(--peach); font-weight: 600; }
 .problem { margin: 12px 0 8px; font-size: 1.1rem; color: var(--ink); }
 .net-banner { position: fixed; top: 0; left: 0; right: 0; z-index: 6; background: var(--peach); color: var(--peach-ink); font-weight: 600; font-size: 12px; text-align: center; padding: 3px 8px; }
 /* lobby: home | logo | leave, then the link, the players, the room's settings and Start */
 .lobby-head { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
 .lobby-head .btn { justify-self: end; }
-.invite { display: flex; flex-direction: column; gap: 10px; padding: 14px 10px 10px; border-radius: 12px; background: var(--surface2); color: var(--ink); }
-.invite-code { text-align: center; font-size: 1.65rem; font-weight: 700; letter-spacing: 0.22em; padding-left: 0.22em; font-variant-numeric: tabular-nums; }
+.invite { display: flex; flex-direction: column; gap: 14px; padding: 18px 14px 14px; border-radius: 14px; background: var(--surface2); color: var(--ink); }
+.invite-code { text-align: center; font-size: 2.1rem; font-weight: 700; letter-spacing: 0.24em; padding-left: 0.24em; font-variant-numeric: tabular-nums; }
 .invite-acts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
 .join-code { display: flex; gap: 8px; }
 .join-code input { flex: 1; min-width: 0; text-transform: uppercase; letter-spacing: 0.12em; font-weight: 600; }
 .join-code input::placeholder { text-transform: none; letter-spacing: normal; font-weight: 400; }
 .join-code .btn { flex: none; }
-.invite-act { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 0 12px; border: 0; border-radius: 9px; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: 0.9rem; cursor: pointer; white-space: nowrap; }
+.invite-act { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 46px; padding: 0 14px; border: 0; border-radius: 10px; background: var(--accent); color: var(--accent-ink); font-weight: 600; font-size: 0.98rem; cursor: pointer; white-space: nowrap; }
+.invite-act.secondary { background: var(--surface); color: var(--ink); }
 .invite-act:active { transform: scale(0.98); }
 .invite-act.done { background: var(--peach); color: var(--peach-ink); }
 .lobby-players li { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 4px 12px 4px 6px; border-radius: 10px; background: color-mix(in srgb, var(--cat) 14%, var(--surface2)); animation: fade 0.25s both; }
@@ -591,3 +594,15 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   .chat-backdrop { justify-content: flex-end; padding: 20px; background: transparent; }
   .chat-drawer { width: 320px; height: min(460px, 68vh); }
 }
+
+/* simplified online join input & collapsible lobby settings */
+.join-code-solo input { text-align: center; font-size: 1.25rem; letter-spacing: 0.2em; min-height: 52px; }
+.lobby-settings { display: flex; flex-direction: column; gap: 14px; }
+.lobby-summary {
+  display: flex; align-items: center; justify-content: space-between; width: 100%; min-height: 46px; padding: 0 14px;
+  border: 0; border-radius: 10px; background: var(--surface2); color: var(--ink); font-size: 1rem; font-weight: 600; cursor: pointer;
+}
+.lobby-summary.static { justify-content: center; cursor: default; }
+.lobby-summary .icon { color: var(--muted); transition: transform 0.15s; }
+.lobby-summary.open .icon { transform: rotate(180deg); }
+.lobby-settings-body { display: flex; flex-direction: column; gap: 14px; animation: fade 0.2s both; }

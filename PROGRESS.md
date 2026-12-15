@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 14:00 UTC.
+Last updated: 15 Dec 2026, 17:08 UTC.
 
 ## What this project is
 
@@ -190,6 +190,8 @@ As far as the record shows, none of these is settled yet unless marked:
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
+
+- **15 Dec 2026:** Simplified landing and room-sharing lobby UI (`Setup.tsx`, `Online.tsx`, `index.css`) using only existing copy: bumped text sizes across setup controls and mode descriptions, moved Pass & play / Online into a full-width top switch with an explicit `Players` row below, split Online into clean `Create room` and `Join` tabs (so joiners only see `Your name` + `Room code` + `Join`), enlarged the lobby room code and made `Copy link` primary beside `Copy code`, and collapsed repeated lobby Mode + Start year pickers into a compact `Classic · 1995` summary toggle for the host.
 
 Newest first. One dated line or short paragraph per change.
 

@@ -55,6 +55,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
   const [myName, setMyName] = useState(me?.name ?? '')
   const [myCat, setMyCat] = useState(me?.cat ?? 0)
   const [code, setCode] = useState('')
+  const [onlineTab, setOnlineTab] = useState<'create' | 'join'>('create')
   const joinCode = () => {
     if (busy || !isRoomCode(code)) return
     onJoinCode?.(code, myName.trim() || CATS[myCat].name, myCat)
@@ -209,6 +210,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
           // A blank name online becomes the cat's name, so nobody has to type to play.
           const mine = myName.trim() || CATS[myCat].name
           if (join) return onJoin?.(mine, myCat)
+          if (online && onlineTab === 'join' && onJoinCode) return joinCode()
           if (online) return onRandom ? onRandom(myName.trim(), myCat, mode, start) : onCreate?.(mine, myCat, mode, start)
           savePlayers(names.length, cats)
           onStart(
@@ -219,31 +221,40 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
           )
         }}
       >
-        {(onOnline || !single) && (
-          <div className={'field' + (onOnline ? ' where-row' : '')}>
-            {onOnline && !join ? (
-              <div className="where" role="radiogroup" aria-label="Where you play">
-                <button type="button" role="radio" aria-checked={!online} className={!online ? 'on' : undefined} onClick={() => onOnline(false)}>
-                  Pass & play
-                </button>
-                <button type="button" role="radio" aria-checked={!!online} className={online ? 'on' : undefined} onClick={() => onOnline(true)}>
-                  Online
-                </button>
-              </div>
-            ) : (
-              <span className="label">Players</span>
-            )}
-            {!single && (
-              <div className="stepper" role="group" aria-label="Players">
-                <button type="button" className="btn round" aria-label="Fewer players" onClick={() => setCount(names.length - 1)} disabled={names.length <= 1}>
-                  <Icon name="minus" />
-                </button>
-                <output aria-live="polite">{names.length}</output>
-                <button type="button" className="btn round" aria-label="More players" onClick={() => setCount(names.length + 1)} disabled={names.length >= MAX_PLAYERS}>
-                  <Icon name="plus" />
-                </button>
-              </div>
-            )}
+        {onOnline && !join && (
+          <div className="where where-full" role="radiogroup" aria-label="Where you play">
+            <button type="button" role="radio" aria-checked={!online} className={!online ? 'on' : undefined} onClick={() => onOnline(false)}>
+              Pass & play
+            </button>
+            <button type="button" role="radio" aria-checked={!!online} className={online ? 'on' : undefined} onClick={() => onOnline(true)}>
+              Online
+            </button>
+          </div>
+        )}
+
+        {online && !join && onJoinCode && !onRandom && (
+          <div className="where where-sub" role="radiogroup" aria-label="Online">
+            <button type="button" role="radio" aria-checked={onlineTab === 'create'} className={onlineTab === 'create' ? 'on' : undefined} onClick={() => setOnlineTab('create')}>
+              Create room
+            </button>
+            <button type="button" role="radio" aria-checked={onlineTab === 'join'} className={onlineTab === 'join' ? 'on' : undefined} onClick={() => setOnlineTab('join')}>
+              Join
+            </button>
+          </div>
+        )}
+
+        {!single && (
+          <div className="field">
+            <span className="label">Players</span>
+            <div className="stepper" role="group" aria-label="Players">
+              <button type="button" className="btn round" aria-label="Fewer players" onClick={() => setCount(names.length - 1)} disabled={names.length <= 1}>
+                <Icon name="minus" />
+              </button>
+              <output aria-live="polite">{names.length}</output>
+              <button type="button" className="btn round" aria-label="More players" onClick={() => setCount(names.length + 1)} disabled={names.length >= MAX_PLAYERS}>
+                <Icon name="plus" />
+              </button>
+            </div>
           </div>
         )}
 
@@ -268,55 +279,84 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
           )
         )}
 
-        {!join && shown.length > 1 && <ModePicker modes={shown} mode={mode} onMode={onMode} />}
-
-        {/* head to head draws pairs from every year, so it has no start year; the row keeps its space
-            (hidden) so switching modes only changes colours, never moves the text */}
-        {!join && <YearPicker years={years} value={start} onChange={setStartYear} placeholder={mode === 'h2h'} />}
-
-        {online && !join && onRandom ? (
+        {online && !join && onJoinCode && !onRandom && onlineTab === 'join' ? (
           <>
-            <button type="submit" className="btn primary big" disabled={busy}>
-              <span>Play random</span>
-              {waiting > 0 && <span className="waiting-pill">{waiting} waiting</span>}
-            </button>
-            <button
-              type="button"
-              className="btn secondary big"
-              disabled={busy}
-              onClick={() => onCreate?.(myName.trim() || CATS[myCat].name, myCat, mode, start)}
-            >
-              Create private room
+            <div className="join-code join-code-solo">
+              <input
+                value={code}
+                onChange={(e) => setCode(cleanCode(e.target.value))}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter') {
+                    e.preventDefault()
+                    joinCode()
+                  }
+                }}
+                placeholder="Room code"
+                aria-label="Room code"
+                autoCapitalize="characters"
+                autoComplete="off"
+                autoCorrect="off"
+                spellCheck={false}
+                enterKeyHint="go"
+              />
+            </div>
+            <button type="submit" className="btn primary big" disabled={busy || !isRoomCode(code)}>
+              Join
             </button>
           </>
         ) : (
-          <button type="submit" className="btn primary big" disabled={busy}>
-            {join ? 'Join' : online ? 'Create room' : 'Start'}
-          </button>
-        )}
-        {online && !join && onJoinCode && (
-          <div className="join-code">
-            <input
-              value={code}
-              onChange={(e) => setCode(cleanCode(e.target.value))}
-              onKeyDown={(e) => {
-                if (e.key === 'Enter') {
-                  e.preventDefault()
-                  joinCode()
-                }
-              }}
-              placeholder="Room code"
-              aria-label="Room code"
-              autoCapitalize="characters"
-              autoComplete="off"
-              autoCorrect="off"
-              spellCheck={false}
-              enterKeyHint="go"
-            />
-            <button type="button" className="btn primary" disabled={busy || !isRoomCode(code)} onClick={joinCode}>
-              Join
-            </button>
-          </div>
+          <>
+            {!join && shown.length > 1 && <ModePicker modes={shown} mode={mode} onMode={onMode} />}
+
+            {/* head to head draws pairs from every year, so it has no start year; the row keeps its space
+                (hidden) so switching modes only changes colours, never moves the text */}
+            {!join && <YearPicker years={years} value={start} onChange={setStartYear} placeholder={mode === 'h2h'} />}
+
+            {online && !join && onRandom ? (
+              <>
+                <button type="submit" className="btn primary big" disabled={busy}>
+                  <span>Play random</span>
+                  {waiting > 0 && <span className="waiting-pill">{waiting} waiting</span>}
+                </button>
+                <button
+                  type="button"
+                  className="btn secondary big"
+                  disabled={busy}
+                  onClick={() => onCreate?.(myName.trim() || CATS[myCat].name, myCat, mode, start)}
+                >
+                  Create private room
+                </button>
+              </>
+            ) : (
+              <button type="submit" className="btn primary big" disabled={busy}>
+                {join ? 'Join' : online ? 'Create room' : 'Start'}
+              </button>
+            )}
+            {online && !join && onJoinCode && onRandom && (
+              <div className="join-code">
+                <input
+                  value={code}
+                  onChange={(e) => setCode(cleanCode(e.target.value))}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') {
+                      e.preventDefault()
+                      joinCode()
+                    }
+                  }}
+                  placeholder="Room code"
+                  aria-label="Room code"
+                  autoCapitalize="characters"
+                  autoComplete="off"
+                  autoCorrect="off"
+                  spellCheck={false}
+                  enterKeyHint="go"
+                />
+                <button type="button" className="btn primary" disabled={busy || !isRoomCode(code)} onClick={joinCode}>
+                  Join
+                </button>
+              </div>
+            )}
+          </>
         )}
         {error && (
           <p className="form-error" role="alert">
