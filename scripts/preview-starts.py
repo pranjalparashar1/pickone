@@ -7,7 +7,7 @@ modulation (1.5-6.5 Hz), and vocal-to-total energy ratio, and writes
 `previewStart` (seconds) into data/songs.json and data/cult/songs.json.
 
 Requirements:
-  - ffmpeg on PATH (e.g. `brew install ffmpeg`)
+  - ffmpeg on PATH (e.g. `brew install ffmpeg` or `apt-get install ffmpeg`)
   - Python 3 with numpy and scipy (`pip3 install numpy scipy`)
 
 Usage (from the repo root):
@@ -16,7 +16,9 @@ Usage (from the repo root):
 
 import concurrent.futures
 import json
+import os
 import subprocess
+import tempfile
 import time
 import numpy as np
 from scipy.signal import butter, sosfiltfilt
@@ -26,16 +28,21 @@ SOS_VOC = butter(4, [350, 3200], btype="bandpass", fs=SR, output="sos")
 SOS_SYL = butter(3, [1.5, 6.5], btype="bandpass", fs=40, output="sos")
 
 
-def find_start(url: str) -> tuple[int, float]:
+def find_start(url: str) -> tuple[int, float, str | None]:
+    last_err = None
     for _ in range(3):
+        tmp_path = None
         try:
-            dl = subprocess.run(
-                ["curl", "-sSL", "--max-time", "20", url],
+            with tempfile.NamedTemporaryFile(suffix=".m4a", delete=False) as tf:
+                tmp_path = tf.name
+            subprocess.run(
+                ["curl", "-sSL", "--max-time", "20", "-o", tmp_path, url],
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
                 check=True,
             )
-            if len(dl.stdout) < 5000:
+            if os.path.getsize(tmp_path) < 5000:
+                last_err = f"tiny file ({os.path.getsize(tmp_path)} bytes)"
                 time.sleep(0.5)
                 continue
             proc = subprocess.run(
@@ -45,7 +52,7 @@ def find_start(url: str) -> tuple[int, float]:
                     "-loglevel",
                     "error",
                     "-i",
-                    "pipe:0",
+                    tmp_path,
                     "-ac",
                     "1",
                     "-ar",
@@ -54,7 +61,6 @@ def find_start(url: str) -> tuple[int, float]:
                     "f32le",
                     "pipe:1",
                 ],
-                input=dl.stdout,
                 stdout=subprocess.PIPE,
                 stderr=subprocess.PIPE,
                 check=True,
@@ -62,7 +68,7 @@ def find_start(url: str) -> tuple[int, float]:
             y = np.frombuffer(proc.stdout, dtype=np.float32)
             dur = len(y) / SR
             if dur < 10:
-                return 0, dur
+                return 0, dur, None
 
             yv = sosfiltfilt(SOS_VOC, y)
             hop = SR // 40  # 25 ms -> 40 Hz frame rate
@@ -90,10 +96,17 @@ def find_start(url: str) -> tuple[int, float]:
 
             best_sc = max(sc for _, sc in win_scores)
             best_t = next(t for t, sc in win_scores if sc >= best_sc * 0.96)
-            return best_t, dur
-        except Exception:
+            return best_t, dur, None
+        except Exception as e:
+            last_err = str(e)
             time.sleep(0.5)
-    return 0, 0.0
+        finally:
+            if tmp_path and os.path.exists(tmp_path):
+                try:
+                    os.unlink(tmp_path)
+                except OSError:
+                    pass
+    return 0, 0.0, last_err
 
 
 def process_file(path: str) -> None:
@@ -103,13 +116,19 @@ def process_file(path: str) -> None:
     targets = [(i, s["previewUrl"]) for i, s in enumerate(songs) if s.get("previewUrl")]
     t0 = time.time()
     moved = 0
+    errors = 0
+    first_err = None
 
     def worker(item):
         idx, url = item
         return idx, *find_start(url)
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=12) as ex:
-        for done, (idx, start_s, _dur) in enumerate(ex.map(worker, targets), 1):
+        for done, (idx, start_s, _dur, err) in enumerate(ex.map(worker, targets), 1):
+            if err:
+                errors += 1
+                if first_err is None:
+                    first_err = err
             if start_s > 0:
                 songs[idx]["previewStart"] = start_s
                 moved += 1
@@ -117,7 +136,7 @@ def process_file(path: str) -> None:
                 songs[idx].pop("previewStart", None)
             if done % 100 == 0 or done == len(targets):
                 print(
-                    f"{path}: {done}/{len(targets)} ({time.time() - t0:.1f}s)",
+                    f"{path}: {done}/{len(targets)} ({time.time() - t0:.1f}s) moved={moved} errors={errors}",
                     flush=True,
                 )
 
@@ -125,7 +144,10 @@ def process_file(path: str) -> None:
         json.dump(songs, f, indent=2, ensure_ascii=False)
         f.write("\n")
 
-    print(f"Updated {path}: {moved}/{len(targets)} songs moved off 0s\n")
+    print(f"Updated {path}: {moved}/{len(targets)} songs moved off 0s (errors={errors})")
+    if first_err:
+        print(f"  First error: {first_err}")
+    print()
 
 
 if __name__ == "__main__":
