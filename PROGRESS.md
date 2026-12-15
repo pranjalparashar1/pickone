@@ -6,7 +6,7 @@
 > the changelog at the bottom. Check what it says against GitHub before you rely on it, because
 > GitHub is the source of truth.
 
-Last updated: 15 Dec 2026, 06:40 UTC.
+Last updated: 15 Dec 2026, 06:45 UTC.
 
 ## What this project is
 
@@ -16,11 +16,14 @@ README describes the game. The current project is to add true online multiplayer
 with a share link, plus random head to head matches) on Cloudflare Workers and Durable Objects,
 while pass-and-play keeps working exactly as it does now after every PR.
 
-The plan of record is Pranjal's handover file, `pickone_multiplayer_handover.md` (sections 3 to
-6: hosting, multiplayer architecture, the PR plan with approval gates, and open decisions). **It
-is not in this repo.** If you need its detail (the `GameRoom` and `Matchmaker` rules, the wire
-protocol, the iOS playback rules, the abuse guardrails), ask Pranjal to attach it, or to commit it
-under `docs/`. The PR plan below is a summary of its section 5.
+The plan of record is Pranjal's handover, kept unedited in
+[`docs/multiplayer-handover.md`](docs/multiplayer-handover.md). Read it before starting any PR
+from 3 onward: section 3 has the target `wrangler.jsonc` and directory layout, section 4 has the
+`GameRoom` and `Matchmaker` rules, timings, wire protocol, iOS playback rules and abuse
+guardrails, section 5 has the PR plan with approval gates, and section 6 lists the owner's
+decisions. Its audit (section 2) describes `main` at `8adbf72`, before PRs 0 and 1, so most of
+those findings are already fixed; this file says what still stands. The PR plan below summarises
+its section 5.
 
 An earlier audit and plan is in the Claude Doc "Pickone: audit and multiplayer plan"
 (https://claude.ai/artifact/51MvUCSDETmiPnfUAj5Qs2). Its audit findings were fixed in PRs 0 and 1,
@@ -92,6 +95,9 @@ As far as the record shows, none of these is settled yet unless marked:
 - Launch scope: private rooms and random head to head together, or private rooms to friends first
   and random matches after Gate 2.
 - Whether PR 5 includes the ghost opponent fallback and PR 6 the daily head to head mode.
+- Round timers (150 s for a 10-song round, 45 s for head to head, 15 s answer hold), and whether
+  public view counts are acceptable for casual online play, with a server-only snapshot left for
+  ranked play later.
 
 ## Working rules
 
@@ -106,11 +112,17 @@ As far as the record shows, none of these is settled yet unless marked:
 - **Storage keys:** keep `save-one-hindi:game:v1` and `save-one-hindi:names:v1` as they are, so
   existing saved games keep working. Online play uses a new `pickone:online:v1` key.
 - **Pass-and-play:** every PR must leave it playing exactly as before.
+- **Playback:** reuse `ClipPlayer` in `src/youtube.ts` unchanged. The player stays visible, at
+  least 200x200 and never muted, and is never stopped and reloaded on a suspected refusal (the
+  lessons from PRs 36 and 38). Online play never tries to start clips on all devices at once.
+- **UI:** flat dark theme (Wada #298 Classic, #313 Cult, #299 Cats), no gradients, no card
+  borders, no outlined buttons, SVG icons only, no scrolling, no smaller fonts, minimal text.
+  Online status reuses the cat avatars instead of adding new chrome (handover section 4.4).
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
 
-- **15 Dec 2026:** Added this file.
+- **15 Dec 2026:** Added this file and committed the handover as `docs/multiplayer-handover.md`.
 - **15 Dec 2026:** PR 2 opened as #50 (Cloudflare Worker hosting); CI passed; waiting on secrets
   and Pranjal's merge.
 - **15 Dec 2026:** #49 (co-singers) merged.
