@@ -267,8 +267,9 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
         {/* online rooms are head to head only (pranjal: keep it simple) */}
         {!single && shown.length > 1 && <ModePicker modes={shown} mode={mode} onMode={onMode} />}
 
-        {/* head to head draws pairs from every year, so it has no start year */}
-        {!single && mode !== 'h2h' && <YearPicker years={years} value={start} onChange={setStartYear} />}
+        {/* head to head draws pairs from every year, so it has no start year; the row keeps its space
+            (hidden) so switching modes only changes colours, never moves the text */}
+        {!single && <YearPicker years={years} value={start} onChange={setStartYear} placeholder={mode === 'h2h'} />}
 
         <button type="submit" className="btn primary big" disabled={busy}>
           {join ? 'Join' : online ? 'Create room' : 'Start'}

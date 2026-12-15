@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 11:05 UTC.
+Last updated: 15 Dec 2026, 14:00 UTC.
 
 ## What this project is
 
@@ -192,6 +192,16 @@ As far as the record shows, none of these is settled yet unless marked:
 ## Changelog
 
 Newest first. One dated line or short paragraph per change.
+
+- **15 Dec 2026:** Start screen, Pranjal's ask: switching to Head to head should look like a pure
+  colour change. It moved every line down 31 px because the hidden Start year row (44 px plus the
+  form's 18 px gap) left the vertically centred form shorter. Now head to head keeps that row in
+  place but invisible (`YearPicker`'s new `placeholder` prop: `.keep-space { visibility: hidden }`,
+  `inert`, `aria-hidden`). Checked in Chromium at 390x844 and 1280x800 with 1 and 4 players: the
+  logo, mode buttons, mode text and Start sit at the same pixel in all three modes. 81 tests pass,
+  lint unchanged (16 warnings). Screenshots in the project's `h2h-align/`. #68, merged on Pranjal's
+  word ("merge and proceed to deploy"); the push to `main` deploys pickonesong.pages.dev. Not put on
+  `staging` (small UI tweak; a force push there was refused by auto mode).
 
 - **15 Dec 2026:** Ad-free audio previews on iPhone: matched 601/630 songs (425/450 Classic, 176/180 Cult; 95.4%) to verified Apple Music / iTunes 30-second `.m4a` `previewUrl`s (`data/songs.json`, `data/cult/songs.json`), filtering out remixes/Jhankar/covers. Updated `ClipPlayer` (`src/youtube.ts`) to play via a single iOS-unlocked native `<audio>` element with `<audio preload="auto">` pre-warming and lazy YouTube IFrame fallback for the remaining 29 songs or any playback error. All YouTube view counts, ranking, and winner logic stay untouched. Updated card artwork rendering (`Board.tsx`, `index.css`) so `<audio>` previews keep the album/movie cover visible directly without the black YouTube placeholder or equalizer bars overlay, and added per-song `previewStart` seeking support. Ran `scripts/preview-starts.py` via GitHub Actions (526/601 previews moved off 0s), extended `CLIP_SECONDS` from 7 s to 9 s, and added a 1 s Web Audio `GainNode` fade-out across all clips (works on iOS Safari where `audio.volume` is read-only). Branch `itunes-audio-previews` (PR #67) pushed to `staging` for real iPhone testing.
 - **15 Dec 2026:** Slow song starts on iPhone Safari (both sites; laptop fine, no ads there). Player
