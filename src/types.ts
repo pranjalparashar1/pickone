@@ -30,7 +30,8 @@ export interface RoundResult {
 }
 
 /** classic = the year's top 10 songs; cult = ten cult classics of the year (none from its top 10). */
-export type Mode = 'classic' | 'cult'
+/** h2h = head to head (hidden, v3): two songs of the year, guess which has more views. */
+export type Mode = 'classic' | 'cult' | 'h2h'
 
 export interface GameState {
   version: 1
@@ -50,4 +51,6 @@ export interface GameState {
   picker: number
   currentPicks: number[]
   results: RoundResult[]
+  /** h2h only: the two songs (indexes into songsFor(year, 'h2h')) of each planned year, aligned with years. */
+  pairs?: number[][]
 }

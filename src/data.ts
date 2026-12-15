@@ -18,11 +18,16 @@ function byYear(list: Song[]) {
   for (const l of m.values()) l.sort((a, b) => b.views - a.views)
   return m
 }
-const maps: Record<Mode, Map<number, Song[]>> = { classic: byYear(all), cult: byYear(isSample ? [] : cultAll) }
+const maps: Record<Mode, Map<number, Song[]>> = {
+  classic: byYear(all),
+  cult: byYear(isSample ? [] : cultAll),
+  // Head to head draws its pairs from every song of the year: the top 10 plus the cult classics.
+  h2h: byYear(isSample ? all : [...all, ...cultAll]),
+}
 
 export const yearsFor = (mode: Mode) => [...maps[mode].keys()].sort((a, b) => a - b)
 export const years = yearsFor('classic')
-/** Modes that have songs (cult needs the real dataset). */
+/** Modes shown on the start screen (cult needs the real dataset). Head to head is hidden: 5 taps on the logo show it. */
 export const modes: Mode[] = (['classic', 'cult'] as const).filter((m) => maps[m].size > 0)
 
 export function songsFor(year: number, mode: Mode = 'classic'): Song[] {
@@ -32,7 +37,7 @@ export function songsFor(year: number, mode: Mode = 'classic'): Song[] {
 export const viewsAsOf = all[0]?.viewsAsOf ?? ''
 export const dataVersion = `${viewsAsOf}:${all.length}:${isSample ? 'sample' : 'real'}`
 /** A saved game resumes only on the same data it started with. */
-export const dataVersionFor = (mode: Mode) => (mode === 'cult' ? `cult:${cultAll[0]?.viewsAsOf ?? ''}:${cultAll.length}` : dataVersion)
+export const dataVersionFor = (mode: Mode) => mode === 'cult' ? `cult:${cultAll[0]?.viewsAsOf ?? ''}:${cultAll.length}` : mode === 'h2h' ? `h2h:${dataVersion}:${cultAll.length}` : dataVersion
 
 export function formatDate(iso: string): string {
   if (!iso) return ''

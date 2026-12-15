@@ -11,6 +11,9 @@ export const MAX_PLAYERS = 8
 interface Props {
   mode: Mode
   onMode: (m: Mode) => void
+  /** Head to head unlocked (5 taps on the logo toggle it via onSecret). */
+  h2h?: boolean
+  onSecret?: () => void
   saved: GameState | null
   onResume: () => void
   onDiscard: () => void
@@ -28,7 +31,8 @@ function fillCats(n: number, prev: number[]): number[] {
   return out
 }
 
-export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Props) {
+export function Setup({ mode, onMode, h2h, onSecret, saved, onResume, onDiscard, onStart }: Props) {
+  const shown: Mode[] = h2h ? [...modes, 'h2h'] : modes
   const years = yearsFor(mode)
   const [init] = useState(loadPlayers)
   // Names start blank (placeholders say Player 1, 2, ...): no name carries over from an earlier game.
@@ -102,7 +106,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
   return (
     <main className="setup">
       <header className="setup-head">
-        <Logo />
+        <Logo onSecret={onSecret} />
       </header>
 
       {saved && (
@@ -214,10 +218,10 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
           </ul>
         )}
 
-        {modes.length > 1 && (
+        {shown.length > 1 && (
           <div className="field mode-field">
-            <div className="modes" role="radiogroup" aria-label="Game mode">
-              {modes.map((m) => (
+            <div className={'modes' + (shown.length > 2 ? ' three' : '')} role="radiogroup" aria-label="Game mode">
+              {shown.map((m) => (
                 <button
                   type="button"
                   key={m}
@@ -227,7 +231,7 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
                   className={'mode-btn mode-' + m + (mode === m ? ' on' : '')}
                   onClick={() => onMode(m)}
                 >
-                  <Icon name={m === 'cult' ? 'disc' : 'star'} size={18} />
+                  <Icon name={m === 'cult' ? 'disc' : m === 'h2h' ? 'play' : 'star'} size={18} />
                   {MODES[m].name}
                 </button>
               ))}
@@ -295,9 +299,23 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart }: Pro
   )
 }
 
-export function Logo() {
+/** Taps on the logo within this long of each other count toward the 5 that toggle head to head. */
+const SECRET_GAP_MS = 1500
+
+export function Logo({ onSecret }: { onSecret?: () => void }) {
+  const taps = useRef({ n: 0, at: 0 })
+  const tap = () => {
+    const t = taps.current
+    const now = Date.now()
+    t.n = now - t.at < SECRET_GAP_MS ? t.n + 1 : 1
+    t.at = now
+    if (t.n >= 5) {
+      t.n = 0
+      onSecret?.()
+    }
+  }
   return (
-    <h1 className="logo" aria-label="pickone">
+    <h1 className="logo" aria-label="pickone" onClick={onSecret ? tap : undefined}>
       pick<span>one</span>
     </h1>
   )
