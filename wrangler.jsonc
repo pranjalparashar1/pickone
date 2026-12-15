@@ -1,11 +1,25 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
+  // The companion Worker: online rooms (worker/). The site people visit is the Cloudflare Pages project
+  // `pickonesong` (see PROGRESS.md, "Hosting"); this Worker also serves the static build, for workers.dev
+  // and for `npm run dev`, which runs the app and the rooms together.
   "name": "pickone",
+  "main": "worker/index.ts",
   "compatibility_date": "2026-12-15",
-  // Static Assets only for now. Unknown paths such as /r/K7M2P get index.html so the
-  // app can route them. A Worker entry ("main") and Durable Objects come with online rooms.
   "assets": {
     "directory": "./dist",
-    "not_found_handling": "single-page-application"
-  }
+    "binding": "ASSETS",
+    // Unknown paths such as /r/K7M2P get index.html so the app can route them.
+    "not_found_handling": "single-page-application",
+    // /api always reaches the Worker, even for page navigations.
+    "run_worker_first": ["/api/*"]
+  },
+  "vars": {
+    // Sites that may open rooms, besides this Worker's own address and localhost.
+    "ALLOWED_ORIGINS": "https://pickonesong.pages.dev,https://pranjalparashar1.github.io"
+  },
+  "durable_objects": {
+    "bindings": [{ "name": "GAME_ROOM", "class_name": "GameRoom" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["GameRoom"] }]
 }

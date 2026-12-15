@@ -37,14 +37,15 @@ jobs:
         env:
           BASE_PATH: /pickone/
       - name: Prepare the GitHub Pages copy
-        # Drop the Worker-only files, and add 404.html so deep links such as /pickone/r/CODE
+        # The static build is dist/client (dist/pickone is the rooms Worker, which staging doesn't deploy:
+        # the testing site uses the production rooms Worker). Drop the Worker-only .assetsignore, and add 404.html so deep links such as /pickone/r/CODE
         # load the app (GitHub Pages has no SPA fallback; Cloudflare Pages must NOT get this file).
         run: |
-          rm -f dist/wrangler.json dist/.assetsignore
-          cp dist/index.html dist/404.html
+          rm -f dist/client/.assetsignore
+          cp dist/client/index.html dist/client/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: dist
+          path: dist/client
 
   deploy:
     needs: build

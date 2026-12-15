@@ -1,16 +1,16 @@
 name: Deploy to Cloudflare
 
-# Pushes to main deploy the site to the Cloudflare Pages project `pickonesong`
-# (https://pickonesong.pages.dev), the address to share.
-# The Worker named in wrangler.jsonc (https://pickone.pranjalparashar1.workers.dev) no longer gets
-# deploys (stopped 15 Dec 2026 on Pranjal's word); it keeps serving its last build. Online rooms
-# will live in that Worker later (see PROGRESS.md, "Hosting"), and their PR adds its deploy back.
+# Pushes to main deploy two things:
+# 1. The companion Worker `pickone` from wrangler.jsonc: the online rooms backend (worker/, the GameRoom
+#    Durable Object), at https://pickone.pranjalparashar1.workers.dev. It also carries the static build.
+# 2. The site, to the Cloudflare Pages project `pickonesong` (https://pickonesong.pages.dev), the address
+#    to share. See PROGRESS.md, "Hosting".
 # Test changes first on the GitHub Pages testing site (staging.yml).
 # Lint, tests and the build must pass first, in the same job, before anything is uploaded.
 # Pull requests never deploy; ci.yml checks them.
 #
 # The deploy needs two repository secrets: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
-# The token needs "Account > Cloudflare Pages > Edit".
+# The token needs "Account > Cloudflare Pages > Edit" and "Account > Workers Scripts > Edit".
 # Until both exist the job stops at the first step with an error that names them.
 #
 on:
@@ -49,6 +49,12 @@ jobs:
       - run: npm run lint
       - run: npm test
       - run: npm run build
+      - name: Deploy the rooms Worker
+        # The Vite plugin wrote the Worker's deploy config (dist/pickone/wrangler.json) and points wrangler at it.
+        run: npx wrangler deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
       - name: Create the Pages project if it doesn't exist
         env:
           CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -80,12 +86,12 @@ jobs:
             exit 1
           fi
       - name: Deploy to Cloudflare Pages
-        # Upload a copy of dist/ without the Worker-only files the Vite plugin writes there.
+        # Upload a copy of the static build (dist/client) without the Worker-only .assetsignore.
         run: |
           site="$RUNNER_TEMP/pages-site"
           mkdir -p "$site"
-          cp -a dist/. "$site/"
-          rm -f "$site/wrangler.json" "$site/.assetsignore"
+          cp -a dist/client/. "$site/"
+          rm -f "$site/.assetsignore"
           cd "$site"
           "$GITHUB_WORKSPACE/node_modules/.bin/wrangler" pages deploy . --project-name pickonesong --branch main --commit-dirty=true
         env:

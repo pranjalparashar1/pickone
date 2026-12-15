@@ -12,6 +12,9 @@ export type Action =
   | { type: 'lock'; song: number }
   /** Online: a player locks in a song by id, whenever they like. Once per player per round. */
   | { type: 'pickOnline'; playerId: string; songId: string }
+  /** Online: the server ends the pick early (deadline passed, or everyone still connected has picked).
+   *  Players who haven't picked score nothing for the round (-1). */
+  | { type: 'closeRound' }
   | { type: 'nextRound' }
   | { type: 'end' }
 
@@ -94,6 +97,11 @@ export function reduce(state: GameState | null, action: Action, catalog: Catalog
       const next = { ...state, picksById }
       if (state.playerIds.some((id) => !Object.hasOwn(picksById, id))) return next
       return finishRound(next, state.playerIds.map((id) => picksById[id]), catalog)
+    }
+    case 'closeRound': {
+      if (state.phase !== 'pick' || !state.playerIds) return state
+      const picked = state.picksById ?? {}
+      return finishRound(state, state.playerIds.map((id) => (Object.hasOwn(picked, id) ? picked[id] : -1)), catalog)
     }
     case 'nextRound':
       if (state.phase !== 'answer') return state
