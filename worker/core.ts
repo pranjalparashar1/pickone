@@ -161,6 +161,40 @@ export function createRoom(code: string, now: number): RoomState {
   return { code, createdAt: now, lastActivity: now, hostId: null, phase: 'lobby', mode: 'classic', startYear: 1981, seats: [], game: null, deadlineMs: null }
 }
 
+/** Creates a pre-seated random Head-to-Head room already in Round 1 (no lobby). */
+export function createMatchRoom(
+  code: string,
+  pair: [{ clientId: string; name: string; cat: number }, { clientId: string; name: string; cat: number }],
+  now: number,
+  catalog: Catalog,
+  seed = randomSeed(),
+): { state: RoomState; tokens: Record<string, string> } {
+  const [p1, p2] = pair
+  const cat1 = Number.isInteger(p1.cat) && p1.cat >= 0 && p1.cat < 64 ? p1.cat : 0
+  let cat2 = Number.isInteger(p2.cat) && p2.cat >= 0 && p2.cat < 64 ? p2.cat : 1
+  if (cat2 === cat1) cat2 = (cat1 + 1) % 8
+  const seat1: Seat = { id: newId(), clientId: p1.clientId, token: newToken(), name: cleanName(p1.name) || 'Player 1', cat: cat1, connected: false, awaySince: now }
+  const seat2: Seat = { id: newId(), clientId: p2.clientId, token: newToken(), name: cleanName(p2.name) || 'Player 2', cat: cat2, connected: false, awaySince: now }
+  const seats = [seat1, seat2]
+  const started = reduce(null, { type: 'start', mode: 'h2h', players: seats.map((s) => s.name), avatars: seats.map((s) => s.cat), playerIds: seats.map((s) => s.id), startYear: 1981, seed, dataVersion: 'online' }, catalog)!
+  const game = reduce(started, { type: 'startPredictions' }, catalog)!
+  const state: RoomState = {
+    code,
+    createdAt: now,
+    lastActivity: now,
+    hostId: seat1.id,
+    phase: 'playing',
+    mode: 'h2h',
+    startYear: 1981,
+    seats,
+    game,
+    // Small 5 s buffer on Round 1 so neither player loses pick time during the redirect from Matchmaker.
+    deadlineMs: now + H2H_PICK_MS + 5_000,
+    hadGuests: true,
+  }
+  return { state, tokens: { [seat1.clientId]: seat1.token, [seat2.clientId]: seat2.token } }
+}
+
 const seatOf = (s: RoomState, id: string) => s.seats.find((p) => p.id === id)
 const connected = (s: RoomState) => s.seats.filter((p) => p.connected)
 const pickMs = (s: RoomState) => (s.mode === 'h2h' ? H2H_PICK_MS : PICK_MS)

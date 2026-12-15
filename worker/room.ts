@@ -5,7 +5,7 @@ import { DurableObject } from 'cloudflare:workers'
 import { makeCatalog, type Song } from '../src/game'
 import classic from '../data/songs.json'
 import cult from '../data/cult/songs.json'
-import { type ClientMsg, type Out, type RoomState, type ServerMsg, alarm, createRoom, disconnect, join, message, nextAlarm, parse } from './core'
+import { type ClientMsg, type Out, type RoomState, type ServerMsg, alarm, createMatchRoom, createRoom, disconnect, join, message, nextAlarm, parse } from './core'
 
 const catalog = makeCatalog(classic as Song[], cult as Song[])
 
@@ -34,6 +34,17 @@ export class GameRoom extends DurableObject<Env> {
     if (this.state) return false
     await this.save(createRoom(code, Date.now()))
     return true
+  }
+
+  /** Called by Matchmaker to create a pre-seated H2H room already in Round 1. Returns clientId -> reconnectToken, or null if code is in use. */
+  async initMatch(
+    code: string,
+    pair: [{ clientId: string; name: string; cat: number }, { clientId: string; name: string; cat: number }],
+  ): Promise<Record<string, string> | null> {
+    if (this.state) return null
+    const { state, tokens } = createMatchRoom(code, pair, Date.now(), catalog)
+    await this.save(state)
+    return tokens
   }
 
   async fetch(request: Request): Promise<Response> {

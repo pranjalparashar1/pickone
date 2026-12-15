@@ -12,6 +12,19 @@ export function roomsUrl(): string {
 }
 
 export const wsUrl = (code: string) => roomsUrl().replace(/^http/, 'ws') + '/api/room/' + code
+export const matchmakeWsUrl = () => roomsUrl().replace(/^http/, 'ws') + '/api/matchmake'
+
+/** Returns how many players are currently waiting in the random H2H queue (0 if unreachable). */
+export async function fetchWaitingCount(): Promise<number> {
+  try {
+    const res = await fetch(roomsUrl() + '/api/status')
+    if (!res.ok) return 0
+    const data = (await res.json()) as { waiting?: number }
+    return typeof data.waiting === 'number' && data.waiting > 0 ? data.waiting : 0
+  } catch {
+    return 0
+  }
+}
 
 /** Asks the server for a new room. Resolves to its code. */
 export async function createRoom(): Promise<string> {
