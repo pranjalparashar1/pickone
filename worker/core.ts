@@ -191,15 +191,19 @@ export function createMatchRoom(
   now: number,
   catalog: Catalog,
   seed = randomSeed(),
+  mode: Mode = 'h2h',
+  rawStartYear = 1981,
 ): { state: RoomState; tokens: Record<string, string> } {
   const [p1, p2] = pair
   const cat1 = Number.isInteger(p1.cat) && p1.cat >= 0 && p1.cat < 64 ? p1.cat : 0
   let cat2 = Number.isInteger(p2.cat) && p2.cat >= 0 && p2.cat < 64 ? p2.cat : 1
   if (cat2 === cat1) cat2 = (cat1 + 1) % 8
+  const years = catalog.years(mode)
+  const startYear = mode !== 'h2h' && !years.includes(rawStartYear) ? (years[0] ?? rawStartYear) : rawStartYear
   const seat1: Seat = { id: newId(), clientId: p1.clientId, token: newToken(), name: cleanName(p1.name) || 'Stranger 1', cat: cat1, connected: false, awaySince: now }
   const seat2: Seat = { id: newId(), clientId: p2.clientId, token: newToken(), name: cleanName(p2.name) || 'Stranger 2', cat: cat2, connected: false, awaySince: now }
   const seats = [seat1, seat2]
-  const started = reduce(null, { type: 'start', mode: 'h2h', players: seats.map((s) => s.name), avatars: seats.map((s) => s.cat), playerIds: seats.map((s) => s.id), startYear: 1981, seed, dataVersion: 'online' }, catalog)!
+  const started = reduce(null, { type: 'start', mode, players: seats.map((s) => s.name), avatars: seats.map((s) => s.cat), playerIds: seats.map((s) => s.id), startYear, seed, dataVersion: 'online' }, catalog)!
   const game = reduce(started, { type: 'startPredictions' }, catalog)!
   const state: RoomState = {
     code,
@@ -207,12 +211,12 @@ export function createMatchRoom(
     lastActivity: now,
     hostId: seat1.id,
     phase: 'playing',
-    mode: 'h2h',
-    startYear: 1981,
+    mode,
+    startYear,
     seats,
     game,
     // Small 5 s buffer on Round 1 so neither player loses pick time during the redirect from Matchmaker.
-    deadlineMs: now + H2H_PICK_MS + 5_000,
+    deadlineMs: now + (mode === 'h2h' ? H2H_PICK_MS : PICK_MS) + 5_000,
     hadGuests: true,
   }
   return { state, tokens: { [seat1.clientId]: seat1.token, [seat2.clientId]: seat2.token } }

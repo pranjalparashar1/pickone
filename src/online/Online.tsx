@@ -6,8 +6,9 @@ import { Board, songKey } from '../components/Board'
 import { Cat, catColor } from '../components/Cat'
 import { Header } from '../components/Header'
 import { Icon } from '../components/Icon'
+import { ModePicker, YearPicker } from '../components/Pickers'
 import { Logo, Setup } from '../components/Setup'
-import { catalog, preloadArt, yearsFor } from '../data'
+import { catalog, modes, preloadArt, yearsFor } from '../data'
 import { H2H_ROUNDS, planYears } from '../game'
 import type { Mode, RoundResult, Song } from '../types'
 import { CLIP_SECONDS, type Clip, type ClipPlayer, type ClipState } from '../youtube'
@@ -27,7 +28,7 @@ interface Props {
   code: string
   /** Set when this device just made the room: who it is and the settings it chose. */
   /** Who this device is, when it just made the room (`host`) or typed its code: it takes a seat straight away. */
-  create: { name: string; cat: number; mode: Mode; host: boolean } | null
+  create: { name: string; cat: number; mode: Mode; startYear?: number; host: boolean } | null
   media: Media
   /** Tells App the room's mode and screen, for the theme and layout. */
   onLook: (mode: Mode, phase: string) => void
@@ -64,7 +65,7 @@ export function OnlineRoom({ code, create, media, onLook, onExit }: Props) {
   useEffect(() => {
     const c = new RoomConn(code, setConn)
     connRef.current = c
-    if (create) c.join(create.name, create.cat, create.host ? [{ type: 'CONFIG', mode: create.mode }] : [])
+    if (create) c.join(create.name, create.cat, create.host ? [{ type: 'CONFIG', mode: create.mode, startYear: create.startYear }] : [])
     c.connect()
     return () => c.close()
     // `create` only matters for the first connection to a room.
@@ -244,6 +245,8 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
             ))}
           </ul>
 
+          {modes.length > 1 && <ModePicker modes={modes} mode={v.mode} disabled={!host} onMode={(m) => send({ type: 'CONFIG', mode: m })} />}
+          <YearPicker years={yearsFor(v.mode)} value={v.startYear} disabled={!host} placeholder={v.mode === 'h2h'} onChange={(y) => send({ type: 'CONFIG', mode: v.mode, startYear: y })} />
 
           {/* Start waits for someone to play against: a game started alone shuts the door on them. */}
           <button type="button" className="btn primary big" disabled={!host || !ready} onClick={() => send({ type: 'START' })}>
@@ -541,12 +544,16 @@ function PauseOverlay({ leftName, onEnd }: { leftName: string; onEnd: () => void
 export function QuickMatch({
   name,
   cat,
+  mode,
+  startYear,
   onMatched,
   onPrivateRoom,
   onCancel,
 }: {
   name: string
   cat: number
+  mode: Mode
+  startYear: number
   onMatched: (code: string) => void
   onPrivateRoom: () => void
   onCancel: () => void
@@ -558,7 +565,7 @@ export function QuickMatch({
   onMatchedRef.current = onMatched
 
   useEffect(() => {
-    const conn = new MatchConn(name, cat, setState, (code, token) => {
+    const conn = new MatchConn(name, cat, mode, startYear, setState, (code, token) => {
       saveToken(code, token)
       onMatchedRef.current(code)
     })
@@ -569,7 +576,7 @@ export function QuickMatch({
       window.clearTimeout(slowTimer)
       conn.cancel()
     }
-  }, [name, cat])
+  }, [name, cat, mode, startYear])
 
   const cancel = () => {
     connRef.current?.cancel()
