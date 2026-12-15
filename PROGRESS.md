@@ -194,7 +194,7 @@ As far as the record shows, none of these is settled yet unless marked:
 
 Newest first. One dated line or short paragraph per change.
 
-- **15 Dec 2026:** PR 3 opened: the `GameRoom` Durable Object in the companion Worker `pickone`
+- **15 Dec 2026:** PR 3 opened as #59: the `GameRoom` Durable Object in the companion Worker `pickone`
   (`worker/`), raw Durable Object API, no new packages. Adds a `closeRound` action to the shared
   reducer (missing picks score -1). `pages.yml` deploys the Worker again before Pages; both
   workflows now upload `dist/client/`. Rooms connect straight to workers.dev (see "Hosting").
