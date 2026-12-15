@@ -168,6 +168,7 @@ export class ClipPlayer {
   private raf = 0
   private audio: HTMLAudioElement
   private preloadAudio: HTMLAudioElement
+  private preloadAudio2: HTMLAudioElement
   private audioCtx: AudioContext | null = null
   private gainNode: GainNode | null = null
   private audioUnlocked = false
@@ -197,6 +198,8 @@ export class ClipPlayer {
 
     this.preloadAudio = document.createElement('audio')
     this.preloadAudio.preload = 'auto'
+    this.preloadAudio2 = document.createElement('audio')
+    this.preloadAudio2.preload = 'auto'
 
     // Unlock the single <audio> element on the user's first gesture so iOS Safari
     // allows subsequent auto-advancing clips in the reveal chain to play with sound.
@@ -395,9 +398,20 @@ export class ClipPlayer {
    * hints the browser cache via a dedicated preload element; for YouTube fallback
    * clips, cues metadata in a spare player (plays nothing).
    */
-  prepare(clip: Clip | null) {
+  prepare(clip: Clip | null, nextClip?: Clip | null) {
     this.pending = clip
     this.flushPrepare()
+    if (nextClip?.previewUrl && this.preloadAudio2.src !== nextClip.previewUrl) {
+      this.preloadAudio2.src = nextClip.previewUrl
+      this.preloadAudio2.load()
+    } else if (nextClip?.deezerId) {
+      void this.resolveDeezer(nextClip.deezerId).then((url) => {
+        if (url && this.preloadAudio2.src !== url) {
+          this.preloadAudio2.src = url
+          this.preloadAudio2.load()
+        }
+      })
+    }
   }
 
   private flushPrepare() {

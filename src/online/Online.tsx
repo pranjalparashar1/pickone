@@ -35,7 +35,7 @@ interface Props {
 }
 
 /** The winning song plays by itself for this long when the answer comes up (as in pass-and-play). */
-const WINNER_SECONDS = 15
+const WINNER_SECONDS = 10
 
 const clipOf = (s: Song, seconds = CLIP_SECONDS, fade = true): Clip => ({ key: songKey(s), videoId: s.videoId, previewUrl: s.previewUrl, deezerId: s.deezerId, previewStart: s.previewStart, start: s.clipStart, seconds, fade })
 
@@ -231,7 +231,7 @@ function useToggle(media: Media) {
         if (p.state.status === 'paused') return p.resume()
         if (p.state.status === 'playing') return p.pause()
       }
-      p.play(clipOf(s, seconds, !!onEnd), onEnd)
+      p.play(clipOf(s, seconds, true), onEnd)
     },
     [media.player],
   )
@@ -267,7 +267,9 @@ function Round({ v, round, media, send }: RoundProps) {
     // Once every card is up, cue the likely winner (by this device's copy of the views), so the answer's
     // winner starts without a fresh load.
     const likely = songs.reduce((best, s) => ((catalog.byId(songKey(s))?.views ?? 0) > (catalog.byId(songKey(best))?.views ?? 0) ? s : best), songs[0])
-    media.player.current?.prepare(revealed < songs.length ? clipOf(songs[revealed]) : likely ? clipOf(likely, WINNER_SECONDS, true) : null)
+    const next1 = revealed < songs.length ? clipOf(songs[revealed]) : likely ? clipOf(likely, WINNER_SECONDS, true) : null
+    const next2 = revealed + 1 < songs.length ? clipOf(songs[revealed + 1]) : null
+    media.player.current?.prepare(next1, next2)
   }, [revealed, songs, media.player])
 
   /** Flip the next card and play its clip; when it ends, flip the next. The first one starts inside a tap,
@@ -281,6 +283,12 @@ function Round({ v, round, media, send }: RoundProps) {
     },
     [songs, media.player],
   )
+
+  // Auto-start the first song immediately when the round begins (just like offline pass-and-play),
+  // since the <audio> element was already unlocked on Start/Join/Next.
+  useEffect(() => {
+    if (rev.current === 0 && songs.length > 0) revealNext()
+  }, [songs, revealNext])
 
   useEffect(() => {
     if (!revealed) return
@@ -301,21 +309,18 @@ function Round({ v, round, media, send }: RoundProps) {
         clip={media.clip}
         unavailable={media.unavailable}
         animateLast={!done}
-        selected={done ? selected : undefined}
-        // once locked, the pick stays highlighted but can't change
-        onSelect={done ? (locked ? () => {} : setSelected) : undefined}
+        selected={selected}
+        // allow picking any revealed card right away; once locked, the pick stays highlighted
+        onSelect={locked ? () => {} : setSelected}
         onToggle={(i) => toggle(songs[i], !done ? () => alive.current && revealNext() : undefined)}
       />
       <footer className="actions">
-        {revealed === 0 ? (
-          <button className="btn primary big" onClick={(e) => (e.stopPropagation(), revealNext())}>
-            Play
-          </button>
-        ) : !done ? (
+        {!done && !locked && (
           <button className="btn skip" onClick={(e) => (e.stopPropagation(), media.player.current?.halt(), revealNext())}>
             Next
           </button>
-        ) : (
+        )}
+        {(done || selected != null || locked) && (
           <button
             className={'btn primary big lock turn' + (selected == null && !locked ? ' waiting' : '')}
             style={{ '--cat': catColor(cat) } as React.CSSProperties}
