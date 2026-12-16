@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 18:17 UTC.
+Last updated: 15 Dec 2026, 21:58 UTC.
 
 ## What this project is
 
@@ -190,6 +190,8 @@ As far as the record shows, none of these is settled yet unless marked:
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
+
+- **15 Dec 2026:** Always start landing screen with 1 player + auto-refresh on new deploys (`Setup.tsx`, `src/update.ts`, `src/update.test.ts`, `App.tsx`, `public/_headers`): stopped `Setup.tsx` from restoring an older saved `count` from `localStorage` so returning browsers always open on 1 player (remembered cat avatars still apply), added Cloudflare Pages `public/_headers` (`no-cache, no-store, must-revalidate` on `/` and `/index.html`), and added a lightweight update check on page open, bfcache `pageshow`, and tab `visibilitychange` that reloads the landing screen whenever a newer built bundle is live (never mid-game, with a `sessionStorage` loop guard).
 
 - **15 Dec 2026:** Online reveal auto-advance (`worker/core.ts`, `src/online/Online.tsx`): let the winning song play its full `10 s` before auto-advancing (host sends `NEXT` when the 10 s clip finishes, manual `Next` remains available at any time) and raised the server `ANSWER_MS` safety net from `10 s` to `15 s` so audio load/reveal latency never cuts the song short.
 

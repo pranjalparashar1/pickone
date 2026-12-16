@@ -61,15 +61,15 @@ export function Setup({ mode, onMode, saved, onResume, onDiscard, onStart, onlin
     onJoinCode?.(code, myName.trim() || CATS[myCat].name, myCat)
   }
   const [init] = useState(loadPlayers)
-  // Names start blank (placeholders say Player 1, 2, ...): no name carries over from an earlier game.
-  const [names, setNames] = useState<string[]>(() => Array(Math.max(1, Math.min(MAX_PLAYERS, init.count))).fill(''))
-  const [cats, setCats] = useState<number[]>(() => fillCats(names.length, init.avatars))
+  // Always open with 1 player (names start blank; remembered cat avatars still apply).
+  const [names, setNames] = useState<string[]>(() => [''])
+  const [cats, setCats] = useState<number[]>(() => fillCats(1, init.avatars))
   const [choosing, setChoosing] = useState<number | null>(null)
   const [startYear, setStartYear] = useState(years[0] ?? 1980)
   // Cult classic covers fewer years: a start year outside the mode's range moves to its nearest end.
   const start = years.length ? Math.min(Math.max(startYear, years[0]), years[years.length - 1]) : startYear
   // "Pick a color!" bubble beside the first cat whenever the game goes multiplayer, until a cat or name is tapped.
-  const [catHint, setCatHint] = useState(() => init.count > 1)
+  const [catHint, setCatHint] = useState(false)
   const solo = names.length === 1
 
   // The cat picker floats over the list; a tap anywhere else (or Escape) closes it.
