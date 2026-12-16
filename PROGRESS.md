@@ -191,6 +191,8 @@ As far as the record shows, none of these is settled yet unless marked:
 
 ## Changelog
 
+- **16 Dec 2026:** Audited all remaining Classic mode songs (`1981–1994`, 140 songs) in `data/songs.json` by ear: updated **90** songs (55 Apple Music `previewStart` adjustments, 31 switched to verified Deezer previews where Apple Music missed the chorus, 4 switched to Apple Music), and kept 50 unchanged. The entire Classic (`1981–2025`) and Cult classic (`1997–2014`) catalog is now audited by ear.
+
 - **16 Dec 2026:** Cleaned up mobile gameplay UI (`Header.tsx`, `Board.tsx`, `index.css`): removed the header volume slider (keeping only the mute/unmute icon), switched mobile `.game-head` to `auto 1fr auto` so header controls don't crowd the year, kept one fixed play/pause button in the bottom-right of `.art` (removing `.mini` from `.plaster` for `<audio>` clips so the button never teleports, duplicates when paused, or wraps `.plaster` onto a second row in pick mode), tightened `.slot.ringed::after` on mobile (`inset: -2px`) so card borders never overlap neighboring slots, and fixed `--border` → `--line2` on `.help-btn` / `.intro-num`.
 
 - **15 Dec 2026:** Audited all remaining Cult classic songs (`1997–2014`, 177 songs) in `data/cult/songs.json` by ear: updated **141** songs (88 Apple Music `previewStart` adjustments, 52 switched to verified Deezer previews where Apple Music missed the chorus, 1 switched to Apple Music), and kept 36 unchanged.
