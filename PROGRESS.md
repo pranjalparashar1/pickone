@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 23:12 UTC.
+Last updated: 15 Dec 2026, 23:28 UTC.
 
 ## What this project is
 
@@ -190,6 +190,8 @@ As far as the record shows, none of these is settled yet unless marked:
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
+
+- **15 Dec 2026:** Audited all remaining Cult classic songs (`1997–2014`, 177 songs) in `data/cult/songs.json` by ear: updated **141** songs (88 Apple Music `previewStart` adjustments, 52 switched to verified Deezer previews where Apple Music missed the chorus, 1 switched to Apple Music), and kept 36 unchanged.
 
 - **15 Dec 2026:** Fixed 3 Cult classic 1998 hooks in `data/cult/songs.json` by ear: switched `Deta Jai Jo Re` to Apple Music Pt. 2 (Udit Narayan male hook, `previewStart: 1`), and switched `Sapne Mein` (`deezerId: 127177947`, `previewStart: 2`, chorus instead of whistling intro) and `Chaiyya Chaiyya` (`deezerId: 127772709`, `previewStart: 6`, main chorus instead of opening alap) to Deezer.
 
