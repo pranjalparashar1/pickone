@@ -4,10 +4,11 @@ import { Board, songKey } from './components/Board'
 import { Cat, catColor } from './components/Cat'
 import { EndScreen } from './components/EndScreen'
 import { Header } from './components/Header'
+import { HowToPlayModal } from './components/HowToPlay'
 import { Setup } from './components/Setup'
 import { catalog, dataVersionFor, isSample, preloadArt } from './data'
 import { type Action, randomSeed, reduce, roundSongs, scores } from './game'
-import { loadGame, loadMode, loadVolume, saveGame, saveMode, saveVolume } from './storage'
+import { hasSeenIntro, loadGame, loadMode, loadVolume, markIntroSeen, saveGame, saveMode, saveVolume } from './storage'
 import type { GameState, Mode } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
 import { createRoom, forgetRoom, me, roomFromPath, roomPath, saveMe } from './online/net'
@@ -35,6 +36,7 @@ export default function App() {
   // 3-2-1 veneer before each year; 0 = fading out. The board, art and first
   // clip warm up underneath it.
   const [count, setCount] = useState<number | null>(null)
+  const [showIntro, setShowIntro] = useState(false)
   const [volume, setVolumeState] = useState(loadVolume)
   const setVolume = (v: number) => {
     setVolumeState(v)
@@ -204,6 +206,16 @@ export default function App() {
     act({ type: 'start', mode, players, ...(avatars ? { avatars } : {}), startYear, seed: randomSeed(), dataVersion: dataVersionFor(mode) })
     setSaved(null)
     setUnavailable(new Set())
+    if (hasSeenIntro()) {
+      setCount(3)
+    } else {
+      setShowIntro(true)
+    }
+  }
+
+  const finishIntro = () => {
+    markIntroSeen()
+    setShowIntro(false)
     setCount(3)
   }
 
@@ -434,6 +446,7 @@ export default function App() {
       <div className={'app phase-' + phase + (m === 'cult' ? ' cult' : '') + ((room || g) && m === 'h2h' ? ' h2h' : '') + (m === 'h2h' ? ' theme-h2h' : '') + (room ? ' online' : '')}>
         {isSample && <div className="sample-banner">Sample data</div>}
         <div className="screen">{content}</div>
+        {g && showIntro && <HowToPlayModal onPlay={finishIntro} />}
         {g && count != null && (
           <div className={'countdown' + (count === 0 ? ' out' : '')} aria-live="polite">
             <span className={'cd-year' + (g.mode === 'h2h' ? ' cd-round' : '')}>{g.mode === 'h2h' ? `Round ${g.round + 1}` : g.rounds[g.round]?.year}</span>

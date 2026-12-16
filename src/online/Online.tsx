@@ -5,6 +5,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { Board, songKey } from '../components/Board'
 import { Cat, catColor } from '../components/Cat'
 import { Header } from '../components/Header'
+import { HowToPlayList } from '../components/HowToPlay'
 import { Icon } from '../components/Icon'
 import { ModePicker, YearPicker } from '../components/Pickers'
 import { Logo, Setup } from '../components/Setup'
@@ -278,6 +279,9 @@ function Lobby({ v, send, banner, onHome, onLeave }: { v: RoomView; send: (m: Cl
           <button type="button" className="btn primary big" disabled={!host || !ready} onClick={() => send({ type: 'START' })}>
             {!ready ? 'Waiting for a player' : host ? 'Start' : 'Waiting for host'}
           </button>
+        </div>
+        <div className="lobby-guide">
+          <HowToPlayList compact />
         </div>
       </main>
     </>
