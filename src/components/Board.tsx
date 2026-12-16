@@ -105,9 +105,9 @@ export function Board(p: Props) {
                   }}
                 />
               )}
-              {!on && (
-                <span className="art-btn" aria-hidden>
-                  <Icon name="play" size={22} />
+              {!ytLive && (
+                <span className={'art-btn' + (on ? ' on' : '')} aria-hidden>
+                  <Icon name={on ? 'pause' : 'play'} size={20} />
                 </span>
               )}
               {result && <span className="rank">{slot + 1}</span>}
@@ -130,7 +130,7 @@ export function Board(p: Props) {
                   s.isFilm && <span className="film">{s.film}</span>
                 )}
               </div>
-              {(on || live === 'paused') && (
+              {ytLive && (on || live === 'paused') && (
                 <button className="mini" aria-label={on ? 'Pause' : 'Resume'} onClick={(e) => (e.stopPropagation(), onToggle(songIdx))}>
                   <Icon name={on ? 'pause' : 'play'} size={16} />
                 </button>
