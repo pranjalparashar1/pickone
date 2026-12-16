@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Cat, catColor } from './Cat'
+import { HowToPlayModal } from './HowToPlay'
 import { Icon } from './Icon'
 
 interface Props {
@@ -29,6 +30,7 @@ interface Props {
 
 export function Header({ year, byRound, round, totalRounds, players, avatars, picker, scores, played, volume, onVolume, onEnd, onHome, lit, away, endLabel = 'End' }: Props) {
   const [confirm, setConfirm] = useState(false)
+  const [help, setHelp] = useState(false)
   const [lastOn, setLastOn] = useState(volume || 80)
   const solo = players.length === 1
   return (
@@ -63,6 +65,15 @@ export function Header({ year, byRound, round, totalRounds, players, avatars, pi
           )}
         </ul>
         <div className="head-ctl">
+        <button
+          type="button"
+          className="help-btn"
+          aria-label="How to play"
+          title="How to play"
+          onClick={() => setHelp(true)}
+        >
+          ?
+        </button>
         <div className="vol">
           <button
             className="vol-btn"
@@ -94,6 +105,7 @@ export function Header({ year, byRound, round, totalRounds, players, avatars, pi
         </button>
         </div>
       </div>
+      {help && <HowToPlayModal dismissible onPlay={() => setHelp(false)} />}
     </header>
   )
 }

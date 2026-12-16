@@ -91,3 +91,21 @@ export function saveMode(m: Mode) {
     /* ignore */
   }
 }
+
+const INTRO = 'pickone:intro:v1'
+
+export function hasSeenIntro(): boolean {
+  try {
+    return localStorage.getItem(INTRO) === '1'
+  } catch {
+    return false
+  }
+}
+
+export function markIntroSeen() {
+  try {
+    localStorage.setItem(INTRO, '1')
+  } catch {
+    /* ignore */
+  }
+}

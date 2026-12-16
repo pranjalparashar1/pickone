@@ -606,3 +606,33 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .lobby-summary .icon { color: var(--muted); transition: transform 0.15s; }
 .lobby-summary.open .icon { transform: rotate(180deg); }
 .lobby-settings-body { display: flex; flex-direction: column; gap: 14px; animation: fade 0.2s both; }
+
+/* ---------- how-to-play intro modal, header ? button, and quiet lobby guide ---------- */
+.help-btn {
+  width: 30px; height: 30px; padding: 0; border-radius: 50%;
+  border: 1px solid var(--border); background: none; color: var(--muted);
+  font-size: 0.9rem; font-weight: 700; display: grid; place-items: center; cursor: pointer;
+  transition: color 0.15s, border-color 0.15s, transform 0.1s;
+}
+.help-btn:hover { color: var(--ink); border-color: var(--muted); }
+.help-btn:active { transform: scale(0.94); }
+
+.intro-veil {
+  position: fixed; inset: 0; z-index: 6; display: flex; align-items: center; justify-content: center;
+  padding: 20px; background: rgba(17, 19, 20, 0.92); backdrop-filter: blur(6px); animation: fade 0.2s both;
+}
+.intro-card { width: 100%; max-width: 400px; display: flex; flex-direction: column; gap: 20px; padding: 24px; }
+.intro-steps { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.intro-steps li {
+  display: flex; align-items: flex-start; gap: 12px;
+  font-size: 1rem; line-height: 1.45; color: var(--ink); text-align: left;
+}
+.intro-num {
+  flex: none; width: 24px; height: 24px; border-radius: 50%;
+  background: var(--surface2); border: 1px solid var(--border); color: var(--accent);
+  font-size: 0.82rem; font-weight: 700; display: grid; place-items: center; margin-top: 1px;
+}
+.intro-steps.compact { gap: 8px; }
+.intro-steps.compact li { font-size: 0.88rem; line-height: 1.4; color: var(--muted); }
+.intro-steps.compact .intro-num { width: 20px; height: 20px; font-size: 0.74rem; }
+.lobby-guide { width: 100%; max-width: 440px; padding: 4px 8px 0; }
