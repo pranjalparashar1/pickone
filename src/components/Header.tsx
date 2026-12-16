@@ -16,8 +16,8 @@ interface Props {
   scores: number[]
   /** Rounds scored so far (solo shows correct/rounds). */
   played: number
-  volume: number
-  onVolume: (v: number) => void
+  volume?: number
+  onVolume?: (v: number) => void
   onEnd: () => void
   onHome: () => void
   /** Online: who has locked in this round (lit) and who hasn't (dimmed). */
@@ -28,10 +28,9 @@ interface Props {
   endLabel?: string
 }
 
-export function Header({ year, byRound, round, totalRounds, players, avatars, picker, scores, played, volume, onVolume, onEnd, onHome, lit, away, endLabel = 'End' }: Props) {
+export function Header({ year, byRound, round, totalRounds, players, avatars, picker, scores, played, onEnd, onHome, lit, away, endLabel = 'End' }: Props) {
   const [confirm, setConfirm] = useState(false)
   const [help, setHelp] = useState(false)
-  const [lastOn, setLastOn] = useState(volume || 80)
   const solo = players.length === 1
   return (
     <header className="game-head">
@@ -65,34 +64,22 @@ export function Header({ year, byRound, round, totalRounds, players, avatars, pi
           )}
         </ul>
         <div className="head-ctl">
-        <button
-          type="button"
-          className="help-btn"
-          aria-label="How to play"
-          title="How to play"
-          onClick={() => setHelp(true)}
-        >
-          ?
-        </button>
-        <button
-          type="button"
-          className="vol-btn"
-          aria-label={volume ? 'Mute' : 'Unmute'}
-          title={volume ? 'Mute' : 'Unmute'}
-          onClick={() => {
-            if (volume) setLastOn(volume)
-            onVolume(volume ? 0 : lastOn)
-          }}
-        >
-          <Icon name={volume ? 'volume' : 'mute'} size={20} />
-        </button>
-        <button
-          className={'btn tiny' + (confirm ? ' danger' : ' ghost')}
-          onClick={() => (confirm ? onEnd() : setConfirm(true))}
-          onBlur={() => setConfirm(false)}
-        >
-          {confirm ? `Yes, ${endLabel.toLowerCase()}` : endLabel}
-        </button>
+          <button
+            type="button"
+            className="help-btn"
+            aria-label="How to play"
+            title="How to play"
+            onClick={() => setHelp(true)}
+          >
+            ?
+          </button>
+          <button
+            className={'btn tiny' + (confirm ? ' danger' : ' ghost')}
+            onClick={() => (confirm ? onEnd() : setConfirm(true))}
+            onBlur={() => setConfirm(false)}
+          >
+            {confirm ? `Yes, ${endLabel.toLowerCase()}` : endLabel}
+          </button>
         </div>
       </div>
       {help && <HowToPlayModal dismissible onPlay={() => setHelp(false)} />}

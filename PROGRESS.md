@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 16 Dec 2026, 00:15 UTC.
+Last updated: 16 Dec 2026, 08:50 UTC.
 
 ## What this project is
 
@@ -190,6 +190,8 @@ As far as the record shows, none of these is settled yet unless marked:
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
+
+- **16 Dec 2026:** Removed the header mute icon button (`Header.tsx`, `index.css`) and restored `grid-template-columns: 1fr auto 1fr` on mobile `.game-head` so the year stays dead-center on phone screens.
 
 - **16 Dec 2026:** Audited all remaining Classic mode songs (`1981–1994`, 140 songs) in `data/songs.json` by ear: updated **90** songs (55 Apple Music `previewStart` adjustments, 31 switched to verified Deezer previews where Apple Music missed the chorus, 4 switched to Apple Music), and kept 50 unchanged. The entire Classic (`1981–2025`) and Cult classic (`1997–2014`) catalog is now audited by ear.
 
