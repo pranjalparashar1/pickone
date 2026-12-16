@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 22:40 UTC.
+Last updated: 15 Dec 2026, 23:12 UTC.
 
 ## What this project is
 
@@ -190,6 +190,8 @@ As far as the record shows, none of these is settled yet unless marked:
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
+
+- **15 Dec 2026:** Fixed 3 Cult classic 1998 hooks in `data/cult/songs.json` by ear: switched `Deta Jai Jo Re` to Apple Music Pt. 2 (Udit Narayan male hook, `previewStart: 1`), and switched `Sapne Mein` (`deezerId: 127177947`, `previewStart: 2`, chorus instead of whistling intro) and `Chaiyya Chaiyya` (`deezerId: 127772709`, `previewStart: 6`, main chorus instead of opening alap) to Deezer.
 
 - **15 Dec 2026:** First-game instruction screen + `?` help button + quiet lobby guide (`HowToPlay.tsx`, `storage.ts`, `App.tsx`, `Header.tsx`, `Online.tsx`, `index.css`): on a browser's first Play here game (`pickone:intro:v1`), tapping **Start** opens a clean 3-step instruction card explaining autoplay/Next, picking the most popular song, and tapping cards to replay; tapping **Play** dismisses it and runs the 3-2-1 countdown. Added a `?` button in `Header.tsx` to re-open the same card anytime (both Play here and Online), and placed the 3 steps quietly beneath the Online waiting lobby.
 
