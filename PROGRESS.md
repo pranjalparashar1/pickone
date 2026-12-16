@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 15 Dec 2026, 23:28 UTC.
+Last updated: 16 Dec 2026, 00:15 UTC.
 
 ## What this project is
 
@@ -190,6 +190,8 @@ As far as the record shows, none of these is settled yet unless marked:
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
+
+- **16 Dec 2026:** Cleaned up mobile gameplay UI (`Header.tsx`, `Board.tsx`, `index.css`): removed the header volume slider (keeping only the mute/unmute icon), switched mobile `.game-head` to `auto 1fr auto` so header controls don't crowd the year, kept one fixed play/pause button in the bottom-right of `.art` (removing `.mini` from `.plaster` for `<audio>` clips so the button never teleports, duplicates when paused, or wraps `.plaster` onto a second row in pick mode), tightened `.slot.ringed::after` on mobile (`inset: -2px`) so card borders never overlap neighboring slots, and fixed `--border` → `--line2` on `.help-btn` / `.intro-num`.
 
 - **15 Dec 2026:** Audited all remaining Cult classic songs (`1997–2014`, 177 songs) in `data/cult/songs.json` by ear: updated **141** songs (88 Apple Music `previewStart` adjustments, 52 switched to verified Deezer previews where Apple Music missed the chorus, 1 switched to Apple Music), and kept 36 unchanged.
 

@@ -74,28 +74,18 @@ export function Header({ year, byRound, round, totalRounds, players, avatars, pi
         >
           ?
         </button>
-        <div className="vol">
-          <button
-            className="vol-btn"
-            aria-label={volume ? 'Mute' : 'Unmute'}
-            title={volume ? 'Mute' : 'Unmute'}
-            onClick={() => {
-              if (volume) setLastOn(volume)
-              onVolume(volume ? 0 : lastOn)
-            }}
-          >
-            <Icon name={volume ? 'volume' : 'mute'} size={20} />
-          </button>
-          <input
-            type="range"
-            min={0}
-            max={100}
-            step={5}
-            value={volume}
-            aria-label="Volume"
-            onChange={(e) => onVolume(Number(e.target.value))}
-          />
-        </div>
+        <button
+          type="button"
+          className="vol-btn"
+          aria-label={volume ? 'Mute' : 'Unmute'}
+          title={volume ? 'Mute' : 'Unmute'}
+          onClick={() => {
+            if (volume) setLastOn(volume)
+            onVolume(volume ? 0 : lastOn)
+          }}
+        >
+          <Icon name={volume ? 'volume' : 'mute'} size={20} />
+        </button>
         <button
           className={'btn tiny' + (confirm ? ' danger' : ' ghost')}
           onClick={() => (confirm ? onEnd() : setConfirm(true))}

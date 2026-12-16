@@ -248,15 +248,12 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 .strip li.turn .pn { color: var(--ink); }
 .strip .pn { max-width: 8ch; overflow: hidden; text-overflow: ellipsis; color: var(--muted); }
 .strip b { font-weight: 600; font-variant-numeric: tabular-nums; }
-.vol { display: flex; align-items: center; gap: 4px; }
 .vol-btn { width: 34px; height: 34px; padding: 0; border: 0; border-radius: 50%; background: none; color: var(--muted); display: grid; place-items: center; cursor: pointer; }
 .vol-btn:hover { color: var(--ink); }
-.vol input[type='range'] { width: 84px; min-height: 0; padding: 0; border: 0; background: none; accent-color: var(--yellow); cursor: pointer; }
 @media (max-width: 520px) {
-  .vol input[type='range'] { width: 40px; }
-  .head-ctl { gap: 4px; }
-  /* phones: home | year | volume + End on one line, scores on the next */
-  .game-head { row-gap: 6px; padding: 8px 12px 2px; padding-top: calc(8px + env(safe-area-inset-top)); }
+  .head-ctl { gap: 6px; }
+  /* phones: home | year | ? + mute + End on one line, scores on the next */
+  .game-head { grid-template-columns: auto 1fr auto; gap: 6px 8px; padding: 8px 12px 2px; padding-top: calc(8px + env(safe-area-inset-top)); }
   .head-right { display: contents; }
   .head-right .strip { grid-row: 2; grid-column: 1 / -1; justify-content: center; }
   .head-ctl { grid-row: 1; grid-column: 3; justify-self: end; }
@@ -291,7 +288,9 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   display: grid; place-items: center; background: rgba(17, 19, 20, 0.72); color: var(--ink);
   backdrop-filter: blur(6px); transition: transform 0.15s, background 0.15s;
 }
+.art-btn.on { background: var(--accent); color: var(--accent-ink); }
 .slot .art:hover .art-btn { transform: scale(1.06); background: rgba(17, 19, 20, 0.9); }
+.slot .art:hover .art-btn.on { background: var(--accent); color: var(--accent-ink); }
 .slot .art:active { transform: scale(0.98); }
 /* while a YouTube fallback player sits on a card, the art under it goes black so no poster edge peeks out;
    native <audio> previews keep the album/movie cover visible directly. */
@@ -424,6 +423,8 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   .board.pick .slot.selected .plaster .pick { background: transparent; }
   .board.pick .slot.selected .pick-dot { background: var(--accent-ink); color: var(--accent); }
   .board .plaster .mini { position: relative; z-index: 1; order: -1; }
+  .slot.ringed::after { inset: -2px; border-radius: 13px; }
+  .art-btn { right: 6px; bottom: 6px; width: 32px; height: 32px; }
   /* the art sits at the top of its row; when a row is short the art gets short, and the play button
      hides once the art is too small to hold it (the art itself stays tappable) */
   .slot { justify-content: flex-start; }
@@ -448,7 +449,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   .board.answer .plaster { padding-top: 3px; padding-bottom: 3px; row-gap: 3px; }
   .board.answer .plaster .rank-inline { height: 20px; line-height: 1; }
 }
-@container (max-height: 46px) {
+@container (max-height: 34px) {
   .art-btn { opacity: 0; }
 }
 @media (max-width: 719px) {}
@@ -610,7 +611,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 /* ---------- how-to-play intro modal, header ? button, and quiet lobby guide ---------- */
 .help-btn {
   width: 30px; height: 30px; padding: 0; border-radius: 50%;
-  border: 1px solid var(--border); background: none; color: var(--muted);
+  border: 1px solid var(--line2); background: none; color: var(--muted);
   font-size: 0.9rem; font-weight: 700; display: grid; place-items: center; cursor: pointer;
   transition: color 0.15s, border-color 0.15s, transform 0.1s;
 }
@@ -629,7 +630,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
 }
 .intro-num {
   flex: none; width: 24px; height: 24px; border-radius: 50%;
-  background: var(--surface2); border: 1px solid var(--border); color: var(--accent);
+  background: var(--surface2); border: 1px solid var(--line2); color: var(--accent);
   font-size: 0.82rem; font-weight: 700; display: grid; place-items: center; margin-top: 1px;
 }
 .intro-steps.compact { gap: 8px; }
