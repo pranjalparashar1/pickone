@@ -12,6 +12,7 @@ import type { GameState, Mode } from './types'
 import { CLIP_SECONDS, ClipPlayer, type Clip, type ClipState } from './youtube'
 import { createRoom, forgetRoom, me, roomFromPath, roomPath, saveMe } from './online/net'
 import { OnlineRoom } from './online/Online'
+import { startUpdateCheck } from './update'
 
 const IDLE: ClipState = { key: null, status: 'idle' }
 /** The winning song plays by itself for this long when the answer comes up. */
@@ -46,6 +47,9 @@ export default function App() {
   // --- online rooms (src/online/) -----------------------------------------
   // A room link (/r/CODE) opens that room; the start screen's Online switch makes one.
   const [room, setRoom] = useState<string | null>(() => roomFromPath())
+  const roomRef = useRef(room)
+  roomRef.current = room
+  useEffect(() => startUpdateCheck(() => !ref.current && !roomRef.current), [])
   const [online, setOnline] = useState(() => roomFromPath() != null)
   const [create, setCreate] = useState<{ name: string; cat: number; mode: Mode; startYear?: number; host: boolean } | null>(null)
   const [creating, setCreating] = useState(false)
