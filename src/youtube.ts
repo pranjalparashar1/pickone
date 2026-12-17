@@ -116,6 +116,7 @@ interface AudioCurrent {
   token: number
   key: string
   clip: Clip
+  fallbackUrls: string[]
   started: boolean
   /** ms of the clip still to play; the timer only runs while <audio> is playing. */
   remaining: number
@@ -387,11 +388,26 @@ export class ClipPlayer {
     }
   }
 
+  private audioUrlsFor(clip: Clip | null | undefined): string[] {
+    if (!clip) return []
+    if (clip.previewUrl) return [clip.previewUrl]
+    if (clip.deezerId) {
+      const path = `/api/preview/deezer/${clip.deezerId}/audio`
+      const workerUrl = `${roomsUrl()}${path}`
+      const host = location.hostname
+      // Prefer same-origin Pages Function on pickonesong.pages.dev (avoids workers.dev ISP blocks),
+      // then fall back to the Smart-Placed Worker before ever dropping to YouTube.
+      if (host.endsWith('.pages.dev') || host === 'localhost' || host === '127.0.0.1' || host.endsWith('.workers.dev')) {
+        const sameOrigin = `${location.origin}${path}`
+        return sameOrigin === workerUrl ? [sameOrigin] : [sameOrigin, workerUrl]
+      }
+      return [workerUrl]
+    }
+    return []
+  }
+
   private audioUrlFor(clip: Clip | null | undefined): string | null {
-    if (!clip) return null
-    if (clip.previewUrl) return clip.previewUrl
-    if (clip.deezerId) return `${roomsUrl()}/api/preview/deezer/${clip.deezerId}/audio`
-    return null
+    return this.audioUrlsFor(clip)[0] ?? null
   }
 
   private flushPrepare() {
@@ -433,30 +449,31 @@ export class ClipPlayer {
   /** Pre-resolve a round's Deezer track IDs in the Worker cache so audio streaming starts instantly. */
   warmDeezer(ids: Array<number | null | undefined>) {
     const unique = [...new Set(ids.filter((id): id is number => typeof id === 'number' && id > 0))]
+    const base = location.hostname.endsWith('.pages.dev') ? location.origin : roomsUrl()
     let delay = 0
     for (const id of unique) {
       const wait = delay
       delay += 150
       window.setTimeout(() => {
-        void fetch(`${roomsUrl()}/api/preview/deezer/${id}`).catch(() => {})
+        void fetch(`${base}/api/preview/deezer/${id}/audio`, { method: 'HEAD' }).catch(() => {})
       }, wait)
     }
   }
 
   play(clip: Clip, onEnd?: () => void) {
-    const audioUrl = this.audioUrlFor(clip)
-    if (audioUrl) {
-      this.playAudio({ ...clip, previewUrl: audioUrl }, onEnd)
+    const urls = this.audioUrlsFor(clip)
+    if (urls.length > 0) {
+      this.playAudio({ ...clip, previewUrl: urls[0] }, onEnd, urls.slice(1))
     } else {
       this.playYouTube(clip, onEnd)
     }
   }
 
-  private playAudio(clip: Clip, onEnd?: () => void) {
+  private playAudio(clip: Clip, onEnd?: () => void, fallbackUrls: string[] = []) {
     this.halt(false)
     const token = ++this.token
     const ms = (clip.seconds ?? CLIP_SECONDS) * 1000
-    const cur: AudioCurrent = { token, key: clip.key, clip, started: false, remaining: ms, since: 0, fade: !!clip.fade, onEnd }
+    const cur: AudioCurrent = { token, key: clip.key, clip, fallbackUrls, started: false, remaining: ms, since: 0, fade: !!clip.fade, onEnd }
     this.curAudio = cur
     this.set({ key: clip.key, status: 'loading', source: 'audio' })
     this.setAudioGain(this.volume / 100)
@@ -502,6 +519,11 @@ export class ClipPlayer {
 
   private fallbackToYouTube(cur: AudioCurrent) {
     if (this.curAudio !== cur) return
+    if (cur.fallbackUrls.length > 0) {
+      const [nextUrl, ...rest] = cur.fallbackUrls
+      this.playAudio({ ...cur.clip, previewUrl: nextUrl }, cur.onEnd, rest)
+      return
+    }
     this.clearTimers()
     try {
       this.audio.pause()
