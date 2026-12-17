@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 17 Dec 2026, 06:10 UTC.
+Last updated: 17 Dec 2026, 06:46 UTC.
 
 ## What this project is
 
@@ -190,6 +190,8 @@ As far as the record shows, none of these is settled yet unless marked:
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
+
+- **17 Dec 2026:** Stream Deezer previews directly through the Worker (`GET/HEAD /api/preview/deezer/:id/audio` with `Range` pass-through in `worker/index.ts` and synchronous `<audio>` playback in `src/youtube.ts`) so players in India never hit direct `cdnt-preview.dzcdn.net` failures or async lookup gaps; plus UI polish pass (`src/main.tsx`, `src/index.css`): gated `:focus-visible` outlines behind real `Tab` keyboard navigation (`html[data-kbd]`) so clicking Next or any button and then pressing volume keys or switching windows never leaves a stray yellow outline; added clean `:focus` borders on inputs/selects; guarded pointer `:hover` styles with `@media (hover: hover) and (pointer: fine)` to eliminate sticky mobile hover states; disabled hover/active animations on `:disabled` buttons; and added `user-select: none` + `touch-action: manipulation` on buttons and game chrome.
 
 - **17 Dec 2026:** Fixed `Jaanam Samjha Karo` (1999, Cult classic) chorus in `data/cult/songs.json`: both the standard Apple Music and Deezer 30 s previews were instrumental-only intros, so switched to the official OST Apple Music Remix track (`previewStart: 20`), which plays the full *"Jaanam samjha karo"* chorus. Also hardened Deezer preview playback (`worker/index.ts`, `src/youtube.ts`, `src/App.tsx`, `src/online/Online.tsx`) to eliminate intermittent YouTube fallbacks: added in-isolate caching + `QuotaException`/5xx retries + same-origin `GET` support on `/api/preview/deezer/:id`, deduplicated and retried `resolveDeezer`, pre-warmed each round's Deezer URLs staggered on round start so card taps start synchronously from cache, and bumped `AUDIO_LOAD_TIMEOUT_MS` to `12000` ms.
 

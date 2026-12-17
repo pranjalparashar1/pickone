@@ -78,6 +78,8 @@ body {
   -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent;
 }
 button, input, select { font: inherit; color: inherit; }
+button { -webkit-user-select: none; user-select: none; touch-action: manipulation; }
+.game-head, .slot, .countdown { -webkit-user-select: none; user-select: none; }
 #root { min-height: 100dvh; }
 
 .app { position: relative; min-height: 100dvh; display: flex; flex-direction: column; }
@@ -93,21 +95,24 @@ button, input, select { font: inherit; color: inherit; }
   background: var(--surface2); color: var(--ink); font-weight: 600; cursor: pointer;
   transition: transform 0.1s, background 0.15s, border-color 0.15s;
 }
-.btn:hover { border-color: rgba(248, 237, 67, 0.32); }
-.btn:active { transform: scale(0.98); }
+.btn:not(:disabled):active { transform: scale(0.98); }
 .btn:disabled { opacity: 0.4; cursor: default; }
 .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .btn.ghost { background: transparent; }
 /* reveal-phase Next: Raw Sienna fill, warms to Peach Red and grows slightly on hover */
 .btn.skip { border: 0; background: var(--sienna); color: var(--sienna-ink); transition: transform 0.15s ease, background 0.15s; }
-.btn.skip:hover { background: var(--peach); color: var(--peach-ink); transform: scale(1.03); }
-.btn.skip:active { transform: scale(0.98); }
+.btn.skip:not(:disabled):active { transform: scale(0.98); }
 .btn.danger { background: var(--danger); border-color: var(--danger); color: #fff; }
 .btn.big { min-height: 52px; font-size: 1rem; width: 100%; max-width: 420px; }
 .btn.round { width: 40px; height: 40px; min-height: 0; padding: 0; flex: none; border-radius: 50%; }
 .btn.tiny { min-height: 34px; padding: 0 12px; font-size: 0.82rem; min-width: 44px; }
 .icon { display: block; flex: none; }
-:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+:focus { outline: none; }
+html[data-kbd] :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (hover: hover) and (pointer: fine) {
+  .btn:not(:disabled):hover { border-color: rgba(248, 237, 67, 0.32); }
+  .btn.skip:not(:disabled):hover { background: var(--peach); color: var(--peach-ink); transform: scale(1.03); }
+}
 
 .logo { font-weight: 700; font-size: clamp(2.6rem, 11vw, 4.2rem); line-height: 1; letter-spacing: -0.04em; margin: 0.2em 0; }
 .logo span { color: var(--accent); }
@@ -136,7 +141,7 @@ button, input, select { font: inherit; color: inherit; }
   flex: none; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; display: grid; place-items: center;
   background: var(--surface2); cursor: pointer; transition: transform 0.15s;
 }
-.cat-btn:hover { transform: scale(1.08) rotate(-4deg); }
+@media (hover: hover) and (pointer: fine) { .cat-btn:hover { transform: scale(1.08) rotate(-4deg); } }
 .cat { display: block; flex: none; }
 /* the cat picker floats over the rows below instead of pushing them down (so it never adds a scrollbar) */
 .cat-choices {
@@ -148,7 +153,7 @@ button, input, select { font: inherit; color: inherit; }
   width: 64px; height: 64px; padding: 0; border: 0; border-radius: 16px; display: grid; place-items: center;
   background: var(--surface2); cursor: pointer; transition: transform 0.15s, background 0.15s;
 }
-.cat-choice:hover { transform: translateY(-2px) scale(1.05); }
+@media (hover: hover) and (pointer: fine) { .cat-choice:hover { transform: translateY(-2px) scale(1.05); } }
 .cat-choice.on { background: color-mix(in srgb, var(--cat) 28%, var(--surface2)); }
 /* start year: a compact button like the old dropdown; the grid of years opens under it on tap */
 .year-pick {
@@ -172,10 +177,11 @@ button, input, select { font: inherit; color: inherit; }
   min-height: 40px; padding: 0; border: 0; border-radius: 8px; background: var(--surface2); color: var(--ink);
   font-weight: 600; font-size: 0.86rem; font-variant-numeric: tabular-nums; cursor: pointer; transition: background 0.12s, transform 0.1s;
 }
-.year-chip:hover { background: #2c2f31; }  /* (not in #298) surface2 lifted for hover */
+@media (hover: hover) and (pointer: fine) { .year-chip:not(.on):hover { background: #2c2f31; } }  /* (not in #298) surface2 lifted for hover */
 .year-chip:active { transform: scale(0.95); }
 .year-chip.on { background: var(--peach); color: var(--peach-ink); }
-input, select { min-height: 48px; border-radius: 10px; border: 1px solid var(--line2); background: var(--bg); padding: 0 14px; width: 100%; font-size: 1.02rem; }
+input, select { min-height: 48px; border-radius: 10px; border: 1px solid var(--line2); background: var(--bg); padding: 0 14px; width: 100%; font-size: 1.02rem; transition: border-color 0.15s; }
+input:focus, select:focus { border-color: var(--accent); }
 select { width: auto; min-width: 110px; font-weight: 600; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { min-height: 40px; min-width: 52px; padding: 0 14px; font-weight: 600; border-radius: 10px; border: 1px solid var(--line2); background: none; cursor: pointer; }
@@ -193,7 +199,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   transition: background 0.2s, color 0.2s, transform 0.12s;
 }
 .mode-btn .icon { color: var(--muted); transition: color 0.2s, transform 0.4s cubic-bezier(0.2, 0.9, 0.3, 1.3); }
-.mode-btn:hover { background: #2c2f31; }  /* (not in a combo) surface2 lifted for hover */
+@media (hover: hover) and (pointer: fine) { .mode-btn:not(.on):hover { background: #2c2f31; } }  /* (not in a combo) surface2 lifted for hover */
 .mode-btn:active { transform: scale(0.97); }
 .mode-btn.on { background: var(--accent); color: var(--accent-ink); }
 .mode-btn.on .icon { color: currentColor; }
@@ -237,7 +243,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   justify-self: start; width: 40px; height: 40px; padding: 0; border: 0; border-radius: 10px; display: grid; place-items: center;
   background: var(--surface2); color: var(--ink); cursor: pointer; transition: transform 0.1s, color 0.15s;
 }
-.home-btn:hover { color: var(--accent); }
+@media (hover: hover) and (pointer: fine) { .home-btn:hover { color: var(--accent); } }
 .home-btn:active { transform: scale(0.94); }
 .year { justify-self: center; font-size: clamp(2rem, 8vw, 2.8rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1; font-variant-numeric: tabular-nums; }
 .head-right { display: flex; align-items: center; justify-content: flex-end; gap: 8px; flex-wrap: wrap; min-width: 0; }
@@ -286,8 +292,10 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   backdrop-filter: blur(6px); transition: transform 0.15s, background 0.15s;
 }
 .art-btn.on { background: var(--accent); color: var(--accent-ink); }
-.slot .art:hover .art-btn { transform: scale(1.06); background: rgba(17, 19, 20, 0.9); }
-.slot .art:hover .art-btn.on { background: var(--accent); color: var(--accent-ink); }
+@media (hover: hover) and (pointer: fine) {
+  .slot .art:hover .art-btn { transform: scale(1.06); background: rgba(17, 19, 20, 0.9); }
+  .slot .art:hover .art-btn.on { background: var(--accent); color: var(--accent-ink); }
+}
 .slot .art:active { transform: scale(0.98); }
 /* while a YouTube fallback player sits on a card, the art under it goes black so no poster edge peeks out;
    native <audio> previews keep the album/movie cover visible directly. */
@@ -320,7 +328,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   flex: 1 1 100%; max-width: 150px; min-height: 32px; padding: 0 18px; border-radius: 8px; border: 1px solid var(--line2); cursor: pointer;
   font-weight: 600; font-size: 0.82rem; background: transparent; color: var(--ink); transition: background 0.15s, transform 0.1s;
 }
-.plaster .pick:hover { background: var(--surface2); }
+@media (hover: hover) and (pointer: fine) { .plaster .pick:hover { background: var(--surface2); } }
 .plaster .pick:active { transform: scale(0.96); }
 .slot.selected .pick { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
 .slot.selected .art { transform: translateY(-2px); }
@@ -612,7 +620,7 @@ select { width: auto; min-width: 110px; font-weight: 600; }
   font-size: 0.9rem; font-weight: 700; display: grid; place-items: center; cursor: pointer;
   transition: color 0.15s, border-color 0.15s, transform 0.1s;
 }
-.help-btn:hover { color: var(--ink); border-color: var(--muted); }
+@media (hover: hover) and (pointer: fine) { .help-btn:hover { color: var(--ink); border-color: var(--muted); } }
 .help-btn:active { transform: scale(0.94); }
 
 .intro-veil {

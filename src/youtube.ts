@@ -172,8 +172,6 @@ export class ClipPlayer {
   private audioUnlocked = false
   private unlockingAudio = false
   private blockedAudio: AudioCurrent | null = null
-  private deezerCache = new Map<number, { url: string; at: number }>()
-  private deezerInflight = new Map<number, Promise<string | null>>()
   state: ClipState = { key: null, status: 'idle' }
 
   /**
@@ -382,36 +380,29 @@ export class ClipPlayer {
   prepare(clip: Clip | null, nextClip?: Clip | null) {
     this.pending = clip
     this.flushPrepare()
-    if (nextClip?.previewUrl && this.preloadAudio2.src !== nextClip.previewUrl) {
-      this.preloadAudio2.src = nextClip.previewUrl
+    const nextUrl = this.audioUrlFor(nextClip)
+    if (nextUrl && this.preloadAudio2.src !== nextUrl) {
+      this.preloadAudio2.src = nextUrl
       this.preloadAudio2.load()
-    } else if (nextClip?.deezerId) {
-      void this.resolveDeezer(nextClip.deezerId).then((url) => {
-        if (url && this.preloadAudio2.src !== url) {
-          this.preloadAudio2.src = url
-          this.preloadAudio2.load()
-        }
-      })
     }
+  }
+
+  private audioUrlFor(clip: Clip | null | undefined): string | null {
+    if (!clip) return null
+    if (clip.previewUrl) return clip.previewUrl
+    if (clip.deezerId) return `${roomsUrl()}/api/preview/deezer/${clip.deezerId}/audio`
+    return null
   }
 
   private flushPrepare() {
     const clip = this.pending
     if (!clip) return
-    if (clip.previewUrl) {
-      if (this.preloadAudio.src !== clip.previewUrl) {
-        this.preloadAudio.src = clip.previewUrl
+    const audioUrl = this.audioUrlFor(clip)
+    if (audioUrl) {
+      if (this.preloadAudio.src !== audioUrl) {
+        this.preloadAudio.src = audioUrl
         this.preloadAudio.load()
       }
-      return
-    }
-    if (clip.deezerId) {
-      void this.resolveDeezer(clip.deezerId).then((url) => {
-        if (url && this.pending?.key === clip.key && this.preloadAudio.src !== url) {
-          this.preloadAudio.src = url
-          this.preloadAudio.load()
-        }
-      })
       return
     }
     if (!clip.videoId) return
@@ -439,73 +430,23 @@ export class ClipPlayer {
    * never fires. onEnd fires when this clip finishes, or shortly after it
    * turns out to be unavailable, so the reveal keeps moving either way.
    */
-  private cachedDeezer(id: number): string | null {
-    const hit = this.deezerCache.get(id)
-    if (hit && Date.now() - hit.at < 240_000) return hit.url
-    return null
-  }
-
-  /** Pre-resolve a round's Deezer track IDs staggered so taps start synchronously from cache. */
+  /** Pre-resolve a round's Deezer track IDs in the Worker cache so audio streaming starts instantly. */
   warmDeezer(ids: Array<number | null | undefined>) {
     const unique = [...new Set(ids.filter((id): id is number => typeof id === 'number' && id > 0))]
     let delay = 0
     for (const id of unique) {
-      if (this.cachedDeezer(id) || this.deezerInflight.has(id)) continue
       const wait = delay
       delay += 150
       window.setTimeout(() => {
-        void this.resolveDeezer(id)
+        void fetch(`${roomsUrl()}/api/preview/deezer/${id}`).catch(() => {})
       }, wait)
     }
   }
 
-  private resolveDeezer(id: number): Promise<string | null> {
-    const hit = this.cachedDeezer(id)
-    if (hit) return Promise.resolve(hit)
-    const pending = this.deezerInflight.get(id)
-    if (pending) return pending
-    const task = (async () => {
-      for (let attempt = 0; attempt < 2; attempt++) {
-        if (attempt > 0) await new Promise((r) => window.setTimeout(r, 350))
-        try {
-          const res = await fetch(`${roomsUrl()}/api/preview/deezer/${id}`)
-          if (!res.ok) {
-            if (res.status === 404) return null
-            continue
-          }
-          const { previewUrl } = (await res.json()) as { previewUrl?: string }
-          if (!previewUrl) return null
-          this.deezerCache.set(id, { url: previewUrl, at: Date.now() })
-          return previewUrl
-        } catch {
-          // Transient network error: retry once.
-        }
-      }
-      return null
-    })().finally(() => {
-      this.deezerInflight.delete(id)
-    })
-    this.deezerInflight.set(id, task)
-    return task
-  }
-
   play(clip: Clip, onEnd?: () => void) {
-    if (clip.previewUrl) {
-      this.playAudio(clip, onEnd)
-    } else if (clip.deezerId) {
-      const cached = this.cachedDeezer(clip.deezerId)
-      if (cached) {
-        this.playAudio({ ...clip, previewUrl: cached }, onEnd)
-        return
-      }
-      this.halt(false)
-      const token = ++this.token
-      this.set({ key: clip.key, status: 'loading', source: 'audio' })
-      void this.resolveDeezer(clip.deezerId).then((url) => {
-        if (this.token !== token) return
-        if (url) this.playAudio({ ...clip, previewUrl: url }, onEnd)
-        else this.playYouTube(clip, onEnd)
-      })
+    const audioUrl = this.audioUrlFor(clip)
+    if (audioUrl) {
+      this.playAudio({ ...clip, previewUrl: audioUrl }, onEnd)
     } else {
       this.playYouTube(clip, onEnd)
     }

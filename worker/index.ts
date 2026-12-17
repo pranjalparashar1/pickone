@@ -16,6 +16,35 @@ export { Matchmaker } from './matchmaker'
 const DEEZER_CACHE_MS = 4 * 60_000
 const deezerCache = new Map<string, { previewUrl: string; at: number }>()
 
+async function resolveDeezerUrl(id: string): Promise<{ previewUrl?: string; status: number; error?: string }> {
+  const hit = deezerCache.get(id)
+  if (hit && Date.now() - hit.at < DEEZER_CACHE_MS) return { previewUrl: hit.previewUrl, status: 200 }
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (attempt > 0) await new Promise((r) => setTimeout(r, attempt * 250))
+    try {
+      const res = await fetch(`https://api.deezer.com/track/${id}`, {
+        headers: { Accept: 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; pickone/1.0)' },
+      })
+      if (res.status === 429 || res.status >= 500) continue
+      if (!res.ok) return { status: 502, error: 'upstream' }
+      const data = (await res.json()) as { preview?: string; error?: { code?: number } }
+      // Deezer returns HTTP 200 with { error: { code: 4 } } on QuotaException — retry it.
+      if (data.error) {
+        if (data.error.code === 4) continue
+        return { status: 404, error: 'no-preview' }
+      }
+      const previewUrl = typeof data.preview === 'string' && data.preview.startsWith('https://') ? data.preview : null
+      if (!previewUrl) return { status: 404, error: 'no-preview' }
+      if (deezerCache.size > 500) deezerCache.clear()
+      deezerCache.set(id, { previewUrl, at: Date.now() })
+      return { previewUrl, status: 200 }
+    } catch {
+      // Transient network error: retry.
+    }
+  }
+  return { status: 502, error: 'upstream' }
+}
+
 function allowedOrigin(origin: string | null, request: Request, env: Env): string | null {
   if (!origin) return null
   if (origin === new URL(request.url).origin) return origin
@@ -52,44 +81,48 @@ export default {
       return json({ ok: true, waiting }, 200, origin)
     }
 
+    const dzAudio = url.pathname.match(/^\/api\/preview\/deezer\/(\d{1,15})\/audio$/)
+    if (dzAudio) {
+      if (request.headers.get('Origin') && !origin) return new Response('Forbidden', { status: 403 })
+      if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method Not Allowed', { status: 405 })
+      const resolved = await resolveDeezerUrl(dzAudio[1])
+      if (!resolved.previewUrl) return new Response(resolved.error ?? 'unavailable', { status: resolved.status })
+      const range = request.headers.get('Range')
+      const reqHeaders: Record<string, string> = { 'User-Agent': 'Mozilla/5.0 (compatible; pickone/1.0)' }
+      if (range) reqHeaders.Range = range
+      try {
+        const upstream = await fetch(resolved.previewUrl, { method: request.method, headers: reqHeaders })
+        if (!upstream.ok && upstream.status !== 206) {
+          deezerCache.delete(dzAudio[1])
+          return new Response('upstream', { status: 502 })
+        }
+        const headers = new Headers()
+        headers.set('Content-Type', upstream.headers.get('Content-Type') ?? 'audio/mpeg')
+        headers.set('Accept-Ranges', upstream.headers.get('Accept-Ranges') ?? 'bytes')
+        headers.set('Cache-Control', 'public, max-age=300')
+        const cl = upstream.headers.get('Content-Length')
+        if (cl) headers.set('Content-Length', cl)
+        const cr = upstream.headers.get('Content-Range')
+        if (cr) headers.set('Content-Range', cr)
+        if (origin) {
+          headers.set('Access-Control-Allow-Origin', origin)
+          headers.set('Vary', 'Origin')
+        }
+        return new Response(request.method === 'HEAD' ? null : upstream.body, { status: upstream.status, headers })
+      } catch {
+        return new Response('upstream', { status: 502 })
+      }
+    }
+
     const dz = url.pathname.match(/^\/api\/preview\/deezer\/(\d{1,15})$/)
     if (dz) {
       if (request.headers.get('Origin') && !origin) return new Response('Forbidden', { status: 403 })
       if (request.method !== 'GET') return json({ error: 'method' }, 405, origin)
-      const id = dz[1]
-      const now = Date.now()
-      const hit = deezerCache.get(id)
-      if (hit && now - hit.at < DEEZER_CACHE_MS) {
-        const headers: Record<string, string> = { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300' }
-        if (origin) Object.assign(headers, { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' })
-        return new Response(JSON.stringify({ previewUrl: hit.previewUrl }), { status: 200, headers })
-      }
-      for (let attempt = 0; attempt < 3; attempt++) {
-        if (attempt > 0) await new Promise((r) => setTimeout(r, attempt * 250))
-        try {
-          const res = await fetch(`https://api.deezer.com/track/${id}`, {
-            headers: { Accept: 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; pickone/1.0)' },
-          })
-          if (res.status === 429 || res.status >= 500) continue
-          if (!res.ok) return json({ error: 'upstream' }, 502, origin)
-          const data = (await res.json()) as { preview?: string; error?: { code?: number } }
-          // Deezer returns HTTP 200 with { error: { code: 4 } } on QuotaException — retry it.
-          if (data.error) {
-            if (data.error.code === 4) continue
-            return json({ error: 'no-preview' }, 404, origin)
-          }
-          const previewUrl = typeof data.preview === 'string' && data.preview.startsWith('https://') ? data.preview : null
-          if (!previewUrl) return json({ error: 'no-preview' }, 404, origin)
-          if (deezerCache.size > 500) deezerCache.clear()
-          deezerCache.set(id, { previewUrl, at: Date.now() })
-          const headers: Record<string, string> = { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300' }
-          if (origin) Object.assign(headers, { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' })
-          return new Response(JSON.stringify({ previewUrl }), { status: 200, headers })
-        } catch {
-          // Transient network error: retry.
-        }
-      }
-      return json({ error: 'upstream' }, 502, origin)
+      const resolved = await resolveDeezerUrl(dz[1])
+      if (!resolved.previewUrl) return json({ error: resolved.error ?? 'upstream' }, resolved.status, origin)
+      const headers: Record<string, string> = { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300' }
+      if (origin) Object.assign(headers, { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' })
+      return new Response(JSON.stringify({ previewUrl: resolved.previewUrl }), { status: 200, headers })
     }
 
     // Everything else needs an allowed origin, which browsers always send on POST and WebSocket requests.
