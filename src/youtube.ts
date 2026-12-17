@@ -56,7 +56,7 @@ export const FADE_MS = 1000
 // before the clip. A shorter wait marked ad-led clips as unavailable.
 const LOAD_TIMEOUT_MS = 30000
 // Shorter timeout for direct <audio> previews before falling back to YouTube.
-const AUDIO_LOAD_TIMEOUT_MS = 8000
+const AUDIO_LOAD_TIMEOUT_MS = 12000
 const UNAVAILABLE_PAUSE_MS = 1200
 const MIN_SIZE = 200
 // How long a pre-cued clip gets to start moving (BUFFERING or PLAYING) after playVideo() before we give up
@@ -173,6 +173,7 @@ export class ClipPlayer {
   private unlockingAudio = false
   private blockedAudio: AudioCurrent | null = null
   private deezerCache = new Map<number, { url: string; at: number }>()
+  private deezerInflight = new Map<number, Promise<string | null>>()
   state: ClipState = { key: null, status: 'idle' }
 
   /**
@@ -444,19 +445,48 @@ export class ClipPlayer {
     return null
   }
 
-  private async resolveDeezer(id: number): Promise<string | null> {
-    const hit = this.cachedDeezer(id)
-    if (hit) return hit
-    try {
-      const res = await fetch(`${roomsUrl()}/api/preview/deezer/${id}`)
-      if (!res.ok) return null
-      const { previewUrl } = (await res.json()) as { previewUrl?: string }
-      if (!previewUrl) return null
-      this.deezerCache.set(id, { url: previewUrl, at: Date.now() })
-      return previewUrl
-    } catch {
-      return null
+  /** Pre-resolve a round's Deezer track IDs staggered so taps start synchronously from cache. */
+  warmDeezer(ids: Array<number | null | undefined>) {
+    const unique = [...new Set(ids.filter((id): id is number => typeof id === 'number' && id > 0))]
+    let delay = 0
+    for (const id of unique) {
+      if (this.cachedDeezer(id) || this.deezerInflight.has(id)) continue
+      const wait = delay
+      delay += 150
+      window.setTimeout(() => {
+        void this.resolveDeezer(id)
+      }, wait)
     }
+  }
+
+  private resolveDeezer(id: number): Promise<string | null> {
+    const hit = this.cachedDeezer(id)
+    if (hit) return Promise.resolve(hit)
+    const pending = this.deezerInflight.get(id)
+    if (pending) return pending
+    const task = (async () => {
+      for (let attempt = 0; attempt < 2; attempt++) {
+        if (attempt > 0) await new Promise((r) => window.setTimeout(r, 350))
+        try {
+          const res = await fetch(`${roomsUrl()}/api/preview/deezer/${id}`)
+          if (!res.ok) {
+            if (res.status === 404) return null
+            continue
+          }
+          const { previewUrl } = (await res.json()) as { previewUrl?: string }
+          if (!previewUrl) return null
+          this.deezerCache.set(id, { url: previewUrl, at: Date.now() })
+          return previewUrl
+        } catch {
+          // Transient network error: retry once.
+        }
+      }
+      return null
+    })().finally(() => {
+      this.deezerInflight.delete(id)
+    })
+    this.deezerInflight.set(id, task)
+    return task
   }
 
   play(clip: Clip, onEnd?: () => void) {

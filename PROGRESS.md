@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 17 Dec 2026, 02:58 UTC.
+Last updated: 17 Dec 2026, 06:10 UTC.
 
 ## What this project is
 
@@ -191,7 +191,7 @@ As far as the record shows, none of these is settled yet unless marked:
 
 ## Changelog
 
-- **17 Dec 2026:** Fixed `Jaanam Samjha Karo` (1999, Cult classic) chorus in `data/cult/songs.json`: both the standard Apple Music and Deezer 30 s previews were instrumental-only intros, so switched to the official OST Apple Music Remix track (`previewStart: 20`), which plays the full *"Jaanam samjha karo"* chorus.
+- **17 Dec 2026:** Fixed `Jaanam Samjha Karo` (1999, Cult classic) chorus in `data/cult/songs.json`: both the standard Apple Music and Deezer 30 s previews were instrumental-only intros, so switched to the official OST Apple Music Remix track (`previewStart: 20`), which plays the full *"Jaanam samjha karo"* chorus. Also hardened Deezer preview playback (`worker/index.ts`, `src/youtube.ts`, `src/App.tsx`, `src/online/Online.tsx`) to eliminate intermittent YouTube fallbacks: added in-isolate caching + `QuotaException`/5xx retries + same-origin `GET` support on `/api/preview/deezer/:id`, deduplicated and retried `resolveDeezer`, pre-warmed each round's Deezer URLs staggered on round start so card taps start synchronously from cache, and bumped `AUDIO_LOAD_TIMEOUT_MS` to `12000` ms.
 
 - **16 Dec 2026:** Removed the header mute icon button (`Header.tsx`, `index.css`) and restored `grid-template-columns: 1fr auto 1fr` on mobile `.game-head` so the year stays dead-center on phone screens.
 

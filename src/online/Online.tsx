@@ -330,6 +330,7 @@ function Round({ v, round, media, send }: RoundProps) {
   useEffect(() => {
     alive.current = true
     preloadArt(songs)
+    player.current?.warmDeezer(songs.map((s) => s.deezerId))
     return () => {
       alive.current = false
       // The round is over (or left): its clips stop.

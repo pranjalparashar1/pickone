@@ -13,6 +13,9 @@ import { isRoomCode, newRoomCode } from './core'
 export { GameRoom } from './room'
 export { Matchmaker } from './matchmaker'
 
+const DEEZER_CACHE_MS = 4 * 60_000
+const deezerCache = new Map<string, { previewUrl: string; at: number }>()
+
 function allowedOrigin(origin: string | null, request: Request, env: Env): string | null {
   if (!origin) return null
   if (origin === new URL(request.url).origin) return origin
@@ -49,6 +52,46 @@ export default {
       return json({ ok: true, waiting }, 200, origin)
     }
 
+    const dz = url.pathname.match(/^\/api\/preview\/deezer\/(\d{1,15})$/)
+    if (dz) {
+      if (request.headers.get('Origin') && !origin) return new Response('Forbidden', { status: 403 })
+      if (request.method !== 'GET') return json({ error: 'method' }, 405, origin)
+      const id = dz[1]
+      const now = Date.now()
+      const hit = deezerCache.get(id)
+      if (hit && now - hit.at < DEEZER_CACHE_MS) {
+        const headers: Record<string, string> = { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300' }
+        if (origin) Object.assign(headers, { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' })
+        return new Response(JSON.stringify({ previewUrl: hit.previewUrl }), { status: 200, headers })
+      }
+      for (let attempt = 0; attempt < 3; attempt++) {
+        if (attempt > 0) await new Promise((r) => setTimeout(r, attempt * 250))
+        try {
+          const res = await fetch(`https://api.deezer.com/track/${id}`, {
+            headers: { Accept: 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; pickone/1.0)' },
+          })
+          if (res.status === 429 || res.status >= 500) continue
+          if (!res.ok) return json({ error: 'upstream' }, 502, origin)
+          const data = (await res.json()) as { preview?: string; error?: { code?: number } }
+          // Deezer returns HTTP 200 with { error: { code: 4 } } on QuotaException — retry it.
+          if (data.error) {
+            if (data.error.code === 4) continue
+            return json({ error: 'no-preview' }, 404, origin)
+          }
+          const previewUrl = typeof data.preview === 'string' && data.preview.startsWith('https://') ? data.preview : null
+          if (!previewUrl) return json({ error: 'no-preview' }, 404, origin)
+          if (deezerCache.size > 500) deezerCache.clear()
+          deezerCache.set(id, { previewUrl, at: Date.now() })
+          const headers: Record<string, string> = { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300' }
+          if (origin) Object.assign(headers, { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' })
+          return new Response(JSON.stringify({ previewUrl }), { status: 200, headers })
+        } catch {
+          // Transient network error: retry.
+        }
+      }
+      return json({ error: 'upstream' }, 502, origin)
+    }
+
     // Everything else needs an allowed origin, which browsers always send on POST and WebSocket requests.
     if (!origin) return new Response('Forbidden', { status: 403 })
 
@@ -76,23 +119,6 @@ export default {
       if (!isRoomCode(code)) return new Response('No such room', { status: 404 })
       if (request.headers.get('Upgrade') !== 'websocket') return new Response('Expected a WebSocket', { status: 426 })
       return env.GAME_ROOM.get(env.GAME_ROOM.idFromName(code)).fetch(request)
-    }
-
-    const dz = url.pathname.match(/^\/api\/preview\/deezer\/(\d{1,15})$/)
-    if (dz) {
-      if (request.method !== 'GET') return json({ error: 'method' }, 405, origin)
-      try {
-        const res = await fetch(`https://api.deezer.com/track/${dz[1]}`, { headers: { Accept: 'application/json', 'User-Agent': 'Mozilla/5.0 (compatible; pickone/1.0)' } })
-        if (!res.ok) return json({ error: 'upstream' }, 502, origin)
-        const data = (await res.json()) as { preview?: string }
-        const previewUrl = typeof data.preview === 'string' && data.preview.startsWith('https://') ? data.preview : null
-        if (!previewUrl) return json({ error: 'no-preview' }, 404, origin)
-        const headers: Record<string, string> = { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=300' }
-        if (origin) Object.assign(headers, { 'Access-Control-Allow-Origin': origin, Vary: 'Origin' })
-        return new Response(JSON.stringify({ previewUrl }), { status: 200, headers })
-      } catch {
-        return json({ error: 'upstream' }, 502, origin)
-      }
     }
 
     return json({ error: 'not-found' }, 404, origin)

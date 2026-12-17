@@ -161,7 +161,10 @@ export default function App() {
   }, [game])
 
   useEffect(() => {
-    if (game) preloadArt(songsOf(game))
+    if (!game) return
+    const songs = songsOf(game)
+    preloadArt(songs)
+    playerRef.current?.warmDeezer(songs.map((s) => s.deezerId))
   }, [game?.rounds, game?.round])
 
 
