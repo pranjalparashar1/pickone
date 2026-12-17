@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 17 Dec 2026, 07:00 UTC.
+Last updated: 17 Dec 2026, 08:00 UTC.
 
 ## What this project is
 
@@ -191,6 +191,7 @@ As far as the record shows, none of these is settled yet unless marked:
 
 ## Changelog
 
+- **17 Dec 2026:** Rescued **21 missing-chorus songs** (18 Classic, 3 Cult classic) **without YouTube** on branch `rescue-missing-choruses` (PR #92, awaiting merge) by auditing all 96 remaining missing-chorus tracks across official Apple Music (IN + US storefronts) and Deezer alternate releases of the **same original recording/era** (official *Trending Version* cuts, alternate OST versions, official compilations, and same-era official OST versions — strictly excluding later-decade remakes and modernized club remixes). Every candidate was verified by ear with exact integer `previewStart` (`0..20`). Rescued 16 via Apple Music and 5 via Deezer: *Solah Baras Ki* (1981), *Jawani Janeman* (1982), *Jimmy Jimmy Aaja Aaja* (1982), *Main Teri Chhoti Behana* (1983), *Zara Sa Jhoom Loon Main* (1995), *Dil Ka Kya Karen Saheb* (1996), *Pardesi Pardesi* (1996), *O O Jaane Jaana* (1998), *Har Dil Jo Pyar Karega* (2000), *Kya Dil Ne Kaha* (2002), *Kiya Kiya* (2007), *Tu Hi Haqeeqat* (2009), *Galliyan* (2014), *Gerua* (2015), *Pinga* (2015), *Teri Mitti* (2019), *What Jhumka* (2023), *Barbaad* (2025); plus Cult classic *You Are My Soniya* (2001), *Zindagi Ban Gaye Ho Tum* (2001), and *Kabhi Alvida Naa Kehna* (2006).
 - **17 Dec 2026:** Added same-origin Cloudflare Pages Function (`functions/api/preview/deezer/[id]/audio.js`, deployed via `pages.yml`) so `pickonesong.pages.dev` streams Deezer previews without touching `workers.dev`, enabled Cloudflare Smart Placement (`placement: { mode: "smart" }`) on the companion Worker (`wrangler.jsonc`), added fresh-URL retry on expired signed URLs, and wired multi-hop `<audio>` fallback in `src/youtube.ts` (same-origin Pages Function → Smart-Placed Worker → YouTube only if both fail).
 
 - **17 Dec 2026:** Stream Deezer previews directly through the Worker (`GET/HEAD /api/preview/deezer/:id/audio` with `Range` pass-through in `worker/index.ts` and synchronous `<audio>` playback in `src/youtube.ts`) so players in India never hit direct `cdnt-preview.dzcdn.net` failures or async lookup gaps; plus UI polish pass (`src/main.tsx`, `src/index.css`): gated `:focus-visible` outlines behind real `Tab` keyboard navigation (`html[data-kbd]`) so clicking Next or any button and then pressing volume keys or switching windows never leaves a stray yellow outline; added clean `:focus` borders on inputs/selects; guarded pointer `:hover` styles with `@media (hover: hover) and (pointer: fine)` to eliminate sticky mobile hover states; disabled hover/active animations on `:disabled` buttons; and added `user-select: none` + `touch-action: manipulation` on buttons and game chrome.
