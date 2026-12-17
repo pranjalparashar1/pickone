@@ -91,6 +91,7 @@ jobs:
           site="$RUNNER_TEMP/pages-site"
           mkdir -p "$site"
           cp -a dist/client/. "$site/"
+          cp -a "$GITHUB_WORKSPACE/functions" "$site/functions"
           rm -f "$site/.assetsignore"
           cd "$site"
           "$GITHUB_WORKSPACE/node_modules/.bin/wrangler" pages deploy . --project-name pickonesong --branch main --commit-dirty=true

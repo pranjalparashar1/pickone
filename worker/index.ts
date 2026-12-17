@@ -16,9 +16,11 @@ export { Matchmaker } from './matchmaker'
 const DEEZER_CACHE_MS = 4 * 60_000
 const deezerCache = new Map<string, { previewUrl: string; at: number }>()
 
-async function resolveDeezerUrl(id: string): Promise<{ previewUrl?: string; status: number; error?: string }> {
-  const hit = deezerCache.get(id)
-  if (hit && Date.now() - hit.at < DEEZER_CACHE_MS) return { previewUrl: hit.previewUrl, status: 200 }
+async function resolveDeezerUrl(id: string, forceFresh = false): Promise<{ previewUrl?: string; status: number; error?: string }> {
+  if (!forceFresh) {
+    const hit = deezerCache.get(id)
+    if (hit && Date.now() - hit.at < DEEZER_CACHE_MS) return { previewUrl: hit.previewUrl, status: 200 }
+  }
   for (let attempt = 0; attempt < 3; attempt++) {
     if (attempt > 0) await new Promise((r) => setTimeout(r, attempt * 250))
     try {
@@ -85,33 +87,35 @@ export default {
     if (dzAudio) {
       if (request.headers.get('Origin') && !origin) return new Response('Forbidden', { status: 403 })
       if (request.method !== 'GET' && request.method !== 'HEAD') return new Response('Method Not Allowed', { status: 405 })
-      const resolved = await resolveDeezerUrl(dzAudio[1])
-      if (!resolved.previewUrl) return new Response(resolved.error ?? 'unavailable', { status: resolved.status })
       const range = request.headers.get('Range')
       const reqHeaders: Record<string, string> = { 'User-Agent': 'Mozilla/5.0 (compatible; pickone/1.0)' }
       if (range) reqHeaders.Range = range
-      try {
-        const upstream = await fetch(resolved.previewUrl, { method: request.method, headers: reqHeaders })
-        if (!upstream.ok && upstream.status !== 206) {
+      for (let retry = 0; retry < 2; retry++) {
+        const resolved = await resolveDeezerUrl(dzAudio[1], retry > 0)
+        if (!resolved.previewUrl) return new Response(resolved.error ?? 'unavailable', { status: resolved.status })
+        try {
+          const upstream = await fetch(resolved.previewUrl, { method: request.method, headers: reqHeaders })
+          if (upstream.ok || upstream.status === 206) {
+            const headers = new Headers()
+            headers.set('Content-Type', upstream.headers.get('Content-Type') ?? 'audio/mpeg')
+            headers.set('Accept-Ranges', upstream.headers.get('Accept-Ranges') ?? 'bytes')
+            headers.set('Cache-Control', 'public, max-age=300')
+            const cl = upstream.headers.get('Content-Length')
+            if (cl) headers.set('Content-Length', cl)
+            const cr = upstream.headers.get('Content-Range')
+            if (cr) headers.set('Content-Range', cr)
+            if (origin) {
+              headers.set('Access-Control-Allow-Origin', origin)
+              headers.set('Vary', 'Origin')
+            }
+            return new Response(request.method === 'HEAD' ? null : upstream.body, { status: upstream.status, headers })
+          }
           deezerCache.delete(dzAudio[1])
-          return new Response('upstream', { status: 502 })
+        } catch {
+          deezerCache.delete(dzAudio[1])
         }
-        const headers = new Headers()
-        headers.set('Content-Type', upstream.headers.get('Content-Type') ?? 'audio/mpeg')
-        headers.set('Accept-Ranges', upstream.headers.get('Accept-Ranges') ?? 'bytes')
-        headers.set('Cache-Control', 'public, max-age=300')
-        const cl = upstream.headers.get('Content-Length')
-        if (cl) headers.set('Content-Length', cl)
-        const cr = upstream.headers.get('Content-Range')
-        if (cr) headers.set('Content-Range', cr)
-        if (origin) {
-          headers.set('Access-Control-Allow-Origin', origin)
-          headers.set('Vary', 'Origin')
-        }
-        return new Response(request.method === 'HEAD' ? null : upstream.body, { status: upstream.status, headers })
-      } catch {
-        return new Response('upstream', { status: 502 })
       }
+      return new Response('upstream', { status: 502 })
     }
 
     const dz = url.pathname.match(/^\/api\/preview\/deezer\/(\d{1,15})$/)

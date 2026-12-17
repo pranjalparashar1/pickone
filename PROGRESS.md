@@ -21,7 +21,7 @@ plain clone gets the current game. GitHub is the source of truth, so check this 
 The working rules near the end (merge only on Pranjal's word, no unapproved packages, keep
 pass-and-play working) apply to everyone.
 
-Last updated: 17 Dec 2026, 06:46 UTC.
+Last updated: 17 Dec 2026, 07:00 UTC.
 
 ## What this project is
 
@@ -190,6 +190,8 @@ As far as the record shows, none of these is settled yet unless marked:
 - **PR descriptions:** Before / After / How, plus what was and wasn't verified.
 
 ## Changelog
+
+- **17 Dec 2026:** Added same-origin Cloudflare Pages Function (`functions/api/preview/deezer/[id]/audio.js`, deployed via `pages.yml`) so `pickonesong.pages.dev` streams Deezer previews without touching `workers.dev`, enabled Cloudflare Smart Placement (`placement: { mode: "smart" }`) on the companion Worker (`wrangler.jsonc`), added fresh-URL retry on expired signed URLs, and wired multi-hop `<audio>` fallback in `src/youtube.ts` (same-origin Pages Function → Smart-Placed Worker → YouTube only if both fail).
 
 - **17 Dec 2026:** Stream Deezer previews directly through the Worker (`GET/HEAD /api/preview/deezer/:id/audio` with `Range` pass-through in `worker/index.ts` and synchronous `<audio>` playback in `src/youtube.ts`) so players in India never hit direct `cdnt-preview.dzcdn.net` failures or async lookup gaps; plus UI polish pass (`src/main.tsx`, `src/index.css`): gated `:focus-visible` outlines behind real `Tab` keyboard navigation (`html[data-kbd]`) so clicking Next or any button and then pressing volume keys or switching windows never leaves a stray yellow outline; added clean `:focus` borders on inputs/selects; guarded pointer `:hover` styles with `@media (hover: hover) and (pointer: fine)` to eliminate sticky mobile hover states; disabled hover/active animations on `:disabled` buttons; and added `user-select: none` + `touch-action: manipulation` on buttons and game chrome.
 
